@@ -1,0 +1,19 @@
+{
+  "id": "77206",
+  "title": "EA AurumNeuro Vanguard",
+  "short_description": "AurumNeuro Vanguard is an intelligent Expert Advisor (EA) specifically designed for XAUUSD / Gold trading, combining a hybrid Neural Risk Architecture with the Unified Market Dynamics Engine (UMDE).",
+  "author": "Syamsurizal Dimjati",
+  "author_url": "https://www.mql5.com/en/users/ritzfalih",
+  "published": "2026-09-10T13:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77206",
+  "files": [
+    "/en/code/download/77206/AurumNeuro_Vanguard.mq5",
+    "/en/code/download/77206/ANV_S11.set"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77206-ea-aurumneuro-vanguard",
+  "saved_files": [
+    "AurumNeuro_Vanguard.mq5"
+  ]
+}

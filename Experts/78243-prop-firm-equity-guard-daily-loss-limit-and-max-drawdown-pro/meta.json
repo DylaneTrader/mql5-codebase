@@ -1,0 +1,19 @@
+{
+  "id": "78243",
+  "title": "Prop Firm Equity Guard - Daily Loss Limit and Max Drawdown Protection",
+  "short_description": "Closes all trades and blocks new ones when the daily loss limit, maximum loss or profit target is reached. Built for prop firm challenges. Works with manual trading and any other EA.",
+  "author": "Shanawaz Mohammed Nabi Rasool Pinjori",
+  "author_url": "https://www.mql5.com/en/users/shanawazm",
+  "published": "2026-10-11T07:49Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78243",
+  "files": [
+    "/en/code/download/78243/pfg_screenshot.png",
+    "/en/code/download/78243/PropFirmEquityGuard.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78243-prop-firm-equity-guard-daily-loss-limit-and-max-drawdown-pro",
+  "saved_files": [
+    "PropFirmEquityGuard.mq5"
+  ]
+}

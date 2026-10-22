@@ -1,0 +1,18 @@
+{
+  "id": "78123",
+  "title": "Broker Clock Auditor",
+  "short_description": "Reads the server clock from the symbol's own H1 history. The forex and CME week closes at 17:00 New York, so the server time of every weekly close gives the server's UTC offset for that week. Over 60 weeks it flags irregular closes, dates every clock change and tests it against the US and European daylight saving calendars, cross-checks TimeTradeServer minus TimeGMT, and lists the server time of the London, New York, Tokyo and Sydney opens for the coming weeks. Writes every close to CSV. Read only: no trade function, no DLL, no network.",
+  "author": "Quoc Dat Quach",
+  "author_url": "https://www.mql5.com/en/users/datquach",
+  "published": "2026-10-07T13:35Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78123",
+  "files": [
+    "/en/code/download/78123/BrokerClockAuditor.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78123-broker-clock-auditor",
+  "saved_files": [
+    "BrokerClockAuditor.mq5"
+  ]
+}

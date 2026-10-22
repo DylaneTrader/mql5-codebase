@@ -1,0 +1,18 @@
+{
+  "id": "77535",
+  "title": "RegimeRouter — trend/range classifier with a per-regime win rate ledger",
+  "short_description": "Classifies the market with ADX, the Hurst exponent and lag-1 autocorrelation, routes each bar to a breakout module or a mean-reversion module, and keeps a separate win rate ledger for each regime with a Wilson 95% lower bound, so you can see which half of it is actually working.",
+  "author": "Ali Akbar",
+  "author_url": "https://www.mql5.com/en/users/ranaali878",
+  "published": "2026-09-20T21:42Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77535",
+  "files": [
+    "/en/code/download/77535/RegimeRouter1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77535-regimerouter-trend-range-classifier-with-a-per-regime-win-ra",
+  "saved_files": [
+    "RegimeRouter1.mq5"
+  ]
+}

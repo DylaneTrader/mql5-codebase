@@ -1,0 +1,19 @@
+{
+  "id": "77470",
+  "title": "RiskGuard Lite - Percent-Risk EMA/ATR EA",
+  "short_description": "Educational MT5 EA: closed-bar EMA crossover entries, ATR-based stop loss and take profit, lot size from a fixed percent of equity via OrderCalcProfit, spread filter, magic-number isolation and server return-code checks. A clean template for building risk-controlled EAs. No profit claim.",
+  "author": "Muh Aidyl Fadly Bahtiar",
+  "author_url": "https://www.mql5.com/en/users/fadlyaidil",
+  "published": "2026-09-21T16:32Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77470",
+  "files": [
+    "/en/code/download/77470/RiskGuardLite.mq5",
+    "/en/code/download/77470/riskguard_lite_logic.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77470-riskguard-lite-percent-risk-ema-atr-ea",
+  "saved_files": [
+    "RiskGuardLite.mq5"
+  ]
+}

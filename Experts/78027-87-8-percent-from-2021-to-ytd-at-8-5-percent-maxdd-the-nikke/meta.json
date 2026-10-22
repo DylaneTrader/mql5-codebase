@@ -1,0 +1,19 @@
+{
+  "id": "78027",
+  "title": "87.8 Percent from 2021 to YTD at 8.5 Percent MaxDD. The Nikkei EA That Only Buys When Volume Is Quiet",
+  "short_description": "A free, fully open JPN225 (Nikkei 225) EA for M15. Buys when price leans up, momentum isn't stretched and volume is quiet. Backtest 2022 to 2026: profit factor 1.68, +18.5% a year, passed 15 stress tests. Flat by 17:00.",
+  "author": "Tomasz Wojciech Forszpaniak",
+  "author_url": "https://www.mql5.com/en/users/tomekforszpania",
+  "published": "2026-10-04T11:42Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78027",
+  "files": [
+    "/en/code/download/78027/Jpn225_quietdrift.mq5",
+    "/en/code/download/78027/225Results.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78027-87-8-percent-from-2021-to-ytd-at-8-5-percent-maxdd-the-nikke",
+  "saved_files": [
+    "Jpn225_quietdrift.mq5"
+  ]
+}

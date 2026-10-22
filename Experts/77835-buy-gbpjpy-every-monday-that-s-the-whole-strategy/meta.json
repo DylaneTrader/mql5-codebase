@@ -1,0 +1,19 @@
+{
+  "id": "77835",
+  "title": "Buy GBPJPY Every Monday. That's the Whole Strategy.",
+  "short_description": "A free, fully open EA: buy GBPJPY every Monday at 11:00 server time (04:00 New York), close at 23:00. Stays profitable in backtest with the entry anywhere from 09:00 to 13:00. Attach to GBPJPY M1.",
+  "author": "Tomasz Wojciech Forszpaniak",
+  "author_url": "https://www.mql5.com/en/users/tomekforszpania",
+  "published": "2026-09-29T18:22Z",
+  "updated": "2026-09-29T19:45Z",
+  "url": "https://www.mql5.com/en/code/77835",
+  "files": [
+    "/en/code/download/77835/TesterGraphReport2026_09_29.png",
+    "/en/code/download/77835/InvictusGBPJPYMon.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77835-buy-gbpjpy-every-monday-that-s-the-whole-strategy",
+  "saved_files": [
+    "InvictusGBPJPYMon.mq5"
+  ]
+}

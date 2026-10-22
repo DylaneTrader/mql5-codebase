@@ -1,0 +1,19 @@
+{
+  "id": "77748",
+  "title": "ZoneUS30 — Reversion and Positive Swap on Your Side in US30",
+  "short_description": "ZoneUS30 is a simple US30 Expert Advisor focused on SELL opportunities after upward price extensions. The strategy combines a mean-reversion concept with a carry-trade idea: when short positions receive positive overnight swap, the EA can benefit both from a price correction and from holding the position over time. Designed for US30 and intended for experimental and educational use. Counter-trend trading involves significant risk, especially with high lot sizes.",
+  "author": "Jose Isaac Almeida Da Silva",
+  "author_url": "https://www.mql5.com/en/users/isaaccarv100",
+  "published": "2026-09-28T06:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77748",
+  "files": [
+    "/en/code/download/77748/ZoneUS30.mq5",
+    "/en/code/download/77748/Results_2023_-_2026.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77748-zoneus30-reversion-and-positive-swap-on-your-side-in-us30",
+  "saved_files": [
+    "ZoneUS30.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "77639",
+  "title": "SMC Gold: Liquidity Sweep and Order Block EA for XAUUSD M15",
+  "short_description": "An intraday Smart Money Concepts EA for gold. It waits for price to sweep a recent swing high or low, confirms the reversal with a close through the sweep candle's body, and trades only with the H1 trend. Backtested on XAUUSD M15 over 2025 and 2026 at 1% risk per trade.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-23T20:36Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77639",
+  "files": [
+    "/en/code/download/77639/SMC_Gold.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77639-smc-gold-liquidity-sweep-and-order-block-ea-for-xauusd-m15",
+  "saved_files": [
+    "SMC_Gold.mq5"
+  ]
+}

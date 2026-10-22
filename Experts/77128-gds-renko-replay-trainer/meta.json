@@ -1,0 +1,18 @@
+{
+  "id": "77128",
+  "title": "GDS Renko Replay Trainer",
+  "short_description": "GDS Renko Replay Trainer is a free educational tool for practising manual decisions on historical Renko charts in MetaTrader 5. Load a historical interval, replay it forward and place virtual BUY or SELL trades. You can pause, advance one tick or move to the next completed Renko brick. Each virtual position has a stop loss and take profit, and the trainer records the results of your session. The tool builds fixed-size Renko bricks from historical Bid/Ask ticks, with a classic two-brick reversal. Future ticks are not used to draw the visible chart or execute virtual trades. Buy trades use Ask for entry and Bid for exit; sell trades use the opposite sides. Orders entered on the panel wait for the next replayed valid tick. Stops and targets are checked on every tick, including price gaps.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-09-08T11:11Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77128",
+  "files": [
+    "/en/code/download/77128/GDS_Renko_Replay_Trainer_v0_12.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77128-gds-renko-replay-trainer",
+  "saved_files": [
+    "GDS_Renko_Replay_Trainer_v0_12.mq5"
+  ]
+}

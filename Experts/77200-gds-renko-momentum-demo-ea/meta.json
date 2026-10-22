@@ -1,0 +1,18 @@
+{
+  "id": "77200",
+  "title": "GDS Renko Momentum Demo EA",
+  "short_description": "This educational Expert Advisor demonstrates one simple way to trade momentum on Renko bricks in MetaTrader 5. Momentum is the difference between the latest completed Renko close and the close N bricks earlier, divided by the brick size. A crossing above the positive threshold produces a BUY signal; a crossing below the negative threshold produces a SELL signal. Staying beyond a threshold does not generate repeated signals. The EA builds classic fixed-size Renko internally from Bid ticks, with a two-brick reversal. Orders use the available market Bid/Ask rather than synthetic brick prices. If several bricks form on one tick, only a crossing on the final brick can trigger entry. There is one position at a time, with virtual take profit, virtual stop loss, a maximum holding time, a cooldown and a spread filter. No external indicator, DLL, custom symbol or offline chart is required.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-09-10T11:18Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77200",
+  "files": [
+    "/en/code/download/77200/GDS_Renko_Momentum_Demo_EA_v0_12.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77200-gds-renko-momentum-demo-ea",
+  "saved_files": [
+    "GDS_Renko_Momentum_Demo_EA_v0_12.mq5"
+  ]
+}

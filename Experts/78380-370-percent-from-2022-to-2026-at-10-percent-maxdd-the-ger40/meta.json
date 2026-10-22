@@ -1,0 +1,19 @@
+{
+  "id": "78380",
+  "title": "370 Percent from 2022 to 2026 at 10 Percent MaxDD. The GER40 EA That Waits for the Market to Coil",
+  "short_description": "GER40 Evening Coil is a free, fully open EA for the German 40 index on H1. It buys in the evening session after a recent narrow-range bar, when volatility is calm and volume is normal, and closes everything by 23:00 server time. Four conditions, long only, one trade at a time, a stop loss on every trade.",
+  "author": "Tomasz Wojciech Forszpaniak",
+  "author_url": "https://www.mql5.com/en/users/tomekforszpania",
+  "published": "2026-10-14T09:58Z",
+  "updated": "2026-10-14T10:43Z",
+  "url": "https://www.mql5.com/en/code/78380",
+  "files": [
+    "/en/code/download/78380/Skarmbild_2026-10-14_113851.png",
+    "/en/code/download/78380/Ger40_eveningcoil.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78380-370-percent-from-2022-to-2026-at-10-percent-maxdd-the-ger40",
+  "saved_files": [
+    "Ger40_eveningcoil.mq5"
+  ]
+}

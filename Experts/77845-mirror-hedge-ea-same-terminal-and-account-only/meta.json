@@ -1,0 +1,18 @@
+{
+  "id": "77845",
+  "title": "Mirror Hedge EA (Same terminal and account only)",
+  "short_description": "Mirrors trades opened, modified, and closed by another EA on the same hedging account, selected by magic number. By default it inverts direction (Buy↔Sell, SL↔TP), so you can forward-test the reverse of a strategy with real spreads, slippage, and execution.",
+  "author": "classicaltrading",
+  "author_url": "https://www.mql5.com/en/users/classicaltrading",
+  "published": "2026-09-30T11:42Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77845",
+  "files": [
+    "/en/code/download/77845/MirrorHedgeEAz4s.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77845-mirror-hedge-ea-same-terminal-and-account-only",
+  "saved_files": [
+    "MirrorHedgeEAz4s.mq5"
+  ]
+}

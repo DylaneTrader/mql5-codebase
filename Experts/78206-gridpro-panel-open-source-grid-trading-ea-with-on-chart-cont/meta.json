@@ -1,0 +1,18 @@
+{
+  "id": "78206",
+  "title": "GridPro Panel — open-source grid trading EA with on-chart control panel",
+  "short_description": "open-source grid trading EA with on-chart control panel",
+  "author": "Chao Chen Li",
+  "author_url": "https://www.mql5.com/en/users/mtquant",
+  "published": "2026-10-09T14:45Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78206",
+  "files": [
+    "/en/code/download/78206/GridPro_Panel_v1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78206-gridpro-panel-open-source-grid-trading-ea-with-on-chart-cont",
+  "saved_files": [
+    "GridPro_Panel_v1.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "78107",
+  "title": "DailyLossGuard — Hard Daily Loss Protection",
+  "short_description": "DailyLossGuard Hard Daily Loss Protection (Prop-Firm Challenge Essential)",
+  "author": "Abdelhakim Kouachi",
+  "author_url": "https://www.mql5.com/en/users/kouaalgo",
+  "published": "2026-10-07T14:58Z",
+  "updated": "2026-10-08T12:22Z",
+  "url": "https://www.mql5.com/en/code/78107",
+  "files": [
+    "/en/code/download/78107/DailyLossGuard.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78107-dailylossguard-hard-daily-loss-protection",
+  "saved_files": [
+    "DailyLossGuard.mq5"
+  ]
+}

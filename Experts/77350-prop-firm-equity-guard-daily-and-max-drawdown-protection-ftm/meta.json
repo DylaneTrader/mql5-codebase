@@ -1,0 +1,19 @@
+{
+  "id": "77350",
+  "title": "Prop-Firm Equity Guard - daily and max drawdown protection (FTMO-style)",
+  "short_description": "Strict risk management utility for prop-firm challenges. Automatically monitors your entire account to prevent daily and max drawdown failures. It acts as a safety buffer against spread spikes and revenge trading by instantly closing all positions and pending orders before your evaluation is terminated.",
+  "author": "Cristian Ciunae",
+  "author_url": "https://www.mql5.com/en/users/ciunae",
+  "published": "2026-09-14T18:13Z",
+  "updated": "2026-10-03T12:17Z",
+  "url": "https://www.mql5.com/en/code/77350",
+  "files": [
+    "/en/code/download/77350/PropFirmEquityGuard.mq5",
+    "/en/code/download/77350/PropFirmEquityGuard_test.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77350-prop-firm-equity-guard-daily-and-max-drawdown-protection-ftm",
+  "saved_files": [
+    "PropFirmEquityGuard.mq5"
+  ]
+}

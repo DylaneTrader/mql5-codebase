@@ -1,0 +1,19 @@
+{
+  "id": "77364",
+  "title": "Risk Guard — risk-based lot size, daily loss lock, max positions, oversized-trade trim, forced stop-loss",
+  "short_description": "Enforces your own risk rules on every position, whether opened by hand or by another EA: shows the lot size that matches your risk, locks the account for the day after a set loss, caps open positions, trims positions that risk more than allowed, and adds a stop-loss to any position opened without one.",
+  "author": "BRAINGRAIN TECHNOLOGIES LLP",
+  "author_url": "https://www.mql5.com/en/users/amul1",
+  "published": "2026-09-15T02:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77364",
+  "files": [
+    "/en/code/download/77364/RiskGuard.mq5",
+    "/en/code/download/77364/RiskGuard.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77364-risk-guard-risk-based-lot-size-daily-loss-lock-max-positions",
+  "saved_files": [
+    "RiskGuard.mq5"
+  ]
+}

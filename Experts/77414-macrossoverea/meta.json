@@ -1,0 +1,18 @@
+{
+  "id": "77414",
+  "title": "MACrossoverEA",
+  "short_description": "The advisor opens trades when two moving averages (Fast and Slow) cross. It works on any instrument and timeframe.",
+  "author": "Musa Khunarikov",
+  "author_url": "https://www.mql5.com/en/users/musa1994",
+  "published": "2026-10-17T16:08Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77414",
+  "files": [
+    "/en/code/download/77414/MACrossoverEA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77414-macrossoverea",
+  "saved_files": [
+    "MACrossoverEA.mq5"
+  ]
+}

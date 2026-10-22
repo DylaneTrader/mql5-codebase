@@ -1,0 +1,18 @@
+{
+  "id": "76437",
+  "title": "PropFirm Equity Protector – Institutional Risk Manager (Open Source)",
+  "short_description": "Professional Utility EA for prop firm risk management. It features daily equity monitoring, phased mitigation of losing positions, and absolute hard stops via a self-healing graphical dashboard.",
+  "author": "Noe De Jesus Ramos Cruz",
+  "author_url": "https://www.mql5.com/en/users/dvdcz",
+  "published": "2026-09-21T08:24Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/76437",
+  "files": [
+    "/en/code/download/76437/PropFirmEquityProtector.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76437-propfirm-equity-protector-institutional-risk-manager-open-so",
+  "saved_files": [
+    "PropFirmEquityProtector.mq5"
+  ]
+}

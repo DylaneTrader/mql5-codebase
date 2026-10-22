@@ -1,0 +1,18 @@
+{
+  "id": "78581",
+  "title": "GDS Renko RSI + MACD 4-Mode Demo EA",
+  "short_description": "An educational MetaTrader 5 Expert Advisor with four RSI and MACD signal modes calculated on completed Renko bricks. Fixed-size Renko is built internally from Bid ticks. No external indicators, DLLs, custom symbols or offline charts are required.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-10-19T17:15Z",
+  "updated": "2026-10-20T05:54Z",
+  "url": "https://www.mql5.com/en/code/78581",
+  "files": [
+    "/en/code/download/78581/GDS_Renko_RSI_MACD_4Mode_Demo_EA_v0_11.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78581-gds-renko-rsi-macd-4-mode-demo-ea",
+  "saved_files": [
+    "GDS_Renko_RSI_MACD_4Mode_Demo_EA_v0_11.mq5"
+  ]
+}

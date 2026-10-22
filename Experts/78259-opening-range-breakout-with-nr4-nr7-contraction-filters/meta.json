@@ -1,0 +1,18 @@
+{
+  "id": "78259",
+  "title": "Opening Range Breakout with NR4 / NR7 Contraction Filters",
+  "short_description": "An opening range breakout Expert Advisor that places stop orders a set distance from the session open, with optional NR4, NR7, inside-day and 3-bar narrow-range filters and a no-filter control mode for testing.",
+  "author": "Panduleni Nambala",
+  "author_url": "https://www.mql5.com/en/users/panduleninambala",
+  "published": "2026-10-11T16:52Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78259",
+  "files": [
+    "/en/code/download/78259/Crabel_ORB_Gold.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78259-opening-range-breakout-with-nr4-nr7-contraction-filters",
+  "saved_files": [
+    "Crabel_ORB_Gold.mq5"
+  ]
+}

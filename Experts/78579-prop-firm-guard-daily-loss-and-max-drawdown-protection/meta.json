@@ -1,0 +1,18 @@
+{
+  "id": "78579",
+  "title": "Prop Firm Guard - daily loss and max drawdown protection",
+  "short_description": "Closes all trades and blocks new ones when your prop firm daily loss or maximum drawdown limit is reached.",
+  "author": "Marius Emeric Auguste Aubert",
+  "author_url": "https://www.mql5.com/en/users/propbotstudio",
+  "published": "2026-10-19T17:30Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78579",
+  "files": [
+    "/en/code/download/78579/PropFirmGuard.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78579-prop-firm-guard-daily-loss-and-max-drawdown-protection",
+  "saved_files": [
+    "PropFirmGuard.mq5"
+  ]
+}

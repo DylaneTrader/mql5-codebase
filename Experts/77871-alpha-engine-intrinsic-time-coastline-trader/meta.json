@@ -1,0 +1,32 @@
+{
+  "id": "77871",
+  "title": "Alpha Engine: Intrinsic-Time Coastline Trader",
+  "short_description": "A port of the Olsen group's Alpha Engine: eight limit-order agents trade intrinsic-time directional changes on a hedging account. They add on overshoots and trim at a profit on reversals.",
+  "author": "Muhammad Minhas Qamar",
+  "author_url": "https://www.mql5.com/en/users/ayantrader",
+  "published": "2026-10-01T00:23Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77871",
+  "files": [
+    "/en/code/download/77871/AeAlphaEngine.mqh",
+    "/en/code/download/77871/AeCoastlineTrader.mqh",
+    "/en/code/download/77871/AeLimitOrder.mqh",
+    "/en/code/download/77871/AeLiquidity.mqh",
+    "/en/code/download/77871/AeRunner.mqh",
+    "/en/code/download/77871/AeTypes.mqh",
+    "/en/code/download/77871/AeLiveTrader.mqh",
+    "/en/code/download/77871/AlphaEngine.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77871-alpha-engine-intrinsic-time-coastline-trader",
+  "saved_files": [
+    "AeAlphaEngine.mqh",
+    "AeCoastlineTrader.mqh",
+    "AeLimitOrder.mqh",
+    "AeLiquidity.mqh",
+    "AeRunner.mqh",
+    "AeTypes.mqh",
+    "AeLiveTrader.mqh",
+    "AlphaEngine.mq5"
+  ]
+}

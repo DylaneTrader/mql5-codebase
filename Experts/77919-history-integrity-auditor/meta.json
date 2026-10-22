@@ -1,0 +1,18 @@
+{
+  "id": "77919",
+  "title": "History Integrity Auditor",
+  "short_description": "Audits the bar history your terminal actually holds, which is the history every backtest and every indicator reads. Six checks per symbol: impossible OHLC values, broken bar times, bars missing while the broker's own session table says it was quoting, empty and flat bars, bars that disagree with the broker's own M1 series, and spread sanity. The headline figure is session coverage, not a grid percentage that mostly measures how many weekends you audited. Every finding goes to CSV with its bar time, and the audited bars plus the session table can be dumped so the whole report can be recounted by something other than this tool.",
+  "author": "Quoc Dat Quach",
+  "author_url": "https://www.mql5.com/en/users/datquach",
+  "published": "2026-10-02T09:20Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77919",
+  "files": [
+    "/en/code/download/77919/HistoryIntegrityAuditor.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77919-history-integrity-auditor",
+  "saved_files": [
+    "HistoryIntegrityAuditor.mq5"
+  ]
+}

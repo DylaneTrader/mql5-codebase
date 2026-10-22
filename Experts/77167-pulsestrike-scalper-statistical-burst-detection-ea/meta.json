@@ -1,0 +1,18 @@
+{
+  "id": "77167",
+  "title": "PulseStrike Scalper - Statistical Burst Detection EA",
+  "short_description": "PulseStrike Scalper - Statistical Burst Detection EA",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-09T18:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77167",
+  "files": [
+    "/en/code/download/77167/PulseStrike_Scalpernew_fix_6.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77167-pulsestrike-scalper-statistical-burst-detection-ea",
+  "saved_files": [
+    "PulseStrike_Scalpernew_fix_6.mq5"
+  ]
+}

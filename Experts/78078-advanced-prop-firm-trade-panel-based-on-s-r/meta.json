@@ -1,0 +1,22 @@
+{
+  "id": "78078",
+  "title": "Advanced Prop-firm Trade Panel based on S-R",
+  "short_description": "A manual trading panel with a built-in prop-firm risk guard and a hidden Support/Resistance finder for MetaTrader 5.",
+  "author": "classicaltrading",
+  "author_url": "https://www.mql5.com/en/users/classicaltrading",
+  "published": "2026-10-06T04:37Z",
+  "updated": "2026-10-15T00:37Z",
+  "url": "https://www.mql5.com/en/code/78078",
+  "files": [
+    "/en/code/download/78078/Screenshot_2026-10-06_142245.png",
+    "/en/code/download/78078/Screenshot_2026-10-06_142419.png",
+    "/en/code/download/78078/Screenshot_2026-10-06_142452.png",
+    "/en/code/download/78078/Screenshot_2026-10-06_142528.png",
+    "/en/code/download/78078/Advanced_PropFirm_Trade_Panel_SR_2_81.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78078-advanced-prop-firm-trade-panel-based-on-s-r",
+  "saved_files": [
+    "Advanced_PropFirm_Trade_Panel_SR_2_81.mq5"
+  ]
+}

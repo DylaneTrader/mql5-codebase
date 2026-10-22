@@ -1,0 +1,19 @@
+{
+  "id": "78308",
+  "title": "Gold  MT5 Fractal Breakout EA",
+  "short_description": "A MetaTrader 5 (MT5) Expert Advisor based on breakouts of prior swing highs and lows. The EA places pending orders around confirmed fractal structures and manages each trade with defined stop-loss, take-profit, and optional position-management rules.",
+  "author": "chen guang",
+  "author_url": "https://www.mql5.com/en/users/pckr",
+  "published": "2026-10-12T12:20Z",
+  "updated": "2026-10-13T05:31Z",
+  "url": "https://www.mql5.com/en/code/78308",
+  "files": [
+    "/en/code/download/78308/gold-fractal-breakout-buy-setup.png",
+    "/en/code/download/78308/Gold_Fractal_Breakout_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78308-gold-mt5-fractal-breakout-ea",
+  "saved_files": [
+    "Gold_Fractal_Breakout_EA.mq5"
+  ]
+}

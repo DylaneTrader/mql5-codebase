@@ -1,0 +1,18 @@
+{
+  "id": "77236",
+  "title": "GDS Renko Bollinger 4-Mode Demo EA",
+  "short_description": "GDS Renko Bollinger 4-Mode Demo EA is a free educational Expert Advisor for MetaTrader 5. It demonstrates four different ways to combine classic fixed-size Renko bricks with Bollinger Bands inside one standalone EA. The EA builds four independent internal Renko streams from incoming BID ticks. Each mode has its own Renko brick size and its own Bollinger settings. Signals are generated only when a Renko brick is fully completed. Bollinger Bands are calculated causally from previous completed Renko closes, so the current brick is excluded until after its signal check.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-09-11T07:28Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77236",
+  "files": [
+    "/en/code/download/77236/GDS_Renko_Bollinger_4Mode_Demo.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77236-gds-renko-bollinger-4-mode-demo-ea",
+  "saved_files": [
+    "GDS_Renko_Bollinger_4Mode_Demo.mq5"
+  ]
+}

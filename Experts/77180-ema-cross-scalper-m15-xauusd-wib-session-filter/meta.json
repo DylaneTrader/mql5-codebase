@@ -1,0 +1,18 @@
+{
+  "id": "77180",
+  "title": "EMA Cross Scalper M15 (XAUUSD, WIB session filter)",
+  "short_description": "EMA(10) x EMA(30) scalper for XAUUSD on the M15 timeframe with a Jakarta session filter. Educational example: fixed lot size, SL/TP in points, maximum of 1 position, spread filter. Tested on 100% real ticks.",
+  "author": "Cintia Andrea Boos",
+  "author_url": "https://www.mql5.com/en/users/boosandr",
+  "published": "2026-10-10T12:05Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77180",
+  "files": [
+    "/en/code/download/77180/EMA_Cross_Scalper_M15.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77180-ema-cross-scalper-m15-xauusd-wib-session-filter",
+  "saved_files": [
+    "EMA_Cross_Scalper_M15.mq5"
+  ]
+}

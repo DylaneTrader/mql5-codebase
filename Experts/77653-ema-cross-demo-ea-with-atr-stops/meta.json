@@ -1,0 +1,19 @@
+{
+  "id": "77653",
+  "title": "EMA Cross Demo EA with ATR Stops",
+  "short_description": "A small demo Expert Advisor: EMA fast/slow cross entries (evaluated on closed bars only, no repainting), ATR-based stop-loss and take-profit, spread filter, and position handling that works on both hedging and netting accounts. Includes a Python reference implementation for parity testing. This is a deliverable example, not a trading recommendation - the attached equity curve is from synthetic data and shows the method, not an edge.",
+  "author": "Usama Bin Islam",
+  "author_url": "https://www.mql5.com/en/users/usama797",
+  "published": "2026-09-24T07:36Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77653",
+  "files": [
+    "/en/code/download/77653/equity_chart.png",
+    "/en/code/download/77653/EMA_Cross_Demo_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77653-ema-cross-demo-ea-with-atr-stops",
+  "saved_files": [
+    "EMA_Cross_Demo_EA.mq5"
+  ]
+}

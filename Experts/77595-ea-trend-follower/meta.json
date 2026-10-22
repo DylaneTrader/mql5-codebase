@@ -1,0 +1,18 @@
+{
+  "id": "77595",
+  "title": "EA Trend Follower",
+  "short_description": "TREND Follower (Daily) is a lightweight, development-oriented Expert Advisor (EA) created as a base trading architecture for research, learning, experimentation, and further development. The EA is intentionally designed around a simple concept: follow the market direction using the relationship between price and the Parabolic SAR. It is not presented as a fully optimized or finished trading system. Instead, it provides a clean and accessible foundation that developers can study, modify, test, and expand.",
+  "author": "Syamsurizal Dimjati",
+  "author_url": "https://www.mql5.com/en/users/ritzfalih",
+  "published": "2026-09-22T15:32Z",
+  "updated": "2026-09-22T19:15Z",
+  "url": "https://www.mql5.com/en/code/77595",
+  "files": [
+    "/en/code/download/77595/Trend_Follower.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77595-ea-trend-follower",
+  "saved_files": [
+    "Trend_Follower.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "78343",
+  "title": "Monday Dip EA- Index Mean Reversion D1",
+  "short_description": "Monday Dip EA is a quantitative, time-based long-only trading strategy designed primarily for major stock index CFDs (such as US500, UK100) with complete daily history. It operates purely as a time-restricted buy-on-dip system rather than a trend-following indicator.",
+  "author": "chen guang",
+  "author_url": "https://www.mql5.com/en/users/pckr",
+  "published": "2026-10-13T06:38Z",
+  "updated": "2026-10-13T07:09Z",
+  "url": "https://www.mql5.com/en/code/78343",
+  "files": [
+    "/en/code/download/78343/monday-dip-weekly-trade-flow.png",
+    "/en/code/download/78343/Monday_Dip_Weekly_Exit_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78343-monday-dip-ea-index-mean-reversion-d1",
+  "saved_files": [
+    "Monday_Dip_Weekly_Exit_EA.mq5"
+  ]
+}

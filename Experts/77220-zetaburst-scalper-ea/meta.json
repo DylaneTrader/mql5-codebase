@@ -1,0 +1,18 @@
+{
+  "id": "77220",
+  "title": "ZetaBurst Scalper EA",
+  "short_description": "Tick-driven scalper that only trades genuine statistical outlier price moves, sized and protected to survive real broker execution delay. Backtest results included below.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-10T18:25Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77220",
+  "files": [
+    "/en/code/download/77220/Zeta_Burst.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77220-zetaburst-scalper-ea",
+  "saved_files": [
+    "Zeta_Burst.mq5"
+  ]
+}

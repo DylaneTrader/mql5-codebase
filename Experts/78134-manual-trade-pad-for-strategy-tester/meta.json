@@ -1,0 +1,18 @@
+{
+  "id": "78134",
+  "title": "Manual Trade Pad for Strategy Tester",
+  "short_description": "A lightweight manual trading panel for MetaTrader 5 with market order execution, risk-based position sizing, Break-Even, partial close and position management. Works in both live trading and the Strategy Tester.",
+  "author": "Amirhossein Heydarijokani",
+  "author_url": "https://www.mql5.com/en/users/heydariamir",
+  "published": "2026-10-07T20:24Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78134",
+  "files": [
+    "/en/code/download/78134/Manual_Trade_Pad_Tester_CodeBase_Documented.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78134-manual-trade-pad-for-strategy-tester",
+  "saved_files": [
+    "Manual_Trade_Pad_Tester_CodeBase_Documented.mq5"
+  ]
+}

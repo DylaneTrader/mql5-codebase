@@ -1,0 +1,18 @@
+{
+  "id": "77662",
+  "title": "Trade Reporter Lite - Telegram trade notifications",
+  "short_description": "Posts your MT5 opens and closes to a Telegram chat: side, symbol, entry, stop and target in pips, lots, and on close the result, pips, R-multiple and time held. Retry queue, restart-safe, never trades. Free Telegram and Discord trade notifier for MT5",
+  "author": "BRAINGRAIN TECHNOLOGIES LLP",
+  "author_url": "https://www.mql5.com/en/users/amul1",
+  "published": "2026-09-24T10:31Z",
+  "updated": "2026-09-29T02:17Z",
+  "url": "https://www.mql5.com/en/code/77662",
+  "files": [
+    "/en/code/download/77662/TradeReporterLite.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77662-trade-reporter-lite-telegram-trade-notifications",
+  "saved_files": [
+    "TradeReporterLite.mq5"
+  ]
+}

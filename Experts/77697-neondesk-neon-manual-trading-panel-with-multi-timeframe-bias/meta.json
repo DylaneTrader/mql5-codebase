@@ -1,0 +1,18 @@
+{
+  "id": "77697",
+  "title": "NeonDesk - Neon Manual Trading Panel with Multi-Timeframe Bias",
+  "short_description": "Draggable on-chart manual trading panel with multi-timeframe bias, ATR SL/TP hints, a trailing stop and one-click BUY/SELL/CLOSE ALL.",
+  "author": "Kobus Oosthuizen",
+  "author_url": "https://www.mql5.com/en/users/1116422",
+  "published": "2026-09-25T16:45Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77697",
+  "files": [
+    "/en/code/download/77697/NeonDesk_v1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77697-neondesk-neon-manual-trading-panel-with-multi-timeframe-bias",
+  "saved_files": [
+    "NeonDesk_v1.mq5"
+  ]
+}

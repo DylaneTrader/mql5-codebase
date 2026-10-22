@@ -1,0 +1,19 @@
+{
+  "id": "78672",
+  "title": "News Lines Utility – Economic Calendar Lines and Event Panel",
+  "short_description": "Short description (for the \"Short description\" field) Shows economic news events directly on your chart as colour-coded vertical lines with tooltips, plus a draggable event panel with upcoming and recent releases. Works on every symbol and timeframe, with filters for impact level and instrument groups (Gold & Silver, Forex Majors, Indices, Oil & Gas).",
+  "author": "classicaltrading",
+  "author_url": "https://www.mql5.com/en/users/classicaltrading",
+  "published": "2026-10-21T21:53Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78672",
+  "files": [
+    "/en/code/download/78672/Screenshot_2026-10-22_075006.png",
+    "/en/code/download/78672/NewsLines_v1_30.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78672-news-lines-utility-economic-calendar-lines-and-event-panel",
+  "saved_files": [
+    "NewsLines_v1_30.mq5"
+  ]
+}

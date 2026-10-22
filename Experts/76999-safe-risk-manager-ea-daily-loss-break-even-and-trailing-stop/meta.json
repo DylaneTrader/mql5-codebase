@@ -1,0 +1,18 @@
+{
+  "id": "76999",
+  "title": "Safe Risk Manager EA - Daily Loss, Break-Even and Trailing Stop",
+  "short_description": "Educational MT5 hedging-account trade panel with risk sizing, spread protection, a persistent daily-loss lock, break-even and trailing stops.",
+  "author": "Reynard Carelse",
+  "author_url": "https://www.mql5.com/en/users/24024688",
+  "published": "2026-09-22T17:38Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/76999",
+  "files": [
+    "/en/code/download/76999/SafeRiskManagerEA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76999-safe-risk-manager-ea-daily-loss-break-even-and-trailing-stop",
+  "saved_files": [
+    "SafeRiskManagerEA.mq5"
+  ]
+}

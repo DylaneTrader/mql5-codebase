@@ -1,0 +1,18 @@
+{
+  "id": "78640",
+  "title": "GM Matrix Monitor — read-only risk dashboard for your EA matrix",
+  "short_description": "Read-only panel showing per-magic net P/L, account drawdown, daily-loss breaker progress and freeze/liquidate thresholds. Does NOT trade.",
+  "author": "QuantDev _CN",
+  "author_url": "https://www.mql5.com/en/users/jin271327",
+  "published": "2026-10-20T20:56Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78640",
+  "files": [
+    "/en/code/download/78640/GMMatrixMonitor.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78640-gm-matrix-monitor-read-only-risk-dashboard-for-your-ea-matri",
+  "saved_files": [
+    "GMMatrixMonitor.mq5"
+  ]
+}

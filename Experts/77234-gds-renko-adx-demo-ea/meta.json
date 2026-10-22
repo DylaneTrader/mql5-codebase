@@ -1,0 +1,18 @@
+{
+  "id": "77234",
+  "title": "GDS Renko ADX Demo EA",
+  "short_description": "A small educational Expert Advisor showing how Wilder's ADX and Directional Movement can be calculated directly from completed classic Renko bricks. The EA builds fixed-size Renko internally from BID ticks. No offline charts, custom symbols, DLLs or external indicators are required. +DI, -DI and ADX are updated only after a Renko brick has been completed.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-09-11T05:56Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77234",
+  "files": [
+    "/en/code/download/77234/GDS_Renko_ADX_Demo.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77234-gds-renko-adx-demo-ea",
+  "saved_files": [
+    "GDS_Renko_ADX_Demo.mq5"
+  ]
+}

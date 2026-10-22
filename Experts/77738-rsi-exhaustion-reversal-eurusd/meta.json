@@ -1,0 +1,19 @@
+{
+  "id": "77738",
+  "title": "RSI Exhaustion Reversal - EURUSD",
+  "short_description": "Open-source EURUSD Expert Advisor for MetaTrader 5 Strategy Tester, based on RSI exhaustion signals, ATR-based exits and volatility-adjusted spread filtering.",
+  "author": "Jose Isaac Almeida Da Silva",
+  "author_url": "https://www.mql5.com/en/users/isaaccarv100",
+  "published": "2026-09-28T06:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77738",
+  "files": [
+    "/en/code/download/77738/RSI_Exhaustion_Reversal_EURUSD.set",
+    "/en/code/download/77738/RSI_Exhaustion_Reversal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77738-rsi-exhaustion-reversal-eurusd",
+  "saved_files": [
+    "RSI_Exhaustion_Reversal.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "78327",
+  "title": "GDS Renko Trade Manager — MetaTrader 5",
+  "short_description": "A manual-trade manager for MetaTrader 5: completed Renko bricks, configurable break-even and trailing Stop Loss, plus an on-chart Renko dashboard. No automatic entries.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-10-12T21:03Z",
+  "updated": "2026-10-13T03:21Z",
+  "url": "https://www.mql5.com/en/code/78327",
+  "files": [
+    "/en/code/download/78327/GDS_Renko_Trade_Manager_v1_000.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78327-gds-renko-trade-manager-metatrader-5",
+  "saved_files": [
+    "GDS_Renko_Trade_Manager_v1_000.mq5"
+  ]
+}

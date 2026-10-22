@@ -1,0 +1,18 @@
+{
+  "id": "77232",
+  "title": "GDS Renko Dual MA Demo EA",
+  "short_description": "GDS Renko Dual MA Demo EA is a small educational Expert Advisor for MetaTrader 5. It shows one simple way to combine classic fixed-size Renko bricks with two simple moving averages calculated directly from completed Renko closes.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-09-11T05:20Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77232",
+  "files": [
+    "/en/code/download/77232/GDS_Renko_Dual_MA_Demo.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77232-gds-renko-dual-ma-demo-ea",
+  "saved_files": [
+    "GDS_Renko_Dual_MA_Demo.mq5"
+  ]
+}

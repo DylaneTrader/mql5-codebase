@@ -1,0 +1,18 @@
+{
+  "id": "77842",
+  "title": "Repaint Inspector",
+  "short_description": "Measures whether an indicator repaints instead of trusting the claim. It re-reads the buffers of any custom indicator on bars that have already closed and counts every value that changes, appears or disappears, with the furthest shift back at which that still happens. Verdict per buffer on a chart panel, every event written to CSV.",
+  "author": "Quoc Dat Quach",
+  "author_url": "https://www.mql5.com/en/users/datquach",
+  "published": "2026-09-30T06:02Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77842",
+  "files": [
+    "/en/code/download/77842/RepaintInspector.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77842-repaint-inspector",
+  "saved_files": [
+    "RepaintInspector.mq5"
+  ]
+}

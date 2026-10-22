@@ -1,0 +1,18 @@
+{
+  "id": "78141",
+  "title": "Portfolio Allocation Planner — budget-to-lots dashboard and CSV",
+  "short_description": "Before configuring a basket, see which target weights fit your broker's minimum lots. Portfolio Allocation Planner turns an explicit hypothetical notional budget and percentages into a chart table: minimum-lot notional, lots rounded down, calculated allocation, target shortfall and row status. Recalculate on demand, inspect row tooltips, paginate longer lists, and optionally export the displayed snapshot to CSV. No trades are sent and no account balance, equity or positions are read.",
+  "author": "Fabien Martino",
+  "author_url": "https://www.mql5.com/en/users/zoltanikus",
+  "published": "2026-10-07T23:43Z",
+  "updated": "2026-10-08T06:27Z",
+  "url": "https://www.mql5.com/en/code/78141",
+  "files": [
+    "/en/code/download/78141/PortfolioAllocationPlanner.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78141-portfolio-allocation-planner-budget-to-lots-dashboard-and-cs",
+  "saved_files": [
+    "PortfolioAllocationPlanner.mq5"
+  ]
+}

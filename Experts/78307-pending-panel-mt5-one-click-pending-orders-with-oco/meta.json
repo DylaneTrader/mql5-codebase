@@ -1,0 +1,18 @@
+{
+  "id": "78307",
+  "title": "Pending Panel MT5 — One-Click Pending Orders with OCO",
+  "short_description": "A chart panel for MT5 that places Buy Limit, Sell Limit, Buy Stop and Sell Stop pending orders with one click. Volume, distance and optional SL/TP are set on the panel; OCO cancels the opposite order automatically. Includes bulk delete, a live order list and automatic handling of broker STOPS_LEVEL and filling mode. Execution tool only - no signals, no guaranteed results.",
+  "author": "QuantDev _CN",
+  "author_url": "https://www.mql5.com/en/users/jin271327",
+  "published": "2026-10-21T08:23Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78307",
+  "files": [
+    "/en/code/download/78307/PendingPanel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78307-pending-panel-mt5-one-click-pending-orders-with-oco",
+  "saved_files": [
+    "PendingPanel.mq5"
+  ]
+}

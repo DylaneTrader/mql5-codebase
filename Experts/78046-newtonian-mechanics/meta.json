@@ -1,0 +1,20 @@
+{
+  "id": "78046",
+  "title": "Newtonian Mechanics",
+  "short_description": "A MetaTrader 5 utility that treats the bid and ask quote streams as two independent physical trajectories and fits a local quadratic to each, producing position, velocity, and acceleration with honest error bars and an out-of-sample forecast scoreboard.",
+  "author": "Emmanuel Lovski Ijeawele Maduagwuna",
+  "author_url": "https://www.mql5.com/en/users/forexsimulation",
+  "published": "2026-10-05T19:35Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78046",
+  "files": [
+    "/en/code/download/78046/NewtonianMechanics.mq5",
+    "/en/code/download/78046/Deployment.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78046-newtonian-mechanics",
+  "saved_files": [
+    "NewtonianMechanics.mq5",
+    "Deployment.mq5"
+  ]
+}

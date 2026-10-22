@@ -1,0 +1,19 @@
+{
+  "id": "78411",
+  "title": "USDX Trader EA - Trade the US Dollar Index even if your broker does not include the USDX among their symbols.",
+  "short_description": "USDX Trader v1.33 Synthetic Dollar Index chart and basket trading for MetaTrader 5 Version 1.33 · MetaTrader 5 · Any broker that offers the major USD pairs",
+  "author": "classicaltrading",
+  "author_url": "https://www.mql5.com/en/users/classicaltrading",
+  "published": "2026-10-15T00:51Z",
+  "updated": "2026-10-15T08:42Z",
+  "url": "https://www.mql5.com/en/code/78411",
+  "files": [
+    "/en/code/download/78411/Screenshot_2026-10-15_104613.png",
+    "/en/code/download/78411/USDX_Trader_v1_33.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78411-usdx-trader-ea-trade-the-us-dollar-index-even-if-your-broker",
+  "saved_files": [
+    "USDX_Trader_v1_33.mq5"
+  ]
+}

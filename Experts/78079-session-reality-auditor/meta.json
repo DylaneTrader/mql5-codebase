@@ -1,0 +1,18 @@
+{
+  "id": "78079",
+  "title": "Session Reality Auditor",
+  "short_description": "Checks the broker's session table against the M1 history. For every minute of the week it counts on how many of the last N days the symbol really has a bar, and sets that next to SymbolInfoSessionQuote and SymbolInfoSessionTrade: declared minutes that are usually empty (rollover holes), bars in minutes the table calls closed, trade and quote tables that disagree, and one-off outages such as an early holiday close. Prints the real sessions per weekday, writes every finding to CSV and prints its own arithmetic. Read only: no trade function, no DLL, no network.",
+  "author": "Quoc Dat Quach",
+  "author_url": "https://www.mql5.com/en/users/datquach",
+  "published": "2026-10-06T06:35Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78079",
+  "files": [
+    "/en/code/download/78079/SessionRealityAuditor.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78079-session-reality-auditor",
+  "saved_files": [
+    "SessionRealityAuditor.mq5"
+  ]
+}

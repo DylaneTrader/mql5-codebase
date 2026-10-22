@@ -1,0 +1,18 @@
+{
+  "id": "78008",
+  "title": "Tick Integrity Auditor",
+  "short_description": "Audits the tick history that 'Every tick based on real ticks' backtests replay. Five checks per symbol over the last N days: impossible and crossed quotes, timestamps that run backwards or repeat, one-tick price reversals sized in multiples of the symbol's own median spread, silences inside the broker's declared quote sessions, and minutes where the ticks and the M1 bars disagree. Every finding goes to CSV with its millisecond timestamp, and the tool prints its own arithmetic so the report can be recounted. Read only: no trade function, no DLL, no network.",
+  "author": "Quoc Dat Quach",
+  "author_url": "https://www.mql5.com/en/users/datquach",
+  "published": "2026-10-04T03:19Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78008",
+  "files": [
+    "/en/code/download/78008/TickIntegrityAuditor.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78008-tick-integrity-auditor",
+  "saved_files": [
+    "TickIntegrityAuditor.mq5"
+  ]
+}

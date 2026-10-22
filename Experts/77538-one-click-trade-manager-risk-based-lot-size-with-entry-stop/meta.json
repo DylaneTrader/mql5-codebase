@@ -1,0 +1,19 @@
+{
+  "id": "77538",
+  "title": "One-Click Trade Manager — risk-based lot size with entry, stop and target in one click",
+  "short_description": "Works out the lot from your risk percent and the stop distance, then opens the trade with the stop loss and take profit already attached. Never trades by itself.",
+  "author": "BRAINGRAIN TECHNOLOGIES LLP",
+  "author_url": "https://www.mql5.com/en/users/amul1",
+  "published": "2026-09-21T01:29Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77538",
+  "files": [
+    "/en/code/download/77538/screenshot-1-codebase.png",
+    "/en/code/download/77538/OneClickTradeManager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77538-one-click-trade-manager-risk-based-lot-size-with-entry-stop",
+  "saved_files": [
+    "OneClickTradeManager.mq5"
+  ]
+}

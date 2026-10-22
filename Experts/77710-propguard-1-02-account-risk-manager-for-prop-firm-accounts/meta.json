@@ -1,0 +1,18 @@
+{
+  "id": "77710",
+  "title": "PropGuard 1.02 - account risk manager for prop firm accounts",
+  "short_description": "Account-level guard for prop firm accounts. Watches every position on the account, closes everything at the daily or maximum loss limit, caps the money at risk per position, closes trades left without a stop and can flatten around high impact news.",
+  "author": "Sergej Michajlik",
+  "author_url": "https://www.mql5.com/en/users/serzamichajlik",
+  "published": "2026-09-25T16:52Z",
+  "updated": "2026-10-01T06:31Z",
+  "url": "https://www.mql5.com/en/code/77710",
+  "files": [
+    "/en/code/download/77710/PropGuard_CodeBase_1_02.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77710-propguard-1-02-account-risk-manager-for-prop-firm-accounts",
+  "saved_files": [
+    "PropGuard_CodeBase_1_02.mq5"
+  ]
+}

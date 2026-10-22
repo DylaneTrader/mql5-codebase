@@ -1,0 +1,19 @@
+{
+  "id": "77386",
+  "title": "Smart Loss Exit — early exit for losing positions (ATR adverse excursion, time in trade, EMA invalidation, RSI, money cap) with a CSV journal",
+  "short_description": "Closes losing positions early, before the full stop-loss, when a rule says the trade is not coming back: adverse move beyond N x ATR, too long in loss, EMA trend flipped, RSI against the position, or a money cap. Never touches a position in profit. Observe-only mode journals what would be closed without closing anything. Every exit is written to CSV with the rule, the age and the maximum adverse excursion, so the rules can be tuned from data.",
+  "author": "BRAINGRAIN TECHNOLOGIES LLP",
+  "author_url": "https://www.mql5.com/en/users/amul1",
+  "published": "2026-09-16T01:35Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77386",
+  "files": [
+    "/en/code/download/77386/SmartLossExit.png",
+    "/en/code/download/77386/SmartLossExit.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77386-smart-loss-exit-early-exit-for-losing-positions-atr-adverse",
+  "saved_files": [
+    "SmartLossExit.mq5"
+  ]
+}

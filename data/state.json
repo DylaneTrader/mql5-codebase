@@ -1,0 +1,1332 @@
+{
+ "backfill_complete": {},
+ "codes": {
+  "76437": {
+   "author": "Noe De Jesus Ramos Cruz",
+   "author_url": "https://www.mql5.com/en/users/dvdcz",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/76437/PropFirmEquityProtector.mq5"
+   ],
+   "folder": "Experts/76437-propfirm-equity-protector-institutional-risk-manager-open-so",
+   "id": "76437",
+   "published": "2026-09-21T08:24Z",
+   "saved_files": [
+    "PropFirmEquityProtector.mq5"
+   ],
+   "short_description": "Professional Utility EA for prop firm risk management. It features daily equity monitoring, phased mitigation of losing positions, and absolute hard stops via a self-healing graphical dashboard.",
+   "title": "PropFirm Equity Protector – Institutional Risk Manager (Open Source)",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/76437"
+  },
+  "76895": {
+   "author": "Dmytro Polhorodnyk",
+   "author_url": "https://www.mql5.com/en/users/boroda13",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/76895/BrokerProfiler.mq5",
+    "/en/code/download/76895/screenshot.png"
+   ],
+   "folder": "Experts/76895-broker-profiler",
+   "id": "76895",
+   "published": "2026-10-03T10:38Z",
+   "saved_files": [
+    "BrokerProfiler.mq5"
+   ],
+   "short_description": "Displays the symbol properties that cause the same EA to behave differently on a different broker: trading hours, contract size, tick value, spread statistics, swap cost and real-session coverage. Read-only; does not execute trades.",
+   "title": "Broker Profiler",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/76895"
+  },
+  "76999": {
+   "author": "Reynard Carelse",
+   "author_url": "https://www.mql5.com/en/users/24024688",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/76999/SafeRiskManagerEA.mq5"
+   ],
+   "folder": "Experts/76999-safe-risk-manager-ea-daily-loss-break-even-and-trailing-stop",
+   "id": "76999",
+   "published": "2026-09-22T17:38Z",
+   "saved_files": [
+    "SafeRiskManagerEA.mq5"
+   ],
+   "short_description": "Educational MT5 hedging-account trade panel with risk sizing, spread protection, a persistent daily-loss lock, break-even and trailing stops.",
+   "title": "Safe Risk Manager EA - Daily Loss, Break-Even and Trailing Stop",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/76999"
+  },
+  "77094": {
+   "author": null,
+   "author_url": null,
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77094/SMC_LiquiditySweepScalper.mq5"
+   ],
+   "folder": "Experts/77094-smc-liquidity-sweep-scalper-order-block-ea-with-live-win-rat",
+   "id": "77094",
+   "published": "2026-09-07T17:06Z",
+   "saved_files": [
+    "SMC_LiquiditySweepScalper.mq5"
+   ],
+   "short_description": "A liquidity-sweep / order-block scalper with ATR-based sizing and a higher-timeframe trend filter. Every trade is tagged on the chart with the live historical win rate of that setup type a running scorecard, not just boxes.",
+   "title": "SMC Liquidity Sweep Scalper (Order Block EA with Live Win-Rate Tracking)",
+   "updated": "2026-09-15T12:58Z",
+   "url": "https://www.mql5.com/en/code/77094"
+  },
+  "77128": {
+   "author": "Andrey Goida",
+   "author_url": "https://www.mql5.com/en/users/gavaav",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77128/GDS_Renko_Replay_Trainer_v0_12.mq5"
+   ],
+   "folder": "Experts/77128-gds-renko-replay-trainer",
+   "id": "77128",
+   "published": "2026-09-08T11:11Z",
+   "saved_files": [
+    "GDS_Renko_Replay_Trainer_v0_12.mq5"
+   ],
+   "short_description": "GDS Renko Replay Trainer is a free educational tool for practising manual decisions on historical Renko charts in MetaTrader 5. Load a historical interval, replay it forward and place virtual BUY or SELL trades. You can pause, advance one tick or move to the next completed Renko brick. Each virtual position has a stop loss and take profit, and the trainer records the results of your session. The tool builds fixed-size Renko bricks from historical Bid/Ask ticks, with a classic two-brick reversal. Future ticks are not used to draw the visible chart or execute virtual trades. Buy trades use Ask for entry and Bid for exit; sell trades use the opposite sides. Orders entered on the panel wait for the next replayed valid tick. Stops and targets are checked on every tick, including price gaps.",
+   "title": "GDS Renko Replay Trainer",
+   "updated": "2026-09-15T12:58Z",
+   "url": "https://www.mql5.com/en/code/77128"
+  },
+  "77167": {
+   "author": null,
+   "author_url": null,
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77167/PulseStrike_Scalpernew_fix_6.mq5"
+   ],
+   "folder": "Experts/77167-pulsestrike-scalper-statistical-burst-detection-ea",
+   "id": "77167",
+   "published": "2026-09-09T18:46Z",
+   "saved_files": [
+    "PulseStrike_Scalpernew_fix_6.mq5"
+   ],
+   "short_description": "PulseStrike Scalper - Statistical Burst Detection EA",
+   "title": "PulseStrike Scalper - Statistical Burst Detection EA",
+   "updated": "2026-09-15T12:58Z",
+   "url": "https://www.mql5.com/en/code/77167"
+  },
+  "77180": {
+   "author": "Cintia Andrea Boos",
+   "author_url": "https://www.mql5.com/en/users/boosandr",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77180/EMA_Cross_Scalper_M15.mq5"
+   ],
+   "folder": "Experts/77180-ema-cross-scalper-m15-xauusd-wib-session-filter",
+   "id": "77180",
+   "published": "2026-10-10T12:05Z",
+   "saved_files": [
+    "EMA_Cross_Scalper_M15.mq5"
+   ],
+   "short_description": "EMA(10) x EMA(30) scalper for XAUUSD on the M15 timeframe with a Jakarta session filter. Educational example: fixed lot size, SL/TP in points, maximum of 1 position, spread filter. Tested on 100% real ticks.",
+   "title": "EMA Cross Scalper M15 (XAUUSD, WIB session filter)",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77180"
+  },
+  "77200": {
+   "author": "Andrey Goida",
+   "author_url": "https://www.mql5.com/en/users/gavaav",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77200/GDS_Renko_Momentum_Demo_EA_v0_12.mq5"
+   ],
+   "folder": "Experts/77200-gds-renko-momentum-demo-ea",
+   "id": "77200",
+   "published": "2026-09-10T11:18Z",
+   "saved_files": [
+    "GDS_Renko_Momentum_Demo_EA_v0_12.mq5"
+   ],
+   "short_description": "This educational Expert Advisor demonstrates one simple way to trade momentum on Renko bricks in MetaTrader 5. Momentum is the difference between the latest completed Renko close and the close N bricks earlier, divided by the brick size. A crossing above the positive threshold produces a BUY signal; a crossing below the negative threshold produces a SELL signal. Staying beyond a threshold does not generate repeated signals. The EA builds classic fixed-size Renko internally from Bid ticks, with a two-brick reversal. Orders use the available market Bid/Ask rather than synthetic brick prices. If several bricks form on one tick, only a crossing on the final brick can trigger entry. There is one position at a time, with virtual take profit, virtual stop loss, a maximum holding time, a cooldown and a spread filter. No external indicator, DLL, custom symbol or offline chart is required.",
+   "title": "GDS Renko Momentum Demo EA",
+   "updated": "2026-09-15T12:58Z",
+   "url": "https://www.mql5.com/en/code/77200"
+  },
+  "77206": {
+   "author": "Syamsurizal Dimjati",
+   "author_url": "https://www.mql5.com/en/users/ritzfalih",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77206/AurumNeuro_Vanguard.mq5",
+    "/en/code/download/77206/ANV_S11.set"
+   ],
+   "folder": "Experts/77206-ea-aurumneuro-vanguard",
+   "id": "77206",
+   "published": "2026-09-10T13:22Z",
+   "saved_files": [
+    "AurumNeuro_Vanguard.mq5"
+   ],
+   "short_description": "AurumNeuro Vanguard is an intelligent Expert Advisor (EA) specifically designed for XAUUSD / Gold trading, combining a hybrid Neural Risk Architecture with the Unified Market Dynamics Engine (UMDE).",
+   "title": "EA AurumNeuro Vanguard",
+   "updated": "2026-09-15T12:58Z",
+   "url": "https://www.mql5.com/en/code/77206"
+  },
+  "77220": {
+   "author": null,
+   "author_url": null,
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77220/Zeta_Burst.mq5"
+   ],
+   "folder": "Experts/77220-zetaburst-scalper-ea",
+   "id": "77220",
+   "published": "2026-09-10T18:25Z",
+   "saved_files": [
+    "Zeta_Burst.mq5"
+   ],
+   "short_description": "Tick-driven scalper that only trades genuine statistical outlier price moves, sized and protected to survive real broker execution delay. Backtest results included below.",
+   "title": "ZetaBurst Scalper EA",
+   "updated": "2026-09-15T12:58Z",
+   "url": "https://www.mql5.com/en/code/77220"
+  },
+  "77232": {
+   "author": "Andrey Goida",
+   "author_url": "https://www.mql5.com/en/users/gavaav",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77232/GDS_Renko_Dual_MA_Demo.mq5"
+   ],
+   "folder": "Experts/77232-gds-renko-dual-ma-demo-ea",
+   "id": "77232",
+   "published": "2026-09-11T05:20Z",
+   "saved_files": [
+    "GDS_Renko_Dual_MA_Demo.mq5"
+   ],
+   "short_description": "GDS Renko Dual MA Demo EA is a small educational Expert Advisor for MetaTrader 5. It shows one simple way to combine classic fixed-size Renko bricks with two simple moving averages calculated directly from completed Renko closes.",
+   "title": "GDS Renko Dual MA Demo EA",
+   "updated": "2026-09-15T12:58Z",
+   "url": "https://www.mql5.com/en/code/77232"
+  },
+  "77234": {
+   "author": "Andrey Goida",
+   "author_url": "https://www.mql5.com/en/users/gavaav",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77234/GDS_Renko_ADX_Demo.mq5"
+   ],
+   "folder": "Experts/77234-gds-renko-adx-demo-ea",
+   "id": "77234",
+   "published": "2026-09-11T05:56Z",
+   "saved_files": [
+    "GDS_Renko_ADX_Demo.mq5"
+   ],
+   "short_description": "A small educational Expert Advisor showing how Wilder's ADX and Directional Movement can be calculated directly from completed classic Renko bricks. The EA builds fixed-size Renko internally from BID ticks. No offline charts, custom symbols, DLLs or external indicators are required. +DI, -DI and ADX are updated only after a Renko brick has been completed.",
+   "title": "GDS Renko ADX Demo EA",
+   "updated": "2026-09-15T12:58Z",
+   "url": "https://www.mql5.com/en/code/77234"
+  },
+  "77236": {
+   "author": "Andrey Goida",
+   "author_url": "https://www.mql5.com/en/users/gavaav",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77236/GDS_Renko_Bollinger_4Mode_Demo.mq5"
+   ],
+   "folder": "Experts/77236-gds-renko-bollinger-4-mode-demo-ea",
+   "id": "77236",
+   "published": "2026-09-11T07:28Z",
+   "saved_files": [
+    "GDS_Renko_Bollinger_4Mode_Demo.mq5"
+   ],
+   "short_description": "GDS Renko Bollinger 4-Mode Demo EA is a free educational Expert Advisor for MetaTrader 5. It demonstrates four different ways to combine classic fixed-size Renko bricks with Bollinger Bands inside one standalone EA. The EA builds four independent internal Renko streams from incoming BID ticks. Each mode has its own Renko brick size and its own Bollinger settings. Signals are generated only when a Renko brick is fully completed. Bollinger Bands are calculated causally from previous completed Renko closes, so the current brick is excluded until after its signal check.",
+   "title": "GDS Renko Bollinger 4-Mode Demo EA",
+   "updated": "2026-09-15T12:58Z",
+   "url": "https://www.mql5.com/en/code/77236"
+  },
+  "77350": {
+   "author": "Cristian Ciunae",
+   "author_url": "https://www.mql5.com/en/users/ciunae",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77350/PropFirmEquityGuard.mq5",
+    "/en/code/download/77350/PropFirmEquityGuard_test.png"
+   ],
+   "folder": "Experts/77350-prop-firm-equity-guard-daily-and-max-drawdown-protection-ftm",
+   "id": "77350",
+   "published": "2026-09-14T18:13Z",
+   "saved_files": [
+    "PropFirmEquityGuard.mq5"
+   ],
+   "short_description": "Strict risk management utility for prop-firm challenges. Automatically monitors your entire account to prevent daily and max drawdown failures. It acts as a safety buffer against spread spikes and revenge trading by instantly closing all positions and pending orders before your evaluation is terminated.",
+   "title": "Prop-Firm Equity Guard - daily and max drawdown protection (FTMO-style)",
+   "updated": "2026-10-03T12:17Z",
+   "url": "https://www.mql5.com/en/code/77350"
+  },
+  "77364": {
+   "author": "BRAINGRAIN TECHNOLOGIES LLP",
+   "author_url": "https://www.mql5.com/en/users/amul1",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77364/RiskGuard.mq5",
+    "/en/code/download/77364/RiskGuard.png"
+   ],
+   "folder": "Experts/77364-risk-guard-risk-based-lot-size-daily-loss-lock-max-positions",
+   "id": "77364",
+   "published": "2026-09-15T02:58Z",
+   "saved_files": [
+    "RiskGuard.mq5"
+   ],
+   "short_description": "Enforces your own risk rules on every position, whether opened by hand or by another EA: shows the lot size that matches your risk, locks the account for the day after a set loss, caps open positions, trims positions that risk more than allowed, and adds a stop-loss to any position opened without one.",
+   "title": "Risk Guard — risk-based lot size, daily loss lock, max positions, oversized-trade trim, forced stop-loss",
+   "updated": "2026-09-15T12:58Z",
+   "url": "https://www.mql5.com/en/code/77364"
+  },
+  "77386": {
+   "author": "BRAINGRAIN TECHNOLOGIES LLP",
+   "author_url": "https://www.mql5.com/en/users/amul1",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77386/SmartLossExit.png",
+    "/en/code/download/77386/SmartLossExit.mq5"
+   ],
+   "folder": "Experts/77386-smart-loss-exit-early-exit-for-losing-positions-atr-adverse",
+   "id": "77386",
+   "published": "2026-09-16T01:35Z",
+   "saved_files": [
+    "SmartLossExit.mq5"
+   ],
+   "short_description": "Closes losing positions early, before the full stop-loss, when a rule says the trade is not coming back: adverse move beyond N x ATR, too long in loss, EMA trend flipped, RSI against the position, or a money cap. Never touches a position in profit. Observe-only mode journals what would be closed without closing anything. Every exit is written to CSV with the rule, the age and the maximum adverse excursion, so the rules can be tuned from data.",
+   "title": "Smart Loss Exit — early exit for losing positions (ATR adverse excursion, time in trade, EMA invalidation, RSI, money cap) with a CSV journal",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77386"
+  },
+  "77391": {
+   "author": null,
+   "author_url": null,
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77391/PropSpread.mq5",
+    "/en/code/download/77391/propspread_panel_ger40.png",
+    "/en/code/download/77391/propspread_alert_us30.png"
+   ],
+   "folder": "Experts/77391-propspread-time-weighted-spread-monitor-with-atr-context-ale",
+   "id": "77391",
+   "published": "2026-09-24T05:39Z",
+   "saved_files": [
+    "PropSpread.mq5"
+   ],
+   "short_description": "Panel that samples the spread once per second and shows it in points and in the symbol's natural unit (pips on FX, index points on index CFDs), with rolling min/avg/median/max, a session statistic since server midnight, the spread as percent of ATR, a hold-time alert and an optional CSV log. It never sends an order.",
+   "title": "PropSpread: time-weighted spread monitor with ATR context, alert and CSV log",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77391"
+  },
+  "77414": {
+   "author": "Musa Khunarikov",
+   "author_url": "https://www.mql5.com/en/users/musa1994",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77414/MACrossoverEA.mq5"
+   ],
+   "folder": "Experts/77414-macrossoverea",
+   "id": "77414",
+   "published": "2026-10-17T16:08Z",
+   "saved_files": [
+    "MACrossoverEA.mq5"
+   ],
+   "short_description": "The advisor opens trades when two moving averages (Fast and Slow) cross. It works on any instrument and timeframe.",
+   "title": "MACrossoverEA",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77414"
+  },
+  "77470": {
+   "author": "Muh Aidyl Fadly Bahtiar",
+   "author_url": "https://www.mql5.com/en/users/fadlyaidil",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77470/RiskGuardLite.mq5",
+    "/en/code/download/77470/riskguard_lite_logic.png"
+   ],
+   "folder": "Experts/77470-riskguard-lite-percent-risk-ema-atr-ea",
+   "id": "77470",
+   "published": "2026-09-21T16:32Z",
+   "saved_files": [
+    "RiskGuardLite.mq5"
+   ],
+   "short_description": "Educational MT5 EA: closed-bar EMA crossover entries, ATR-based stop loss and take profit, lot size from a fixed percent of equity via OrderCalcProfit, spread filter, magic-number isolation and server return-code checks. A clean template for building risk-controlled EAs. No profit claim.",
+   "title": "RiskGuard Lite - Percent-Risk EMA/ATR EA",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77470"
+  },
+  "77535": {
+   "author": "Ali Akbar",
+   "author_url": "https://www.mql5.com/en/users/ranaali878",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77535/RegimeRouter1.mq5"
+   ],
+   "folder": "Experts/77535-regimerouter-trend-range-classifier-with-a-per-regime-win-ra",
+   "id": "77535",
+   "published": "2026-09-20T21:42Z",
+   "saved_files": [
+    "RegimeRouter1.mq5"
+   ],
+   "short_description": "Classifies the market with ADX, the Hurst exponent and lag-1 autocorrelation, routes each bar to a breakout module or a mean-reversion module, and keeps a separate win rate ledger for each regime with a Wilson 95% lower bound, so you can see which half of it is actually working.",
+   "title": "RegimeRouter — trend/range classifier with a per-regime win rate ledger",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77535"
+  },
+  "77538": {
+   "author": "BRAINGRAIN TECHNOLOGIES LLP",
+   "author_url": "https://www.mql5.com/en/users/amul1",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77538/screenshot-1-codebase.png",
+    "/en/code/download/77538/OneClickTradeManager.mq5"
+   ],
+   "folder": "Experts/77538-one-click-trade-manager-risk-based-lot-size-with-entry-stop",
+   "id": "77538",
+   "published": "2026-09-21T01:29Z",
+   "saved_files": [
+    "OneClickTradeManager.mq5"
+   ],
+   "short_description": "Works out the lot from your risk percent and the stop distance, then opens the trade with the stop loss and take profit already attached. Never trades by itself.",
+   "title": "One-Click Trade Manager — risk-based lot size with entry, stop and target in one click",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77538"
+  },
+  "77591": {
+   "author": "Rahul Sharma",
+   "author_url": "https://www.mql5.com/en/users/rahulsharma81f",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77591/PropFirm_Risk_Guardian_MT5_v4_1.mq5"
+   ],
+   "folder": "Experts/77591-propfirm-risk-guardian-mt5-account-wide-risk-protection-ea",
+   "id": "77591",
+   "published": "2026-09-22T12:25Z",
+   "saved_files": [
+    "PropFirm_Risk_Guardian_MT5_v4_1.mq5"
+   ],
+   "short_description": "Account-wide MT5 risk protection EA for prop-firm and personal accounts. Monitors daily and overall drawdown, position losses, safety buffers, and automatically protects the account when configured limits are reached.",
+   "title": "PropFirm Risk Guardian MT5 – Account-Wide Risk Protection EA",
+   "updated": "2026-10-20T17:41Z",
+   "url": "https://www.mql5.com/en/code/77591"
+  },
+  "77595": {
+   "author": "Syamsurizal Dimjati",
+   "author_url": "https://www.mql5.com/en/users/ritzfalih",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77595/Trend_Follower.mq5"
+   ],
+   "folder": "Experts/77595-ea-trend-follower",
+   "id": "77595",
+   "published": "2026-09-22T15:32Z",
+   "saved_files": [
+    "Trend_Follower.mq5"
+   ],
+   "short_description": "TREND Follower (Daily) is a lightweight, development-oriented Expert Advisor (EA) created as a base trading architecture for research, learning, experimentation, and further development. The EA is intentionally designed around a simple concept: follow the market direction using the relationship between price and the Parabolic SAR. It is not presented as a fully optimized or finished trading system. Instead, it provides a clean and accessible foundation that developers can study, modify, test, and expand.",
+   "title": "EA Trend Follower",
+   "updated": "2026-09-22T19:15Z",
+   "url": "https://www.mql5.com/en/code/77595"
+  },
+  "77627": {
+   "author": "Yge Simon Pars",
+   "author_url": "https://www.mql5.com/en/users/scooter1960",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77627/Prop_Firm_Daily_Drawdown_Visualizer.mq5"
+   ],
+   "folder": "Experts/77627-prop-firm-daily-drawdown-visualizer",
+   "id": "77627",
+   "published": "2026-09-23T15:47Z",
+   "saved_files": [
+    "Prop_Firm_Daily_Drawdown_Visualizer.mq5"
+   ],
+   "short_description": "Protect Your Funded Account with Institutional-Grade Risk Monitoring. The #1 reason traders fail prop firm challenges is not a bad strategy; it is breaching daily drawdown limits. The AlphaQuant Prop Firm Daily Drawdown Dashboard is a free, high-visibility Expert Advisor",
+   "title": "Prop Firm Daily Drawdown Visualizer",
+   "updated": "2026-10-05T13:50Z",
+   "url": "https://www.mql5.com/en/code/77627"
+  },
+  "77639": {
+   "author": null,
+   "author_url": null,
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77639/SMC_Gold.mq5"
+   ],
+   "folder": "Experts/77639-smc-gold-liquidity-sweep-and-order-block-ea-for-xauusd-m15",
+   "id": "77639",
+   "published": "2026-09-23T20:36Z",
+   "saved_files": [
+    "SMC_Gold.mq5"
+   ],
+   "short_description": "An intraday Smart Money Concepts EA for gold. It waits for price to sweep a recent swing high or low, confirms the reversal with a close through the sweep candle's body, and trades only with the H1 trend. Backtested on XAUUSD M15 over 2025 and 2026 at 1% risk per trade.",
+   "title": "SMC Gold: Liquidity Sweep and Order Block EA for XAUUSD M15",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77639"
+  },
+  "77653": {
+   "author": "Usama Bin Islam",
+   "author_url": "https://www.mql5.com/en/users/usama797",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77653/equity_chart.png",
+    "/en/code/download/77653/EMA_Cross_Demo_EA.mq5"
+   ],
+   "folder": "Experts/77653-ema-cross-demo-ea-with-atr-stops",
+   "id": "77653",
+   "published": "2026-09-24T07:36Z",
+   "saved_files": [
+    "EMA_Cross_Demo_EA.mq5"
+   ],
+   "short_description": "A small demo Expert Advisor: EMA fast/slow cross entries (evaluated on closed bars only, no repainting), ATR-based stop-loss and take-profit, spread filter, and position handling that works on both hedging and netting accounts. Includes a Python reference implementation for parity testing. This is a deliverable example, not a trading recommendation - the attached equity curve is from synthetic data and shows the method, not an edge.",
+   "title": "EMA Cross Demo EA with ATR Stops",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77653"
+  },
+  "77662": {
+   "author": "BRAINGRAIN TECHNOLOGIES LLP",
+   "author_url": "https://www.mql5.com/en/users/amul1",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77662/TradeReporterLite.mq5"
+   ],
+   "folder": "Experts/77662-trade-reporter-lite-telegram-trade-notifications",
+   "id": "77662",
+   "published": "2026-09-24T10:31Z",
+   "saved_files": [
+    "TradeReporterLite.mq5"
+   ],
+   "short_description": "Posts your MT5 opens and closes to a Telegram chat: side, symbol, entry, stop and target in pips, lots, and on close the result, pips, R-multiple and time held. Retry queue, restart-safe, never trades. Free Telegram and Discord trade notifier for MT5",
+   "title": "Trade Reporter Lite - Telegram trade notifications",
+   "updated": "2026-09-29T02:17Z",
+   "url": "https://www.mql5.com/en/code/77662"
+  },
+  "77691": {
+   "author": "Ali Akbar",
+   "author_url": "https://www.mql5.com/en/users/ranaali878",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77691/GoldBreakoutEA.mq5"
+   ],
+   "folder": "Experts/77691-gold-breakout-ea-for-xauusd-h4-90-percent-in-a-2020-to-2026",
+   "id": "77691",
+   "published": "2026-09-24T23:28Z",
+   "saved_files": [
+    "GoldBreakoutEA.mq5"
+   ],
+   "short_description": "A Turtle-style breakout EA for gold. It buys when an H4 bar closes above the 20-bar high in an uptrend, with a 2 ATR stop and a 2R target. Backtested on XAUUSD from January 2020 to September 2026: +9,029.72 on 10,000 at 1% risk, profit factor 1.77, max drawdown 11.38%, 6 of 7 years profitable.",
+   "title": "Gold Breakout EA for XAUUSD H4 +90 Percent in a 2020 to 2026 Backtest",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77691"
+  },
+  "77697": {
+   "author": "Kobus Oosthuizen",
+   "author_url": "https://www.mql5.com/en/users/1116422",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77697/NeonDesk_v1.mq5"
+   ],
+   "folder": "Experts/77697-neondesk-neon-manual-trading-panel-with-multi-timeframe-bias",
+   "id": "77697",
+   "published": "2026-09-25T16:45Z",
+   "saved_files": [
+    "NeonDesk_v1.mq5"
+   ],
+   "short_description": "Draggable on-chart manual trading panel with multi-timeframe bias, ATR SL/TP hints, a trailing stop and one-click BUY/SELL/CLOSE ALL.",
+   "title": "NeonDesk - Neon Manual Trading Panel with Multi-Timeframe Bias",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77697"
+  },
+  "77710": {
+   "author": "Sergej Michajlik",
+   "author_url": "https://www.mql5.com/en/users/serzamichajlik",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77710/PropGuard_CodeBase_1_02.mq5"
+   ],
+   "folder": "Experts/77710-propguard-1-02-account-risk-manager-for-prop-firm-accounts",
+   "id": "77710",
+   "published": "2026-09-25T16:52Z",
+   "saved_files": [
+    "PropGuard_CodeBase_1_02.mq5"
+   ],
+   "short_description": "Account-level guard for prop firm accounts. Watches every position on the account, closes everything at the daily or maximum loss limit, caps the money at risk per position, closes trades left without a stop and can flatten around high impact news.",
+   "title": "PropGuard 1.02 - account risk manager for prop firm accounts",
+   "updated": "2026-10-01T06:31Z",
+   "url": "https://www.mql5.com/en/code/77710"
+  },
+  "77718": {
+   "author": "Francesc Jordi Mallol Nolden",
+   "author_url": "https://www.mql5.com/en/users/mauriykiku",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77718/Stormbreaker_ADX.zip",
+    "/en/code/download/77718/Stormbreaker_ADX.mq5"
+   ],
+   "folder": "Experts/77718-stormbreaker-adx-supertrend-and-dmi-trend-ea",
+   "id": "77718",
+   "published": "2026-09-26T09:18Z",
+   "saved_files": [
+    "Stormbreaker_ADX.mq5"
+   ],
+   "short_description": "Trend-following Expert Advisor for MetaTrader 5 combining Supertrend direction with ADX and DI confirmation. Uses an ATR-based stop loss and risks up to 0.5% of equity per trade.",
+   "title": "Stormbreaker ADX - Supertrend and DMI Trend EA",
+   "updated": "2026-09-28T07:57Z",
+   "url": "https://www.mql5.com/en/code/77718"
+  },
+  "77738": {
+   "author": "Jose Isaac Almeida Da Silva",
+   "author_url": "https://www.mql5.com/en/users/isaaccarv100",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77738/RSI_Exhaustion_Reversal_EURUSD.set",
+    "/en/code/download/77738/RSI_Exhaustion_Reversal.mq5"
+   ],
+   "folder": "Experts/77738-rsi-exhaustion-reversal-eurusd",
+   "id": "77738",
+   "published": "2026-09-28T06:50Z",
+   "saved_files": [
+    "RSI_Exhaustion_Reversal.mq5"
+   ],
+   "short_description": "Open-source EURUSD Expert Advisor for MetaTrader 5 Strategy Tester, based on RSI exhaustion signals, ATR-based exits and volatility-adjusted spread filtering.",
+   "title": "RSI Exhaustion Reversal - EURUSD",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77738"
+  },
+  "77748": {
+   "author": "Jose Isaac Almeida Da Silva",
+   "author_url": "https://www.mql5.com/en/users/isaaccarv100",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77748/ZoneUS30.mq5",
+    "/en/code/download/77748/Results_2023_-_2026.png"
+   ],
+   "folder": "Experts/77748-zoneus30-reversion-and-positive-swap-on-your-side-in-us30",
+   "id": "77748",
+   "published": "2026-09-28T06:50Z",
+   "saved_files": [
+    "ZoneUS30.mq5"
+   ],
+   "short_description": "ZoneUS30 is a simple US30 Expert Advisor focused on SELL opportunities after upward price extensions. The strategy combines a mean-reversion concept with a carry-trade idea: when short positions receive positive overnight swap, the EA can benefit both from a price correction and from holding the position over time. Designed for US30 and intended for experimental and educational use. Counter-trend trading involves significant risk, especially with high lot sizes.",
+   "title": "ZoneUS30 — Reversion and Positive Swap on Your Side in US30",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77748"
+  },
+  "77835": {
+   "author": "Tomasz Wojciech Forszpaniak",
+   "author_url": "https://www.mql5.com/en/users/tomekforszpania",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77835/TesterGraphReport2026_09_29.png",
+    "/en/code/download/77835/InvictusGBPJPYMon.mq5"
+   ],
+   "folder": "Experts/77835-buy-gbpjpy-every-monday-that-s-the-whole-strategy",
+   "id": "77835",
+   "published": "2026-09-29T18:22Z",
+   "saved_files": [
+    "InvictusGBPJPYMon.mq5"
+   ],
+   "short_description": "A free, fully open EA: buy GBPJPY every Monday at 11:00 server time (04:00 New York), close at 23:00. Stays profitable in backtest with the entry anywhere from 09:00 to 13:00. Attach to GBPJPY M1.",
+   "title": "Buy GBPJPY Every Monday. That's the Whole Strategy.",
+   "updated": "2026-09-29T19:45Z",
+   "url": "https://www.mql5.com/en/code/77835"
+  },
+  "77842": {
+   "author": "Quoc Dat Quach",
+   "author_url": "https://www.mql5.com/en/users/datquach",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77842/RepaintInspector.mq5"
+   ],
+   "folder": "Experts/77842-repaint-inspector",
+   "id": "77842",
+   "published": "2026-09-30T06:02Z",
+   "saved_files": [
+    "RepaintInspector.mq5"
+   ],
+   "short_description": "Measures whether an indicator repaints instead of trusting the claim. It re-reads the buffers of any custom indicator on bars that have already closed and counts every value that changes, appears or disappears, with the furthest shift back at which that still happens. Verdict per buffer on a chart panel, every event written to CSV.",
+   "title": "Repaint Inspector",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77842"
+  },
+  "77845": {
+   "author": "classicaltrading",
+   "author_url": "https://www.mql5.com/en/users/classicaltrading",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77845/MirrorHedgeEAz4s.mq5"
+   ],
+   "folder": "Experts/77845-mirror-hedge-ea-same-terminal-and-account-only",
+   "id": "77845",
+   "published": "2026-09-30T11:42Z",
+   "saved_files": [
+    "MirrorHedgeEAz4s.mq5"
+   ],
+   "short_description": "Mirrors trades opened, modified, and closed by another EA on the same hedging account, selected by magic number. By default it inverts direction (Buy↔Sell, SL↔TP), so you can forward-test the reverse of a strategy with real spreads, slippage, and execution.",
+   "title": "Mirror Hedge EA (Same terminal and account only)",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77845"
+  },
+  "77871": {
+   "author": "Muhammad Minhas Qamar",
+   "author_url": "https://www.mql5.com/en/users/ayantrader",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77871/AeAlphaEngine.mqh",
+    "/en/code/download/77871/AeCoastlineTrader.mqh",
+    "/en/code/download/77871/AeLimitOrder.mqh",
+    "/en/code/download/77871/AeLiquidity.mqh",
+    "/en/code/download/77871/AeRunner.mqh",
+    "/en/code/download/77871/AeTypes.mqh",
+    "/en/code/download/77871/AeLiveTrader.mqh",
+    "/en/code/download/77871/AlphaEngine.mq5"
+   ],
+   "folder": "Experts/77871-alpha-engine-intrinsic-time-coastline-trader",
+   "id": "77871",
+   "published": "2026-10-01T00:23Z",
+   "saved_files": [
+    "AeAlphaEngine.mqh",
+    "AeCoastlineTrader.mqh",
+    "AeLimitOrder.mqh",
+    "AeLiquidity.mqh",
+    "AeRunner.mqh",
+    "AeTypes.mqh",
+    "AeLiveTrader.mqh",
+    "AlphaEngine.mq5"
+   ],
+   "short_description": "A port of the Olsen group's Alpha Engine: eight limit-order agents trade intrinsic-time directional changes on a hedging account. They add on overshoots and trim at a profit on reversals.",
+   "title": "Alpha Engine: Intrinsic-Time Coastline Trader",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77871"
+  },
+  "77900": {
+   "author": "Bruno Nunes Myrrha Ribeiro",
+   "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77900/StochDailyBreakout.mq5"
+   ],
+   "folder": "Experts/77900-stochastic-daily-breakout-for-gold-245-percent-in-a-2021-202",
+   "id": "77900",
+   "published": "2026-10-01T20:07Z",
+   "saved_files": [
+    "StochDailyBreakout.mq5"
+   ],
+   "short_description": "Gold EA that trades both directions: when the stochastic signal line turns, it places a stop order at yesterday's high or low, filtered by a Bollinger band. Self-contained, no custom indicators. Backtest on XAUUSD H1, July 2021 to September 2026: +245% on a 1,000 USD deposit at a fixed 0.01 lot, 23.9% maximum equity drawdown.",
+   "title": "Stochastic Daily Breakout for Gold, +245 Percent in a 2021-2026 Backtest",
+   "updated": "2026-10-09T19:48Z",
+   "url": "https://www.mql5.com/en/code/77900"
+  },
+  "77918": {
+   "author": "Syamsurizal Dimjati",
+   "author_url": "https://www.mql5.com/en/users/ritzfalih",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77918/WaveMaster_Oscilloscope.mq5"
+   ],
+   "folder": "Experts/77918-wavemaster-pro-ea",
+   "id": "77918",
+   "published": "2026-10-02T06:50Z",
+   "saved_files": [
+    "WaveMaster_Oscilloscope.mq5"
+   ],
+   "short_description": "Signal-Driven Automation for WaveMaster Oscilloscope. Automated execution engine for WaveMaster Oscilloscope. Reads signal buffers in real time. Full risk management, trailing, and break-even built in.",
+   "title": "WaveMaster Pro EA",
+   "updated": "2026-10-11T13:57Z",
+   "url": "https://www.mql5.com/en/code/77918"
+  },
+  "77919": {
+   "author": "Quoc Dat Quach",
+   "author_url": "https://www.mql5.com/en/users/datquach",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77919/HistoryIntegrityAuditor.mq5"
+   ],
+   "folder": "Experts/77919-history-integrity-auditor",
+   "id": "77919",
+   "published": "2026-10-02T09:20Z",
+   "saved_files": [
+    "HistoryIntegrityAuditor.mq5"
+   ],
+   "short_description": "Audits the bar history your terminal actually holds, which is the history every backtest and every indicator reads. Six checks per symbol: impossible OHLC values, broken bar times, bars missing while the broker's own session table says it was quoting, empty and flat bars, bars that disagree with the broker's own M1 series, and spread sanity. The headline figure is session coverage, not a grid percentage that mostly measures how many weekends you audited. Every finding goes to CSV with its bar time, and the audited bars plus the session table can be dumped so the whole report can be recounted by something other than this tool.",
+   "title": "History Integrity Auditor",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77919"
+  },
+  "77951": {
+   "author": "Amedeo Nustriani",
+   "author_url": "https://www.mql5.com/en/users/ame1983",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77951/ANGuardLite.mq5"
+   ],
+   "folder": "Experts/77951-an-guard-lite-trade-journal-and-report-for-any-ea",
+   "id": "77951",
+   "published": "2026-10-03T05:19Z",
+   "saved_files": [
+    "ANGuardLite.mq5"
+   ],
+   "short_description": "Writes a CSV journal of every trade with the exit reason, and a report that shows how far each trade ran, in R. It never trades.",
+   "title": "AN Guard Lite - Trade Journal and Report for any EA",
+   "updated": "2026-10-04T07:17Z",
+   "url": "https://www.mql5.com/en/code/77951"
+  },
+  "77967": {
+   "author": "Matas Kerys",
+   "author_url": "https://www.mql5.com/en/users/matas936",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/77967/ORB_RiskManaged.mq5",
+    "/en/code/download/77967/orb_trade_example.jpg"
+   ],
+   "folder": "Experts/77967-orb-risk-managed-opening-range-breakout-with-account-protect",
+   "id": "77967",
+   "published": "2026-10-03T10:55Z",
+   "saved_files": [
+    "ORB_RiskManaged.mq5"
+   ],
+   "short_description": "Opening Range Breakout EA template with built-in account protection. Marks the high and low of the first N minutes after the session open and places OCO stop orders above and below the range. Includes risk-based position sizing, daily loss limit, maximum drawdown limit, ATR range filter, trade direction filter, and protection against positions carried overnight. All session times are configurable inputs. Educational template, not a profit-guaranteed system. Test on demo before any live use.",
+   "title": "ORB Risk Managed - Opening Range Breakout with Account Protection",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/77967"
+  },
+  "78008": {
+   "author": "Quoc Dat Quach",
+   "author_url": "https://www.mql5.com/en/users/datquach",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78008/TickIntegrityAuditor.mq5"
+   ],
+   "folder": "Experts/78008-tick-integrity-auditor",
+   "id": "78008",
+   "published": "2026-10-04T03:19Z",
+   "saved_files": [
+    "TickIntegrityAuditor.mq5"
+   ],
+   "short_description": "Audits the tick history that 'Every tick based on real ticks' backtests replay. Five checks per symbol over the last N days: impossible and crossed quotes, timestamps that run backwards or repeat, one-tick price reversals sized in multiples of the symbol's own median spread, silences inside the broker's declared quote sessions, and minutes where the ticks and the M1 bars disagree. Every finding goes to CSV with its millisecond timestamp, and the tool prints its own arithmetic so the report can be recounted. Read only: no trade function, no DLL, no network.",
+   "title": "Tick Integrity Auditor",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78008"
+  },
+  "78027": {
+   "author": "Tomasz Wojciech Forszpaniak",
+   "author_url": "https://www.mql5.com/en/users/tomekforszpania",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78027/Jpn225_quietdrift.mq5",
+    "/en/code/download/78027/225Results.png"
+   ],
+   "folder": "Experts/78027-87-8-percent-from-2021-to-ytd-at-8-5-percent-maxdd-the-nikke",
+   "id": "78027",
+   "published": "2026-10-04T11:42Z",
+   "saved_files": [
+    "Jpn225_quietdrift.mq5"
+   ],
+   "short_description": "A free, fully open JPN225 (Nikkei 225) EA for M15. Buys when price leans up, momentum isn't stretched and volume is quiet. Backtest 2022 to 2026: profit factor 1.68, +18.5% a year, passed 15 stress tests. Flat by 17:00.",
+   "title": "87.8 Percent from 2021 to YTD at 8.5 Percent MaxDD. The Nikkei EA That Only Buys When Volume Is Quiet",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78027"
+  },
+  "78046": {
+   "author": "Emmanuel Lovski Ijeawele Maduagwuna",
+   "author_url": "https://www.mql5.com/en/users/forexsimulation",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78046/NewtonianMechanics.mq5",
+    "/en/code/download/78046/Deployment.mq5"
+   ],
+   "folder": "Experts/78046-newtonian-mechanics",
+   "id": "78046",
+   "published": "2026-10-05T19:35Z",
+   "saved_files": [
+    "NewtonianMechanics.mq5",
+    "Deployment.mq5"
+   ],
+   "short_description": "A MetaTrader 5 utility that treats the bid and ask quote streams as two independent physical trajectories and fits a local quadratic to each, producing position, velocity, and acceleration with honest error bars and an out-of-sample forecast scoreboard.",
+   "title": "Newtonian Mechanics",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78046"
+  },
+  "78078": {
+   "author": "classicaltrading",
+   "author_url": "https://www.mql5.com/en/users/classicaltrading",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78078/Screenshot_2026-10-06_142245.png",
+    "/en/code/download/78078/Screenshot_2026-10-06_142419.png",
+    "/en/code/download/78078/Screenshot_2026-10-06_142452.png",
+    "/en/code/download/78078/Screenshot_2026-10-06_142528.png",
+    "/en/code/download/78078/Advanced_PropFirm_Trade_Panel_SR_2_81.mq5"
+   ],
+   "folder": "Experts/78078-advanced-prop-firm-trade-panel-based-on-s-r",
+   "id": "78078",
+   "published": "2026-10-06T04:37Z",
+   "saved_files": [
+    "Advanced_PropFirm_Trade_Panel_SR_2_81.mq5"
+   ],
+   "short_description": "A manual trading panel with a built-in prop-firm risk guard and a hidden Support/Resistance finder for MetaTrader 5.",
+   "title": "Advanced Prop-firm Trade Panel based on S-R",
+   "updated": "2026-10-15T00:37Z",
+   "url": "https://www.mql5.com/en/code/78078"
+  },
+  "78079": {
+   "author": "Quoc Dat Quach",
+   "author_url": "https://www.mql5.com/en/users/datquach",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78079/SessionRealityAuditor.mq5"
+   ],
+   "folder": "Experts/78079-session-reality-auditor",
+   "id": "78079",
+   "published": "2026-10-06T06:35Z",
+   "saved_files": [
+    "SessionRealityAuditor.mq5"
+   ],
+   "short_description": "Checks the broker's session table against the M1 history. For every minute of the week it counts on how many of the last N days the symbol really has a bar, and sets that next to SymbolInfoSessionQuote and SymbolInfoSessionTrade: declared minutes that are usually empty (rollover holes), bars in minutes the table calls closed, trade and quote tables that disagree, and one-off outages such as an early holiday close. Prints the real sessions per weekday, writes every finding to CSV and prints its own arithmetic. Read only: no trade function, no DLL, no network.",
+   "title": "Session Reality Auditor",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78079"
+  },
+  "78107": {
+   "author": "Abdelhakim Kouachi",
+   "author_url": "https://www.mql5.com/en/users/kouaalgo",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78107/DailyLossGuard.mq5"
+   ],
+   "folder": "Experts/78107-dailylossguard-hard-daily-loss-protection",
+   "id": "78107",
+   "published": "2026-10-07T14:58Z",
+   "saved_files": [
+    "DailyLossGuard.mq5"
+   ],
+   "short_description": "DailyLossGuard Hard Daily Loss Protection (Prop-Firm Challenge Essential)",
+   "title": "DailyLossGuard — Hard Daily Loss Protection",
+   "updated": "2026-10-08T12:22Z",
+   "url": "https://www.mql5.com/en/code/78107"
+  },
+  "78123": {
+   "author": "Quoc Dat Quach",
+   "author_url": "https://www.mql5.com/en/users/datquach",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78123/BrokerClockAuditor.mq5"
+   ],
+   "folder": "Experts/78123-broker-clock-auditor",
+   "id": "78123",
+   "published": "2026-10-07T13:35Z",
+   "saved_files": [
+    "BrokerClockAuditor.mq5"
+   ],
+   "short_description": "Reads the server clock from the symbol's own H1 history. The forex and CME week closes at 17:00 New York, so the server time of every weekly close gives the server's UTC offset for that week. Over 60 weeks it flags irregular closes, dates every clock change and tests it against the US and European daylight saving calendars, cross-checks TimeTradeServer minus TimeGMT, and lists the server time of the London, New York, Tokyo and Sydney opens for the coming weeks. Writes every close to CSV. Read only: no trade function, no DLL, no network.",
+   "title": "Broker Clock Auditor",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78123"
+  },
+  "78134": {
+   "author": "Amirhossein Heydarijokani",
+   "author_url": "https://www.mql5.com/en/users/heydariamir",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78134/Manual_Trade_Pad_Tester_CodeBase_Documented.mq5"
+   ],
+   "folder": "Experts/78134-manual-trade-pad-for-strategy-tester",
+   "id": "78134",
+   "published": "2026-10-07T20:24Z",
+   "saved_files": [
+    "Manual_Trade_Pad_Tester_CodeBase_Documented.mq5"
+   ],
+   "short_description": "A lightweight manual trading panel for MetaTrader 5 with market order execution, risk-based position sizing, Break-Even, partial close and position management. Works in both live trading and the Strategy Tester.",
+   "title": "Manual Trade Pad for Strategy Tester",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78134"
+  },
+  "78137": {
+   "author": "Radoslaw Karol Lubas",
+   "author_url": "https://www.mql5.com/en/users/zanczo",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78137/MarginRiskSimulator.mq5"
+   ],
+   "folder": "Experts/78137-margin-risk-simulator",
+   "id": "78137",
+   "published": "2026-10-09T12:10Z",
+   "saved_files": [
+    "MarginRiskSimulator.mq5"
+   ],
+   "short_description": "Shows the prices of the current symbol at which the account reaches margin call and stop out, with a what-if mode for extra volume, the maximum volume you can add and pending orders that trigger on the way.",
+   "title": "Margin Risk Simulator",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78137"
+  },
+  "78138": {
+   "author": "Abdelhakim Kouachi",
+   "author_url": "https://www.mql5.com/en/users/kouaalgo",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78138/AgentGuard.mq5"
+   ],
+   "folder": "Experts/78138-agentguard-independent-risk-guard-for-ai-agents-in-metatrade",
+   "id": "78138",
+   "published": "2026-10-07T21:31Z",
+   "saved_files": [
+    "AgentGuard.mq5"
+   ],
+   "short_description": "Independent Risk Guard for AI Agents in MetaTrader 5.",
+   "title": "AgentGuard — Independent Risk Guard for AI Agents in MetaTrader 5",
+   "updated": "2026-10-08T12:22Z",
+   "url": "https://www.mql5.com/en/code/78138"
+  },
+  "78141": {
+   "author": "Fabien Martino",
+   "author_url": "https://www.mql5.com/en/users/zoltanikus",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78141/PortfolioAllocationPlanner.mq5"
+   ],
+   "folder": "Experts/78141-portfolio-allocation-planner-budget-to-lots-dashboard-and-cs",
+   "id": "78141",
+   "published": "2026-10-07T23:43Z",
+   "saved_files": [
+    "PortfolioAllocationPlanner.mq5"
+   ],
+   "short_description": "Before configuring a basket, see which target weights fit your broker's minimum lots. Portfolio Allocation Planner turns an explicit hypothetical notional budget and percentages into a chart table: minimum-lot notional, lots rounded down, calculated allocation, target shortfall and row status. Recalculate on demand, inspect row tooltips, paginate longer lists, and optionally export the displayed snapshot to CSV. No trades are sent and no account balance, equity or positions are read.",
+   "title": "Portfolio Allocation Planner — budget-to-lots dashboard and CSV",
+   "updated": "2026-10-08T06:27Z",
+   "url": "https://www.mql5.com/en/code/78141"
+  },
+  "78176": {
+   "author": "Muhammad Muqeem Korejo",
+   "author_url": "https://www.mql5.com/en/users/korejo123",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78176/EquityGuard.mq5",
+    "/en/code/download/78176/equityguard.png"
+   ],
+   "folder": "Experts/78176-equity-guard-daily-loss-max-drawdown-and-profit-target-lock",
+   "id": "78176",
+   "published": "2026-10-16T13:37Z",
+   "saved_files": [
+    "EquityGuard.mq5"
+   ],
+   "short_description": "Closes all trades and keeps the account flat when the daily loss limit, the maximum drawdown or a daily profit target is reached. Prop-firm style rules, an on-chart panel, and a state that survives terminal restarts.",
+   "title": "Equity Guard - daily loss, max drawdown and profit target lock",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78176"
+  },
+  "78178": {
+   "author": "Muhammad Muqeem Korejo",
+   "author_url": "https://www.mql5.com/en/users/korejo123",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78178/TelegramNotifier.mq5"
+   ],
+   "folder": "Experts/78178-telegram-trade-notifier-opens-closes-pending-orders-and-dail",
+   "id": "78178",
+   "published": "2026-10-16T13:48Z",
+   "saved_files": [
+    "TelegramNotifier.mq5"
+   ],
+   "short_description": "Sends every opened and closed position, pending orders and a daily account summary to your Telegram chat. It never trades on your account.",
+   "title": "Telegram Trade Notifier - opens, closes, pending orders and daily summary",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78178"
+  },
+  "78206": {
+   "author": "Chao Chen Li",
+   "author_url": "https://www.mql5.com/en/users/mtquant",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78206/GridPro_Panel_v1.mq5"
+   ],
+   "folder": "Experts/78206-gridpro-panel-open-source-grid-trading-ea-with-on-chart-cont",
+   "id": "78206",
+   "published": "2026-10-09T14:45Z",
+   "saved_files": [
+    "GridPro_Panel_v1.mq5"
+   ],
+   "short_description": "open-source grid trading EA with on-chart control panel",
+   "title": "GridPro Panel — open-source grid trading EA with on-chart control panel",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78206"
+  },
+  "78235": {
+   "author": "Shanawaz Mohammed Nabi Rasool Pinjori",
+   "author_url": "https://www.mql5.com/en/users/shanawazm",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78235/BotGuard.mq5",
+    "/en/code/download/78235/codebase_botguard_750x450.png"
+   ],
+   "folder": "Experts/78235-botguard-terminal-health-heartbeat-for-vps-monitoring",
+   "id": "78235",
+   "published": "2026-10-11T06:27Z",
+   "saved_files": [
+    "BotGuard.mq5"
+   ],
+   "short_description": "A lightweight, non-trading Expert Advisor that writes a JSON health heartbeat (connection, AutoTrading state, equity, daily P/L) and an equity log, so a VPS watchdog can detect frozen or disconnected terminals and alert you.",
+   "title": "BotGuard - Terminal Health Heartbeat for VPS Monitoring",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78235"
+  },
+  "78243": {
+   "author": "Shanawaz Mohammed Nabi Rasool Pinjori",
+   "author_url": "https://www.mql5.com/en/users/shanawazm",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78243/pfg_screenshot.png",
+    "/en/code/download/78243/PropFirmEquityGuard.mq5"
+   ],
+   "folder": "Experts/78243-prop-firm-equity-guard-daily-loss-limit-and-max-drawdown-pro",
+   "id": "78243",
+   "published": "2026-10-11T07:49Z",
+   "saved_files": [
+    "PropFirmEquityGuard.mq5"
+   ],
+   "short_description": "Closes all trades and blocks new ones when the daily loss limit, maximum loss or profit target is reached. Built for prop firm challenges. Works with manual trading and any other EA.",
+   "title": "Prop Firm Equity Guard - Daily Loss Limit and Max Drawdown Protection",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78243"
+  },
+  "78259": {
+   "author": "Panduleni Nambala",
+   "author_url": "https://www.mql5.com/en/users/panduleninambala",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78259/Crabel_ORB_Gold.mq5"
+   ],
+   "folder": "Experts/78259-opening-range-breakout-with-nr4-nr7-contraction-filters",
+   "id": "78259",
+   "published": "2026-10-11T16:52Z",
+   "saved_files": [
+    "Crabel_ORB_Gold.mq5"
+   ],
+   "short_description": "An opening range breakout Expert Advisor that places stop orders a set distance from the session open, with optional NR4, NR7, inside-day and 3-bar narrow-range filters and a no-filter control mode for testing.",
+   "title": "Opening Range Breakout with NR4 / NR7 Contraction Filters",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78259"
+  },
+  "78275": {
+   "author": "Syamsurizal Dimjati",
+   "author_url": "https://www.mql5.com/en/users/ritzfalih",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78275/APEX_VELOCITY_V1.mq5"
+   ],
+   "folder": "Experts/78275-apex-velocity",
+   "id": "78275",
+   "published": "2026-10-11T16:02Z",
+   "saved_files": [
+    "APEX_VELOCITY_V1.mq5"
+   ],
+   "short_description": "ApexVelocity is a professional-grade Expert Advisor designed to capture explosive momentum in high-volatility instruments like XAUUSD (Gold). Moving away from rigid, hard-coded parameters, v1.0 introduces a robust, fully dynamic architecture that adapts to market conditions and broker specifications in real-time.",
+   "title": "APEX VELOCITY",
+   "updated": "2026-10-11T16:05Z",
+   "url": "https://www.mql5.com/en/code/78275"
+  },
+  "78307": {
+   "author": "QuantDev _CN",
+   "author_url": "https://www.mql5.com/en/users/jin271327",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78307/PendingPanel.mq5"
+   ],
+   "folder": "Experts/78307-pending-panel-mt5-one-click-pending-orders-with-oco",
+   "id": "78307",
+   "published": "2026-10-21T08:23Z",
+   "saved_files": [
+    "PendingPanel.mq5"
+   ],
+   "short_description": "A chart panel for MT5 that places Buy Limit, Sell Limit, Buy Stop and Sell Stop pending orders with one click. Volume, distance and optional SL/TP are set on the panel; OCO cancels the opposite order automatically. Includes bulk delete, a live order list and automatic handling of broker STOPS_LEVEL and filling mode. Execution tool only - no signals, no guaranteed results.",
+   "title": "Pending Panel MT5 — One-Click Pending Orders with OCO",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78307"
+  },
+  "78308": {
+   "author": "chen guang",
+   "author_url": "https://www.mql5.com/en/users/pckr",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78308/gold-fractal-breakout-buy-setup.png",
+    "/en/code/download/78308/Gold_Fractal_Breakout_EA.mq5"
+   ],
+   "folder": "Experts/78308-gold-mt5-fractal-breakout-ea",
+   "id": "78308",
+   "published": "2026-10-12T12:20Z",
+   "saved_files": [
+    "Gold_Fractal_Breakout_EA.mq5"
+   ],
+   "short_description": "A MetaTrader 5 (MT5) Expert Advisor based on breakouts of prior swing highs and lows. The EA places pending orders around confirmed fractal structures and manages each trade with defined stop-loss, take-profit, and optional position-management rules.",
+   "title": "Gold  MT5 Fractal Breakout EA",
+   "updated": "2026-10-13T05:31Z",
+   "url": "https://www.mql5.com/en/code/78308"
+  },
+  "78327": {
+   "author": "Andrey Goida",
+   "author_url": "https://www.mql5.com/en/users/gavaav",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78327/GDS_Renko_Trade_Manager_v1_000.mq5"
+   ],
+   "folder": "Experts/78327-gds-renko-trade-manager-metatrader-5",
+   "id": "78327",
+   "published": "2026-10-12T21:03Z",
+   "saved_files": [
+    "GDS_Renko_Trade_Manager_v1_000.mq5"
+   ],
+   "short_description": "A manual-trade manager for MetaTrader 5: completed Renko bricks, configurable break-even and trailing Stop Loss, plus an on-chart Renko dashboard. No automatic entries.",
+   "title": "GDS Renko Trade Manager — MetaTrader 5",
+   "updated": "2026-10-13T03:21Z",
+   "url": "https://www.mql5.com/en/code/78327"
+  },
+  "78343": {
+   "author": "chen guang",
+   "author_url": "https://www.mql5.com/en/users/pckr",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78343/monday-dip-weekly-trade-flow.png",
+    "/en/code/download/78343/Monday_Dip_Weekly_Exit_EA.mq5"
+   ],
+   "folder": "Experts/78343-monday-dip-ea-index-mean-reversion-d1",
+   "id": "78343",
+   "published": "2026-10-13T06:38Z",
+   "saved_files": [
+    "Monday_Dip_Weekly_Exit_EA.mq5"
+   ],
+   "short_description": "Monday Dip EA is a quantitative, time-based long-only trading strategy designed primarily for major stock index CFDs (such as US500, UK100) with complete daily history. It operates purely as a time-restricted buy-on-dip system rather than a trend-following indicator.",
+   "title": "Monday Dip EA- Index Mean Reversion D1",
+   "updated": "2026-10-13T07:09Z",
+   "url": "https://www.mql5.com/en/code/78343"
+  },
+  "78380": {
+   "author": "Tomasz Wojciech Forszpaniak",
+   "author_url": "https://www.mql5.com/en/users/tomekforszpania",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78380/Skarmbild_2026-10-14_113851.png",
+    "/en/code/download/78380/Ger40_eveningcoil.mq5"
+   ],
+   "folder": "Experts/78380-370-percent-from-2022-to-2026-at-10-percent-maxdd-the-ger40",
+   "id": "78380",
+   "published": "2026-10-14T09:58Z",
+   "saved_files": [
+    "Ger40_eveningcoil.mq5"
+   ],
+   "short_description": "GER40 Evening Coil is a free, fully open EA for the German 40 index on H1. It buys in the evening session after a recent narrow-range bar, when volatility is calm and volume is normal, and closes everything by 23:00 server time. Four conditions, long only, one trade at a time, a stop loss on every trade.",
+   "title": "370 Percent from 2022 to 2026 at 10 Percent MaxDD. The GER40 EA That Waits for the Market to Coil",
+   "updated": "2026-10-14T10:43Z",
+   "url": "https://www.mql5.com/en/code/78380"
+  },
+  "78411": {
+   "author": "classicaltrading",
+   "author_url": "https://www.mql5.com/en/users/classicaltrading",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78411/Screenshot_2026-10-15_104613.png",
+    "/en/code/download/78411/USDX_Trader_v1_33.mq5"
+   ],
+   "folder": "Experts/78411-usdx-trader-ea-trade-the-us-dollar-index-even-if-your-broker",
+   "id": "78411",
+   "published": "2026-10-15T00:51Z",
+   "saved_files": [
+    "USDX_Trader_v1_33.mq5"
+   ],
+   "short_description": "USDX Trader v1.33 Synthetic Dollar Index chart and basket trading for MetaTrader 5 Version 1.33 · MetaTrader 5 · Any broker that offers the major USD pairs",
+   "title": "USDX Trader EA - Trade the US Dollar Index even if your broker does not include the USDX among their symbols.",
+   "updated": "2026-10-15T08:42Z",
+   "url": "https://www.mql5.com/en/code/78411"
+  },
+  "78454": {
+   "author": "Sandro Begashvili",
+   "author_url": "https://www.mql5.com/en/users/sandrobegashvil",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78454/SMC_StructureFVG_EA.mq5",
+    "/en/code/download/78454/PositionManager.mqh",
+    "/en/code/download/78454/SmcMarketStructure.mqh"
+   ],
+   "folder": "Experts/78454-smart-money-concept-expert-advisor-market-strucutre-fvg-pull",
+   "id": "78454",
+   "published": "2026-10-16T12:51Z",
+   "saved_files": [
+    "SMC_StructureFVG_EA.mq5",
+    "PositionManager.mqh",
+    "SmcMarketStructure.mqh"
+   ],
+   "short_description": "This Expert Advisor trades fair value gaps in the direction of market structure, the way Smart Money Concepts describes it. It is the third step of a series that has been built one piece at a time: In previous shared codes, the SMC Pullback Indicator decided which highs and lows matter, the SMC Market Structure indicator turned those swings into a trend with BoS, CHoCH, IDM and liquidity sweeps, and this EA trades the result.",
+   "title": "Smart Money Concept Expert Advisor - Market Strucutre, FVG, Pullback",
+   "updated": "2026-10-20T09:46Z",
+   "url": "https://www.mql5.com/en/code/78454"
+  },
+  "78579": {
+   "author": "Marius Emeric Auguste Aubert",
+   "author_url": "https://www.mql5.com/en/users/propbotstudio",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78579/PropFirmGuard.mq5"
+   ],
+   "folder": "Experts/78579-prop-firm-guard-daily-loss-and-max-drawdown-protection",
+   "id": "78579",
+   "published": "2026-10-19T17:30Z",
+   "saved_files": [
+    "PropFirmGuard.mq5"
+   ],
+   "short_description": "Closes all trades and blocks new ones when your prop firm daily loss or maximum drawdown limit is reached.",
+   "title": "Prop Firm Guard - daily loss and max drawdown protection",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78579"
+  },
+  "78581": {
+   "author": "Andrey Goida",
+   "author_url": "https://www.mql5.com/en/users/gavaav",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78581/GDS_Renko_RSI_MACD_4Mode_Demo_EA_v0_11.mq5"
+   ],
+   "folder": "Experts/78581-gds-renko-rsi-macd-4-mode-demo-ea",
+   "id": "78581",
+   "published": "2026-10-19T17:15Z",
+   "saved_files": [
+    "GDS_Renko_RSI_MACD_4Mode_Demo_EA_v0_11.mq5"
+   ],
+   "short_description": "An educational MetaTrader 5 Expert Advisor with four RSI and MACD signal modes calculated on completed Renko bricks. Fixed-size Renko is built internally from Bid ticks. No external indicators, DLLs, custom symbols or offline charts are required.",
+   "title": "GDS Renko RSI + MACD 4-Mode Demo EA",
+   "updated": "2026-10-20T05:54Z",
+   "url": "https://www.mql5.com/en/code/78581"
+  },
+  "78640": {
+   "author": "QuantDev _CN",
+   "author_url": "https://www.mql5.com/en/users/jin271327",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78640/GMMatrixMonitor.mq5"
+   ],
+   "folder": "Experts/78640-gm-matrix-monitor-read-only-risk-dashboard-for-your-ea-matri",
+   "id": "78640",
+   "published": "2026-10-20T20:56Z",
+   "saved_files": [
+    "GMMatrixMonitor.mq5"
+   ],
+   "short_description": "Read-only panel showing per-magic net P/L, account drawdown, daily-loss breaker progress and freeze/liquidate thresholds. Does NOT trade.",
+   "title": "GM Matrix Monitor — read-only risk dashboard for your EA matrix",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78640"
+  },
+  "78672": {
+   "author": "classicaltrading",
+   "author_url": "https://www.mql5.com/en/users/classicaltrading",
+   "category": "Experts",
+   "files": [
+    "/en/code/download/78672/Screenshot_2026-10-22_075006.png",
+    "/en/code/download/78672/NewsLines_v1_30.mq5"
+   ],
+   "folder": "Experts/78672-news-lines-utility-economic-calendar-lines-and-event-panel",
+   "id": "78672",
+   "published": "2026-10-21T21:53Z",
+   "saved_files": [
+    "NewsLines_v1_30.mq5"
+   ],
+   "short_description": "Short description (for the \"Short description\" field) Shows economic news events directly on your chart as colour-coded vertical lines with tooltips, plus a draggable event panel with upcoming and recent releases. Works on every symbol and timeframe, with filters for impact level and instrument groups (Gold & Silver, Forex Majors, Indices, Oil & Gas).",
+   "title": "News Lines Utility – Economic Calendar Lines and Event Panel",
+   "updated": null,
+   "url": "https://www.mql5.com/en/code/78672"
+  }
+ },
+ "last_run": "2026-10-22T00:19:35+00:00"
+}

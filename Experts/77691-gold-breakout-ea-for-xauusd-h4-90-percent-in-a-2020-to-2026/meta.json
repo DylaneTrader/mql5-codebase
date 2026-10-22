@@ -1,0 +1,18 @@
+{
+  "id": "77691",
+  "title": "Gold Breakout EA for XAUUSD H4 +90 Percent in a 2020 to 2026 Backtest",
+  "short_description": "A Turtle-style breakout EA for gold. It buys when an H4 bar closes above the 20-bar high in an uptrend, with a 2 ATR stop and a 2R target. Backtested on XAUUSD from January 2020 to September 2026: +9,029.72 on 10,000 at 1% risk, profit factor 1.77, max drawdown 11.38%, 6 of 7 years profitable.",
+  "author": "Ali Akbar",
+  "author_url": "https://www.mql5.com/en/users/ranaali878",
+  "published": "2026-09-24T23:28Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77691",
+  "files": [
+    "/en/code/download/77691/GoldBreakoutEA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77691-gold-breakout-ea-for-xauusd-h4-90-percent-in-a-2020-to-2026",
+  "saved_files": [
+    "GoldBreakoutEA.mq5"
+  ]
+}

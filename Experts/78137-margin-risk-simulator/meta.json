@@ -1,0 +1,18 @@
+{
+  "id": "78137",
+  "title": "Margin Risk Simulator",
+  "short_description": "Shows the prices of the current symbol at which the account reaches margin call and stop out, with a what-if mode for extra volume, the maximum volume you can add and pending orders that trigger on the way.",
+  "author": "Radoslaw Karol Lubas",
+  "author_url": "https://www.mql5.com/en/users/zanczo",
+  "published": "2026-10-09T12:10Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78137",
+  "files": [
+    "/en/code/download/78137/MarginRiskSimulator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78137-margin-risk-simulator",
+  "saved_files": [
+    "MarginRiskSimulator.mq5"
+  ]
+}

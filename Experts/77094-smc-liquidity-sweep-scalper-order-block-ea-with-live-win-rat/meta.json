@@ -1,0 +1,18 @@
+{
+  "id": "77094",
+  "title": "SMC Liquidity Sweep Scalper (Order Block EA with Live Win-Rate Tracking)",
+  "short_description": "A liquidity-sweep / order-block scalper with ATR-based sizing and a higher-timeframe trend filter. Every trade is tagged on the chart with the live historical win rate of that setup type a running scorecard, not just boxes.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-07T17:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77094",
+  "files": [
+    "/en/code/download/77094/SMC_LiquiditySweepScalper.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77094-smc-liquidity-sweep-scalper-order-block-ea-with-live-win-rat",
+  "saved_files": [
+    "SMC_LiquiditySweepScalper.mq5"
+  ]
+}

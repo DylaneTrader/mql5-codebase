@@ -1,0 +1,18 @@
+{
+  "id": "77918",
+  "title": "WaveMaster Pro EA",
+  "short_description": "Signal-Driven Automation for WaveMaster Oscilloscope. Automated execution engine for WaveMaster Oscilloscope. Reads signal buffers in real time. Full risk management, trailing, and break-even built in.",
+  "author": "Syamsurizal Dimjati",
+  "author_url": "https://www.mql5.com/en/users/ritzfalih",
+  "published": "2026-10-02T06:50Z",
+  "updated": "2026-10-11T13:57Z",
+  "url": "https://www.mql5.com/en/code/77918",
+  "files": [
+    "/en/code/download/77918/WaveMaster_Oscilloscope.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77918-wavemaster-pro-ea",
+  "saved_files": [
+    "WaveMaster_Oscilloscope.mq5"
+  ]
+}

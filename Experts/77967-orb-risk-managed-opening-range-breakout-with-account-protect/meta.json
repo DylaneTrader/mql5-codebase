@@ -1,0 +1,19 @@
+{
+  "id": "77967",
+  "title": "ORB Risk Managed - Opening Range Breakout with Account Protection",
+  "short_description": "Opening Range Breakout EA template with built-in account protection. Marks the high and low of the first N minutes after the session open and places OCO stop orders above and below the range. Includes risk-based position sizing, daily loss limit, maximum drawdown limit, ATR range filter, trade direction filter, and protection against positions carried overnight. All session times are configurable inputs. Educational template, not a profit-guaranteed system. Test on demo before any live use.",
+  "author": "Matas Kerys",
+  "author_url": "https://www.mql5.com/en/users/matas936",
+  "published": "2026-10-03T10:55Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77967",
+  "files": [
+    "/en/code/download/77967/ORB_RiskManaged.mq5",
+    "/en/code/download/77967/orb_trade_example.jpg"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77967-orb-risk-managed-opening-range-breakout-with-account-protect",
+  "saved_files": [
+    "ORB_RiskManaged.mq5"
+  ]
+}
