@@ -2,12 +2,14 @@ name: Scrape MQL5 Code Base
 
 on:
   schedule:
-    - cron: "0 3 * * *"   # tous les jours à 03:00 UTC
+    # deux fois par jour : petits lots pour ne pas déclencher l'anti-bot de mql5.com
+    - cron: "0 3 * * *"
+    - cron: "0 15 * * *"
   workflow_dispatch:
     inputs:
       max_new:
         description: "Nombre max de nouveaux codes pour ce run (0 = illimité)"
-        default: "1500"
+        default: "300"
 
 permissions:
   contents: write
@@ -19,7 +21,7 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
 
@@ -31,7 +33,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Scraper les nouveaux codes
-        run: python scraper/mql5_codebase.py --max-new "${{ github.event.inputs.max_new || '1500' }}"
+        run: python scraper/mql5_codebase.py --max-new "${{ github.event.inputs.max_new || '300' }}"
 
       - name: Commit et push
         if: always()

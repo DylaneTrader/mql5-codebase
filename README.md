@@ -36,12 +36,16 @@ python scraper/mql5_codebase.py --categories indicators # une seule catégorie
 python scraper/mql5_codebase.py --extensions .mq5       # uniquement les .mq5
 ```
 
-Une pause de 1,5 s sépare deux requêtes (`--delay`) pour ne pas surcharger mql5.com.
+Une pause de 4 à 6,5 s sépare deux requêtes (`--delay`). mql5.com bloque les IP trop
+insistantes (HTTP 403 ou connexion coupée) : dans ce cas le scraper sauvegarde sa
+progression et s'arrête. Il reprendra au lancement suivant.
 
 ## GitHub Actions
 
-`.github/workflows/scrape.yml` tourne chaque jour à 03:00 UTC (et à la demande via
-*Run workflow*), récupère jusqu'à 1 500 nouveaux codes et committe le résultat.
+`.github/workflows/scrape.yml` tourne deux fois par jour (03:00 et 15:00 UTC, et à la
+demande via *Run workflow*), récupère jusqu'à 300 nouveaux codes par run et committe le
+résultat. Le remplissage initial prend environ deux semaines, puis chaque run ne
+récupère que les nouveautés.
 
 ## Licence des codes
 

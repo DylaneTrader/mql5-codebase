@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
 import re
 import sys
 import time
@@ -42,9 +43,17 @@ CATEGORIES = {
 }
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; mql5-codebase-archiver/1.0; personal archive)",
-    "Accept-Language": "en",
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
 }
+
+
+class Blocked(Exception):
+    """mql5.com refuse nos requêtes (403/429 ou connexions coupées) : il faut arrêter le run."""
 
 
 class Client:
@@ -56,24 +65,32 @@ class Client:
 
     def get(self, url: str, retries: int = 3) -> requests.Response:
         for attempt in range(1, retries + 1):
-            wait = self.delay - (time.monotonic() - self._last)
+            # pause avec gigue pour ne pas déclencher l'anti-bot
+            wait = self.delay * random.uniform(1.0, 1.6) - (time.monotonic() - self._last)
             if wait > 0:
                 time.sleep(wait)
             self._last = time.monotonic()
             try:
                 r = self.session.get(url, timeout=30)
-                if r.status_code == 200:
-                    return r
-                if r.status_code == 404:
-                    r.raise_for_status()
-                if r.status_code in (429, 500, 502, 503, 504):
-                    time.sleep(10 * attempt)
-                    continue
-                r.raise_for_status()
-            except requests.RequestException as e:
-                if attempt == retries or getattr(e.response, "status_code", None) == 404:
+            except requests.ConnectionError:
+                # l'anti-bot coupe aussi la connexion sans réponse
+                if attempt == retries:
+                    raise Blocked(f"connexion refusée : {url}")
+                time.sleep(30 * attempt)
+                continue
+            except requests.Timeout:
+                if attempt == retries:
                     raise
-                time.sleep(5 * attempt)
+                time.sleep(15 * attempt)
+                continue
+            if r.status_code == 200:
+                return r
+            if r.status_code in (403, 429):
+                raise Blocked(f"HTTP {r.status_code} : {url}")
+            if r.status_code in (500, 502, 503, 504) and attempt < retries:
+                time.sleep(15 * attempt)
+                continue
+            r.raise_for_status()
         raise RuntimeError(f"Échec après {retries} tentatives : {url}")
 
 
@@ -268,7 +285,7 @@ def main() -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--categories", nargs="+", choices=list(CATEGORIES), default=list(CATEGORIES))
     p.add_argument("--max-new", type=int, default=0, help="nombre max de nouveaux codes par run (0 = illimité)")
-    p.add_argument("--delay", type=float, default=1.5, help="pause minimale entre deux requêtes (s)")
+    p.add_argument("--delay", type=float, default=4.0, help="pause minimale entre deux requêtes (s)")
     p.add_argument("--extensions", default=".mq5,.mqh", help="extensions à télécharger, séparées par des virgules")
     p.add_argument("--full-scan", action="store_true", help="reparcourt toutes les pages de liste")
     args = p.parse_args()
@@ -298,6 +315,8 @@ def main() -> int:
                     known.add(code_id)
                     added += 1
                     print(f"    + {code_id} {title}", flush=True)
+                except Blocked:
+                    raise
                 except Exception as e:  # un code en erreur ne bloque pas le run ; il sera retenté
                     errors += 1
                     print(f"    ! {code_id} {title} : {e}", file=sys.stderr, flush=True)
@@ -307,6 +326,10 @@ def main() -> int:
                 state["backfill_complete"][cat] = True
             if budget_hit:
                 break
+    except Blocked as e:
+        # insister aggrave le blocage : on garde la progression et on reprendra au prochain run
+        print(f"!! mql5.com bloque les requêtes ({e}). Arrêt du run, reprise au prochain lancement.",
+              file=sys.stderr, flush=True)
     finally:
         state["last_run"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         save_state(state)
