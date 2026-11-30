@@ -1,0 +1,18 @@
+{
+  "id": "22870",
+  "title": "Bago EA",
+  "short_description": "The Expert Advisor uses indicators iMA (Moving Avrage, MA) and iRSI (Relative Strength Index, RSI)",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-28T12:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22870",
+  "files": [
+    "/en/code/download/22870/Bago_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22870-bago-ea",
+  "saved_files": [
+    "Bago_EA.mq5"
+  ]
+}

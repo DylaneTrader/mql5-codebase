@@ -1,0 +1,18 @@
+{
+  "id": "36560",
+  "title": "Trailing stop MT5",
+  "short_description": "Use protect profit after open position",
+  "author": "Mr Anucha Maneeyotin",
+  "author_url": "https://www.mql5.com/en/users/tungman",
+  "published": "2021-09-24T06:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36560",
+  "files": [
+    "/en/code/download/36560/SampleTrailingstop-MT5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/36560-trailing-stop-mt5",
+  "saved_files": [
+    "SampleTrailingstop-MT5.mq5"
+  ]
+}

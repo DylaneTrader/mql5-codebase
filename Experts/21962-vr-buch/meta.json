@@ -1,0 +1,18 @@
+{
+  "id": "21962",
+  "title": "VR---BUCH",
+  "short_description": "The EA is based on the intersection of two iMAs (Moving Average, MA) but with an additional filter: price from ENUM_APPLIED_PRICE",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T16:00Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21962",
+  "files": [
+    "/en/code/download/21962/VR---BUCH.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21962-vr-buch",
+  "saved_files": [
+    "VR---BUCH.mq5"
+  ]
+}

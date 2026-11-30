@@ -1,0 +1,18 @@
+{
+  "id": "22823",
+  "title": "Hedge any positions",
+  "short_description": "Opening an opposite position when reaching a profit of N pips",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-28T12:57Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22823",
+  "files": [
+    "/en/code/download/22823/Hedge_any_positions.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22823-hedge-any-positions",
+  "saved_files": [
+    "Hedge_any_positions.mq5"
+  ]
+}

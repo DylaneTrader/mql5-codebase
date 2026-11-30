@@ -1,0 +1,18 @@
+{
+  "id": "36603",
+  "title": "Sample detect economic calendar",
+  "short_description": "This code use detect economic calendar and put pending order before released news time",
+  "author": "Mr Anucha Maneeyotin",
+  "author_url": "https://www.mql5.com/en/users/tungman",
+  "published": "2021-09-28T04:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36603",
+  "files": [
+    "/en/code/download/36603/SampleDetectEconomicCalendar.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/36603-sample-detect-economic-calendar",
+  "saved_files": [
+    "SampleDetectEconomicCalendar.mq5"
+  ]
+}

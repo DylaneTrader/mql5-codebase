@@ -1,0 +1,18 @@
+{
+  "id": "22653",
+  "title": "Smoothing Average",
+  "short_description": "An EA based on indicator iMA (Moving Average, MA). Reverse of signals. Lot size is either fixed or based on risk percentage.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-28T13:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22653",
+  "files": [
+    "/en/code/download/22653/Smoothing_Average.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22653-smoothing-average",
+  "saved_files": [
+    "Smoothing_Average.mq5"
+  ]
+}

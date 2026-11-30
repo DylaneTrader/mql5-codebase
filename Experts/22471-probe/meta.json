@@ -1,0 +1,18 @@
+{
+  "id": "22471",
+  "title": "Probe",
+  "short_description": "Working with pending Buy Stop and Sell Stop orders. The Expert Advisor is based on iCCI (Commodity Channel Index, CCI) indicator",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-18T19:18Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22471",
+  "files": [
+    "/en/code/download/22471/Probe.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22471-probe",
+  "saved_files": [
+    "Probe.mq5"
+  ]
+}

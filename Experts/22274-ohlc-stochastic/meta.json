@@ -1,0 +1,18 @@
+{
+  "id": "22274",
+  "title": "OHLC Stochastic",
+  "short_description": "The Expert Advisor based on iStochastic (Stochastic Oscillator) indicator and OHLC analysis",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T18:25Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22274",
+  "files": [
+    "/en/code/download/22274/OHLC_Stochastic.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22274-ohlc-stochastic",
+  "saved_files": [
+    "OHLC_Stochastic.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "42283",
+  "title": "CCI + MACD Scalper",
+  "short_description": "Strategy that uses the CCI indicator 0-line cross to spot trades and the MACD indicator to confirm them.",
+  "author": "Dorde Milovancevic",
+  "author_url": "https://www.mql5.com/en/users/djjosik",
+  "published": "2023-01-16T01:49Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/42283",
+  "files": [
+    "/en/code/download/42283/CCI_MACD_Scalper.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/42283-cci-macd-scalper",
+  "saved_files": [
+    "CCI_MACD_Scalper.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "21937",
+  "title": "ssb5_123",
+  "short_description": "Defining a signal based on several indicators: iMA (Moving Average, MA), iMACD (Moving Average Convergence/Divergence, MACD), iStochastic (Stochastic Oscillator), iOsMA (Moving Average of Oscillator, OsMA) and iAO (Awesome Oscillator, AO). The indicators are surveyed in a certain sequence.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T16:03Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21937",
+  "files": [
+    "/en/code/download/21937/ssb5_123.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21937-ssb5-123",
+  "saved_files": [
+    "ssb5_123.mq5"
+  ]
+}

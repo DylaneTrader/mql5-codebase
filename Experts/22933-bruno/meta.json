@@ -1,0 +1,18 @@
+{
+  "id": "22933",
+  "title": "Bruno",
+  "short_description": "Multiple strategies within a single Expert Advisor. When two or more strategies are activated, a position lot is increased exponentially.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-11-20T12:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22933",
+  "files": [
+    "/en/code/download/22933/Bruno.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22933-bruno",
+  "saved_files": [
+    "Bruno.mq5"
+  ]
+}

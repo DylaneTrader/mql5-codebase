@@ -1,0 +1,18 @@
+{
+  "id": "23348",
+  "title": "Hoop master 2",
+  "short_description": "Working with pending Buy stop and Sell stop orders. Martingale.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T08:44Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23348",
+  "files": [
+    "/en/code/download/23348/Hoop_master_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23348-hoop-master-2",
+  "saved_files": [
+    "Hoop_master_2.mq5"
+  ]
+}

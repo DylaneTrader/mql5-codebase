@@ -1,0 +1,18 @@
+{
+  "id": "42428",
+  "title": "MultiCurrency Template MT5",
+  "short_description": "a Template for Multicurrency system for Metatrader 5",
+  "author": "DADALI ARWALY",
+  "author_url": "https://www.mql5.com/en/users/drdz",
+  "published": "2023-01-23T14:53Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/42428",
+  "files": [
+    "/en/code/download/42428/Multi_Currency_Template_MT5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/42428-multicurrency-template-mt5",
+  "saved_files": [
+    "Multi_Currency_Template_MT5.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "47846",
+  "title": "Connect Disconnect Sound Alert",
+  "short_description": "This utility is simple example to add sound alert on connect / disconnect",
+  "author": null,
+  "author_url": null,
+  "published": "2024-01-07T21:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47846",
+  "files": [
+    "/en/code/download/47846/Connect_Disconnect_Sound_Alert.mq5",
+    "/en/code/download/47846/sound.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/47846-connect-disconnect-sound-alert",
+  "saved_files": [
+    "Connect_Disconnect_Sound_Alert.mq5"
+  ]
+}

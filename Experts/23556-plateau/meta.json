@@ -1,0 +1,18 @@
+{
+  "id": "23556",
+  "title": "Plateau",
+  "short_description": "The EA uses two indicators iMA (Moving Average, MA), Fast and Slow, and one indicator iBands (Bollinger Bands, BB).",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T09:02Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23556",
+  "files": [
+    "/en/code/download/23556/Plateau.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23556-plateau",
+  "saved_files": [
+    "Plateau.mq5"
+  ]
+}

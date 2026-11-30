@@ -1,0 +1,18 @@
+{
+  "id": "32695",
+  "title": "Simple EA using Bollinger, RSI and MA",
+  "short_description": "Ea working well on EURUSD1 H1 with initial parameters, using a simple strategy based on Bollinger bands and RSI.",
+  "author": "Sebastien Pierre Valla",
+  "author_url": "https://www.mql5.com/en/users/vsebastien3",
+  "published": "2020-12-28T10:46Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32695",
+  "files": [
+    "/en/code/download/32695/BolRSIMAs.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/32695-simple-ea-using-bollinger-rsi-and-ma",
+  "saved_files": [
+    "BolRSIMAs.mq5"
+  ]
+}

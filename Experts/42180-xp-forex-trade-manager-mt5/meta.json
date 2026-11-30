@@ -1,0 +1,18 @@
+{
+  "id": "42180",
+  "title": "XP Forex Trade Manager MT5",
+  "short_description": "Forex Trade Manager MT5 simplifies managing open orders in MetaTrader 5.",
+  "author": "MQL TOOLS SL",
+  "author_url": "https://www.mql5.com/en/users/mqlblue",
+  "published": "2023-01-09T15:51Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/42180",
+  "files": [
+    "/en/code/download/42180/XP_Trade_Manager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/42180-xp-forex-trade-manager-mt5",
+  "saved_files": [
+    "XP_Trade_Manager.mq5"
+  ]
+}

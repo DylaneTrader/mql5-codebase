@@ -1,0 +1,18 @@
+{
+  "id": "22703",
+  "title": "Extreme EA",
+  "short_description": "Indicators iCCI (Commodity Channel Index, CCI) and two iMAs (Moving Average, MA) are used.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-28T13:09Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22703",
+  "files": [
+    "/en/code/download/22703/Extreme_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22703-extreme-ea",
+  "saved_files": [
+    "Extreme_EA.mq5"
+  ]
+}

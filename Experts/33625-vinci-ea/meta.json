@@ -1,0 +1,18 @@
+{
+  "id": "33625",
+  "title": "Vinci EA",
+  "short_description": "It is Diffrent complex Range BreakOut system. Using to Range Breakout system is defined by min number of bars and max width in pips. This robot is can use to volatility instrument.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-02-20T19:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33625",
+  "files": [
+    "/en/code/download/33625/TugbaGold.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/33625-vinci-ea",
+  "saved_files": [
+    "TugbaGold.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "21886",
+  "title": "Exp_Iin_MA_Signal",
+  "short_description": "The trading system based on Iin_MA_Signal indicator signals",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T16:17Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21886",
+  "files": [
+    "/en/code/download/21886/Exp_Iin_MA_Signal.mq5",
+    "/en/code/download/21886/TradeAlgorithms.mqh",
+    "/en/code/download/21886/Iin_MA_Signal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21886-exp-iin-ma-signal",
+  "saved_files": [
+    "Exp_Iin_MA_Signal.mq5",
+    "TradeAlgorithms.mqh",
+    "Iin_MA_Signal.mq5"
+  ]
+}

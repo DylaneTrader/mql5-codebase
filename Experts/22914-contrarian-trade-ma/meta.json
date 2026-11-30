@@ -1,0 +1,18 @@
+{
+  "id": "22914",
+  "title": "Contrarian trade MA",
+  "short_description": "Working by iMA (Moving Average, MA) and OHLC of W1 timeframe",
+  "author": null,
+  "author_url": null,
+  "published": "2018-11-20T12:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22914",
+  "files": [
+    "/en/code/download/22914/Contrarian_trade_MA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22914-contrarian-trade-ma",
+  "saved_files": [
+    "Contrarian_trade_MA.mq5"
+  ]
+}

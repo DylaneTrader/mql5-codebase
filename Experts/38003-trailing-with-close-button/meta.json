@@ -1,0 +1,18 @@
+{
+  "id": "38003",
+  "title": "Trailing with Close Button",
+  "short_description": "This EA help you to auto set the TP, SL & TRAILING by default, easy to close all orders with button \"Close All\" *Update April 2022. Channge ushor to ulong to support giant spread like Boom/Crash Synthetic Symbols",
+  "author": "Gusti Risyadi Noor",
+  "author_url": "https://www.mql5.com/en/users/risyadi",
+  "published": "2022-01-28T18:24Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/38003",
+  "files": [
+    "/en/code/download/38003/Trailing_Only_with_Close_All_Button.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/38003-trailing-with-close-button",
+  "saved_files": [
+    "Trailing_Only_with_Close_All_Button.mq5"
+  ]
+}

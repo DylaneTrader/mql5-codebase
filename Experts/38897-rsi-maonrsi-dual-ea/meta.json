@@ -1,0 +1,20 @@
+{
+  "id": "38897",
+  "title": "RSI_MAonRSI_Dual_EA",
+  "short_description": "Strategy based on the signals of the custom indicator 'RSI_MAonRSI_Dual'",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-04-06T18:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/38897",
+  "files": [
+    "/en/code/download/38897/RSI_MAonRSI_Dual.mq5",
+    "/en/code/download/38897/RSI_MAonRSI_Dual_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/38897-rsi-maonrsi-dual-ea",
+  "saved_files": [
+    "RSI_MAonRSI_Dual.mq5",
+    "RSI_MAonRSI_Dual_EA.mq5"
+  ]
+}

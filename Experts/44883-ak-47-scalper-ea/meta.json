@@ -1,0 +1,18 @@
+{
+  "id": "44883",
+  "title": "AK-47 Scalper EA",
+  "short_description": "The AK-47 Scalper EA is fully automated. It employs a strategy of continuously entering Sell Stop orders and will modify them when the price moves against the pending orders.",
+  "author": "Nguyen Quoc Hung",
+  "author_url": "https://www.mql5.com/en/users/hungtthanh",
+  "published": "2023-06-11T18:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/44883",
+  "files": [
+    "/en/code/download/44883/AK-47_Scalper_EA_-_MT5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/44883-ak-47-scalper-ea",
+  "saved_files": [
+    "AK-47_Scalper_EA_-_MT5.mq5"
+  ]
+}

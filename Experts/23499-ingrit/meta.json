@@ -1,0 +1,18 @@
+{
+  "id": "23499",
+  "title": "Ingrit",
+  "short_description": "Comparing OHLC on timeframe M5",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T08:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23499",
+  "files": [
+    "/en/code/download/23499/Ingrit.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23499-ingrit",
+  "saved_files": [
+    "Ingrit.mq5"
+  ]
+}

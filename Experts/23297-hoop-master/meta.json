@@ -1,0 +1,18 @@
+{
+  "id": "23297",
+  "title": "Hoop master",
+  "short_description": "The Expert Advisor uses Buy Stop and Sell Stop pending orders. Martingale.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-01-02T14:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23297",
+  "files": [
+    "/en/code/download/23297/Hoop_master.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23297-hoop-master",
+  "saved_files": [
+    "Hoop_master.mq5"
+  ]
+}

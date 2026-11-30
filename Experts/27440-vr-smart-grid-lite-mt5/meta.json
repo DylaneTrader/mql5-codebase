@@ -1,0 +1,18 @@
+{
+  "id": "27440",
+  "title": "VR Smart Grid Lite MT5",
+  "short_description": "The EA uses large volume orders to partially close other orders, with this approach, the breakeven and profit price is much closer to the current price than if you use all orders in the terminal or their full volumes.",
+  "author": "Vladimir Pastushak",
+  "author_url": "https://www.mql5.com/en/users/voldemar",
+  "published": "2019-12-24T12:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27440",
+  "files": [
+    "/en/code/download/27440/VR_Smart_Grid_Lite.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/27440-vr-smart-grid-lite-mt5",
+  "saved_files": [
+    "VR_Smart_Grid_Lite.mq5"
+  ]
+}

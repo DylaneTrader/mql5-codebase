@@ -1,0 +1,18 @@
+{
+  "id": "22138",
+  "title": "EA Close",
+  "short_description": "The Expert Advisor based on two oscillators: iCCI (Commodity Channel Index, CCI), iStochastic (Stochastic Oscillator) and one trend iMA (Moving Average, MA) indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T18:39Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22138",
+  "files": [
+    "/en/code/download/22138/EA_Close.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22138-ea-close",
+  "saved_files": [
+    "EA_Close.mq5"
+  ]
+}

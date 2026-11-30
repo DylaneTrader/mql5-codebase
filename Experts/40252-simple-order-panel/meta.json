@@ -1,0 +1,18 @@
+{
+  "id": "40252",
+  "title": "Simple Order Panel",
+  "short_description": "Source code of simple order panel",
+  "author": "Manuel Alejandro Cercos Perez",
+  "author_url": "https://www.mql5.com/en/users/alexcercos",
+  "published": "2022-08-08T18:18Z",
+  "updated": "2024-01-07T11:31Z",
+  "url": "https://www.mql5.com/en/code/40252",
+  "files": [
+    "/en/code/download/40252/simpleorderpanel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/40252-simple-order-panel",
+  "saved_files": [
+    "simpleorderpanel.mq5"
+  ]
+}

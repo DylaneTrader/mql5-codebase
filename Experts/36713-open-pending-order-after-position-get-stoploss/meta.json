@@ -1,0 +1,18 @@
+{
+  "id": "36713",
+  "title": "Open Pending order After Position Get StopLoss",
+  "short_description": "Open Pending order After Position Get StopLoss",
+  "author": "Mr Anucha Maneeyotin",
+  "author_url": "https://www.mql5.com/en/users/tungman",
+  "published": "2021-10-09T09:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36713",
+  "files": [
+    "/en/code/download/36713/OpenPendingorderAfterPositionGetStopLoss.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/36713-open-pending-order-after-position-get-stoploss",
+  "saved_files": [
+    "OpenPendingorderAfterPositionGetStopLoss.mq5"
+  ]
+}

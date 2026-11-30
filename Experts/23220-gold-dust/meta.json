@@ -1,0 +1,18 @@
+{
+  "id": "23220",
+  "title": "Gold Dust",
+  "short_description": "The Gold Dust",
+  "author": null,
+  "author_url": null,
+  "published": "2019-01-02T14:36Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23220",
+  "files": [
+    "/en/code/download/23220/Gold_Dust.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23220-gold-dust",
+  "saved_files": [
+    "Gold_Dust.mq5"
+  ]
+}

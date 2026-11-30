@@ -1,0 +1,22 @@
+{
+  "id": "22429",
+  "title": "Exp_TimeZonePivotsOpenSystem",
+  "short_description": "The trading system based on the signals of the TimeZonePivotsOpenSystem indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:21Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22429",
+  "files": [
+    "/en/code/download/22429/Exp_TimeZonePivotsOpenSystem.mq5",
+    "/en/code/download/22429/TradeAlgorithms.mqh",
+    "/en/code/download/22429/TimeZonePivotsOpenSystem.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22429-exp-timezonepivotsopensystem",
+  "saved_files": [
+    "Exp_TimeZonePivotsOpenSystem.mq5",
+    "TradeAlgorithms.mqh",
+    "TimeZonePivotsOpenSystem.mq5"
+  ]
+}

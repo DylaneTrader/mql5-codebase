@@ -1,0 +1,18 @@
+{
+  "id": "44558",
+  "title": "Martingale Levels For Money Management",
+  "short_description": "To use martingale money management when a position is in loss and price hits any of specific distances.",
+  "author": "ManiABLS",
+  "author_url": "https://www.mql5.com/en/users/maniabls",
+  "published": "2023-05-23T16:19Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/44558",
+  "files": [
+    "/en/code/download/44558/MartingaleEA-5_Levels.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/44558-martingale-levels-for-money-management",
+  "saved_files": [
+    "MartingaleEA-5_Levels.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "22491",
+  "title": "Exp_ColorMaRsi-Trigger_Duplex",
+  "short_description": "Two identical trading systems (for long and short positions) based on the signals of the ColorMaRsi-Trigger indicator, which can be configured in different ways within one Expert Advisor",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:18Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22491",
+  "files": [
+    "/en/code/download/22491/Exp_ColorMaRsi-Trigger_Duplex.mq5",
+    "/en/code/download/22491/TradeAlgorithms.mqh",
+    "/en/code/download/22491/ColorMaRsi-Trigger.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22491-exp-colormarsi-trigger-duplex",
+  "saved_files": [
+    "Exp_ColorMaRsi-Trigger_Duplex.mq5",
+    "TradeAlgorithms.mqh",
+    "ColorMaRsi-Trigger.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "27938",
+  "title": "Rapid Doji EA",
+  "short_description": "The Rapid Doji EA is a fully functional MetaTrader 5 Expert Advisor that uses pending orders (one BUY and one STOP) around each Doji candlestick on the Daily (PERIOD_D1) time frame. This is a great introduction to how to build a simple, profitable EA. You can watch, step-by-step, how this EA was built via YouTube videos. See the link in the code for details.",
+  "author": "Anthony Garot",
+  "author_url": "https://www.mql5.com/en/users/tonegarot",
+  "published": "2020-02-17T22:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27938",
+  "files": [
+    "/en/code/download/27938/Rapid_Doji_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/27938-rapid-doji-ea",
+  "saved_files": [
+    "Rapid_Doji_EA.mq5"
+  ]
+}

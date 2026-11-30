@@ -1,0 +1,22 @@
+{
+  "id": "22489",
+  "title": "Exp_VortexIndicator_Duplex",
+  "short_description": "Two identical trading systems (for long and short positions) based on the signals of the VortexIndicator indicator, which can be configured in different ways within one Expert Advisor",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:18Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22489",
+  "files": [
+    "/en/code/download/22489/Exp_VortexIndicator_Duplex.mq5",
+    "/en/code/download/22489/TradeAlgorithms.mqh",
+    "/en/code/download/22489/VortexIndicator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22489-exp-vortexindicator-duplex",
+  "saved_files": [
+    "Exp_VortexIndicator_Duplex.mq5",
+    "TradeAlgorithms.mqh",
+    "VortexIndicator.mq5"
+  ]
+}

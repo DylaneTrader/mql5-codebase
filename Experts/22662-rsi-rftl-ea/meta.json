@@ -1,0 +1,20 @@
+{
+  "id": "22662",
+  "title": "RSI RFTL EA",
+  "short_description": "An EA based on indicators iRSI (Relative Strength Index, RSI) and RFTL",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-28T13:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22662",
+  "files": [
+    "/en/code/download/22662/rftl.mq5",
+    "/en/code/download/22662/RSI_RFTL_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22662-rsi-rftl-ea",
+  "saved_files": [
+    "rftl.mq5",
+    "RSI_RFTL_EA.mq5"
+  ]
+}

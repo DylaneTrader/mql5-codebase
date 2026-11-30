@@ -1,0 +1,18 @@
+{
+  "id": "43252",
+  "title": "Reversal Strategy",
+  "short_description": "Reversal strategy using Moving Average, Standard Deviation and RSI",
+  "author": "Valentinos Konstantinou",
+  "author_url": "https://www.mql5.com/en/users/valentinoskonst",
+  "published": "2023-03-12T10:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/43252",
+  "files": [
+    "/en/code/download/43252/Reverse_Strategy.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/43252-reversal-strategy",
+  "saved_files": [
+    "Reverse_Strategy.mq5"
+  ]
+}

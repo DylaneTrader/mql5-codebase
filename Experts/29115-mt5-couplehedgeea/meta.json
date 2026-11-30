@@ -1,0 +1,18 @@
+{
+  "id": "29115",
+  "title": "MT5-CoupleHedgeEA",
+  "short_description": "It's a two (2) pairs correlation system.",
+  "author": "Nikolaos Pantzos",
+  "author_url": "https://www.mql5.com/en/users/pannik",
+  "published": "2020-05-09T12:23Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29115",
+  "files": [
+    "/en/code/download/29115/MT5-CoupleHedgeEA_v3_0.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/29115-mt5-couplehedgeea",
+  "saved_files": [
+    "MT5-CoupleHedgeEA_v3_0.mq5"
+  ]
+}

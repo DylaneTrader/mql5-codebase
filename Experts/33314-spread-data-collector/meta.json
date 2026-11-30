@@ -1,0 +1,18 @@
+{
+  "id": "33314",
+  "title": "Spread data collector",
+  "short_description": "This EA collects information about the spreads and Shows the number of spreads in the specified range based on the ticks that occur each year.",
+  "author": "super Metatrader",
+  "author_url": "https://www.mql5.com/en/users/alipoormomen",
+  "published": "2021-02-02T06:32Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33314",
+  "files": [
+    "/en/code/download/33314/Spread_data_collector.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/33314-spread-data-collector",
+  "saved_files": [
+    "Spread_data_collector.mq5"
+  ]
+}

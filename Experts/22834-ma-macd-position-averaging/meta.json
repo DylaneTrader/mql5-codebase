@@ -1,0 +1,18 @@
+{
+  "id": "22834",
+  "title": "MA MACD Position averaging",
+  "short_description": "An Expert Advisor based on iMA (Moving Average, MA) and iMACD (Moving Average Convergence/Divergence, MACD). Averaging positions, in case of a loss.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-28T12:56Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22834",
+  "files": [
+    "/en/code/download/22834/MA_MACD_Position_averaging.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22834-ma-macd-position-averaging",
+  "saved_files": [
+    "MA_MACD_Position_averaging.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "30304",
+  "title": "Range Follower",
+  "short_description": "this expert opens trade in the direction of the trend when specific rate of average daily range has been passed.",
+  "author": "Boris",
+  "author_url": "https://www.mql5.com/en/users/mokara",
+  "published": "2020-07-24T17:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30304",
+  "files": [
+    "/en/code/download/30304/RangeFollower.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/30304-range-follower",
+  "saved_files": [
+    "RangeFollower.mq5"
+  ]
+}

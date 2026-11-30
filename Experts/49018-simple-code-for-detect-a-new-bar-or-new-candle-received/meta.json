@@ -1,0 +1,18 @@
+{
+  "id": "49018",
+  "title": "Simple Code for Detect  A  \"New Bar or New Candle \" Received",
+  "short_description": "This code block detects a New Bar or a New Candle when it has received.",
+  "author": "Hapu Arachchilage Tharindu Lakmal",
+  "author_url": "https://www.mql5.com/en/users/51241974",
+  "published": "2024-04-04T19:19Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49018",
+  "files": [
+    "/en/code/download/49018/New_Candel_-_Bar_Detector.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49018-simple-code-for-detect-a-new-bar-or-new-candle-received",
+  "saved_files": [
+    "New_Candel_-_Bar_Detector.mq5"
+  ]
+}

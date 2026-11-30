@@ -1,0 +1,18 @@
+{
+  "id": "39931",
+  "title": "Trailing Stop by Fixed Parabolic SAR",
+  "short_description": "Modify to allow direct specification of the starting point of the Parabolic SAR.",
+  "author": "Yoshihiro Nakata",
+  "author_url": "https://www.mql5.com/en/users/yossy_nkt",
+  "published": "2022-07-08T17:10Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39931",
+  "files": [
+    "/en/code/download/39931/EA_MACD_FixedPSAR.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/39931-trailing-stop-by-fixed-parabolic-sar",
+  "saved_files": [
+    "EA_MACD_FixedPSAR.mq5"
+  ]
+}

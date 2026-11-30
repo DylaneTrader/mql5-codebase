@@ -1,0 +1,20 @@
+{
+  "id": "39638",
+  "title": "VIDYA N Bars Borders Martingale",
+  "short_description": "Martingale based on custom indicator 'VIDYA N Bars Borders'",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-08T15:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39638",
+  "files": [
+    "/en/code/download/39638/VIDYA_N_Bars_Borders.mq5",
+    "/en/code/download/39638/VIDYA_N_Bars_Borders_Martingale.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/39638-vidya-n-bars-borders-martingale",
+  "saved_files": [
+    "VIDYA_N_Bars_Borders.mq5",
+    "VIDYA_N_Bars_Borders_Martingale.mq5"
+  ]
+}

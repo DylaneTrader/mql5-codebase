@@ -1,0 +1,40 @@
+{
+  "id": "26624",
+  "title": "Sudoku",
+  "short_description": "Classical Sudoku puzzle right in MetaTrader chart.",
+  "author": "Stanislav Korotky",
+  "author_url": "https://www.mql5.com/en/users/marketeer",
+  "published": "2019-09-15T00:57Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26624",
+  "files": [
+    "/en/code/download/26624/intro17.txt",
+    "/en/code/download/26624/SudokuUI.mqh",
+    "/en/code/download/26624/AutoPtr.mqh",
+    "/en/code/download/26624/Converter.mqh",
+    "/en/code/download/26624/RubbArray.mqh",
+    "/en/code/download/26624/Sudoku.mqh",
+    "/en/code/download/26624/Dialog.mqh",
+    "/en/code/download/26624/Box.mqh",
+    "/en/code/download/26624/Grid.mqh",
+    "/en/code/download/26624/GridTk.mqh",
+    "/en/code/download/26624/MaximizableAppDialog.mqh",
+    "/en/code/download/26624/res.zip",
+    "/en/code/download/26624/SudokuUI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/26624-sudoku",
+  "saved_files": [
+    "SudokuUI.mqh",
+    "AutoPtr.mqh",
+    "Converter.mqh",
+    "RubbArray.mqh",
+    "Sudoku.mqh",
+    "Dialog.mqh",
+    "Box.mqh",
+    "Grid.mqh",
+    "GridTk.mqh",
+    "MaximizableAppDialog.mqh",
+    "SudokuUI.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "30560",
+  "title": "Periodic Range Breakout (Martingale)",
+  "short_description": "Trend Follower Range Breakout System with Martingale.",
+  "author": "Boris",
+  "author_url": "https://www.mql5.com/en/users/mokara",
+  "published": "2020-08-10T13:14Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30560",
+  "files": [
+    "/en/code/download/30560/RangeBreakout.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/30560-periodic-range-breakout-martingale",
+  "saved_files": [
+    "RangeBreakout.mq5"
+  ]
+}

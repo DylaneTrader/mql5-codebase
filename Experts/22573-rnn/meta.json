@@ -1,0 +1,18 @@
+{
+  "id": "22573",
+  "title": "RNN",
+  "short_description": "The Expert Advisor based on iRSI (Relative Strength Index, RSI) indicator and a small neural network",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-18T19:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22573",
+  "files": [
+    "/en/code/download/22573/RNN.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22573-rnn",
+  "saved_files": [
+    "RNN.mq5"
+  ]
+}

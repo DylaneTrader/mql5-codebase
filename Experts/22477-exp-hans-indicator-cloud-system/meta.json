@@ -1,0 +1,22 @@
+{
+  "id": "22477",
+  "title": "Exp_Hans_Indicator_Cloud_System",
+  "short_description": "The trading system based on the signals of the Hans_Indicator_Cloud_System indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:18Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22477",
+  "files": [
+    "/en/code/download/22477/Exp_Hans_Indicator_Cloud_System.mq5",
+    "/en/code/download/22477/TradeAlgorithms.mqh",
+    "/en/code/download/22477/Hans_Indicator_Cloud_System.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22477-exp-hans-indicator-cloud-system",
+  "saved_files": [
+    "Exp_Hans_Indicator_Cloud_System.mq5",
+    "TradeAlgorithms.mqh",
+    "Hans_Indicator_Cloud_System.mq5"
+  ]
+}

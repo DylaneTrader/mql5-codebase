@@ -1,0 +1,20 @@
+{
+  "id": "23234",
+  "title": "BullsBearsEyes EA",
+  "short_description": "The Expert Advisor based on the BullsBearsEyesindicator custom indicator",
+  "author": null,
+  "author_url": null,
+  "published": "2019-01-02T14:38Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23234",
+  "files": [
+    "/en/code/download/23234/BullsBearsEyes_EA.mq5",
+    "/en/code/download/23234/bullsbearseyes.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23234-bullsbearseyes-ea",
+  "saved_files": [
+    "BullsBearsEyes_EA.mq5",
+    "bullsbearseyes.mq5"
+  ]
+}

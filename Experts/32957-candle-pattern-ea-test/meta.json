@@ -1,0 +1,20 @@
+{
+  "id": "32957",
+  "title": "Candle Pattern EA /test",
+  "short_description": "This is a simple EA test code I made for adapting Candlepatterns.mqh",
+  "author": "Aira MJ",
+  "author_url": "https://www.mql5.com/en/users/yajaira.thibisa",
+  "published": "2021-01-11T22:46Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32957",
+  "files": [
+    "/en/code/download/32957/candlepatternsexample.mq5",
+    "/en/code/download/32957/MT4orders.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/32957-candle-pattern-ea-test",
+  "saved_files": [
+    "candlepatternsexample.mq5",
+    "MT4orders.mqh"
+  ]
+}

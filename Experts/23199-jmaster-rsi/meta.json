@@ -1,0 +1,20 @@
+{
+  "id": "23199",
+  "title": "jMaster RSI",
+  "short_description": "The Expert Advisor is based on the RSI Custom Smoothing indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-01-02T14:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23199",
+  "files": [
+    "/en/code/download/23199/jMaster_RSI.mq5",
+    "/en/code/download/23199/RSI_Custom_Smoothing.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23199-jmaster-rsi",
+  "saved_files": [
+    "jMaster_RSI.mq5",
+    "RSI_Custom_Smoothing.mq5"
+  ]
+}

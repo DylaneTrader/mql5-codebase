@@ -1,0 +1,18 @@
+{
+  "id": "26451",
+  "title": "Range BreakOut EA",
+  "short_description": "Range BreakOut EA. The range is defined by the min number of bars and max width in pips. This expert advisor is designed with visual strategy builder - Mission Automate. Code is generated automatically. More info: https://www.mql5.com/en/articles/4951",
+  "author": "Andrey Barinov",
+  "author_url": "https://www.mql5.com/en/users/wahoo",
+  "published": "2019-08-26T12:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26451",
+  "files": [
+    "/en/code/download/26451/Range_Breakout.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/26451-range-breakout-ea",
+  "saved_files": [
+    "Range_Breakout.mq5"
+  ]
+}

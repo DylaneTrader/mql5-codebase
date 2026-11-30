@@ -1,0 +1,18 @@
+{
+  "id": "23511",
+  "title": "hedger",
+  "short_description": "Protecting a position (hedging)",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T08:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23511",
+  "files": [
+    "/en/code/download/23511/hedger.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23511-hedger",
+  "saved_files": [
+    "hedger.mq5"
+  ]
+}

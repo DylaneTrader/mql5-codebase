@@ -1,0 +1,18 @@
+{
+  "id": "43278",
+  "title": "Aussie Surfer",
+  "short_description": "This expert advisor is based on the alligator indicator and bollinger bands indicator. Currency pair: GBPAUD Time frame: 15min",
+  "author": "Elric Arendse",
+  "author_url": "https://www.mql5.com/en/users/elricarendse",
+  "published": "2023-03-14T13:21Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/43278",
+  "files": [
+    "/en/code/download/43278/Aussie_Surfer_Ltd.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/43278-aussie-surfer",
+  "saved_files": [
+    "Aussie_Surfer_Ltd.mq5"
+  ]
+}

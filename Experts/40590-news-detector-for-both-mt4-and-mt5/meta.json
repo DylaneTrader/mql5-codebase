@@ -1,0 +1,18 @@
+{
+  "id": "40590",
+  "title": "News Detector for both Mt4 and Mt5",
+  "short_description": "One code that works for both Mt4 and Mt5 combined. Salient features of the code: -Filter News by High, Low or Medium Volatility -Filter By currencies -Filter by News Keyword -Auto GMT offset check -Dashboard to show upcoming News (Can be enabled or disabled) -Lines on chart for all Upcoming events -Code can be easily modified to place trade at certain time before or after an event or to just stop trading during events.",
+  "author": "Muhammad Haris",
+  "author_url": "https://www.mql5.com/en/users/mhrs.1193-gmail",
+  "published": "2022-09-09T15:44Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/40590",
+  "files": [
+    "/en/code/download/40590/News_Template_Universal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/40590-news-detector-for-both-mt4-and-mt5",
+  "saved_files": [
+    "News_Template_Universal.mq5"
+  ]
+}

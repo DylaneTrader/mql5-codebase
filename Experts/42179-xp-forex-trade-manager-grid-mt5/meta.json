@@ -1,0 +1,18 @@
+{
+  "id": "42179",
+  "title": "XP Forex Trade Manager Grid MT5",
+  "short_description": "Forex Trade Manager Grid MT5 helps you to managing orders and achieve the goal.",
+  "author": "MQL TOOLS SL",
+  "author_url": "https://www.mql5.com/en/users/mqlblue",
+  "published": "2023-01-09T15:45Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/42179",
+  "files": [
+    "/en/code/download/42179/XP_Trade_Manager_Grid.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/42179-xp-forex-trade-manager-grid-mt5",
+  "saved_files": [
+    "XP_Trade_Manager_Grid.mq5"
+  ]
+}

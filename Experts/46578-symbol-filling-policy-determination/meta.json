@@ -1,0 +1,18 @@
+{
+  "id": "46578",
+  "title": "Symbol Filling Policy Determination",
+  "short_description": "This function allows you to retrieve and return the filling policy of a symbol in MetaTrader 5. This is useful for making trading decisions based on the filling policy of a specific financial instrument.",
+  "author": "Manuel Gonzales",
+  "author_url": "https://www.mql5.com/en/users/neverwolf",
+  "published": "2023-09-25T19:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/46578",
+  "files": [
+    "/en/code/download/46578/FillingType.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/46578-symbol-filling-policy-determination",
+  "saved_files": [
+    "FillingType.mq5"
+  ]
+}

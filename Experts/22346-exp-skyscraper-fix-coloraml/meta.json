@@ -1,0 +1,24 @@
+{
+  "id": "22346",
+  "title": "Exp_Skyscraper_Fix_ColorAML",
+  "short_description": "Two independent trading systems applying Skyscraper_Fix and AbsolutelyNoLagLWMA indicators in a single Expert Advisor",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T18:18Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22346",
+  "files": [
+    "/en/code/download/22346/Exp_Skyscraper_Fix_ColorAML.mq5",
+    "/en/code/download/22346/TradeAlgorithms.mqh",
+    "/en/code/download/22346/ColorAML.mq5",
+    "/en/code/download/22346/Skyscraper_Fix.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22346-exp-skyscraper-fix-coloraml",
+  "saved_files": [
+    "Exp_Skyscraper_Fix_ColorAML.mq5",
+    "TradeAlgorithms.mqh",
+    "ColorAML.mq5",
+    "Skyscraper_Fix.mq5"
+  ]
+}

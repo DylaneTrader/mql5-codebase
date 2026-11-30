@@ -1,0 +1,18 @@
+{
+  "id": "33930",
+  "title": "Ronz AutoSLTP for MT5",
+  "short_description": "Converted Ronz AutoSLTP MT4 version into MT5 version. Original Link: https://www.mql5.com/en/code/11649 Original Descriptions: EA for Automatic Stop Loss, Take Profit, Profit Lock, and Trailing Stop (With Special Methods). SL and TP could be hidden.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-03-26T12:05Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33930",
+  "files": [
+    "/en/code/download/33930/Ronz_SLTP_MT5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/33930-ronz-autosltp-for-mt5",
+  "saved_files": [
+    "Ronz_SLTP_MT5.mq5"
+  ]
+}

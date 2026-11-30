@@ -1,0 +1,18 @@
+{
+  "id": "22647",
+  "title": "Starter",
+  "short_description": "Position volume calculation based on trading history. The Expert Advisor applies iCCI (Commodity Channel Index) and iMA (Moving Average) indicators. Trailing is present as well.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-18T19:07Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22647",
+  "files": [
+    "/en/code/download/22647/Starter.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22647-starter",
+  "saved_files": [
+    "Starter.mq5"
+  ]
+}

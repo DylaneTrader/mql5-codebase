@@ -1,0 +1,20 @@
+{
+  "id": "23073",
+  "title": "Bronze Warrioir",
+  "short_description": "The Expert Asvisor uses iCCI (Commodity Channel Index, CCI) and iWPR (Williams Percent Range, %R) indicators, as well as custom DayImpuls indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-11-20T12:46Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23073",
+  "files": [
+    "/en/code/download/23073/Bronze_Warrioir.mq5",
+    "/en/code/download/23073/DayImpuls.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23073-bronze-warrioir",
+  "saved_files": [
+    "Bronze_Warrioir.mq5",
+    "DayImpuls.mq5"
+  ]
+}

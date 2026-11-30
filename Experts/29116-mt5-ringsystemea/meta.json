@@ -1,0 +1,18 @@
+{
+  "id": "29116",
+  "title": "MT5-RingSystemEA",
+  "short_description": "It's a triangular arbitrage system (three pairs correlation system) to use 3 currencies to make 3 pairs to open hedge orders on those.",
+  "author": "Nikolaos Pantzos",
+  "author_url": "https://www.mql5.com/en/users/pannik",
+  "published": "2020-05-09T08:13Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29116",
+  "files": [
+    "/en/code/download/29116/MT5-RingSystemEA_v4_0.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/29116-mt5-ringsystemea",
+  "saved_files": [
+    "MT5-RingSystemEA_v4_0.mq5"
+  ]
+}

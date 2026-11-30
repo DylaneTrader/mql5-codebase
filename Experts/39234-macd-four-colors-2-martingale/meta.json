@@ -1,0 +1,20 @@
+{
+  "id": "39234",
+  "title": "MACD Four Colors 2 Martingale",
+  "short_description": "Martingale strategy based on custom indicator 'MACD Four Colors 2'",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-03T19:02Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39234",
+  "files": [
+    "/en/code/download/39234/MACD_Four_Colors_2_Martingale.mq5",
+    "/en/code/download/39234/MACD_Four_Colors_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/39234-macd-four-colors-2-martingale",
+  "saved_files": [
+    "MACD_Four_Colors_2_Martingale.mq5",
+    "MACD_Four_Colors_2.mq5"
+  ]
+}

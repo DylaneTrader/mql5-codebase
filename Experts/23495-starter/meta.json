@@ -1,0 +1,18 @@
+{
+  "id": "23495",
+  "title": "Starter",
+  "short_description": "Three timeframes. One iMA (Moving Average, MA) and one iStochastic (Stochastic Oscillator) on each timeframe",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T08:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23495",
+  "files": [
+    "/en/code/download/23495/Starter.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23495-starter",
+  "saved_files": [
+    "Starter.mq5"
+  ]
+}

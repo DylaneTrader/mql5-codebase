@@ -1,0 +1,18 @@
+{
+  "id": "41254",
+  "title": "CSV Exporter",
+  "short_description": "Automatically export csv file",
+  "author": null,
+  "author_url": null,
+  "published": "2022-11-02T17:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/41254",
+  "files": [
+    "/en/code/download/41254/CSV_Exporter.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/41254-csv-exporter",
+  "saved_files": [
+    "CSV_Exporter.mq5"
+  ]
+}

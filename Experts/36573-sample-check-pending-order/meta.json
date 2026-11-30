@@ -1,0 +1,18 @@
+{
+  "id": "36573",
+  "title": "Sample check pending order",
+  "short_description": "Check exists pending order prevent duplicate create pending order",
+  "author": "Mr Anucha Maneeyotin",
+  "author_url": "https://www.mql5.com/en/users/tungman",
+  "published": "2021-09-25T04:18Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36573",
+  "files": [
+    "/en/code/download/36573/SampleCheckPendingOrder.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/36573-sample-check-pending-order",
+  "saved_files": [
+    "SampleCheckPendingOrder.mq5"
+  ]
+}

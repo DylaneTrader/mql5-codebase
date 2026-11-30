@@ -1,0 +1,18 @@
+{
+  "id": "30603",
+  "title": "VR Watch List and Linker Lite MT5",
+  "short_description": "Synchronous change of a trading instrument in all charts",
+  "author": "Vladimir Pastushak",
+  "author_url": "https://www.mql5.com/en/users/voldemar",
+  "published": "2020-08-12T16:15Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30603",
+  "files": [
+    "/en/code/download/30603/VR-Watch-list-and-linker-Lite.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/30603-vr-watch-list-and-linker-lite-mt5",
+  "saved_files": [
+    "VR-Watch-list-and-linker-Lite.mq5"
+  ]
+}

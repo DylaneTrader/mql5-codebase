@@ -1,0 +1,18 @@
+{
+  "id": "23540",
+  "title": "Ilan iMA",
+  "short_description": "Ilan based on indicator iMA (Moving Average, MA)",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T09:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23540",
+  "files": [
+    "/en/code/download/23540/Ilan_iMA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23540-ilan-ima",
+  "saved_files": [
+    "Ilan_iMA.mq5"
+  ]
+}

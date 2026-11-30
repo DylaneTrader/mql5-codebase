@@ -1,0 +1,18 @@
+{
+  "id": "32521",
+  "title": "Basic Martingale EA v3",
+  "short_description": "A Sample of Averaging Up/Down Martingale EA.",
+  "author": "DADALI ARWALY",
+  "author_url": "https://www.mql5.com/en/users/drdz",
+  "published": "2020-12-17T13:44Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32521",
+  "files": [
+    "/en/code/download/32521/Basic_Martingale_EA_3.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/32521-basic-martingale-ea-v3",
+  "saved_files": [
+    "Basic_Martingale_EA_3.mq5"
+  ]
+}

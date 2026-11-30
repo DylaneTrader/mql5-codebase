@@ -1,0 +1,18 @@
+{
+  "id": "23086",
+  "title": "Executer AC",
+  "short_description": "Trading system based on iAC indicator (Acceleration/Deceleration, Accelerator/Decelerator Oscillator, AC)",
+  "author": null,
+  "author_url": null,
+  "published": "2018-11-20T12:45Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23086",
+  "files": [
+    "/en/code/download/23086/Executer_AC.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23086-executer-ac",
+  "saved_files": [
+    "Executer_AC.mq5"
+  ]
+}

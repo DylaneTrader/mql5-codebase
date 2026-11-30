@@ -1,0 +1,18 @@
+{
+  "id": "39288",
+  "title": "Trailing Activate",
+  "short_description": "Assistant - works on the current symbol, has the 'Trailing activate if profit is >=' parameter in the trailing parameters",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-09T11:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39288",
+  "files": [
+    "/en/code/download/39288/Trailing_Activate.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/39288-trailing-activate",
+  "saved_files": [
+    "Trailing_Activate.mq5"
+  ]
+}

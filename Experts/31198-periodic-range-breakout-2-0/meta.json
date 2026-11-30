@@ -1,0 +1,18 @@
+{
+  "id": "31198",
+  "title": "Periodic Range Breakout 2.0",
+  "short_description": "Slightly improved version of the previous one.",
+  "author": "Boris",
+  "author_url": "https://www.mql5.com/en/users/mokara",
+  "published": "2020-09-25T21:37Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/31198",
+  "files": [
+    "/en/code/download/31198/RangeBreakout2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/31198-periodic-range-breakout-2-0",
+  "saved_files": [
+    "RangeBreakout2.mq5"
+  ]
+}

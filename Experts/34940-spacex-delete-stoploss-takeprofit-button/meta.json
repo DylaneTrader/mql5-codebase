@@ -1,0 +1,18 @@
+{
+  "id": "34940",
+  "title": "SpaceX_Delete_StopLoss_TakeProfit_button",
+  "short_description": "For MT5, When Press the Button, it will delete all STOP LOSS and TAKE PROFIT applied to Current Open Market positions. For All Symbols. The panel is based on the CDialog class, works for all symbols",
+  "author": null,
+  "author_url": null,
+  "published": "2021-05-27T13:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34940",
+  "files": [
+    "/en/code/download/34940/SpaceX_Delete_StopLoss_TakeProfit_button.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/34940-spacex-delete-stoploss-takeprofit-button",
+  "saved_files": [
+    "SpaceX_Delete_StopLoss_TakeProfit_button.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "29607",
+  "title": "Basket Closer Profit/Loss",
+  "short_description": "Basket Closer Type EA.",
+  "author": null,
+  "author_url": null,
+  "published": "2020-06-10T06:15Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29607",
+  "files": [
+    "/en/code/download/29607/Basket_Close_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/29607-basket-closer-profit-loss",
+  "saved_files": [
+    "Basket_Close_2.mq5"
+  ]
+}

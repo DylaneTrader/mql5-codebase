@@ -1,4 +1,4 @@
-# Experts MT5 (371)
+# Experts MT5 (671)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
@@ -7,8 +7,8 @@
 | 2026-11-28 | [Smart Trade Assistant - MTF Trend Scanner with One-Click Risk Trading](Experts/80165-smart-trade-assistant-mtf-trend-scanner-with-one-click-risk/README.md) | Blessing Samuel Olasunkanmi | 1 |
 | 2026-11-27 | [GSLP Active Research EA for Gold](Experts/80121-gslp-active-research-ea-for-gold/README.md) |  | 1 |
 | 2026-11-26 | [Trailing Stop That Starts at the Take-Profit Level](Experts/80044-trailing-stop-that-starts-at-the-take-profit-level/README.md) | Gilberto Cardona Velez | 1 |
-| 2026-11-26 | [Daily Loss Limit Guard - close all and stay flat after the daily limit](Experts/79996-daily-loss-limit-guard-close-all-and-stay-flat-after-the-dai/README.md) | Saad Ferdi | 1 |
 | 2026-11-26 | [Break-Even Stop Mover with Locked Profit](Experts/79985-break-even-stop-mover-with-locked-profit/README.md) | Saad Ferdi | 1 |
+| 2026-11-26 | [Daily Loss Limit Guard - close all and stay flat after the daily limit](Experts/79996-daily-loss-limit-guard-close-all-and-stay-flat-after-the-dai/README.md) | Saad Ferdi | 1 |
 | 2026-11-24 | [TrailGuard - break-even and trailing stop manager for open trades](Experts/80016-trailguard-break-even-and-trailing-stop-manager-for-open-tra/README.md) | Archie Stuart Clarke | 1 |
 | 2026-11-24 | [EzoO Daily Loss Guard - daily loss limit and profit target for the whole account](Experts/80003-ezoo-daily-loss-guard-daily-loss-limit-and-profit-target-for/README.md) | Vinay Saini | 1 |
 | 2026-11-24 | [EzoO Lot Calculator - risk based lot size panel with one-click BUY / SELL](Experts/80001-ezoo-lot-calculator-risk-based-lot-size-panel-with-one-click/README.md) | Vinay Saini | 1 |
@@ -30,11 +30,11 @@
 | 2026-11-18 | [H4 Breakout Retest EA for Gold (XAUUSD)](Experts/78537-h4-breakout-retest-ea-for-gold-xauusd/README.md) | Valerio Sgro' | 1 |
 | 2026-11-18 | [Breakeven and R-Trail Manager — break-even at +1R and R-multiple trailing for any trade](Experts/79740-breakeven-and-r-trail-manager-break-even-at-1r-and-r-multipl/README.md) | Shipra Gupta | 1 |
 | 2026-11-18 | [Gold Trend Breakout Lite — educational XAUUSD trend-following EA](Experts/79733-gold-trend-breakout-lite-educational-xauusd-trend-following/README.md) | Shipra Gupta | 1 |
-| 2026-11-17 | [News Day Blocker - no new trades on US CPI and FOMC days](Experts/79683-news-day-blocker-no-new-trades-on-us-cpi-and-fomc-days/README.md) | Augusto Martin D'anna | 2 |
 | 2026-11-17 | [No Hedge Guard - close the newer side when a buy and a sell are open on one symbol](Experts/79682-no-hedge-guard-close-the-newer-side-when-a-buy-and-a-sell-ar/README.md) | Augusto Martin D'anna | 1 |
+| 2026-11-17 | [News Day Blocker - no new trades on US CPI and FOMC days](Experts/79683-news-day-blocker-no-new-trades-on-us-cpi-and-fomc-days/README.md) | Augusto Martin D'anna | 2 |
 | 2026-11-16 | [Giano Session Range Breakout EA](Experts/79679-giano-session-range-breakout-ea/README.md) | Alessandro Lupi | 2 |
-| 2026-11-15 | [Smart Break-Even and Partial Close - R-based trade manager](Experts/79579-smart-break-even-and-partial-close-r-based-trade-manager/README.md) |  | 1 |
 | 2026-11-15 | [Prop Firm Equity Guard - daily loss and max drawdown protection](Experts/79578-prop-firm-equity-guard-daily-loss-and-max-drawdown-protectio/README.md) |  | 1 |
+| 2026-11-15 | [Smart Break-Even and Partial Close - R-based trade manager](Experts/79579-smart-break-even-and-partial-close-r-based-trade-manager/README.md) |  | 1 |
 | 2026-11-15 | [Golden Cross Trend Filter (50/200 SMA on daily closes)](Experts/79539-golden-cross-trend-filter-50-200-sma-on-daily-closes/README.md) | Saad Ferdi | 1 |
 | 2026-11-15 | [Spread and Slippage Tracker](Experts/79555-spread-and-slippage-tracker/README.md) | Omowumi Deborah Adebayo | 1 |
 | 2026-11-14 | [MZ Smart Trail Manager - Break-even, Stepped Trailing Stop and Profit Lock](Experts/79420-mz-smart-trail-manager-break-even-stepped-trailing-stop-and/README.md) | Mazin Haqi Ismail Ismail | 1 |
@@ -46,8 +46,8 @@
 | 2026-11-12 | [Trade Pad](Experts/79486-trade-pad/README.md) | Gabriele Volpato | 1 |
 | 2026-11-12 | [Common Folder Copier - copy positions between MT5 terminals on the same PC](Experts/79438-common-folder-copier-copy-positions-between-mt5-terminals-on/README.md) | Augusto Martin D'anna | 1 |
 | 2026-11-12 | [Execution Quality Logger - slippage, fill delay and spread of every deal](Experts/79437-execution-quality-logger-slippage-fill-delay-and-spread-of-e/README.md) | Augusto Martin D'anna | 1 |
-| 2026-11-12 | [Equity Target Closer - close all trades at a profit or loss level](Experts/79432-equity-target-closer-close-all-trades-at-a-profit-or-loss-le/README.md) | Augusto Martin D'anna | 1 |
 | 2026-11-12 | [Prop Firm Guardian - daily loss, max loss and profit target lock](Experts/79430-prop-firm-guardian-daily-loss-max-loss-and-profit-target-loc/README.md) | Augusto Martin D'anna | 1 |
+| 2026-11-12 | [Equity Target Closer - close all trades at a profit or loss level](Experts/79432-equity-target-closer-close-all-trades-at-a-profit-or-loss-le/README.md) | Augusto Martin D'anna | 1 |
 | 2026-11-12 | [Spread Session Recorder](Experts/79460-spread-session-recorder/README.md) | BRAINGRAIN TECHNOLOGIES LLP | 1 |
 | 2026-11-11 | [Prop Risk Guard - daily loss and drawdown protection](Experts/79372-prop-risk-guard-daily-loss-and-drawdown-protection/README.md) | OBAFEMI BABATUNDE DESMOND Obafemi | 1 |
 | 2026-11-11 | [Repaint Checker - find out whether an indicator repaints](Experts/79443-repaint-checker-find-out-whether-an-indicator-repaints/README.md) | OBAFEMI BABATUNDE DESMOND Obafemi | 1 |
@@ -330,10 +330,10 @@
 | 2025-04-17 | [ICT_conceptsEA by Emil](Experts/58361-ict-conceptsea-by-emil/README.md) | Emil Paul Jacob | 1 |
 | 2025-04-17 | [RiskManager with InfoPanel and Support](Experts/56126-riskmanager-with-infopanel-and-support/README.md) | Anatoliy Migachyov | 1 |
 | 2025-04-11 | [Indiana Jones Mean Reversion EA](Experts/58135-indiana-jones-mean-reversion-ea/README.md) |  | 1 |
-| 2025-04-04 | [iCHO Trend CCIDualOnMA Filter](Experts/37799-icho-trend-ccidualonma-filter/README.md) | Vladimir Karputov | 2 |
-| 2025-04-04 | [Manual Position Tracking Panel](Experts/36412-manual-position-tracking-panel/README.md) | Vladimir Karputov | 2 |
-| 2025-04-04 | [MA Trend 2](Experts/23632-ma-trend-2/README.md) | Vladimir Karputov | 1 |
 | 2025-04-04 | [Back kick](Experts/23628-back-kick/README.md) |  | 1 |
+| 2025-04-04 | [MA Trend 2](Experts/23632-ma-trend-2/README.md) | Vladimir Karputov | 1 |
+| 2025-04-04 | [Manual Position Tracking Panel](Experts/36412-manual-position-tracking-panel/README.md) | Vladimir Karputov | 2 |
+| 2025-04-04 | [iCHO Trend CCIDualOnMA Filter](Experts/37799-icho-trend-ccidualonma-filter/README.md) | Vladimir Karputov | 2 |
 | 2025-04-03 | [New Candle or Bar formation.](Experts/57849-new-candle-or-bar-formation/README.md) | Clinton Dennis Edem | 1 |
 | 2025-04-03 | [Detecting the start of a new bar or candle](Experts/41601-detecting-the-start-of-a-new-bar-or-candle/README.md) |  | 1 |
 | 2025-03-31 | [Candlestick Analysis EA R1](Experts/57689-candlestick-analysis-ea-r1/README.md) | jacklmp | 1 |
@@ -373,3 +373,303 @@
 | 2024-04-14 | [Code blocks for "Counters" like Count "X" time and pass](Experts/49213-code-blocks-for-counters-like-count-x-time-and-pass/README.md) | Hapu Arachchilage Tharindu Lakmal | 2 |
 | 2024-04-11 | [A Code block to detect A "New Candle/Bar" using bars history (very effective way)](Experts/49171-a-code-block-to-detect-a-new-candle-bar-using-bars-history-v/README.md) | Hapu Arachchilage Tharindu Lakmal | 1 |
 | 2024-04-04 | [Code Block for "Trailing Stop" based on current market price. (Ask / Bid)](Experts/49021-code-block-for-trailing-stop-based-on-current-market-price-a/README.md) | Hapu Arachchilage Tharindu Lakmal | 1 |
+| 2024-04-04 | [Simple Code for Detect  A  "New Bar or New Candle " Received](Experts/49018-simple-code-for-detect-a-new-bar-or-new-candle-received/README.md) | Hapu Arachchilage Tharindu Lakmal | 1 |
+| 2024-02-29 | [Examples from the book "Neural networks for algorithmic trading with MQL5"](Experts/48097-examples-from-the-book-neural-networks-for-algorithmic-tradi/README.md) | MetaQuotes | 43 |
+| 2024-02-19 | [KA-Gold Bot MT5](Experts/48251-ka-gold-bot-mt5/README.md) | Nguyen Quoc Hung | 1 |
+| 2024-02-11 | [Indices Testing](Experts/48139-indices-testing/README.md) |  | 1 |
+| 2024-01-08 | [SymbolSyncEA](Experts/47852-symbolsyncea/README.md) | Max B | 1 |
+| 2024-01-07 | [Connect Disconnect Sound Alert](Experts/47846-connect-disconnect-sound-alert/README.md) |  | 1 |
+| 2023-12-15 | [MQL5 Programming for Traders – Source Codes from the Book. Part 7](Experts/45596-mql5-programming-for-traders-source-codes-from-the-book-part/README.md) | MetaQuotes | 175 |
+| 2023-12-15 | [MQL5 Programming for Traders – Source Codes from the Book. Part 6](Experts/45595-mql5-programming-for-traders-source-codes-from-the-book-part/README.md) | MetaQuotes | 176 |
+| 2023-12-15 | [MQL5 Programming for Traders – Source Codes from the Book. Part 5](Experts/45594-mql5-programming-for-traders-source-codes-from-the-book-part/README.md) | MetaQuotes | 212 |
+| 2023-12-15 | [MQL5 Programming for Traders – Source Codes from the Book. Part 4](Experts/45593-mql5-programming-for-traders-source-codes-from-the-book-part/README.md) | MetaQuotes | 198 |
+| 2023-12-15 | [MQL5 Programming for Traders – Source Codes from the Book. Part 3](Experts/45592-mql5-programming-for-traders-source-codes-from-the-book-part/README.md) | MetaQuotes | 132 |
+| 2023-12-15 | [MQL5 Programming for Traders – Source Codes from the Book. Part 2](Experts/45591-mql5-programming-for-traders-source-codes-from-the-book-part/README.md) | MetaQuotes | 147 |
+| 2023-12-15 | [MQL5 Programming for Traders – Source Codes from the Book. Part 1](Experts/45590-mql5-programming-for-traders-source-codes-from-the-book-part/README.md) | MetaQuotes | 106 |
+| 2023-12-09 | [Martingale Trade Simulator](Experts/47584-martingale-trade-simulator/README.md) | DADALI ARWALY | 1 |
+| 2023-11-23 | [Example of using an ONNX model to recognize handwritten numbers](Experts/47225-example-of-using-an-onnx-model-to-recognize-handwritten-numb/README.md) | Slava | 1 |
+| 2023-09-26 | [Breakout Martin Gale Expert Advisor for MT5](Experts/46591-breakout-martin-gale-expert-advisor-for-mt5/README.md) | Peter Mueller | 2 |
+| 2023-09-25 | [Symbol Filling Policy Determination](Experts/46578-symbol-filling-policy-determination/README.md) | Manuel Gonzales | 1 |
+| 2023-09-12 | [Advisor Based on RSI and Martingale](Experts/46339-advisor-based-on-rsi-and-martingale/README.md) | Yury Smagin | 1 |
+| 2023-07-29 | [RectangleTest](Experts/45639-rectangletest/README.md) |  | 1 |
+| 2023-07-11 | [New Concept: Trailing Take Profit](Experts/45379-new-concept-trailing-take-profit/README.md) | ManiABLS | 1 |
+| 2023-06-11 | [AK-47 Scalper EA](Experts/44883-ak-47-scalper-ea/README.md) | Nguyen Quoc Hung | 1 |
+| 2023-05-27 | [Equity-based Position Closure](Experts/44616-equity-based-position-closure/README.md) | POCKETSQUARE CONSULTING PRIVATE LIMITED | 1 |
+| 2023-05-23 | [Martingale Levels For Money Management](Experts/44558-martingale-levels-for-money-management/README.md) | ManiABLS | 1 |
+| 2023-04-27 | [Dynamic Trailing Stop Loss and Profit Target Management](Experts/44099-dynamic-trailing-stop-loss-and-profit-target-management/README.md) |  | 1 |
+| 2023-04-26 | [Expert Advisor for Opening Multiple Buy and Sell Orders Based on User Input](Experts/44079-expert-advisor-for-opening-multiple-buy-and-sell-orders-base/README.md) |  | 2 |
+| 2023-04-25 | [CheckTrades](Experts/44056-checktrades/README.md) |  | 1 |
+| 2023-04-23 | [ChartButton Class MT5](Experts/43779-chartbutton-class-mt5/README.md) | Peter Mueller | 1 |
+| 2023-04-17 | [Money Management](Experts/43904-money-management/README.md) | Chioma Obunadike | 2 |
+| 2023-04-14 | [Display trade history on charts (MT5)](Experts/43837-display-trade-history-on-charts-mt5/README.md) | ManiABLS | 1 |
+| 2023-04-12 | [MoveStoploss](Experts/43794-movestoploss/README.md) | Daniel Opoku | 1 |
+| 2023-04-05 | [Fractal Prices-High](Experts/43678-fractal-prices-high/README.md) | Chioma Obunadike | 1 |
+| 2023-03-24 | [EA Frame](Experts/43441-ea-frame/README.md) | Si Jun Tan | 2 |
+| 2023-03-14 | [Aussie Surfer](Experts/43278-aussie-surfer/README.md) | Elric Arendse | 1 |
+| 2023-03-12 | [Reversal Strategy](Experts/43252-reversal-strategy/README.md) | Valentinos Konstantinou | 1 |
+| 2023-03-07 | [Painel simples e objetivo](Experts/43177-painel-simples-e-objetivo/README.md) | Gabriel Ferreira Da Silva | 1 |
+| 2023-03-06 | [Divergence ema rsi](Experts/43146-divergence-ema-rsi/README.md) | traderonemax | 4 |
+| 2023-03-05 | [Macd Divergence Stochastic & BB](Experts/43129-macd-divergence-stochastic-bb/README.md) | traderonemax | 3 |
+| 2023-02-16 | [Current Relative Drawdown](Experts/42874-current-relative-drawdown/README.md) | Manuel Gonzales | 1 |
+| 2023-02-15 | [Check the time periods used](Experts/42845-check-the-time-periods-used/README.md) | Manuel Gonzales | 1 |
+| 2023-01-23 | [MultiCurrency Template MT5](Experts/42428-multicurrency-template-mt5/README.md) | DADALI ARWALY | 1 |
+| 2023-01-16 | [CCI + MACD Scalper](Experts/42283-cci-macd-scalper/README.md) | Dorde Milovancevic | 1 |
+| 2023-01-09 | [XP Forex Trade Manager MT5](Experts/42180-xp-forex-trade-manager-mt5/README.md) | MQL TOOLS SL | 1 |
+| 2023-01-09 | [XP Forex Trade Manager Grid MT5](Experts/42179-xp-forex-trade-manager-grid-mt5/README.md) | MQL TOOLS SL | 1 |
+| 2023-01-03 | [RSI Bot MT5](Experts/41739-rsi-bot-mt5/README.md) | Nguyen Minh Tri | 1 |
+| 2022-12-30 | [Samy Thuillier Trader Options Dérivées](Experts/41973-samy-thuillier-trader-options-derivees/README.md) |  | 1 |
+| 2022-12-13 | [Lazy Bot MT5 (Daily Breakout EA)](Experts/41732-lazy-bot-mt5-daily-breakout-ea/README.md) | Nguyen Quoc Hung | 1 |
+| 2022-11-15 | [Daily Profit Function](Experts/41406-daily-profit-function/README.md) | Meta_Work | 1 |
+| 2022-11-02 | [CSV Exporter](Experts/41254-csv-exporter/README.md) |  | 1 |
+| 2022-09-09 | [News Detector for both Mt4 and Mt5](Experts/40590-news-detector-for-both-mt4-and-mt5/README.md) | Muhammad Haris | 1 |
+| 2022-09-07 | [Equity Trailing EA MT5](Experts/40566-equity-trailing-ea-mt5/README.md) | Bwalya Tambule | 1 |
+| 2022-08-08 | [Simple Order Panel](Experts/40252-simple-order-panel/README.md) | Manuel Alejandro Cercos Perez | 1 |
+| 2022-07-08 | [Trailing Stop by Fixed Parabolic SAR](Experts/39931-trailing-stop-by-fixed-parabolic-sar/README.md) | Yoshihiro Nakata | 1 |
+| 2022-06-30 | [Two pending orders 2](Experts/39860-two-pending-orders-2/README.md) | Vladimir Karputov | 1 |
+| 2022-06-29 | [At random Full](Experts/39848-at-random-full/README.md) | Vladimir Karputov | 1 |
+| 2022-06-28 | [At random](Experts/39835-at-random/README.md) | Vladimir Karputov | 1 |
+| 2022-06-22 | [WPR Custom Cloud Simple](Experts/39767-wpr-custom-cloud-simple/README.md) | Vladimir Karputov | 2 |
+| 2022-06-16 | [iVIDyA Simple](Experts/39703-ividya-simple/README.md) | Vladimir Karputov | 1 |
+| 2022-06-14 | [OsMA Four Colors Arrow EA](Experts/39688-osma-four-colors-arrow-ea/README.md) | Vladimir Karputov | 2 |
+| 2022-06-08 | [VIDYA N Bars Borders Martingale](Experts/39638-vidya-n-bars-borders-martingale/README.md) | Vladimir Karputov | 2 |
+| 2022-06-03 | [DeMarker Pending 2_5](Experts/39591-demarker-pending-2-5/README.md) | Vladimir Karputov | 1 |
+| 2022-06-02 | [AMA Trader 2](Experts/39582-ama-trader-2/README.md) | Vladimir Karputov | 1 |
+| 2022-06-01 | [OrderExecution](Experts/39575-orderexecution/README.md) | Marco Marconi | 1 |
+| 2022-05-26 | [RSI Dual Cloud EA](Experts/39497-rsi-dual-cloud-ea/README.md) | Vladimir Karputov | 2 |
+| 2022-05-24 | [Lotsizer](Experts/39475-lotsizer/README.md) | David Diez | 1 |
+| 2022-05-20 | [DeMarker Pending 2](Experts/39425-demarker-pending-2/README.md) | Vladimir Karputov | 1 |
+| 2022-05-14 | [DeMarker Pending](Experts/39334-demarker-pending/README.md) | Vladimir Karputov | 1 |
+| 2022-05-11 | [DeMarker gaining position volume 2](Experts/39324-demarker-gaining-position-volume-2/README.md) | Vladimir Karputov | 1 |
+| 2022-05-11 | [Trailing Activate Close All](Experts/39308-trailing-activate-close-all/README.md) | Vladimir Karputov | 1 |
+| 2022-05-09 | [Trailing Activate](Experts/39288-trailing-activate/README.md) | Vladimir Karputov | 1 |
+| 2022-05-05 | [Simple Profit By Periods Panel 2 Extended](Experts/39254-simple-profit-by-periods-panel-2-extended/README.md) | Vladimir Karputov | 1 |
+| 2022-05-03 | [MACD Four Colors 2 Martingale](Experts/39234-macd-four-colors-2-martingale/README.md) | Vladimir Karputov | 2 |
+| 2022-04-28 | [MA on Momentum Min Profit](Experts/39175-ma-on-momentum-min-profit/README.md) | Vladimir Karputov | 2 |
+| 2022-04-24 | [Detecting the start of a new bar or candle](Experts/39103-detecting-the-start-of-a-new-bar-or-candle/README.md) |  | 1 |
+| 2022-04-21 | [DeMarker gaining position volume](Experts/39060-demarker-gaining-position-volume/README.md) | Vladimir Karputov | 1 |
+| 2022-04-15 | [PriceChannel_Signal_v2 EA](Experts/39012-pricechannel-signal-v2-ea/README.md) | Vladimir Karputov | 2 |
+| 2022-04-13 | [CHO Smoothed EA](Experts/38985-cho-smoothed-ea/README.md) | Vladimir Karputov | 2 |
+| 2022-04-08 | [Two MA Other TimeFrame Correct Intersection](Experts/38914-two-ma-other-timeframe-correct-intersection/README.md) | Vladimir Karputov | 2 |
+| 2022-04-06 | [RSI_MAonRSI_Dual_EA](Experts/38897-rsi-maonrsi-dual-ea/README.md) | Vladimir Karputov | 2 |
+| 2022-03-31 | [RSI_MAonRSI_Filling Step EA](Experts/38811-rsi-maonrsi-filling-step-ea/README.md) | Vladimir Karputov | 2 |
+| 2022-03-14 | [BullBear candle row](Experts/38563-bullbear-candle-row/README.md) | Mr. opal | 2 |
+| 2022-02-21 | [MA Grid Trade](Experts/38303-ma-grid-trade/README.md) | Xiao Hua Feng | 1 |
+| 2022-02-21 | [Long and Short Stepped Grid Trade](Experts/38300-long-and-short-stepped-grid-trade/README.md) | Xiao Hua Feng | 1 |
+| 2022-02-18 | [Close All and Support Multi Curencies EA](Experts/38269-close-all-and-support-multi-curencies-ea/README.md) | Ugochukwu Mobi | 1 |
+| 2022-02-15 | [Trailing Star](Experts/38226-trailing-star/README.md) | Vinh Pham Ngoc | 2 |
+| 2022-01-28 | [Trailing with Close Button](Experts/38003-trailing-with-close-button/README.md) | Gusti Risyadi Noor | 1 |
+| 2021-10-09 | [Open Pending order After Position Get StopLoss](Experts/36713-open-pending-order-after-position-get-stoploss/README.md) | Mr Anucha Maneeyotin | 1 |
+| 2021-09-30 | [Close all profit at end of week](Experts/36631-close-all-profit-at-end-of-week/README.md) | Mr Anucha Maneeyotin | 1 |
+| 2021-09-28 | [Sample detect economic calendar](Experts/36603-sample-detect-economic-calendar/README.md) | Mr Anucha Maneeyotin | 1 |
+| 2021-09-25 | [Sample check pending order](Experts/36573-sample-check-pending-order/README.md) | Mr Anucha Maneeyotin | 1 |
+| 2021-09-24 | [Trailing stop MT5](Experts/36560-trailing-stop-mt5/README.md) | Mr Anucha Maneeyotin | 1 |
+| 2021-07-14 | [Heikin Ashi Engulfing](Experts/35628-heikin-ashi-engulfing/README.md) | traderonemax | 2 |
+| 2021-07-09 | [AO n Stochastic](Experts/35588-ao-n-stochastic/README.md) | traderonemax | 1 |
+| 2021-07-07 | [williams percent direction index](Experts/35556-williams-percent-direction-index/README.md) | traderonemax | 1 |
+| 2021-07-02 | [Moving average breakout](Experts/35502-moving-average-breakout/README.md) | traderonemax | 2 |
+| 2021-07-01 | [time bomb](Experts/35479-time-bomb/README.md) | traderonemax | 1 |
+| 2021-06-30 | [OnTester Commission Calculator](Experts/35461-ontester-commission-calculator/README.md) | Dark Ryd3r | 1 |
+| 2021-06-26 | [Buy Sell on your Price](Experts/35391-buy-sell-on-your-price/README.md) | Dark Ryd3r | 1 |
+| 2021-06-25 | [rsi & divergence](Experts/35374-rsi-divergence/README.md) | traderonemax | 1 |
+| 2021-06-04 | [IsConnected](Experts/35056-isconnected/README.md) |  | 1 |
+| 2021-05-28 | [Volume Calculator Based on Risk To Reward](Experts/34957-volume-calculator-based-on-risk-to-reward/README.md) | mobinzkr | 1 |
+| 2021-05-27 | [SpaceX_Delete_StopLoss_TakeProfit_button](Experts/34940-spacex-delete-stoploss-takeprofit-button/README.md) |  | 1 |
+| 2021-03-26 | [Ronz AutoSLTP for MT5](Experts/33930-ronz-autosltp-for-mt5/README.md) |  | 1 |
+| 2021-03-22 | [EA - The Simple Trading Panel - MT5](Experts/34065-ea-the-simple-trading-panel-mt5/README.md) |  | 1 |
+| 2021-03-11 | [Display open positions total stoploss and takeprofit value MT5](Experts/33903-display-open-positions-total-stoploss-and-takeprofit-value-m/README.md) | mfx123 | 1 |
+| 2021-03-02 | [ChartBrowser](Experts/33770-chartbrowser/README.md) | Stanislav Korotky | 1 |
+| 2021-02-20 | [Vinci EA](Experts/33625-vinci-ea/README.md) |  | 1 |
+| 2021-02-02 | [Spread data collector](Experts/33314-spread-data-collector/README.md) | super Metatrader | 1 |
+| 2021-01-20 | [Spread Informer](Experts/33120-spread-informer/README.md) | Marat Sultanov | 1 |
+| 2021-01-11 | [Candle Pattern EA /test](Experts/32957-candle-pattern-ea-test/README.md) | Aira MJ | 2 |
+| 2020-12-28 | [Simple EA using Bollinger, RSI and MA](Experts/32695-simple-ea-using-bollinger-rsi-and-ma/README.md) | Sebastien Pierre Valla | 1 |
+| 2020-12-23 | [EA Fibonacci Potential Entry - MT5](Experts/32616-ea-fibonacci-potential-entry-mt5/README.md) |  | 1 |
+| 2020-12-23 | [Free mt5 Copier](Experts/32614-free-mt5-copier/README.md) |  | 1 |
+| 2020-12-17 | [Basic Martingale EA v3](Experts/32521-basic-martingale-ea-v3/README.md) | DADALI ARWALY | 1 |
+| 2020-11-26 | [Universal Signals & Universal Trailing Modules](Experts/32107-universal-signals-universal-trailing-modules/README.md) | Stanislav Korotky | 22 |
+| 2020-11-08 | [Strategy - Set And Forget (with Alerting system) - MT5](Experts/31843-strategy-set-and-forget-with-alerting-system-mt5/README.md) |  | 1 |
+| 2020-09-25 | [Periodic Range Breakout 2.0](Experts/31198-periodic-range-breakout-2-0/README.md) | Boris | 1 |
+| 2020-09-08 | [Peter Panel 1.0](Experts/30955-peter-panel-1-0/README.md) | Boris | 1 |
+| 2020-08-26 | [Galender 1.0](Experts/30790-galender-1-0/README.md) | Boris | 1 |
+| 2020-08-12 | [VR Watch List and Linker Lite MT5](Experts/30603-vr-watch-list-and-linker-lite-mt5/README.md) | Vladimir Pastushak | 1 |
+| 2020-08-10 | [Periodic Range Breakout (Martingale)](Experts/30560-periodic-range-breakout-martingale/README.md) | Boris | 1 |
+| 2020-08-07 | [EA potential entries](Experts/30522-ea-potential-entries/README.md) |  | 5 |
+| 2020-07-24 | [Range Follower](Experts/30304-range-follower/README.md) | Boris | 1 |
+| 2020-06-21 | [custom trail-stop by MA - update 4](Experts/29797-custom-trail-stop-by-ma-update-4/README.md) | scur | 1 |
+| 2020-06-10 | [Basket Closer Profit/Loss](Experts/29607-basket-closer-profit-loss/README.md) |  | 1 |
+| 2020-05-24 | [Currency Strength Expert v3](Experts/29362-currency-strength-expert-v3/README.md) | DADALI ARWALY | 1 |
+| 2020-05-09 | [MT5-CoupleHedgeEA](Experts/29115-mt5-couplehedgeea/README.md) | Nikolaos Pantzos | 1 |
+| 2020-05-09 | [MT5-RingSystemEA](Experts/29116-mt5-ringsystemea/README.md) | Nikolaos Pantzos | 1 |
+| 2020-03-04 | [Copy Tick and History From MT4 to MT5 real time.](Experts/28156-copy-tick-and-history-from-mt4-to-mt5-real-time/README.md) |  | 2 |
+| 2020-02-22 | [Forex Calculators](Experts/28029-forex-calculators/README.md) | amrali | 8 |
+| 2020-02-17 | [Rapid Doji EA](Experts/27938-rapid-doji-ea/README.md) | Anthony Garot | 1 |
+| 2020-01-06 | [Testinator for testing massive combinations of trade setups](Experts/27546-testinator-for-testing-massive-combinations-of-trade-setups/README.md) | Quint Boney | 1 |
+| 2019-12-24 | [VR Smart Grid Lite MT5](Experts/27440-vr-smart-grid-lite-mt5/README.md) | Vladimir Pastushak | 1 |
+| 2019-12-05 | [MultiMartin](Experts/27286-multimartin/README.md) | Stanislav Korotky | 6 |
+| 2019-09-15 | [Sudoku](Experts/26624-sudoku/README.md) | Stanislav Korotky | 11 |
+| 2019-08-26 | [Range BreakOut EA](Experts/26451-range-breakout-ea/README.md) | Andrey Barinov | 1 |
+| 2019-08-19 | [Reversing Grid on Limit orders](Experts/26418-reversing-grid-on-limit-orders/README.md) | Andrey Barinov | 1 |
+| 2019-08-12 | [Parabolic SAR Expert](Experts/26333-parabolic-sar-expert/README.md) | Andrey Barinov | 1 |
+| 2019-08-11 | [Reversing Martingale EA](Experts/26324-reversing-martingale-ea/README.md) | Andrey Barinov | 1 |
+| 2019-08-10 | [RSI Levels Expert Advisor](Experts/26317-rsi-levels-expert-advisor/README.md) | Andrey Barinov | 1 |
+| 2019-08-09 | [Classic 2 Moving Averages crossover EA](Experts/26315-classic-2-moving-averages-crossover-ea/README.md) | Andrey Barinov | 1 |
+| 2019-06-09 | [GbpChf](Experts/25774-gbpchf/README.md) |  | 1 |
+| 2019-04-12 | [Lavika EURGBP/EURUSD](Experts/25249-lavika-eurgbp-eurusd/README.md) | Erin Lavika Tania | 1 |
+| 2019-03-19 | [Explosion5](Experts/25009-explosion5/README.md) |  | 1 |
+| 2019-02-07 | [VHF EA](Experts/23344-vhf-ea/README.md) | Vladimir Karputov | 2 |
+| 2019-02-07 | [Exp_SpearmanRankCorrelation_Histogram_TimeWeekPeriod](Experts/23342-exp-spearmanrankcorrelation-histogram-timeweekperiod/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [Three neural networks](Experts/23338-three-neural-networks/README.md) |  | 1 |
+| 2019-02-07 | [Daily range](Experts/23334-daily-range/README.md) |  | 1 |
+| 2019-02-07 | [ADX MACD Deev](Experts/23595-adx-macd-deev/README.md) |  | 1 |
+| 2019-02-07 | [BITEX.ONE MarketMaker v1.01](Experts/23591-bitex-one-marketmaker-v1-01/README.md) | Sergey Sitnikov | 1 |
+| 2019-02-07 | [MA Trend](Experts/23589-ma-trend/README.md) |  | 1 |
+| 2019-02-07 | [Plateau](Experts/23556-plateau/README.md) |  | 1 |
+| 2019-02-07 | [Horizontal Line Levels](Experts/23553-horizontal-line-levels/README.md) |  | 1 |
+| 2019-02-07 | [Plan X](Experts/23542-plan-x/README.md) |  | 1 |
+| 2019-02-07 | [Ilan iMA](Experts/23540-ilan-ima/README.md) |  | 1 |
+| 2019-02-07 | [hedger](Experts/23511-hedger/README.md) |  | 1 |
+| 2019-02-07 | [Ingrit](Experts/23499-ingrit/README.md) |  | 1 |
+| 2019-02-07 | [Starter](Experts/23495-starter/README.md) |  | 1 |
+| 2019-02-07 | [WE TRUST](Experts/23487-we-trust/README.md) |  | 1 |
+| 2019-02-07 | [JS Signal Baes](Experts/23484-js-signal-baes/README.md) |  | 1 |
+| 2019-02-07 | [Bill Williams](Experts/23452-bill-williams/README.md) |  | 1 |
+| 2019-02-07 | [Close panel](Experts/23450-close-panel/README.md) | Vladimir Karputov | 1 |
+| 2019-02-07 | [AutoSet SL TP](Experts/23445-autoset-sl-tp/README.md) |  | 1 |
+| 2019-02-07 | [Breakdown catcher](Experts/23443-breakdown-catcher/README.md) |  | 1 |
+| 2019-02-07 | [Exp_ColorPEMA_Digit_Tm_Plus_MMRec_Duplex](Experts/23442-exp-colorpema-digit-tm-plus-mmrec-duplex/README.md) | Nikolay Kositsin | 4 |
+| 2019-02-07 | [Exp_ColorPEMA_Digit_Tm_Plus](Experts/23441-exp-colorpema-digit-tm-plus/README.md) | Nikolay Kositsin | 4 |
+| 2019-02-07 | [iMA iStdDev](Experts/23434-ima-istddev/README.md) |  | 1 |
+| 2019-02-07 | [Three timeframes](Experts/23431-three-timeframes/README.md) |  | 1 |
+| 2019-02-07 | [Fraktrak xonax](Experts/23421-fraktrak-xonax/README.md) |  | 1 |
+| 2019-02-07 | [iCCI iRSI](Experts/23404-icci-irsi/README.md) |  | 3 |
+| 2019-02-07 | [FitFul 13](Experts/23394-fitful-13/README.md) |  | 1 |
+| 2019-02-07 | [iMA iStochastic Custom](Experts/23386-ima-istochastic-custom/README.md) | Vladimir Karputov | 3 |
+| 2019-02-07 | [iMA iSAR EA](Experts/23383-ima-isar-ea/README.md) |  | 1 |
+| 2019-02-07 | [Exp_AdaptiveRenko_MMRec_Duplex](Experts/23374-exp-adaptiverenko-mmrec-duplex/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [Three Typical Candles](Experts/23358-three-typical-candles/README.md) | Vladimir Karputov | 1 |
+| 2019-02-07 | [Spreader](Experts/23355-spreader/README.md) |  | 1 |
+| 2019-02-07 | [Hoop master 2](Experts/23348-hoop-master-2/README.md) |  | 1 |
+| 2019-01-05 | [Singleton Example](Experts/24015-singleton-example/README.md) | LukeB | 1 |
+| 2019-01-02 | [Hoop master](Experts/23297-hoop-master/README.md) |  | 1 |
+| 2019-01-02 | [Exp_ColorMaRsi-Trigger_MMRec_Duplex](Experts/23292-exp-colormarsi-trigger-mmrec-duplex/README.md) | Nikolay Kositsin | 3 |
+| 2019-01-02 | [Cidomo](Experts/23288-cidomo/README.md) |  | 1 |
+| 2019-01-02 | [Exp_SpearmanRankCorrelation_Histogram](Experts/23279-exp-spearmanrankcorrelation-histogram/README.md) | Nikolay Kositsin | 3 |
+| 2019-01-02 | [Exp_SR-RateIndicator](Experts/23260-exp-sr-rateindicator/README.md) | Nikolay Kositsin | 4 |
+| 2019-01-02 | [TDSGlobal](Experts/23255-tdsglobal/README.md) |  | 1 |
+| 2019-01-02 | [Puria method](Experts/23250-puria-method/README.md) |  | 1 |
+| 2019-01-02 | [EMA LWMA RSI](Experts/23239-ema-lwma-rsi/README.md) |  | 1 |
+| 2019-01-02 | [BullsBearsEyes EA](Experts/23234-bullsbearseyes-ea/README.md) |  | 2 |
+| 2019-01-02 | [Gap DM](Experts/23223-gap-dm/README.md) |  | 1 |
+| 2019-01-02 | [Gold Dust](Experts/23220-gold-dust/README.md) |  | 1 |
+| 2019-01-02 | [MACD No Sample](Experts/23210-macd-no-sample/README.md) |  | 1 |
+| 2019-01-02 | [Exp_ColorMETRO_MMRec_Duplex](Experts/23203-exp-colormetro-mmrec-duplex/README.md) | Nikolay Kositsin | 3 |
+| 2019-01-02 | [Day Trading PAMXA](Experts/23201-day-trading-pamxa/README.md) |  | 1 |
+| 2019-01-02 | [jMaster RSI](Experts/23199-jmaster-rsi/README.md) |  | 2 |
+| 2019-01-02 | [Exp_VortexIndicator_MMRec_Duplex](Experts/23180-exp-vortexindicator-mmrec-duplex/README.md) | Nikolay Kositsin | 3 |
+| 2019-01-02 | [Yesterday Today](Experts/23155-yesterday-today/README.md) | Vladimir Karputov | 1 |
+| 2019-01-02 | [RSI EA v2](Experts/23152-rsi-ea-v2/README.md) | Vladimir Karputov | 1 |
+| 2019-01-02 | [Exp_Slow-Stoch_Duplex](Experts/23141-exp-slow-stoch-duplex/README.md) | Nikolay Kositsin | 4 |
+| 2019-01-02 | [Flat Channel](Experts/23139-flat-channel/README.md) |  | 2 |
+| 2019-01-02 | [MACD Cleaner](Experts/23325-macd-cleaner/README.md) |  | 1 |
+| 2019-01-02 | [Dynamic averaging](Experts/23319-dynamic-averaging/README.md) |  | 1 |
+| 2018-12-28 | [Smoothing Average](Experts/22653-smoothing-average/README.md) |  | 1 |
+| 2018-12-28 | [Tunnel gen4](Experts/22659-tunnel-gen4/README.md) |  | 1 |
+| 2018-12-28 | [RSI RFTL EA](Experts/22662-rsi-rftl-ea/README.md) |  | 2 |
+| 2018-12-28 | [Simplified opening of stop orders](Experts/22674-simplified-opening-of-stop-orders/README.md) | Vladimir Khlystov | 1 |
+| 2018-12-28 | [ScalpWiz 9001](Experts/22678-scalpwiz-9001/README.md) |  | 1 |
+| 2018-12-28 | [Peceptron_Mult](Experts/22693-peceptron-mult/README.md) |  | 1 |
+| 2018-12-28 | [Extreme EA](Experts/22703-extreme-ea/README.md) |  | 1 |
+| 2018-12-28 | [NRTR_Revers](Experts/22718-nrtr-revers/README.md) |  | 1 |
+| 2018-12-28 | [Alligator Simple v1.0](Experts/22778-alligator-simple-v1-0/README.md) |  | 1 |
+| 2018-12-28 | [Fluctuate](Experts/22788-fluctuate/README.md) |  | 1 |
+| 2018-12-28 | [Doubler](Experts/22820-doubler/README.md) |  | 1 |
+| 2018-12-28 | [Hedge any positions](Experts/22823-hedge-any-positions/README.md) |  | 1 |
+| 2018-12-28 | [Close all positions](Experts/22827-close-all-positions/README.md) | Vladimir Karputov | 1 |
+| 2018-12-28 | [MA MACD Position averaging](Experts/22834-ma-macd-position-averaging/README.md) |  | 1 |
+| 2018-12-28 | [MA MACD Position averaging v2](Experts/22854-ma-macd-position-averaging-v2/README.md) | Vladimir Karputov | 1 |
+| 2018-12-28 | [Exp_i-KlPrice_Vol](Experts/22869-exp-i-klprice-vol/README.md) | Nikolay Kositsin | 4 |
+| 2018-12-28 | [Bago EA](Experts/22870-bago-ea/README.md) |  | 1 |
+| 2018-12-28 | [Exp_i-KlPrice_Vol_Direct](Experts/22871-exp-i-klprice-vol-direct/README.md) | Nikolay Kositsin | 4 |
+| 2018-12-28 | [BITEX.ONE MarketMaker](Experts/22875-bitex-one-marketmaker/README.md) | Sergey Sitnikov | 1 |
+| 2018-12-28 | [Exp_FineTuningMACandle](Experts/22881-exp-finetuningmacandle/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-28 | [Exp_RJTX_Matches_Smoothed_Duplex](Experts/22882-exp-rjtx-matches-smoothed-duplex/README.md) | Nikolay Kositsin | 4 |
+| 2018-12-28 | [LBS](Experts/22884-lbs/README.md) |  | 1 |
+| 2018-12-28 | [Precipice](Experts/22889-precipice/README.md) |  | 1 |
+| 2018-12-18 | [Exp_TimeZonePivotsOpenSystem](Experts/22429-exp-timezonepivotsopensystem/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [RSI_Expert_v2.0](Experts/22458-rsi-expert-v2-0/README.md) |  | 1 |
+| 2018-12-18 | [Two PerBar](Experts/22465-two-perbar/README.md) |  | 1 |
+| 2018-12-18 | [Probe](Experts/22471-probe/README.md) |  | 1 |
+| 2018-12-18 | [Exp_Hans_Indicator_Cloud_System](Experts/22477-exp-hans-indicator-cloud-system/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [Exp_Hans_Indicator_Cloud_System_Tm_Plus](Experts/22478-exp-hans-indicator-cloud-system-tm-plus/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [Exp_TimeZonePivotsOpenSystem_Tm_Plus](Experts/22479-exp-timezonepivotsopensystem-tm-plus/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [Exp_XWPR_Histogram_Vol](Experts/22480-exp-xwpr-histogram-vol/README.md) | Nikolay Kositsin | 4 |
+| 2018-12-18 | [Exp_XWPR_Histogram_Vol_Direct](Experts/22481-exp-xwpr-histogram-vol-direct/README.md) | Nikolay Kositsin | 4 |
+| 2018-12-18 | [Exp_VortexIndicator_Duplex](Experts/22489-exp-vortexindicator-duplex/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [Exp_ColorMETRO_Duplex](Experts/22490-exp-colormetro-duplex/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [Exp_ColorMaRsi-Trigger_Duplex](Experts/22491-exp-colormarsi-trigger-duplex/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [Exp_AdaptiveRenko_Duplex](Experts/22499-exp-adaptiverenko-duplex/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [Exp_UltraFatl_Duplex](Experts/22516-exp-ultrafatl-duplex/README.md) | Nikolay Kositsin | 4 |
+| 2018-12-18 | [Three indicators](Experts/22550-three-indicators/README.md) |  | 1 |
+| 2018-12-18 | [RNN](Experts/22573-rnn/README.md) |  | 1 |
+| 2018-12-18 | [MAMy Expert](Experts/22578-mamy-expert/README.md) |  | 2 |
+| 2018-12-18 | [Constituents EA](Experts/22595-constituents-ea/README.md) |  | 1 |
+| 2018-12-18 | [Exp_XBullsBearsEyes_Vol](Experts/22606-exp-xbullsbearseyes-vol/README.md) | Nikolay Kositsin | 4 |
+| 2018-12-18 | [Exp_XBullsBearsEyes_Vol_Direct](Experts/22607-exp-xbullsbearseyes-vol-direct/README.md) | Nikolay Kositsin | 4 |
+| 2018-12-18 | [VR---STEALS](Experts/22609-vr-steals/README.md) |  | 1 |
+| 2018-12-18 | [Executor AO](Experts/22613-executor-ao/README.md) |  | 1 |
+| 2018-12-18 | [Starter](Experts/22647-starter/README.md) |  | 1 |
+| 2018-11-20 | [Exp_FineTuningMACandle_Duplex](Experts/22898-exp-finetuningmacandle-duplex/README.md) | Nikolay Kositsin | 3 |
+| 2018-11-20 | [Lego EA](Experts/22900-lego-ea/README.md) |  | 1 |
+| 2018-11-20 | [GlamTrader](Experts/22906-glamtrader/README.md) |  | 2 |
+| 2018-11-20 | [Exp_XFisher_org_v1](Experts/22909-exp-xfisher-org-v1/README.md) | Nikolay Kositsin | 4 |
+| 2018-11-20 | [Contrarian trade MA](Experts/22914-contrarian-trade-ma/README.md) |  | 1 |
+| 2018-11-20 | [Bruno](Experts/22933-bruno/README.md) |  | 1 |
+| 2018-11-20 | [Vlado](Experts/22971-vlado/README.md) |  | 2 |
+| 2018-11-20 | [Secwenta](Experts/22977-secwenta/README.md) |  | 1 |
+| 2018-11-20 | [Tengri](Experts/22985-tengri/README.md) |  | 2 |
+| 2018-11-20 | [Pendulum](Experts/23027-pendulum/README.md) |  | 1 |
+| 2018-11-20 | [BADX](Experts/23029-badx/README.md) |  | 1 |
+| 2018-11-20 | [Breakeven v3](Experts/23037-breakeven-v3/README.md) |  | 1 |
+| 2018-11-20 | [Parabolic SAR EA](Experts/23039-parabolic-sar-ea/README.md) |  | 1 |
+| 2018-11-20 | [Simple EA MA plus MACD](Experts/23040-simple-ea-ma-plus-macd/README.md) |  | 1 |
+| 2018-11-20 | [FT CCI MA](Experts/23061-ft-cci-ma/README.md) |  | 1 |
+| 2018-11-20 | [Bronze Warrioir](Experts/23073-bronze-warrioir/README.md) |  | 2 |
+| 2018-11-20 | [Executer AC](Experts/23086-executer-ac/README.md) |  | 1 |
+| 2018-11-20 | [Open Close](Experts/23090-open-close/README.md) |  | 1 |
+| 2018-11-20 | [E-Friday](Experts/23108-e-friday/README.md) |  | 1 |
+| 2018-10-25 | [One Two Three](Experts/22127-one-two-three/README.md) |  | 1 |
+| 2018-10-25 | [EA Close](Experts/22138-ea-close/README.md) |  | 1 |
+| 2018-10-25 | [Rollback system](Experts/22142-rollback-system/README.md) |  | 1 |
+| 2018-10-25 | [Previous Candle Breakdown 3](Experts/22145-previous-candle-breakdown-3/README.md) | Vladimir Karputov | 1 |
+| 2018-10-25 | [Exp_ColorSchaffJCCXTrendCycle_MMRec_Duplex](Experts/22219-exp-colorschaffjccxtrendcycle-mmrec-duplex/README.md) | Nikolay Kositsin | 5 |
+| 2018-10-25 | [Exp_ColorSchaffJJRSXTrendCycle_MMRec_Duplex](Experts/22221-exp-colorschaffjjrsxtrendcycle-mmrec-duplex/README.md) | Nikolay Kositsin | 5 |
+| 2018-10-25 | [Exp_XDeMarker_Histogram_Vol_Direct](Experts/22260-exp-xdemarker-histogram-vol-direct/README.md) | Nikolay Kositsin | 4 |
+| 2018-10-25 | [freeman](Experts/22261-freeman/README.md) |  | 1 |
+| 2018-10-25 | [OHLC Stochastic](Experts/22274-ohlc-stochastic/README.md) |  | 1 |
+| 2018-10-25 | [Exp_Skyscraper_Fix_Duplex](Experts/22298-exp-skyscraper-fix-duplex/README.md) | Nikolay Kositsin | 3 |
+| 2018-10-25 | [Exp_JFatlCandle_MMRec](Experts/22300-exp-jfatlcandle-mmrec/README.md) | Nikolay Kositsin | 5 |
+| 2018-10-25 | [Exp_X2MACandle_MMRec](Experts/22311-exp-x2macandle-mmrec/README.md) | Nikolay Kositsin | 5 |
+| 2018-10-25 | [Little EA](Experts/22314-little-ea/README.md) |  | 1 |
+| 2018-10-25 | [Exp_Skyscraper_Fix_ColorAML](Experts/22346-exp-skyscraper-fix-coloraml/README.md) | Nikolay Kositsin | 4 |
+| 2018-10-25 | [MA Envelopes](Experts/22353-ma-envelopes/README.md) |  | 1 |
+| 2018-10-25 | [Exp_Skyscraper_Fix_ColorAML_MMRec](Experts/22372-exp-skyscraper-fix-coloraml-mmrec/README.md) | Nikolay Kositsin | 4 |
+| 2018-10-25 | [BARS Alligator](Experts/22384-bars-alligator/README.md) |  | 1 |
+| 2018-10-25 | [Exp_Skyscraper_Fix_ColorAML_X2MACandle_MMRec](Experts/22391-exp-skyscraper-fix-coloraml-x2macandle-mmrec/README.md) | Nikolay Kositsin | 6 |
+| 2018-10-25 | [Exp_BrainTrend2_AbsolutelyNoLagLwma_X2MACandle_MMRec](Experts/22392-exp-braintrend2-absolutelynolaglwma-x2macandle-mmrec/README.md) | Nikolay Kositsin | 6 |
+| 2018-10-25 | [Autotrader Momentum](Experts/22409-autotrader-momentum/README.md) |  | 1 |
+| 2018-10-25 | [Exp_i-AnyRangeCldTail_System_Tm_Plus](Experts/21861-exp-i-anyrangecldtail-system-tm-plus/README.md) | Nikolay Kositsin | 3 |
+| 2018-10-25 | [Gordago EA](Experts/21878-gordago-ea/README.md) |  | 1 |
+| 2018-10-25 | [Exp_Iin_MA_Signal](Experts/21886-exp-iin-ma-signal/README.md) | Nikolay Kositsin | 3 |
+| 2018-10-25 | [RenkoChart](Experts/21920-renkochart/README.md) | Grigoriy Chaunin | 2 |
+| 2018-10-25 | [Flat Trend EA](Experts/21929-flat-trend-ea/README.md) |  | 2 |
+| 2018-10-25 | [ssb5_123](Experts/21937-ssb5-123/README.md) |  | 1 |
+| 2018-10-25 | [Pending orders by time 2](Experts/21939-pending-orders-by-time-2/README.md) | Vladimir Karputov | 1 |
+| 2018-10-25 | [Exp_XCCI_Histogram_Vol](Experts/21952-exp-xcci-histogram-vol/README.md) | Nikolay Kositsin | 4 |
+| 2018-10-25 | [Exp_XRSI_Histogram_Vol](Experts/21953-exp-xrsi-histogram-vol/README.md) | Nikolay Kositsin | 4 |
+| 2018-10-25 | [Ravi AO](Experts/21956-ravi-ao/README.md) |  | 2 |
+| 2018-10-25 | [VR---BUCH](Experts/21962-vr-buch/README.md) |  | 1 |
+| 2018-10-25 | [Exp_Iin_MA_Signal_MMRec](Experts/21969-exp-iin-ma-signal-mmrec/README.md) | Nikolay Kositsin | 3 |
+| 2018-10-25 | [AMA Trader](Experts/21971-ama-trader/README.md) |  | 1 |
+| 2018-10-25 | [Basic CCI RSI](Experts/21976-basic-cci-rsi/README.md) |  | 1 |
+| 2018-10-25 | [Exp_XRSI_Histogram_Vol_Direct](Experts/21979-exp-xrsi-histogram-vol-direct/README.md) | Nikolay Kositsin | 4 |
+| 2018-10-25 | [Exp_XCCI_Histogram_Vol_Direct](Experts/21980-exp-xcci-histogram-vol-direct/README.md) | Nikolay Kositsin | 4 |

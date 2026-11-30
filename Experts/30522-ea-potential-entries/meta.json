@@ -1,0 +1,26 @@
+{
+  "id": "30522",
+  "title": "EA potential entries",
+  "short_description": "I want to share with you this story. When I started trading, I learnt the scalping strategy in a volatile market. I really loved scalping especially when I see the price is moving fast. However, scalping for a long period of time is exhausting to me especially in a volatile market; volatile market requires fast analysis, actions and reactions; that is why I always reach a point that I loss concentration, focus and I start making those really stupid mistakes. That is why I created this EA, that is based on the indicator Identify potential entries, that helped me to automatically identify these potential entries (based on the formation of candlesticks) instead of doing all the work myself and it will trade these potential entries for me. I know there are plenty of Metatraders who also suffer from this and that is why I would like to share this EA with you, hopefully it will be beneficial. Do not forget to send you comments as well as rate these scripts. Happy trading!",
+  "author": null,
+  "author_url": null,
+  "published": "2020-08-07T16:08Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30522",
+  "files": [
+    "/en/code/download/30522/EA_PotentialEntries.mq5",
+    "/en/code/download/30522/Candlestick.mqh",
+    "/en/code/download/30522/Define.mqh",
+    "/en/code/download/30522/Enum.mqh",
+    "/en/code/download/30522/functions.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/30522-ea-potential-entries",
+  "saved_files": [
+    "EA_PotentialEntries.mq5",
+    "Candlestick.mqh",
+    "Define.mqh",
+    "Enum.mqh",
+    "functions.mqh"
+  ]
+}

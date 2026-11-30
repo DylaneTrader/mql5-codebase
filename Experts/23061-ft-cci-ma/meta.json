@@ -1,0 +1,18 @@
+{
+  "id": "23061",
+  "title": "FT CCI MA",
+  "short_description": "The Expert Advisor is based on iCCI (Commodity Channel Index, CCI) and iMA (Moving Average, MA) indicators.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-11-20T12:46Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23061",
+  "files": [
+    "/en/code/download/23061/FT_CCI_MA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23061-ft-cci-ma",
+  "saved_files": [
+    "FT_CCI_MA.mq5"
+  ]
+}

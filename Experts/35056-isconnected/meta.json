@@ -1,0 +1,18 @@
+{
+  "id": "35056",
+  "title": "IsConnected",
+  "short_description": "Checks if Metatrader5 Terminal is connected to Internet or not. The expert will Print a message for the connectivity status",
+  "author": null,
+  "author_url": null,
+  "published": "2021-06-04T09:09Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35056",
+  "files": [
+    "/en/code/download/35056/IsConnected.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/35056-isconnected",
+  "saved_files": [
+    "IsConnected.mq5"
+  ]
+}

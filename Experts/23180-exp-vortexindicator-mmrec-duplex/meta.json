@@ -1,0 +1,22 @@
+{
+  "id": "23180",
+  "title": "Exp_VortexIndicator_MMRec_Duplex",
+  "short_description": "Two identical trading systems (for long and short deals) based on the VortexIndicator indicator signals that can be configured in different ways within a single EA with an ability to change the volume of a forthcoming trade depending on the results of the previous trades for this trading system",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23180",
+  "files": [
+    "/en/code/download/23180/Exp_VortexIndicator_MMRec_Duplex.mq5",
+    "/en/code/download/23180/TradeAlgorithms.mqh",
+    "/en/code/download/23180/VortexIndicator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23180-exp-vortexindicator-mmrec-duplex",
+  "saved_files": [
+    "Exp_VortexIndicator_MMRec_Duplex.mq5",
+    "TradeAlgorithms.mqh",
+    "VortexIndicator.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22674",
+  "title": "Simplified opening of stop orders",
+  "short_description": "Short description",
+  "author": "Vladimir Khlystov",
+  "author_url": "https://www.mql5.com/en/users/cmillion",
+  "published": "2018-12-28T13:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22674",
+  "files": [
+    "/en/code/download/22674/cm_panel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22674-simplified-opening-of-stop-orders",
+  "saved_files": [
+    "cm_panel.mq5"
+  ]
+}

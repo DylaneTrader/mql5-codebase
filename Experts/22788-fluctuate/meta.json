@@ -1,0 +1,18 @@
+{
+  "id": "22788",
+  "title": "Fluctuate",
+  "short_description": "A swing-based Expert Advisor: The EA sets a pending stop order with an increased lot size and in the opposite direction.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-28T12:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22788",
+  "files": [
+    "/en/code/download/22788/Fluctuate.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22788-fluctuate",
+  "saved_files": [
+    "Fluctuate.mq5"
+  ]
+}

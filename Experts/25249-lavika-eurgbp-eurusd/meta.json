@@ -1,0 +1,18 @@
+{
+  "id": "25249",
+  "title": "Lavika EURGBP/EURUSD",
+  "short_description": "The Expert Advisor uses four iMA (Moving Average, MA) indicators from two timeframes. Two indicators with averaging periods 1 and 8 are created on the H1 timeframe and two indicators with averaging periods 1 and 8 are also created on the H4 timeframe.",
+  "author": "Erin Lavika Tania",
+  "author_url": "https://www.mql5.com/en/users/erinlavika",
+  "published": "2019-04-12T19:30Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25249",
+  "files": [
+    "/en/code/download/25249/Lavika100.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/25249-lavika-eurgbp-eurusd",
+  "saved_files": [
+    "Lavika100.mq5"
+  ]
+}

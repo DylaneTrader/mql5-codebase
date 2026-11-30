@@ -1,0 +1,18 @@
+{
+  "id": "48251",
+  "title": "KA-Gold Bot MT5",
+  "short_description": "KA-Gold Bot is an advanced trading advisor specifically designed for gold, utilizing the powerful combination of the Keltner channel strategy and two exponential moving averages (EMAs) - the 10-period EMA and the 200-period EMA. Principle of Operation: The 10-period EMA represents the average price cutting above/below the Keltner band, confirming an uptrend/downtrend. The price being above the 200-period EMA supports the uptrend/downtrend. This indicates that the uptrend/downtrend has been stronger than the previous 10 periods, considering the volatility over the last 50 periods. - Time frame: M15",
+  "author": "Nguyen Quoc Hung",
+  "author_url": "https://www.mql5.com/en/users/hungtthanh",
+  "published": "2024-02-19T16:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48251",
+  "files": [
+    "/en/code/download/48251/KA-Gold_Bot.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/48251-ka-gold-bot-mt5",
+  "saved_files": [
+    "KA-Gold_Bot.mq5"
+  ]
+}

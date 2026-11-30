@@ -1,0 +1,18 @@
+{
+  "id": "23325",
+  "title": "MACD Cleaner",
+  "short_description": "An Expert Advisor based on the iMACD indicator (Moving Average Convergence/Divergence, MACD)",
+  "author": null,
+  "author_url": null,
+  "published": "2019-01-02T14:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23325",
+  "files": [
+    "/en/code/download/23325/MACD_Cleaner.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23325-macd-cleaner",
+  "saved_files": [
+    "MACD_Cleaner.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "22481",
+  "title": "Exp_XWPR_Histogram_Vol_Direct",
+  "short_description": "The trading system based on XWPR_Histogram_Vol_Direct indicator signals",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:18Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22481",
+  "files": [
+    "/en/code/download/22481/Exp_XWPR_Histogram_Vol_Direct.mq5",
+    "/en/code/download/22481/SmoothAlgorithms.mqh",
+    "/en/code/download/22481/TradeAlgorithms.mqh",
+    "/en/code/download/22481/XWPR_Histogram_Vol_Direct.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22481-exp-xwpr-histogram-vol-direct",
+  "saved_files": [
+    "Exp_XWPR_Histogram_Vol_Direct.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XWPR_Histogram_Vol_Direct.mq5"
+  ]
+}

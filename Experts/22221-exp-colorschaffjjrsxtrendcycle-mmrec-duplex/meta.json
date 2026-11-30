@@ -1,0 +1,26 @@
+{
+  "id": "22221",
+  "title": "Exp_ColorSchaffJJRSXTrendCycle_MMRec_Duplex",
+  "short_description": "Two identical trading systems (for long and short deals) based on the ColorSchaffJJRSXTrendCycle indicator signals that can be configured in different ways within a single EA with an ability to change the volume of a forthcoming trade depending on the results of the previous trades for this trading system.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T18:29Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22221",
+  "files": [
+    "/en/code/download/22221/Exp_ColorSchaffJJRSXTrendCycle_MMRec_Duplex.mq5",
+    "/en/code/download/22221/SmoothAlgorithms.mqh",
+    "/en/code/download/22221/TradeAlgorithms.mqh",
+    "/en/code/download/22221/ColorSchaffJJRSXTrendCycle.mq5",
+    "/en/code/download/22221/JJRSX.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22221-exp-colorschaffjjrsxtrendcycle-mmrec-duplex",
+  "saved_files": [
+    "Exp_ColorSchaffJJRSXTrendCycle_MMRec_Duplex.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorSchaffJJRSXTrendCycle.mq5",
+    "JJRSX.mq5"
+  ]
+}

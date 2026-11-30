@@ -1,0 +1,18 @@
+{
+  "id": "25009",
+  "title": "Explosion5",
+  "short_description": "Advisor scalper. Trading algorithm: Candle[0]> Candle[1] * 2. Taimeframe - 4H && Day.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-03-19T16:15Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25009",
+  "files": [
+    "/en/code/download/25009/Explosion.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/25009-explosion5",
+  "saved_files": [
+    "Explosion.mq5"
+  ]
+}

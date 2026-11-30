@@ -1,0 +1,18 @@
+{
+  "id": "45639",
+  "title": "RectangleTest",
+  "short_description": "The EA trades using the Rectangle, EMA and SMA indicators.",
+  "author": null,
+  "author_url": null,
+  "published": "2023-07-29T09:11Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/45639",
+  "files": [
+    "/en/code/download/45639/RectangleTest.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/45639-rectangletest",
+  "saved_files": [
+    "RectangleTest.mq5"
+  ]
+}

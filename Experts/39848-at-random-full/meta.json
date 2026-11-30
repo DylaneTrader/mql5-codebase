@@ -1,0 +1,18 @@
+{
+  "id": "39848",
+  "title": "At random Full",
+  "short_description": "The Expert Advisor is a joke: the position is opened randomly. Now there is a Stop Loss, Take Profit and much more",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-29T15:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39848",
+  "files": [
+    "/en/code/download/39848/At_random_Full.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/39848-at-random-full",
+  "saved_files": [
+    "At_random_Full.mq5"
+  ]
+}

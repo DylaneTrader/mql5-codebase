@@ -1,0 +1,20 @@
+{
+  "id": "35502",
+  "title": "Moving average breakout",
+  "short_description": "trending breakout",
+  "author": "traderonemax",
+  "author_url": "https://www.mql5.com/en/users/traderonemax",
+  "published": "2021-07-02T09:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35502",
+  "files": [
+    "/en/code/download/35502/M_A_break_mt5_buy.mq5",
+    "/en/code/download/35502/M_A_break_mt5_sell.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/35502-moving-average-breakout",
+  "saved_files": [
+    "M_A_break_mt5_buy.mq5",
+    "M_A_break_mt5_sell.mq5"
+  ]
+}

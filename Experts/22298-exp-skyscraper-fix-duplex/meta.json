@@ -1,0 +1,22 @@
+{
+  "id": "22298",
+  "title": "Exp_Skyscraper_Fix_Duplex",
+  "short_description": "Two identical trading systems (for long and short positions) based on the signals of the Skyscraper_Fix indicator, which can be configured in different ways within one Expert Advisor",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T18:24Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22298",
+  "files": [
+    "/en/code/download/22298/Exp_Skyscraper_Fix_Duplex.mq5",
+    "/en/code/download/22298/TradeAlgorithms.mqh",
+    "/en/code/download/22298/Skyscraper_Fix.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22298-exp-skyscraper-fix-duplex",
+  "saved_files": [
+    "Exp_Skyscraper_Fix_Duplex.mq5",
+    "TradeAlgorithms.mqh",
+    "Skyscraper_Fix.mq5"
+  ]
+}

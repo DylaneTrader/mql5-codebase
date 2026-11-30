@@ -1,0 +1,20 @@
+{
+  "id": "43441",
+  "title": "EA Frame",
+  "short_description": "Official example involve complex wrapper classes, Here is a simple one",
+  "author": "Si Jun Tan",
+  "author_url": "https://www.mql5.com/en/users/qingpingzhimo",
+  "published": "2023-03-24T07:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/43441",
+  "files": [
+    "/en/code/download/43441/500.mq5",
+    "/en/code/download/43441/BaseFrame.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/43441-ea-frame",
+  "saved_files": [
+    "500.mq5",
+    "BaseFrame.mqh"
+  ]
+}

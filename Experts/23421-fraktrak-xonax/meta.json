@@ -1,0 +1,18 @@
+{
+  "id": "23421",
+  "title": "Fraktrak xonax",
+  "short_description": "A trading system based on breaking through iFractals",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T08:48Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23421",
+  "files": [
+    "/en/code/download/23421/Fraktrak_xonax.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23421-fraktrak-xonax",
+  "saved_files": [
+    "Fraktrak_xonax.mq5"
+  ]
+}

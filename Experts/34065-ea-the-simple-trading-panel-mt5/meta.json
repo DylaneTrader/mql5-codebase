@@ -1,0 +1,18 @@
+{
+  "id": "34065",
+  "title": "EA - The Simple Trading Panel - MT5",
+  "short_description": "The simple trading panel is a trading tool that is very interesting because it will allow you to predefine your StopLoss and your TakeProfit in term of pips.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-03-22T19:36Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34065",
+  "files": [
+    "/en/code/download/34065/EA_TradingPanel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/34065-ea-the-simple-trading-panel-mt5",
+  "saved_files": [
+    "EA_TradingPanel.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "23441",
+  "title": "Exp_ColorPEMA_Digit_Tm_Plus",
+  "short_description": "A trading system based on the signals of indicator ColorPEMA_Digit with the possibility to set a fixed position holding time",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T08:50Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23441",
+  "files": [
+    "/en/code/download/23441/Exp_ColorPEMA_Digit_Tm_Plus.mq5",
+    "/en/code/download/23441/SmoothAlgorithms.mqh",
+    "/en/code/download/23441/TradeAlgorithms.mqh",
+    "/en/code/download/23441/ColorPEMA_Digit.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23441-exp-colorpema-digit-tm-plus",
+  "saved_files": [
+    "Exp_ColorPEMA_Digit_Tm_Plus.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorPEMA_Digit.mq5"
+  ]
+}

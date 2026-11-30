@@ -1,0 +1,18 @@
+{
+  "id": "43837",
+  "title": "Display trade history on charts (MT5)",
+  "short_description": "to display trade history files(.csv) on charts.",
+  "author": "ManiABLS",
+  "author_url": "https://www.mql5.com/en/users/maniabls",
+  "published": "2023-04-14T12:33Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/43837",
+  "files": [
+    "/en/code/download/43837/ShowHistoryOnChart-V1_1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/43837-display-trade-history-on-charts-mt5",
+  "saved_files": [
+    "ShowHistoryOnChart-V1_1.mq5"
+  ]
+}

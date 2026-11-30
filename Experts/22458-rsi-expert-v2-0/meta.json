@@ -1,0 +1,18 @@
+{
+  "id": "22458",
+  "title": "RSI_Expert_v2.0",
+  "short_description": "Expert Advisor based on iRSI (RSI) and iMA (Moving Average, MA).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-18T19:19Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22458",
+  "files": [
+    "/en/code/download/22458/RSI_Expert_v2_0.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22458-rsi-expert-v2-0",
+  "saved_files": [
+    "RSI_Expert_v2_0.mq5"
+  ]
+}

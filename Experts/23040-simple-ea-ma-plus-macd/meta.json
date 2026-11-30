@@ -1,0 +1,18 @@
+{
+  "id": "23040",
+  "title": "Simple EA MA plus MACD",
+  "short_description": "Brief description",
+  "author": null,
+  "author_url": null,
+  "published": "2018-11-20T12:48Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23040",
+  "files": [
+    "/en/code/download/23040/Simple_EA_MA_plus_MACD.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23040-simple-ea-ma-plus-macd",
+  "saved_files": [
+    "Simple_EA_MA_plus_MACD.mq5"
+  ]
+}

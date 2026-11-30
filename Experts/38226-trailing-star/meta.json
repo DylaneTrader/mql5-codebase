@@ -1,0 +1,20 @@
+{
+  "id": "38226",
+  "title": "Trailing Star",
+  "short_description": "Set Trailing Stop only when profit",
+  "author": "Vinh Pham Ngoc",
+  "author_url": "https://www.mql5.com/en/users/vinhgalaxys2-gmail",
+  "published": "2022-02-15T09:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/38226",
+  "files": [
+    "/en/code/download/38226/Trailing_Star_Point-v1_0.mq5",
+    "/en/code/download/38226/Trailing_Star_Price-v1_0.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/38226-trailing-star",
+  "saved_files": [
+    "Trailing_Star_Point-v1_0.mq5",
+    "Trailing_Star_Price-v1_0.mq5"
+  ]
+}

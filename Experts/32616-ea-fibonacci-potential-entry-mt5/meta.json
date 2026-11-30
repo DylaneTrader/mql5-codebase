@@ -1,0 +1,18 @@
+{
+  "id": "32616",
+  "title": "EA Fibonacci Potential Entry - MT5",
+  "short_description": "The 8 effective steps to build a robust day trading plan using Fibonacci retracement",
+  "author": null,
+  "author_url": null,
+  "published": "2020-12-23T23:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32616",
+  "files": [
+    "/en/code/download/32616/EA_PUB_FibonacciPotentialEntries.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/32616-ea-fibonacci-potential-entry-mt5",
+  "saved_files": [
+    "EA_PUB_FibonacciPotentialEntries.mq5"
+  ]
+}

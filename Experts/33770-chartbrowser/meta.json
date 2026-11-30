@@ -1,0 +1,22 @@
+{
+  "id": "33770",
+  "title": "ChartBrowser",
+  "short_description": "This is an utility which allows you to list all open charts, indicators, expert advisers, and scripts in alphabetic order, and switch between them.",
+  "author": "Stanislav Korotky",
+  "author_url": "https://www.mql5.com/en/users/marketeer",
+  "published": "2021-03-02T19:46Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33770",
+  "files": [
+    "/en/code/download/33770/ChartBrowser_bundle.mq5",
+    "/en/code/download/33770/ChartBrowser_mq5.zip",
+    "/en/code/download/33770/Expand2.csv",
+    "/en/code/download/33770/size10.csv",
+    "/en/code/download/33770/size6.csv"
+  ],
+  "category": "Experts",
+  "folder": "Experts/33770-chartbrowser",
+  "saved_files": [
+    "ChartBrowser_bundle.mq5"
+  ]
+}

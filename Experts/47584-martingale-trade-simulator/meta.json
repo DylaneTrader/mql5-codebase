@@ -1,0 +1,18 @@
+{
+  "id": "47584",
+  "title": "Martingale Trade Simulator",
+  "short_description": "a Simple Visual Strategy Tester / Manual Trade Training using Martingale.",
+  "author": "DADALI ARWALY",
+  "author_url": "https://www.mql5.com/en/users/drdz",
+  "published": "2023-12-09T14:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47584",
+  "files": [
+    "/en/code/download/47584/Martingale_Trade_Simulator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/47584-martingale-trade-simulator",
+  "saved_files": [
+    "Martingale_Trade_Simulator.mq5"
+  ]
+}

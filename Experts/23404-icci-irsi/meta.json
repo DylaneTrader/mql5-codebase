@@ -1,0 +1,22 @@
+{
+  "id": "23404",
+  "title": "iCCI iRSI",
+  "short_description": "A trading system based on two custom indicators: CCI Color Levels and RSI Custom Smoothing.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T08:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23404",
+  "files": [
+    "/en/code/download/23404/iCCI_iRSI.mq5",
+    "/en/code/download/23404/CCI_Color_Levels.mq5",
+    "/en/code/download/23404/RSI_Custom_Smoothing.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23404-icci-irsi",
+  "saved_files": [
+    "iCCI_iRSI.mq5",
+    "CCI_Color_Levels.mq5",
+    "RSI_Custom_Smoothing.mq5"
+  ]
+}

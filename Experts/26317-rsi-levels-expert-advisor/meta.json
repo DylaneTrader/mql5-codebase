@@ -1,0 +1,18 @@
+{
+  "id": "26317",
+  "title": "RSI Levels Expert Advisor",
+  "short_description": "Classic trading strategy based on RSI levels. Buys when RSI is oversold and sells when RSI is overbought. This expert advisor is designed with visual strategy builder - Mission Automate. Code is generated automatically. More info: https://www.mql5.com/en/articles/4951",
+  "author": "Andrey Barinov",
+  "author_url": "https://www.mql5.com/en/users/wahoo",
+  "published": "2019-08-10T06:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26317",
+  "files": [
+    "/en/code/download/26317/RSI_Levels.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/26317-rsi-levels-expert-advisor",
+  "saved_files": [
+    "RSI_Levels.mq5"
+  ]
+}

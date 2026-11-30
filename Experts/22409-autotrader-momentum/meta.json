@@ -1,0 +1,18 @@
+{
+  "id": "22409",
+  "title": "Autotrader Momentum",
+  "short_description": "The Expert Advisor compares Close prices",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T18:03Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22409",
+  "files": [
+    "/en/code/download/22409/Autotrader_Momentum.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22409-autotrader-momentum",
+  "saved_files": [
+    "Autotrader_Momentum.mq5"
+  ]
+}

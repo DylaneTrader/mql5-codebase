@@ -1,0 +1,18 @@
+{
+  "id": "25774",
+  "title": "GbpChf",
+  "short_description": "Advisor for trading Gbp/Chf. Algorithm for bar opening prices. Timeframe H1.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-06-09T15:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25774",
+  "files": [
+    "/en/code/download/25774/GbpChf.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/25774-gbpchf",
+  "saved_files": [
+    "GbpChf.mq5"
+  ]
+}

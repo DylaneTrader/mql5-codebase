@@ -1,0 +1,18 @@
+{
+  "id": "22465",
+  "title": "Two PerBar",
+  "short_description": "Simultaneous opening of two oppositely directed positions",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-18T19:19Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22465",
+  "files": [
+    "/en/code/download/22465/Two_PerBar_.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22465-two-perbar",
+  "saved_files": [
+    "Two_PerBar_.mq5"
+  ]
+}

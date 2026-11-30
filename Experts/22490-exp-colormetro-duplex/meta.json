@@ -1,0 +1,22 @@
+{
+  "id": "22490",
+  "title": "Exp_ColorMETRO_Duplex",
+  "short_description": "Two identical trading systems (for long and short positions) based on the signals of the ColorMETRO indicator, which can be configured in different ways within one Expert Advisor",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:18Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22490",
+  "files": [
+    "/en/code/download/22490/Exp_ColorMETRO_Duplex.mq5",
+    "/en/code/download/22490/TradeAlgorithms.mqh",
+    "/en/code/download/22490/ColorMETRO.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22490-exp-colormetro-duplex",
+  "saved_files": [
+    "Exp_ColorMETRO_Duplex.mq5",
+    "TradeAlgorithms.mqh",
+    "ColorMETRO.mq5"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "27286",
+  "title": "MultiMartin",
+  "short_description": "This is a multi-currency expert adviser based on reversal strategy with martingale. Original idea is taken from ExpMartin for MT4.",
+  "author": "Stanislav Korotky",
+  "author_url": "https://www.mql5.com/en/users/marketeer",
+  "published": "2019-12-05T22:13Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27286",
+  "files": [
+    "/en/code/download/27286/MT4Account.mqh",
+    "/en/code/download/27286/MT4MarketInfo.mqh",
+    "/en/code/download/27286/MT4Mode.mqh",
+    "/en/code/download/27286/MT4Orders.mqh",
+    "/en/code/download/27286/MT4Time.mqh",
+    "/en/code/download/27286/MultiMartin.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/27286-multimartin",
+  "saved_files": [
+    "MT4Account.mqh",
+    "MT4MarketInfo.mqh",
+    "MT4Mode.mqh",
+    "MT4Orders.mqh",
+    "MT4Time.mqh",
+    "MultiMartin.mq5"
+  ]
+}

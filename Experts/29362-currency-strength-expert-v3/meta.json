@@ -1,0 +1,18 @@
+{
+  "id": "29362",
+  "title": "Currency Strength Expert v3",
+  "short_description": "This Multicurrency EA is based on Currency Strength Indicator.",
+  "author": "DADALI ARWALY",
+  "author_url": "https://www.mql5.com/en/users/drdz",
+  "published": "2020-05-24T17:07Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29362",
+  "files": [
+    "/en/code/download/29362/Currency_Strength_EA_3_0.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/29362-currency-strength-expert-v3",
+  "saved_files": [
+    "Currency_Strength_EA_3_0.mq5"
+  ]
+}

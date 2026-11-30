@@ -1,0 +1,24 @@
+{
+  "id": "21953",
+  "title": "Exp_XRSI_Histogram_Vol",
+  "short_description": "The trading system based on the signals of the XRSI_Histogram_Vol indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T16:01Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21953",
+  "files": [
+    "/en/code/download/21953/Exp_XRSI_Histogram_Vol.mq5",
+    "/en/code/download/21953/SmoothAlgorithms.mqh",
+    "/en/code/download/21953/TradeAlgorithms.mqh",
+    "/en/code/download/21953/XRSI_Histogram_Vol.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21953-exp-xrsi-histogram-vol",
+  "saved_files": [
+    "Exp_XRSI_Histogram_Vol.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XRSI_Histogram_Vol.mq5"
+  ]
+}

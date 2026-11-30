@@ -1,0 +1,18 @@
+{
+  "id": "23443",
+  "title": "Breakdown catcher",
+  "short_description": "Working with pending Stop orders",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T08:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23443",
+  "files": [
+    "/en/code/download/23443/Breakdown_catcher.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23443-breakdown-catcher",
+  "saved_files": [
+    "Breakdown_catcher.mq5"
+  ]
+}

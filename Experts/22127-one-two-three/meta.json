@@ -1,0 +1,18 @@
+{
+  "id": "22127",
+  "title": "One Two Three",
+  "short_description": "The trading system defines flat/trend using iChaikin (Chaikin Oscillator, CHO) indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T18:39Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22127",
+  "files": [
+    "/en/code/download/22127/One_Two_Three.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22127-one-two-three",
+  "saved_files": [
+    "One_Two_Three.mq5"
+  ]
+}

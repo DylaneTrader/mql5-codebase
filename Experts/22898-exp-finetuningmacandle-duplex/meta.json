@@ -1,0 +1,22 @@
+{
+  "id": "22898",
+  "title": "Exp_FineTuningMACandle_Duplex",
+  "short_description": "Two identical trading systems (for long and short positions) based on the signals of the FineTuningMACandle indicator, which can be configured in different ways within one Expert Advisor",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:55Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22898",
+  "files": [
+    "/en/code/download/22898/Exp_FineTuningMACandle_Duplex.mq5",
+    "/en/code/download/22898/TradeAlgorithms.mqh",
+    "/en/code/download/22898/FineTuningMACandle.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22898-exp-finetuningmacandle-duplex",
+  "saved_files": [
+    "Exp_FineTuningMACandle_Duplex.mq5",
+    "TradeAlgorithms.mqh",
+    "FineTuningMACandle.mq5"
+  ]
+}

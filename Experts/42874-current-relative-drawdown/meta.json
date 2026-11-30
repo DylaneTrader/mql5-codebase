@@ -1,0 +1,18 @@
+{
+  "id": "42874",
+  "title": "Current Relative Drawdown",
+  "short_description": "The DD_Relative function calculates the drawdown (relative loss) of the current trading account in percentage. To do this, it uses the Current_LossOrProfit() function to get the current profit or loss for all open positions and divides it by the current account balance. The result is rounded to two decimal places and displayed in the chart comment. The Current_LossOrProfit() function loops through all open positions in the account and adds the commission, swap, and current profit or loss for each position. The result is rounded to two decimal places and returned as the current profit or loss of all open positions.",
+  "author": "Manuel Gonzales",
+  "author_url": "https://www.mql5.com/en/users/neverwolf",
+  "published": "2023-02-16T19:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/42874",
+  "files": [
+    "/en/code/download/42874/DD_Relative.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/42874-current-relative-drawdown",
+  "saved_files": [
+    "DD_Relative.mq5"
+  ]
+}

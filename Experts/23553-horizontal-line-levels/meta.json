@@ -1,0 +1,18 @@
+{
+  "id": "23553",
+  "title": "Horizontal Line Levels",
+  "short_description": "Signal (Alert) at crossing horizontal line by the price",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T09:02Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23553",
+  "files": [
+    "/en/code/download/23553/Horizontal_Line_Levels.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23553-horizontal-line-levels",
+  "saved_files": [
+    "Horizontal_Line_Levels.mq5"
+  ]
+}

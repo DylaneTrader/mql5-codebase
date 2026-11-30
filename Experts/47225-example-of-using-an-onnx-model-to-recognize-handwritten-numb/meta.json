@@ -1,0 +1,19 @@
+{
+  "id": "47225",
+  "title": "Example of using an ONNX model to recognize handwritten numbers",
+  "short_description": "This Expert Advisor does not trade. A simple panel, implemented using the standard Canvas library, allows you to draw digits with the mouse. The trained mnist.onnx model is used to recognize the digits.",
+  "author": "Slava",
+  "author_url": "https://www.mql5.com/en/users/stringo",
+  "published": "2023-11-23T14:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47225",
+  "files": [
+    "/en/code/download/47225/mnist.onnx",
+    "/en/code/download/47225/TestMnistOnnx.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/47225-example-of-using-an-onnx-model-to-recognize-handwritten-numb",
+  "saved_files": [
+    "TestMnistOnnx.mq5"
+  ]
+}

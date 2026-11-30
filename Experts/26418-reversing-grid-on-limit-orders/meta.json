@@ -1,0 +1,18 @@
+{
+  "id": "26418",
+  "title": "Reversing Grid on Limit orders",
+  "short_description": "Grid system with limit orders. This expert advisor is designed with visual strategy builder - Mission Automate. Code is generated automatically. More info: https://www.mql5.com/en/articles/4951",
+  "author": "Andrey Barinov",
+  "author_url": "https://www.mql5.com/en/users/wahoo",
+  "published": "2019-08-19T08:44Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26418",
+  "files": [
+    "/en/code/download/26418/Grid.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/26418-reversing-grid-on-limit-orders",
+  "saved_files": [
+    "Grid.mq5"
+  ]
+}

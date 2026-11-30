@@ -1,0 +1,18 @@
+{
+  "id": "22875",
+  "title": "BITEX.ONE MarketMaker",
+  "short_description": "The market maker robot for trading futures and swap cryptocurrency contracts",
+  "author": "Sergey Sitnikov",
+  "author_url": "https://www.mql5.com/en/users/johnyfol",
+  "published": "2018-12-28T12:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22875",
+  "files": [
+    "/en/code/download/22875/BITEX_ONE_MarketMaker.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22875-bitex-one-marketmaker",
+  "saved_files": [
+    "BITEX_ONE_MarketMaker.mq5"
+  ]
+}

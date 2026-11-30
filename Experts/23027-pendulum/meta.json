@@ -1,0 +1,18 @@
+{
+  "id": "23027",
+  "title": "Pendulum",
+  "short_description": "Pendulum. Constant opening of positions.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-11-20T12:48Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23027",
+  "files": [
+    "/en/code/download/23027/Pendulum.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23027-pendulum",
+  "saved_files": [
+    "Pendulum.mq5"
+  ]
+}

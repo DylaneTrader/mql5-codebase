@@ -1,0 +1,18 @@
+{
+  "id": "23595",
+  "title": "ADX MACD Deev",
+  "short_description": "An Expert Advisor based on indicators iADX (Average Directional Movement Index, ADX) and iMACD (Moving Average Convergence/Divergence, MACD)",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T09:07Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23595",
+  "files": [
+    "/en/code/download/23595/ADX_MACD_Deev.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23595-adx-macd-deev",
+  "saved_files": [
+    "ADX_MACD_Deev.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23445",
+  "title": "AutoSet SL TP",
+  "short_description": "An Expert Advisor for placing Stop Loss and Take Profit.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T08:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23445",
+  "files": [
+    "/en/code/download/23445/AutoSet_SL_TP.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23445-autoset-sl-tp",
+  "saved_files": [
+    "AutoSet_SL_TP.mq5"
+  ]
+}

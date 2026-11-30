@@ -1,0 +1,18 @@
+{
+  "id": "23201",
+  "title": "Day Trading PAMXA",
+  "short_description": "The strategy is based on two indicators calculated on two timeframes: iAO (Awesome Oscillator, AO) on the D1 TF and iStochastic (Stochastic Oscillator, Stoh) on H1.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-01-02T14:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23201",
+  "files": [
+    "/en/code/download/23201/Day_Trading_PAMXA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23201-day-trading-pamxa",
+  "saved_files": [
+    "Day_Trading_PAMXA.mq5"
+  ]
+}

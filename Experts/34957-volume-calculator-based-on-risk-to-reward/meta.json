@@ -1,0 +1,18 @@
+{
+  "id": "34957",
+  "title": "Volume Calculator Based on Risk To Reward",
+  "short_description": "This EA can Calculate each trade volume base on received TP and SL Prices and Risk percent of account in each trade.",
+  "author": "mobinzkr",
+  "author_url": "https://www.mql5.com/en/users/mobinzkr",
+  "published": "2021-05-28T13:24Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34957",
+  "files": [
+    "/en/code/download/34957/volcalculator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/34957-volume-calculator-based-on-risk-to-reward",
+  "saved_files": [
+    "volcalculator.mq5"
+  ]
+}

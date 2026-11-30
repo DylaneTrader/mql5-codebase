@@ -1,0 +1,18 @@
+{
+  "id": "23029",
+  "title": "BADX",
+  "short_description": "The Expert Advisor applies iADX (Average Directional Movement Index, ADX) and iBands (Bollinger Bands, BB) indicators",
+  "author": null,
+  "author_url": null,
+  "published": "2018-11-20T12:48Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23029",
+  "files": [
+    "/en/code/download/23029/BADX.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23029-badx",
+  "saved_files": [
+    "BADX.mq5"
+  ]
+}

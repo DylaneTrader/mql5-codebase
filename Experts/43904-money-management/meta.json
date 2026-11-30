@@ -1,0 +1,20 @@
+{
+  "id": "43904",
+  "title": "Money Management",
+  "short_description": "Close trades when the percentage profit or risk of the account is reached",
+  "author": "Chioma Obunadike",
+  "author_url": "https://www.mql5.com/en/users/chiomaobunadike",
+  "published": "2023-04-17T14:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/43904",
+  "files": [
+    "/en/code/download/43904/Money_manager_1_0.mq5",
+    "/en/code/download/43904/P_pro.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/43904-money-management",
+  "saved_files": [
+    "Money_manager_1_0.mq5",
+    "P_pro.mq5"
+  ]
+}

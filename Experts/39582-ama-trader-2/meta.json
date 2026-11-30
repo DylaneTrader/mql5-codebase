@@ -1,0 +1,18 @@
+{
+  "id": "39582",
+  "title": "AMA Trader 2",
+  "short_description": "Trading strategy based on the iAMA (Adaptive Moving Average, AMA) and iRSI (Relative Strength Index, RSI) indicator. Doubling the position at a loss (not Martingale!)",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-02T18:13Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39582",
+  "files": [
+    "/en/code/download/39582/AMA_Trader_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/39582-ama-trader-2",
+  "saved_files": [
+    "AMA_Trader_2.mq5"
+  ]
+}

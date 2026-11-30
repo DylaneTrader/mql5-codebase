@@ -1,0 +1,20 @@
+{
+  "id": "28156",
+  "title": "Copy Tick and History From MT4 to MT5 real time.",
+  "short_description": "You can copy the ticks and history from the MetaTrader 4 to MetaTrader 5",
+  "author": null,
+  "author_url": null,
+  "published": "2020-03-04T15:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/28156",
+  "files": [
+    "/en/code/download/28156/socket-library-mt4-mt5.mqh",
+    "/en/code/download/28156/test.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/28156-copy-tick-and-history-from-mt4-to-mt5-real-time",
+  "saved_files": [
+    "socket-library-mt4-mt5.mqh",
+    "test.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22142",
+  "title": "Rollback system",
+  "short_description": "Defining the channel width for a previous day.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T18:38Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22142",
+  "files": [
+    "/en/code/download/22142/Rollback_system.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22142-rollback-system",
+  "saved_files": [
+    "Rollback_system.mq5"
+  ]
+}

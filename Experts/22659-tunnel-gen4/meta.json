@@ -1,0 +1,18 @@
+{
+  "id": "22659",
+  "title": "Tunnel gen4",
+  "short_description": "Grid of market positions. Martingale.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-28T13:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22659",
+  "files": [
+    "/en/code/download/22659/Tunnel_gen4.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22659-tunnel-gen4",
+  "saved_files": [
+    "Tunnel_gen4.mq5"
+  ]
+}

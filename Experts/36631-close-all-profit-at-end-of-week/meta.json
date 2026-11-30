@@ -1,0 +1,18 @@
+{
+  "id": "36631",
+  "title": "Close all profit at end of week",
+  "short_description": "This code use close all profit at end of week for currency pair",
+  "author": "Mr Anucha Maneeyotin",
+  "author_url": "https://www.mql5.com/en/users/tungman",
+  "published": "2021-09-30T11:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36631",
+  "files": [
+    "/en/code/download/36631/Closeprofitendofweek.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/36631-close-all-profit-at-end-of-week",
+  "saved_files": [
+    "Closeprofitendofweek.mq5"
+  ]
+}

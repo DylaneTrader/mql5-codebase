@@ -1,0 +1,18 @@
+{
+  "id": "29797",
+  "title": "custom trail-stop by MA - update 4",
+  "short_description": "this is my first try at creating an EA from ground up - update 4",
+  "author": "scur",
+  "author_url": "https://www.mql5.com/en/users/scur",
+  "published": "2020-06-21T02:30Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29797",
+  "files": [
+    "/en/code/download/29797/my_ts15.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/29797-custom-trail-stop-by-ma-update-4",
+  "saved_files": [
+    "my_ts15.mq5"
+  ]
+}

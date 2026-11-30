@@ -1,0 +1,18 @@
+{
+  "id": "33120",
+  "title": "Spread Informer",
+  "short_description": "This EA collects information about the spread and shows the statistics on the chart. When the EA ends its working, it prints all statistics to the Journal, which can be useful for the Strategy Tester.",
+  "author": "Marat Sultanov",
+  "author_url": "https://www.mql5.com/en/users/progid",
+  "published": "2021-01-20T14:05Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33120",
+  "files": [
+    "/en/code/download/33120/Spread_Informer_v1_02.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/33120-spread-informer",
+  "saved_files": [
+    "Spread_Informer_v1_02.mq5"
+  ]
+}

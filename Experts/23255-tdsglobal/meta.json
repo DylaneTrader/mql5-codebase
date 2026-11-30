@@ -1,0 +1,18 @@
+{
+  "id": "23255",
+  "title": "TDSGlobal",
+  "short_description": "The Expert Advisor operates using pending Buy limit and Sell limit orders. It uses High and Low of the D1 timeframe (bars #1 and #2)",
+  "author": null,
+  "author_url": null,
+  "published": "2019-01-02T14:39Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23255",
+  "files": [
+    "/en/code/download/23255/TDSGlobal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23255-tdsglobal",
+  "saved_files": [
+    "TDSGlobal.mq5"
+  ]
+}

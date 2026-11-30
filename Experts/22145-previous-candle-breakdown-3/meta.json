@@ -1,0 +1,18 @@
+{
+  "id": "22145",
+  "title": "Previous Candle Breakdown 3",
+  "short_description": "\"Previous Candle Breakdown\" Expert Advisor.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-10-25T18:38Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22145",
+  "files": [
+    "/en/code/download/22145/Previous_Candle_Breakdown_3.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22145-previous-candle-breakdown-3",
+  "saved_files": [
+    "Previous_Candle_Breakdown_3.mq5"
+  ]
+}

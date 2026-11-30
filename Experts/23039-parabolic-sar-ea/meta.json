@@ -1,0 +1,18 @@
+{
+  "id": "23039",
+  "title": "Parabolic SAR EA",
+  "short_description": "The Expert Advisor follows iSAR (Parabolic SAR) indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-11-20T12:48Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23039",
+  "files": [
+    "/en/code/download/23039/Parabolic_SAR_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23039-parabolic-sar-ea",
+  "saved_files": [
+    "Parabolic_SAR_EA.mq5"
+  ]
+}

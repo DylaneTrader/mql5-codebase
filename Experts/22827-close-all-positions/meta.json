@@ -1,0 +1,18 @@
+{
+  "id": "22827",
+  "title": "Close all positions",
+  "short_description": "Closing positions when reaching a profit level",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-12-28T12:57Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22827",
+  "files": [
+    "/en/code/download/22827/Close_all_positions.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22827-close-all-positions",
+  "saved_files": [
+    "Close_all_positions.mq5"
+  ]
+}

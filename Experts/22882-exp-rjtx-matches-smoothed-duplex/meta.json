@@ -1,0 +1,24 @@
+{
+  "id": "22882",
+  "title": "Exp_RJTX_Matches_Smoothed_Duplex",
+  "short_description": "Two identical trading systems (for long and short positions) based on the signals of indicator RJTX_Matches_Smoothed, which can be configured in different ways within one Expert Advisor",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22882",
+  "files": [
+    "/en/code/download/22882/Exp_RJTX_Matches_Smoothed_Duplex.mq5",
+    "/en/code/download/22882/SmoothAlgorithms.mqh",
+    "/en/code/download/22882/TradeAlgorithms.mqh",
+    "/en/code/download/22882/RJTX_Matches_Smoothed.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22882-exp-rjtx-matches-smoothed-duplex",
+  "saved_files": [
+    "Exp_RJTX_Matches_Smoothed_Duplex.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "RJTX_Matches_Smoothed.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "46339",
+  "title": "Advisor Based on RSI and Martingale",
+  "short_description": "\"This advisor uses the RSI indicator to determine optimal entry and exit points in the market. A unique feature of the advisor is its martingale strategy, which allows for position reversal with an increased lot size during market reversals. The advisor offers flexible trading time settings: you can set a working time range and disable trading during specific hours to filter out news events.\"",
+  "author": "Yury Smagin",
+  "author_url": "https://www.mql5.com/en/users/daodzin",
+  "published": "2023-09-12T13:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/46339",
+  "files": [
+    "/en/code/download/46339/RSI4Martingale1_5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/46339-advisor-based-on-rsi-and-martingale",
+  "saved_files": [
+    "RSI4Martingale1_5.mq5"
+  ]
+}

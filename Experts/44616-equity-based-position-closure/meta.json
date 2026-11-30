@@ -1,0 +1,18 @@
+{
+  "id": "44616",
+  "title": "Equity-based Position Closure",
+  "short_description": "Explore the implementation of equity-based position closure in your trading bot, where positions are closed automatically when the equity reaches a certain percentage threshold.",
+  "author": "POCKETSQUARE CONSULTING PRIVATE LIMITED",
+  "author_url": "https://www.mql5.com/en/users/kishorekiruba",
+  "published": "2023-05-27T05:53Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/44616",
+  "files": [
+    "/en/code/download/44616/Equity-based_Position_Closure.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/44616-equity-based-position-closure",
+  "saved_files": [
+    "Equity-based_Position_Closure.mq5"
+  ]
+}

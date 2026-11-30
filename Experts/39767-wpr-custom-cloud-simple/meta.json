@@ -1,0 +1,20 @@
+{
+  "id": "39767",
+  "title": "WPR Custom Cloud Simple",
+  "short_description": "A simple trading system using the custom indicator \"WPR Custom Cloud\"",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-22T15:16Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39767",
+  "files": [
+    "/en/code/download/39767/WPR_Custom_Cloud.mq5",
+    "/en/code/download/39767/WPR_Custom_Cloud_Simple.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/39767-wpr-custom-cloud-simple",
+  "saved_files": [
+    "WPR_Custom_Cloud.mq5",
+    "WPR_Custom_Cloud_Simple.mq5"
+  ]
+}

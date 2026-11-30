@@ -1,0 +1,18 @@
+{
+  "id": "33903",
+  "title": "Display open positions total stoploss and takeprofit value MT5",
+  "short_description": "This is a MT5 expert advisor which displays the total stoploss and takeprofit value for open positions.",
+  "author": "mfx123",
+  "author_url": "https://www.mql5.com/en/users/mfx123",
+  "published": "2021-03-11T13:17Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33903",
+  "files": [
+    "/en/code/download/33903/Display_total_StopLoss_and_TakeProfit_value.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/33903-display-open-positions-total-stoploss-and-takeprofit-value-m",
+  "saved_files": [
+    "Display_total_StopLoss_and_TakeProfit_value.mq5"
+  ]
+}

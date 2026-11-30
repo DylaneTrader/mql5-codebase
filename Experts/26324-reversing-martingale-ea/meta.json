@@ -1,0 +1,18 @@
+{
+  "id": "26324",
+  "title": "Reversing Martingale EA",
+  "short_description": "Very popular but dangerous strategy which doubles the stakes after each loosing trade. Finally, if there is enough margin it will reverse into the direction of the current price move and will eventually close in profit. This expert advisor is designed with visual strategy builder - Mission Automate. Code is generated automatically. More info: https://www.mql5.com/en/articles/4951",
+  "author": "Andrey Barinov",
+  "author_url": "https://www.mql5.com/en/users/wahoo",
+  "published": "2019-08-11T04:37Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26324",
+  "files": [
+    "/en/code/download/26324/Reversing_Martingale.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/26324-reversing-martingale-ea",
+  "saved_files": [
+    "Reversing_Martingale.mq5"
+  ]
+}

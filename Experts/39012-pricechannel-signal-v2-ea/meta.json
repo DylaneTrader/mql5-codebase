@@ -1,0 +1,20 @@
+{
+  "id": "39012",
+  "title": "PriceChannel_Signal_v2 EA",
+  "short_description": "The EA works on the signals of the custom indicator 'PriceChannel_Signal_v2' ( https://www.mql5.com/en/forum/173249/page132#comment_15924070 )",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-04-15T18:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39012",
+  "files": [
+    "/en/code/download/39012/PriceChannel_Signal_v2.mq5",
+    "/en/code/download/39012/PriceChannel_Signal_v2_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/39012-pricechannel-signal-v2-ea",
+  "saved_files": [
+    "PriceChannel_Signal_v2.mq5",
+    "PriceChannel_Signal_v2_EA.mq5"
+  ]
+}

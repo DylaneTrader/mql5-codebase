@@ -1,0 +1,24 @@
+{
+  "id": "22607",
+  "title": "Exp_XBullsBearsEyes_Vol_Direct",
+  "short_description": "The trading system based on XBullsBearsEyes_Vol_Direct indicator signals",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:10Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22607",
+  "files": [
+    "/en/code/download/22607/Exp_XBullsBearsEyes_Vol_Direct.mq5",
+    "/en/code/download/22607/SmoothAlgorithms.mqh",
+    "/en/code/download/22607/TradeAlgorithms.mqh",
+    "/en/code/download/22607/XBullsBearsEyes_Vol_Direct.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22607-exp-xbullsbearseyes-vol-direct",
+  "saved_files": [
+    "Exp_XBullsBearsEyes_Vol_Direct.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XBullsBearsEyes_Vol_Direct.mq5"
+  ]
+}

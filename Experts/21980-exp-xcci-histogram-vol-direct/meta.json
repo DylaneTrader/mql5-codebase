@@ -1,0 +1,24 @@
+{
+  "id": "21980",
+  "title": "Exp_XCCI_Histogram_Vol_Direct",
+  "short_description": "The trading system based on XCCI_Histogram_Vol_Direct indicator signals",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T15:51Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21980",
+  "files": [
+    "/en/code/download/21980/Exp_XCCI_Histogram_Vol_Direct.mq5",
+    "/en/code/download/21980/SmoothAlgorithms.mqh",
+    "/en/code/download/21980/TradeAlgorithms.mqh",
+    "/en/code/download/21980/XCCI_Histogram_Vol_Direct.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21980-exp-xcci-histogram-vol-direct",
+  "saved_files": [
+    "Exp_XCCI_Histogram_Vol_Direct.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XCCI_Histogram_Vol_Direct.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "39591",
+  "title": "DeMarker Pending 2_5",
+  "short_description": "Finalization of previous version. Now, when opening a 'SELL' position, we immediately close all 'BUY' positions and vice versa: when opening a 'BUY' position, we immediately close all 'SELL' positions",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-03T14:45Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39591",
+  "files": [
+    "/en/code/download/39591/DeMarker_Pending_2_5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/39591-demarker-pending-2-5",
+  "saved_files": [
+    "DeMarker_Pending_2_5.mq5"
+  ]
+}

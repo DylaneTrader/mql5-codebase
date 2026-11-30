@@ -1,0 +1,20 @@
+{
+  "id": "22578",
+  "title": "MAMy Expert",
+  "short_description": "MAMy v.3 indicator-based EA",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-18T19:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22578",
+  "files": [
+    "/en/code/download/22578/MAMy_Expert.mq5",
+    "/en/code/download/22578/MAMy_v3.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22578-mamy-expert",
+  "saved_files": [
+    "MAMy_Expert.mq5",
+    "MAMy_v3.mq5"
+  ]
+}

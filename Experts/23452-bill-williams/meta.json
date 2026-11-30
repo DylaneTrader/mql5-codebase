@@ -1,0 +1,18 @@
+{
+  "id": "23452",
+  "title": "Bill Williams",
+  "short_description": "An Expert Advisor based on two indicators: iFractals (Fractals) and iAlligator (Alligator).",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T08:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23452",
+  "files": [
+    "/en/code/download/23452/Bill_Williams.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23452-bill-williams",
+  "saved_files": [
+    "Bill_Williams.mq5"
+  ]
+}

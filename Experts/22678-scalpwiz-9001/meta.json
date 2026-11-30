@@ -1,0 +1,18 @@
+{
+  "id": "22678",
+  "title": "ScalpWiz 9001",
+  "short_description": "An EA based on indicator iBands (Bollinger Bands, BB). It places pending Stop orders.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-28T13:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22678",
+  "files": [
+    "/en/code/download/22678/ScalpWiz_9001.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22678-scalpwiz-9001",
+  "saved_files": [
+    "ScalpWiz_9001.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "26315",
+  "title": "Classic 2 Moving Averages crossover EA",
+  "short_description": "Classic and one of the most popular trading strategies based on 2 moving averages crossover. This expert advisor is designed with visual strategy builder - Mission Automate. Code is generated automatically. More info: https://www.mql5.com/en/articles/4951",
+  "author": "Andrey Barinov",
+  "author_url": "https://www.mql5.com/en/users/wahoo",
+  "published": "2019-08-09T11:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26315",
+  "files": [
+    "/en/code/download/26315/Moving_Averages.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/26315-classic-2-moving-averages-crossover-ea",
+  "saved_files": [
+    "Moving_Averages.mq5"
+  ]
+}

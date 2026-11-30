@@ -1,0 +1,20 @@
+{
+  "id": "44079",
+  "title": "Expert Advisor for Opening Multiple Buy and Sell Orders Based on User Input",
+  "short_description": "This MT5 Expert Advisor opens multiple buy and sell orders based on user input, featuring a simple interface with Buy and Sell buttons. The EA calculates lot size, checks the spread against slippage, and places orders accordingly. It is essential to test this EA in a demo account before using it in live trading.",
+  "author": null,
+  "author_url": null,
+  "published": "2023-04-26T15:42Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/44079",
+  "files": [
+    "/en/code/download/44079/multi.mq5",
+    "/en/code/download/44079/MultiOrdersExpert.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/44079-expert-advisor-for-opening-multiple-buy-and-sell-orders-base",
+  "saved_files": [
+    "multi.mq5",
+    "MultiOrdersExpert.mq5"
+  ]
+}

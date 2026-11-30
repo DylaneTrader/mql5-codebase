@@ -1,0 +1,18 @@
+{
+  "id": "31843",
+  "title": "Strategy - Set And Forget (with Alerting system) - MT5",
+  "short_description": "This strategy is the well known set & forget with the ALERTING system. It is very useful on different trading scenarios. I urge you guys to always use trading tools that will make your live easier. So instead of watching the charts and the time and all day long, you can use this indicator that will watch the charts for you.",
+  "author": null,
+  "author_url": null,
+  "published": "2020-11-08T23:39Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/31843",
+  "files": [
+    "/en/code/download/31843/AlertingSystem.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/31843-strategy-set-and-forget-with-alerting-system-mt5",
+  "saved_files": [
+    "AlertingSystem.mq5"
+  ]
+}

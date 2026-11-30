@@ -1,0 +1,18 @@
+{
+  "id": "35461",
+  "title": "OnTester Commission Calculator",
+  "short_description": "Calculates Brokerage, Commission or Slippage based on the Input on the strategy Tester",
+  "author": "Dark Ryd3r",
+  "author_url": "https://www.mql5.com/en/users/darkryd3r",
+  "published": "2021-06-30T05:21Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35461",
+  "files": [
+    "/en/code/download/35461/Commission_Calculator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/35461-ontester-commission-calculator",
+  "saved_files": [
+    "Commission_Calculator.mq5"
+  ]
+}

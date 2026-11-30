@@ -1,0 +1,22 @@
+{
+  "id": "23292",
+  "title": "Exp_ColorMaRsi-Trigger_MMRec_Duplex",
+  "short_description": "Two identical trading systems (for long and short deals) based on the ColorMaRsi-Trigger indicator signals that can be configured in different ways within a single EA with an ability to change the volume of a forthcoming trade depending on the results of the previous trades for this trading system.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23292",
+  "files": [
+    "/en/code/download/23292/Exp_ColorMaRsi-Trigger_MMRec_Duplex.mq5",
+    "/en/code/download/23292/TradeAlgorithms.mqh",
+    "/en/code/download/23292/ColorMaRsi-Trigger.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23292-exp-colormarsi-trigger-mmrec-duplex",
+  "saved_files": [
+    "Exp_ColorMaRsi-Trigger_MMRec_Duplex.mq5",
+    "TradeAlgorithms.mqh",
+    "ColorMaRsi-Trigger.mq5"
+  ]
+}

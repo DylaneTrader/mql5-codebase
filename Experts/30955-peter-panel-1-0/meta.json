@@ -1,0 +1,18 @@
+{
+  "id": "30955",
+  "title": "Peter Panel 1.0",
+  "short_description": "Trading panel that allows user to define levels of trade by simply dragging lines.",
+  "author": "Boris",
+  "author_url": "https://www.mql5.com/en/users/mokara",
+  "published": "2020-09-08T14:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30955",
+  "files": [
+    "/en/code/download/30955/PeterPanel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/30955-peter-panel-1-0",
+  "saved_files": [
+    "PeterPanel.mq5"
+  ]
+}

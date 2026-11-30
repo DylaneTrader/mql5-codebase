@@ -1,0 +1,18 @@
+{
+  "id": "41732",
+  "title": "Lazy Bot MT5 (Daily Breakout EA)",
+  "short_description": "- This Bot use stratery Breakout of Daily Bar, I tested for 3 Pair currency : GBPUSD, EURUSD, XAUUSD - Default setting is not sure the best, you can test for your parameter. - This is version for MT5 that convert from MT4 - this EA is best for broker low spread",
+  "author": "Nguyen Quoc Hung",
+  "author_url": "https://www.mql5.com/en/users/hungtthanh",
+  "published": "2022-12-13T17:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/41732",
+  "files": [
+    "/en/code/download/41732/LazyBot_MT5_V1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/41732-lazy-bot-mt5-daily-breakout-ea",
+  "saved_files": [
+    "LazyBot_MT5_V1.mq5"
+  ]
+}

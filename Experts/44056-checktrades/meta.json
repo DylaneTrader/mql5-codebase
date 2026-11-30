@@ -1,0 +1,18 @@
+{
+  "id": "44056",
+  "title": "CheckTrades",
+  "short_description": "This code initializes the necessary objects and input parameters, and defines a CheckTrades() function that calculates the risk and profit amounts based on the account balance and user input. It then iterates through open orders and checks if the current profit or loss meets the user-defined thresholds, and closes the position if necessary",
+  "author": null,
+  "author_url": null,
+  "published": "2023-04-25T05:44Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/44056",
+  "files": [
+    "/en/code/download/44056/check.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/44056-checktrades",
+  "saved_files": [
+    "check.mq5"
+  ]
+}

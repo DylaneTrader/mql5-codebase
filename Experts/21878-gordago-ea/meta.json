@@ -1,0 +1,18 @@
+{
+  "id": "21878",
+  "title": "Gordago EA",
+  "short_description": "The EA based on iMACD (Moving Average Convergence/Divergence, MACD) and iStochastic (Stochastic Oscillator).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T16:17Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21878",
+  "files": [
+    "/en/code/download/21878/Gordago_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21878-gordago-ea",
+  "saved_files": [
+    "Gordago_EA.mq5"
+  ]
+}

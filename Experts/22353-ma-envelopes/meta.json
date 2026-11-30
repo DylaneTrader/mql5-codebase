@@ -1,0 +1,18 @@
+{
+  "id": "22353",
+  "title": "MA Envelopes",
+  "short_description": "The Expert Advisor sets pending Buy limit and Stop limit orders.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T18:17Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22353",
+  "files": [
+    "/en/code/download/22353/MA_Envelopes.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22353-ma-envelopes",
+  "saved_files": [
+    "MA_Envelopes.mq5"
+  ]
+}

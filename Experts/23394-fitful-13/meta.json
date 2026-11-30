@@ -1,0 +1,18 @@
+{
+  "id": "23394",
+  "title": "FitFul 13",
+  "short_description": "The EA focuses on the OHLC of timeframe W1",
+  "author": null,
+  "author_url": null,
+  "published": "2019-02-07T08:46Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23394",
+  "files": [
+    "/en/code/download/23394/FitFul_13.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23394-fitful-13",
+  "saved_files": [
+    "FitFul_13.mq5"
+  ]
+}

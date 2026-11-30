@@ -1,0 +1,18 @@
+{
+  "id": "27546",
+  "title": "Testinator for testing massive combinations of trade setups",
+  "short_description": "Welcome to the Binary Testinator. The Purpose of this EA is for testing different Indicators to optimize a trade scenario. Everyone has an opinion on what is the best trade setup, and advice is never ending! Better if you test it out...",
+  "author": "Quint Boney",
+  "author_url": "https://www.mql5.com/en/users/qboney",
+  "published": "2020-01-06T07:46Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27546",
+  "files": [
+    "/en/code/download/27546/Testinator_v1_30a.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/27546-testinator-for-testing-massive-combinations-of-trade-setups",
+  "saved_files": [
+    "Testinator_v1_30a.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "39475",
+  "title": "Lotsizer",
+  "short_description": "Shows the optimal position size through a comment from a symbol chart based on a risk percentage on daily ATR, you can use either balance or equity.",
+  "author": "David Diez",
+  "author_url": "https://www.mql5.com/en/users/davidjdiez",
+  "published": "2022-05-24T11:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39475",
+  "files": [
+    "/en/code/download/39475/Lotsizer.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/39475-lotsizer",
+  "saved_files": [
+    "Lotsizer.mq5"
+  ]
+}

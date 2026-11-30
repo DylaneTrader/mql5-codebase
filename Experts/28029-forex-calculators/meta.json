@@ -1,0 +1,32 @@
+{
+  "id": "28029",
+  "title": "Forex Calculators",
+  "short_description": "Margin Calculator, Point Value Calculator, Position Size Calculator, Profit Calculator and Swap Calculator.",
+  "author": "amrali",
+  "author_url": "https://www.mql5.com/en/users/amrali",
+  "published": "2020-02-22T18:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/28029",
+  "files": [
+    "/en/code/download/28029/dummy.mq5",
+    "/en/code/download/28029/Functions.mqh",
+    "/en/code/download/28029/Margin_Calculator.mq5",
+    "/en/code/download/28029/Point_Value_Calculator.mq5",
+    "/en/code/download/28029/Position_Size_Calculator.mq5",
+    "/en/code/download/28029/Profit_Calculator.mq5",
+    "/en/code/download/28029/SpinEditDouble.mqh",
+    "/en/code/download/28029/Swap_Calculator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/28029-forex-calculators",
+  "saved_files": [
+    "dummy.mq5",
+    "Functions.mqh",
+    "Margin_Calculator.mq5",
+    "Point_Value_Calculator.mq5",
+    "Position_Size_Calculator.mq5",
+    "Profit_Calculator.mq5",
+    "SpinEditDouble.mqh",
+    "Swap_Calculator.mq5"
+  ]
+}

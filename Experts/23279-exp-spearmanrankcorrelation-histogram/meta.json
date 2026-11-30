@@ -1,0 +1,22 @@
+{
+  "id": "23279",
+  "title": "Exp_SpearmanRankCorrelation_Histogram",
+  "short_description": "The trading system based on SpearmanRankCorrelation_Histogram indicator signals",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:40Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23279",
+  "files": [
+    "/en/code/download/23279/Exp_SpearmanRankCorrelation_Histogram.mq5",
+    "/en/code/download/23279/TradeAlgorithms.mqh",
+    "/en/code/download/23279/SpearmanRankCorrelation_Histogram.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23279-exp-spearmanrankcorrelation-histogram",
+  "saved_files": [
+    "Exp_SpearmanRankCorrelation_Histogram.mq5",
+    "TradeAlgorithms.mqh",
+    "SpearmanRankCorrelation_Histogram.mq5"
+  ]
+}

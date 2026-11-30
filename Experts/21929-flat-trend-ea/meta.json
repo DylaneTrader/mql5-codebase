@@ -1,0 +1,20 @@
+{
+  "id": "21929",
+  "title": "Flat Trend EA",
+  "short_description": "EA based on FlatTrend indicator. You can also include working time.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T16:09Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21929",
+  "files": [
+    "/en/code/download/21929/Flat_Trend_EA.mq5",
+    "/en/code/download/21929/FlatTrend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21929-flat-trend-ea",
+  "saved_files": [
+    "Flat_Trend_EA.mq5",
+    "FlatTrend.mq5"
+  ]
+}

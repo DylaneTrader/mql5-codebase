@@ -1,0 +1,18 @@
+{
+  "id": "41973",
+  "title": "Samy Thuillier Trader Options Dérivées",
+  "short_description": "Parmis les 5% des traders les plus performant du desk ''Options Dérivées'' de la Société Générale. PnL 22MEUR entre 01/01/2022 au 27/12/2022",
+  "author": null,
+  "author_url": null,
+  "published": "2022-12-30T08:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/41973",
+  "files": [
+    "/en/code/download/41973/ThuillierTraderOption.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/41973-samy-thuillier-trader-options-derivees",
+  "saved_files": [
+    "ThuillierTraderOption.mq5"
+  ]
+}

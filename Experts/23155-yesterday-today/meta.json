@@ -1,0 +1,18 @@
+{
+  "id": "23155",
+  "title": "Yesterday Today",
+  "short_description": "Trading is based on the analysis of yesterday's OHLC with the current day value.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2019-01-02T14:31Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23155",
+  "files": [
+    "/en/code/download/23155/Yesterday_Today.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23155-yesterday-today",
+  "saved_files": [
+    "Yesterday_Today.mq5"
+  ]
+}

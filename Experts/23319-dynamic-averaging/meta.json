@@ -1,0 +1,18 @@
+{
+  "id": "23319",
+  "title": "Dynamic averaging",
+  "short_description": "The EA implements averaging of positions. The average iStdDev is calculated in a sliding window.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-01-02T14:26Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23319",
+  "files": [
+    "/en/code/download/23319/Dynamic_averaging.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23319-dynamic-averaging",
+  "saved_files": [
+    "Dynamic_averaging.mq5"
+  ]
+}
