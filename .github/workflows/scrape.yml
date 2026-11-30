@@ -2,9 +2,9 @@ name: Scrape MQL5 Code Base
 
 on:
   schedule:
-    # deux fois par jour : petits lots pour ne pas déclencher l'anti-bot de mql5.com
+    # une fois par jour : lots de 300 pour ne pas déclencher l'anti-bot de mql5.com
+    # (un run dure 1 à 3 h ; deux par jour doublaient la consommation d'Actions)
     - cron: "0 3 * * *"
-    - cron: "0 15 * * *"
   workflow_dispatch:
     inputs:
       max_new:
