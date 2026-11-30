@@ -1,0 +1,22 @@
+{
+  "id": "50198",
+  "title": "Beginner Programming: Moving Average Crossover with and without Martingale functionality",
+  "short_description": "Moving averages are useless. In fact, some argue that the best way to lose money for a beginner are MA-Price crossover strategies. But is it possible to make it work?",
+  "author": "Peter Mueller",
+  "author_url": "https://www.mql5.com/en/users/mullerp04",
+  "published": "2024-06-10T09:35Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50198",
+  "files": [
+    "/en/code/download/50198/MovingAverage.mq5",
+    "/en/code/download/50198/MovingAverageMartinGale.mq5",
+    "/en/code/download/50198/ImportantFunctions.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/50198-beginner-programming-moving-average-crossover-with-and-witho",
+  "saved_files": [
+    "MovingAverage.mq5",
+    "MovingAverageMartinGale.mq5",
+    "ImportantFunctions.mqh"
+  ]
+}

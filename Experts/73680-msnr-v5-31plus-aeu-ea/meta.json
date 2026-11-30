@@ -1,0 +1,18 @@
+{
+  "id": "73680",
+  "title": "MSNR v5.31Plus AEU EA",
+  "short_description": "MSNR v5.31Plus AEU EA is an Expert Advisor for MetaTrader 5 based on Malaysian SNR body levels, Smart Money reaction logic, liquidity sweep, MISS, engulfing confirmation, trendline confluence, QML, CRT and DOL target projection. The EA is designed for XAUUSD and works best on the M5 timeframe. It scans higher timeframes such as W1, D1, H4 and H1 to build important support and resistance zones, then waits for price action confirmation on the execution timeframe. Main features: - Malaysian SNR body-level detection. - Higher-timeframe support and resistance scan. - Liquidity sweep, MISS and engulfing confirmation. - Trendline, QML, breakout-retest and CRT logic. - Confluence cluster system. - Session filter for Asia, Europe and US trading hours. - Risk management by account percentage. - Partial close at selected R multiple. - Break-even and safety guard options. Recommended settings: Symbol: XAUUSD Timeframe: M5.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-06-05T06:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73680",
+  "files": [
+    "/en/code/download/73680/MSNR_v531Plus_AEU1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/73680-msnr-v5-31plus-aeu-ea",
+  "saved_files": [
+    "MSNR_v531Plus_AEU1.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79265",
+  "title": "G7 Pro Trade Manager and Prop Firm Equity Protector Auto-BE Trailing Stop 1-Click HUD)",
+  "short_description": "G7 Pro Trade Manager & Prop Firm Equity Protector is a professional on-chart trading assistant for manual traders and prop firm accounts (FTMO, FundedNext, The5ers). It features a clean obsidian HUD dashboard directly on the MT5 chart with 1-click execution, automated breakeven shield, dynamic trailing stop, and a daily loss circuit breaker to protect your funded account. Compatible with all pairs and accounts.",
+  "author": "Sophea Khin",
+  "author_url": "https://www.mql5.com/en/users/khinsophea",
+  "published": "2026-11-07T14:54Z",
+  "updated": "2026-11-20T07:33Z",
+  "url": "https://www.mql5.com/en/code/79265",
+  "files": [
+    "/en/code/download/79265/G7_Trade_Manager_Prop_Guard.mq5",
+    "/en/code/download/79265/G7_Trade_Manager_Screenshot_750x500.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79265-g7-pro-trade-manager-and-prop-firm-equity-protector-auto-be",
+  "saved_files": [
+    "G7_Trade_Manager_Prop_Guard.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "57157",
+  "title": "Indicator based on 2 MAs",
+  "short_description": "Good afternoon everyone) First time posting my code!!!",
+  "author": "Korollkov",
+  "author_url": "https://www.mql5.com/en/users/korollkov",
+  "published": "2025-06-02T11:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/57157",
+  "files": [
+    "/en/code/download/57157/atrTrader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/57157-indicator-based-on-2-mas",
+  "saved_files": [
+    "atrTrader.mq5"
+  ]
+}

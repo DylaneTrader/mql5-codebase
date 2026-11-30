@@ -1,0 +1,18 @@
+{
+  "id": "62713",
+  "title": "Tarantella",
+  "short_description": "Tarantella EA: Advanced grid trading system with hedging capabilities and Market Profile integration. Uses ADX trend filtering, Fibonacci-based grid spacing, and multi-layered entry conditions (RSI/ATR/volume) to execute trades only within Market Profile value areas. Features intelligent risk management including trailing stops, breakeven triggers, and partial hedge closing.",
+  "author": "Lupus Materia",
+  "author_url": "https://www.mql5.com/en/users/princethe",
+  "published": "2025-08-16T19:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62713",
+  "files": [
+    "/en/code/download/62713/TarantellaV1_37.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/62713-tarantella",
+  "saved_files": [
+    "TarantellaV1_37.mq5"
+  ]
+}

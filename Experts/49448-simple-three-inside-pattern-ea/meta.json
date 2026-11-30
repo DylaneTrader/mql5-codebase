@@ -1,0 +1,18 @@
+{
+  "id": "49448",
+  "title": "Simple_Three_Inside_Pattern_EA",
+  "short_description": "A simple Expert Advisor that trades when the price forms the \"Three From Within\" pattern.",
+  "author": "MrBrooklin",
+  "author_url": "https://www.mql5.com/en/users/mrbrooklin",
+  "published": "2025-11-09T13:11Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49448",
+  "files": [
+    "/en/code/download/49448/Simple_Three_Inside_Pattern_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49448-simple-three-inside-pattern-ea",
+  "saved_files": [
+    "Simple_Three_Inside_Pattern_EA.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "76333",
+  "title": "AAPL cfd - ORB strategy",
+  "short_description": "Using ORB strategy on AAPL cfd",
+  "author": "Andrew Pun Magar",
+  "author_url": "https://www.mql5.com/en/users/andrewmagar",
+  "published": "2026-08-19T20:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76333",
+  "files": [
+    "/en/code/download/76333/AAPL_Pro.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76333-aapl-cfd-orb-strategy",
+  "saved_files": [
+    "AAPL_Pro.mq5"
+  ]
+}

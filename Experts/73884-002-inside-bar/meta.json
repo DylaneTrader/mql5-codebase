@@ -1,0 +1,19 @@
+{
+  "id": "73884",
+  "title": "002 - Inside Bar",
+  "short_description": "Expert Advisor for testing the Inside Bar continuation hypothesis. The EA places pending orders in the direction of the Main Bar after a valid Inside Bar pattern is detected, with optional ATR and pattern quality filters.",
+  "author": "Sergey Ermolov",
+  "author_url": "https://www.mql5.com/en/users/dj_ermoloff",
+  "published": "2026-06-11T13:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73884",
+  "files": [
+    "/en/code/download/73884/002_-_Inside_Bar_-_Report.zip",
+    "/en/code/download/73884/002-Inside-Bar.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/73884-002-inside-bar",
+  "saved_files": [
+    "002-Inside-Bar.mq5"
+  ]
+}

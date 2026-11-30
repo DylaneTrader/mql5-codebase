@@ -1,0 +1,18 @@
+{
+  "id": "79986",
+  "title": "Risk Lot Line: lot size from a draggable stop loss",
+  "short_description": "Drag a stop-loss line and read the lot size for your risk. The loss per lot comes from OrderCalcProfit, so the size is right on metals, indices and cross pairs. Shows the real risk after rounding, the margin and an R-multiple take profit. Places no orders.",
+  "author": "Bayram Erhan Partal",
+  "author_url": "https://www.mql5.com/en/users/eropar",
+  "published": "2026-11-24T09:06Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79986",
+  "files": [
+    "/en/code/download/79986/RiskLotLine.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79986-risk-lot-line-lot-size-from-a-draggable-stop-loss",
+  "saved_files": [
+    "RiskLotLine.mq5"
+  ]
+}

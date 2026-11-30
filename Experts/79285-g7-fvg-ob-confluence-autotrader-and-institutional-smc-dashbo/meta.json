@@ -1,0 +1,19 @@
+{
+  "id": "79285",
+  "title": "G7 FVG OB Confluence AutoTrader and Institutional SMC Dashboard",
+  "short_description": "Smart Money Concepts (SMC) Expert Advisor and on-chart analysis utility for MetaTrader 5 that detects overlapping M15 Order Blocks and Fair Value Gaps with real-time confluence scoring and daily drawdown protection.",
+  "author": "Sophea Khin",
+  "author_url": "https://www.mql5.com/en/users/khinsophea",
+  "published": "2026-11-08T02:57Z",
+  "updated": "2026-11-20T07:29Z",
+  "url": "https://www.mql5.com/en/code/79285",
+  "files": [
+    "/en/code/download/79285/Screenshot_2026-11-08_081621.png",
+    "/en/code/download/79285/G7_FVG_OB_Confluence_AutoTrader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79285-g7-fvg-ob-confluence-autotrader-and-institutional-smc-dashbo",
+  "saved_files": [
+    "G7_FVG_OB_Confluence_AutoTrader.mq5"
+  ]
+}

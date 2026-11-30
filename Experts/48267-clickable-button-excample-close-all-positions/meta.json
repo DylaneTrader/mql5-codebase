@@ -1,0 +1,18 @@
+{
+  "id": "48267",
+  "title": "Clickable button excample (close all positions)",
+  "short_description": "An example of adding buttons for your advisors. In this example, a button has been implemented to close all active positions for all instruments. In addition to the button event processing functionality, methods for closing positions relative to the symbol name and counting the number of positions relative to the symbol name are also implemented.",
+  "author": "Aleksandr Davydov",
+  "author_url": "https://www.mql5.com/en/users/etrid",
+  "published": "2025-12-08T13:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48267",
+  "files": [
+    "/en/code/download/48267/EtridButtonExcemple.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/48267-clickable-button-excample-close-all-positions",
+  "saved_files": [
+    "EtridButtonExcemple.mq5"
+  ]
+}

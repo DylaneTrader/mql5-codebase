@@ -1,0 +1,19 @@
+{
+  "id": "76518",
+  "title": "Basket Protective Close",
+  "short_description": "Closes a basket of positions when its floating loss reaches a limit set as fixed money, a percent of balance, or a percent of equity. Scope filters by symbol or magic numbers, optional profit target, safe non blocking retries.",
+  "author": "Judi Gosal",
+  "author_url": "https://www.mql5.com/en/users/priscilla_william2",
+  "published": "2026-08-24T06:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76518",
+  "files": [
+    "/en/code/download/76518/BasketProtectiveClose.mq5",
+    "/en/code/download/76518/screenshot-735x490.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76518-basket-protective-close",
+  "saved_files": [
+    "BasketProtectiveClose.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "63316",
+  "title": "Risk Calculator",
+  "short_description": "Instantly calculate the profit and loss potential of your trades directly on the chart. An essential tool for agile and precise risk management.",
+  "author": "Jhonatan Wilson Dos Santos De Morais",
+  "author_url": "https://www.mql5.com/en/users/jhonatanmorais",
+  "published": "2025-09-03T06:01Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63316",
+  "files": [
+    "/en/code/download/63316/Risk_Calculator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/63316-risk-calculator",
+  "saved_files": [
+    "Risk_Calculator.mq5"
+  ]
+}

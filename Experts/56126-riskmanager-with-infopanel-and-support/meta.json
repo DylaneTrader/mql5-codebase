@@ -1,0 +1,18 @@
+{
+  "id": "56126",
+  "title": "RiskManager with InfoPanel and Support",
+  "short_description": "My first code on the site, which requires improvement. The idea to create an ideal tool for traders, in the work on the main component of any trading system-Risk Manager",
+  "author": "Anatoliy Migachyov",
+  "author_url": "https://www.mql5.com/en/users/339979",
+  "published": "2025-04-17T08:44Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56126",
+  "files": [
+    "/en/code/download/56126/RiskManager_with_InfoPanel_and_Support.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/56126-riskmanager-with-infopanel-and-support",
+  "saved_files": [
+    "RiskManager_with_InfoPanel_and_Support.mq5"
+  ]
+}

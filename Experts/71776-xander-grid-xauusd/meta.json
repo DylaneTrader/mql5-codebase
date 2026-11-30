@@ -1,0 +1,18 @@
+{
+  "id": "71776",
+  "title": "XANDER Grid XAUUSD",
+  "short_description": "Bidirectional grid EA for Gold (XAUUSD). Candle direction filter, lot doubling up to a cap, basket exit by average take profit or partial close. Daily target and drawdown pause. Updated November 2026 (v1.2), entry guard against fast loops. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-04-10T07:28Z",
+  "updated": "2026-11-20T08:43Z",
+  "url": "https://www.mql5.com/en/code/71776",
+  "files": [
+    "/en/code/download/71776/XANDER_Grid_XAUUSD.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71776-xander-grid-xauusd",
+  "saved_files": [
+    "XANDER_Grid_XAUUSD.mq5"
+  ]
+}

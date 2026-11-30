@@ -1,0 +1,19 @@
+{
+  "id": "78982",
+  "title": "BotWatchdog - phone alerts when your EAs silently stop working",
+  "short_description": "Push notifications when the connection drops, algo trading is switched off, an EA leaves its chart, the account changes, a position has no stop, equity or margin hit a limit - plus a daily heartbeat.",
+  "author": "PROSPRA IQ ENTERPRISES (PTY) LTD",
+  "author_url": "https://www.mql5.com/en/users/istvan-demo",
+  "published": "2026-10-30T07:14Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78982",
+  "files": [
+    "/en/code/download/78982/BotWatchdog.mq5",
+    "/en/code/download/78982/watchdog_alerts.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78982-botwatchdog-phone-alerts-when-your-eas-silently-stop-working",
+  "saved_files": [
+    "BotWatchdog.mq5"
+  ]
+}

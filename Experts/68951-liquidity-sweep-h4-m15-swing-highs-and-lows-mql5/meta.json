@@ -1,0 +1,18 @@
+{
+  "id": "68951",
+  "title": "Liquidity Sweep H4 - M15 (Swing Highs and Lows) / MQL5",
+  "short_description": "This Expert Advisor (EA) is designed to detect swing highs and lows on the H4 timeframe, then wait for sweeps (liquidity grabs) on the M15 timeframe to trigger buy/sell trades with defined risk management.",
+  "author": "Osmar Sandoval Espinosa",
+  "author_url": "https://www.mql5.com/en/users/osmarsandovalespinosa",
+  "published": "2026-03-23T13:23Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/68951",
+  "files": [
+    "/en/code/download/68951/Sweep_H4-M15.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/68951-liquidity-sweep-h4-m15-swing-highs-and-lows-mql5",
+  "saved_files": [
+    "Sweep_H4-M15.mq5"
+  ]
+}

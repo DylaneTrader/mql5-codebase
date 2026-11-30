@@ -1,0 +1,20 @@
+{
+  "id": "79486",
+  "title": "Trade Pad",
+  "short_description": "An animated one-click trading panel for the chart symbol: buy and sell with live prices, lot stepper, close all, close profit, close loss and breakeven, with confirmations, a practice mode and a collapsible, draggable panel.",
+  "author": "Gabriele Volpato",
+  "author_url": "https://www.mql5.com/en/users/noryzen64",
+  "published": "2026-11-12T22:11Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79486",
+  "files": [
+    "/en/code/download/79486/TradePad.mq5",
+    "/en/code/download/79486/trade_pad.png",
+    "/en/code/download/79486/trade_pad.gif"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79486-trade-pad",
+  "saved_files": [
+    "TradePad.mq5"
+  ]
+}

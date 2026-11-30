@@ -1,0 +1,18 @@
+{
+  "id": "49171",
+  "title": "A Code block to detect A \"New Candle/Bar\" using bars history (very effective way)",
+  "short_description": "If you only want to execute your code blocks \"only once per bar\" it's important to check if there is new bar arrived or not.",
+  "author": "Hapu Arachchilage Tharindu Lakmal",
+  "author_url": "https://www.mql5.com/en/users/51241974",
+  "published": "2024-04-11T12:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49171",
+  "files": [
+    "/en/code/download/49171/NEW_BAR_CHECK.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49171-a-code-block-to-detect-a-new-candle-bar-using-bars-history-v",
+  "saved_files": [
+    "NEW_BAR_CHECK.mq5"
+  ]
+}

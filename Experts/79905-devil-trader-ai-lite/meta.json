@@ -1,0 +1,18 @@
+{
+  "id": "79905",
+  "title": "Devil Trader AI Lite",
+  "short_description": "Devil Trader AI Lite is an automated Smart Money & Liquidity Expert Advisor engineered exclusively for GOLD (XAUUSD) on M30 and H1 timeframes. It maps Major Demand and Supply Order Blocks, waits for confirmed rejection candles, and applies dynamic ATR Stop-Loss, auto-lot sizing, and trailing stop protection with zero Martingale.",
+  "author": "Aakash Sour",
+  "author_url": "https://www.mql5.com/en/users/dkbhai",
+  "published": "2026-11-22T18:29Z",
+  "updated": "2026-11-23T07:54Z",
+  "url": "https://www.mql5.com/en/code/79905",
+  "files": [
+    "/en/code/download/79905/DEVIL_TRADER_AI_Lite.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79905-devil-trader-ai-lite",
+  "saved_files": [
+    "DEVIL_TRADER_AI_Lite.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "51095",
+  "title": "Assisted position closing tool",
+  "short_description": "This is an auxiliary take profit and stop loss tool, which can help you to tight stop loss and dynamic take profit. Updated",
+  "author": "Ling Yang",
+  "author_url": "https://www.mql5.com/en/users/yangou",
+  "published": "2025-10-08T12:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/51095",
+  "files": [
+    "/en/code/download/51095/Auxiliary_closing_tool.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/51095-assisted-position-closing-tool",
+  "saved_files": [
+    "Auxiliary_closing_tool.mq5"
+  ]
+}

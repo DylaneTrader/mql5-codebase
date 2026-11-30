@@ -1,0 +1,18 @@
+{
+  "id": "71120",
+  "title": "ASQ RiskGuard Professional Risk Management EA",
+  "short_description": "ASQ RiskGuard is a risk management Expert Advisor for MetaTrader 5 that protects your account from excessive drawdowns. It monitors equity in real time, enforces daily loss limits, guards against high spreads, filters trading sessions, and provides a visual risk dashboard all running silently alongside your other EAs.",
+  "author": "Muharrem Rogova",
+  "author_url": "https://www.mql5.com/en/users/robin2.0",
+  "published": "2026-03-28T07:16Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71120",
+  "files": [
+    "/en/code/download/71120/ASQ_RiskGuard.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71120-asq-riskguard-professional-risk-management-ea",
+  "saved_files": [
+    "ASQ_RiskGuard.mq5"
+  ]
+}

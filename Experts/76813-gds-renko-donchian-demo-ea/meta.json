@@ -1,0 +1,18 @@
+{
+  "id": "76813",
+  "title": "GDS Renko Donchian Demo EA",
+  "short_description": "A small educational Expert Advisor showing how a classic Donchian breakout can be applied directly to completed Renko bricks.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-09-06T14:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76813",
+  "files": [
+    "/en/code/download/76813/GDS_Renko_Donchian_Demo_EA_v1_11.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76813-gds-renko-donchian-demo-ea",
+  "saved_files": [
+    "GDS_Renko_Donchian_Demo_EA_v1_11.mq5"
+  ]
+}

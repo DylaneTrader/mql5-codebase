@@ -1,0 +1,19 @@
+{
+  "id": "79555",
+  "title": "Spread and Slippage Tracker",
+  "short_description": "Live spread stats plus real fill-vs-requested slippage logging, account-wide because \"my broker widens spreads at news time\" and \"my fills are always bad\" deserve numbers, not a feeling.",
+  "author": "Omowumi Deborah Adebayo",
+  "author_url": "https://www.mql5.com/en/users/omowumi_adebayo",
+  "published": "2026-11-15T05:26Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79555",
+  "files": [
+    "/en/code/download/79555/SpreadSlippageTracker.mq5",
+    "/en/code/download/79555/fig1_spread_slippage_tracker.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79555-spread-and-slippage-tracker",
+  "saved_files": [
+    "SpreadSlippageTracker.mq5"
+  ]
+}

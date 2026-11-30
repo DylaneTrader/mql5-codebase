@@ -1,0 +1,18 @@
+{
+  "id": "70916",
+  "title": "Pro MA Crossover EA for MT5",
+  "short_description": "This EA serves as a template for traders interested in automating strategies in MT5. It implements a Moving Average crossover system and can be used as-is or customized by adjusting its settings. The free source code is designed to be easily modified for adding new indicators, logic, and trading features.",
+  "author": "Vivek Kumar",
+  "author_url": "https://www.mql5.com/en/users/vivekpanu",
+  "published": "2026-03-23T15:33Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70916",
+  "files": [
+    "/en/code/download/70916/MACross_MT5_v107.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/70916-pro-ma-crossover-ea-for-mt5",
+  "saved_files": [
+    "MACross_MT5_v107.mq5"
+  ]
+}

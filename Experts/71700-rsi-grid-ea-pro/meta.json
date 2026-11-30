@@ -1,0 +1,18 @@
+{
+  "id": "71700",
+  "title": "RSI Grid EA Pro",
+  "short_description": "RSI Grid Overlap Pro is a professional MT5 Expert Advisor combining RSI-based market entries with an adaptive grid recovery system. It features intelligent overlap order management to reduce drawdown, plus virtual trailing stop, breakeven, and three lot sizing modes fixed, balance-proportional, and risk-based making it suitable for both conservative and aggressive trading styles.",
+  "author": "Vivek Kumar",
+  "author_url": "https://www.mql5.com/en/users/vivekpanu",
+  "published": "2026-04-08T21:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71700",
+  "files": [
+    "/en/code/download/71700/Grid_EA_Pro.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71700-rsi-grid-ea-pro",
+  "saved_files": [
+    "Grid_EA_Pro.mq5"
+  ]
+}

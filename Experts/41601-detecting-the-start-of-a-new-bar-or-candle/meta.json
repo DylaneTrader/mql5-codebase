@@ -1,0 +1,18 @@
+{
+  "id": "41601",
+  "title": "Detecting the start of a new bar or candle",
+  "short_description": "Detecting the start of a new bar or candle in an Expert Advisor's OnTick() event handler.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-04-03T11:16Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/41601",
+  "files": [
+    "/en/code/download/41601/NovaBarra.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/41601-detecting-the-start-of-a-new-bar-or-candle",
+  "saved_files": [
+    "NovaBarra.mq5"
+  ]
+}

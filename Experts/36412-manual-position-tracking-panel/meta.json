@@ -1,0 +1,20 @@
+{
+  "id": "36412",
+  "title": "Manual Position Tracking Panel",
+  "short_description": "Panel based on CDialog class. Work on the current symbol. Deleting, setting Take Profit, setting Breakeven on a group of positions",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2025-04-04T10:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36412",
+  "files": [
+    "/en/code/download/36412/Manual_Position_Tracking_Panel.mq5",
+    "/en/code/download/36412/CheckGroupKVN.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/36412-manual-position-tracking-panel",
+  "saved_files": [
+    "Manual_Position_Tracking_Panel.mq5",
+    "CheckGroupKVN.mqh"
+  ]
+}

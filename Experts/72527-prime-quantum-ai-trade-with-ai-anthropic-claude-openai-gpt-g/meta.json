@@ -1,0 +1,18 @@
+{
+  "id": "72527",
+  "title": "Prime Quantum AI —  TRADE WITH AI (Anthropic Claude, OpenAI GPT, Google Gemini, DeepSeek, xAI Grok).",
+  "short_description": "Prime Quantum AI is an MT5 Expert Advisor combining a classical pre-filter (ADX + Alligator) with AI vision-based chart confirmation from major AI providers (Anthropic Claude, OpenAI GPT, Google Gemini, DeepSeek, xAI Grok). When the pre-filter detects a trend setup, the EA captures three adaptive- timeframe chart screenshots and sends them to the configured AI provider, which returns direction, confidence, stop-loss and take-profit. A trade is opened only when the AI confirms the pre-filter signal with sufficient confidence. Features: dual Standard Broker / Prop Firm risk modes, configurable lot sizing, optional martingale, multiple SL/TP modes, trailing stop, partial close, news/time/day/spread filters, draggable on-chart info panel, and fully exposed indicator parameters. Requires MetaTrader 5, WebRequest enabled for your provider's URL, and a valid API key. Provider auto-detected from key format.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-05-02T10:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72527",
+  "files": [
+    "/en/code/download/72527/Prime_Quantum_AI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/72527-prime-quantum-ai-trade-with-ai-anthropic-claude-openai-gpt-g",
+  "saved_files": [
+    "Prime_Quantum_AI.mq5"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "78689",
+  "title": "Spread Monitor",
+  "short_description": "Spread Monitor is an MQL5 Expert Advisor that draws a colour-coded panel on the chart. The panel shows the current spread of the attached symbol in points, along with the average, minimum, and maximum over a rolling history. It also counts how many stored samples exceeded a warning level, and turns the status row red when the current spread is above that level. The utility does not place orders. Inputs control the warning level, the history size, the refresh interval, and the panel position. Panel objects are removed when the EA is detached.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-10-22T10:55Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78689",
+  "files": [
+    "/en/code/download/78689/MQL5_Spread_Monitor_Dashboard.png",
+    "/en/code/download/78689/SpreadMonitor.mq5",
+    "/en/code/download/78689/Screenshot_2026-10-22_150949.png",
+    "/en/code/download/78689/Screenshot_2026-10-22_151342.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78689-spread-monitor",
+  "saved_files": [
+    "SpreadMonitor.mq5"
+  ]
+}

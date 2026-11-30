@@ -1,0 +1,23 @@
+{
+  "id": "67011",
+  "title": "Professional Close All Positions Panel",
+  "short_description": "Professional panel for closing positions with 6 smart filters. Close all, by type, by symbol, or by profit/loss. Real-time P&L display. Perfect for emergency exits and risk management. Includes safety confirmations.",
+  "author": "Hezekiah Bukola Oyetunde",
+  "author_url": "https://www.mql5.com/en/users/hezetrade",
+  "published": "2025-12-09T22:48Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/67011",
+  "files": [
+    "/en/code/download/67011/after.png",
+    "/en/code/download/67011/before.png",
+    "/en/code/download/67011/OneClickCloseAll.mq5",
+    "/en/code/download/67011/screenshot1.png",
+    "/en/code/download/67011/screenshot2.png",
+    "/en/code/download/67011/screenshot3.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/67011-professional-close-all-positions-panel",
+  "saved_files": [
+    "OneClickCloseAll.mq5"
+  ]
+}

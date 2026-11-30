@@ -1,0 +1,18 @@
+{
+  "id": "49615",
+  "title": "Get Nth Closed Trade from the end in MT5",
+  "short_description": "This EA will scan all the closed trades and then print the nth trade from the end",
+  "author": "Biswarup Banerjee",
+  "author_url": "https://www.mql5.com/en/users/biswait50",
+  "published": "2024-05-05T12:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49615",
+  "files": [
+    "/en/code/download/49615/Get_Last_Nth_Close_Trade.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49615-get-nth-closed-trade-from-the-end-in-mt5",
+  "saved_files": [
+    "Get_Last_Nth_Close_Trade.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "79887",
+  "title": "Seven-Bar Pressure Flip (SBPF)",
+  "short_description": "Seven-Bar Pressure Flip (SBPF) is a sell-only Expert Advisor for MetaTrader 5, provided as a research example for XAUUSD on the M15 timeframe. It looks for a bearish reversal candle following positive average candle-body pressure and manages positions using ATR-based stops, a fixed reward-to-risk setting, and a bar-count exit.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2026-11-22T04:05Z",
+  "updated": "2026-11-24T06:52Z",
+  "url": "https://www.mql5.com/en/code/79887",
+  "files": [
+    "/en/code/download/79887/SBPF_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79887-seven-bar-pressure-flip-sbpf",
+  "saved_files": [
+    "SBPF_EA.mq5"
+  ]
+}

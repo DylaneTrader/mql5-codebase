@@ -1,0 +1,18 @@
+{
+  "id": "78891",
+  "title": "Awesome Oscillator Pullback EA for EURUSD, +209 Percent in a 2021-2026 Backtest",
+  "short_description": "EURUSD EA that trades both directions: when the Awesome Oscillator turns against a weighted moving average filter, it places a stop order at the daily low or high of three days ago, with an ATR stop. Self-contained, no custom indicators. Backtest on EURUSD H1, October 2021 to October 2026: +209% on a 1,000 USD deposit with a fixed 20 USD risk per trade, 15.55% maximum equity drawdown.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-10-27T19:54Z",
+  "updated": "2026-10-27T20:02Z",
+  "url": "https://www.mql5.com/en/code/78891",
+  "files": [
+    "/en/code/download/78891/AwesomeOscillatorPullback.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78891-awesome-oscillator-pullback-ea-for-eurusd-209-percent-in-a-2",
+  "saved_files": [
+    "AwesomeOscillatorPullback.mq5"
+  ]
+}

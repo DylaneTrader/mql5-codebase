@@ -1,0 +1,18 @@
+{
+  "id": "56409",
+  "title": "Multiple EA Tracking with a Magic Number Based Profit and Loss Live Dashboard in MQL5",
+  "short_description": "Whether youre running multiple trading robots simultaneously or just one sophisticated strategy, keeping track of each Expert Advisors performance can be surprisingly time-consuming. MetaTrader 5 (MT5) conveniently displays orders and positions in its Toolbox, but when numerous robots share the same account, it becomes harder to know which EA is generating your profitsor losses. A single account might have dozens or hundreds of trades, each opened by different EAs, making it difficult to separate the results of one robot from another.",
+  "author": "Sivakumar Paul Suyambu",
+  "author_url": "https://www.mql5.com/en/users/sivapaul",
+  "published": "2025-02-24T16:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56409",
+  "files": [
+    "/en/code/download/56409/Magic-Number-wise-EA-Profit-Loss-Live-Dashboard_v1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/56409-multiple-ea-tracking-with-a-magic-number-based-profit-and-lo",
+  "saved_files": [
+    "Magic-Number-wise-EA-Profit-Loss-Live-Dashboard_v1.mq5"
+  ]
+}

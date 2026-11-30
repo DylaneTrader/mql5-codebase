@@ -1,0 +1,18 @@
+{
+  "id": "52152",
+  "title": "AdaptiveTrader Pro EA",
+  "short_description": "This Expert Advisor (EA) for MetaTrader leverages a combination of technical indicators, including RSI, ATR, and moving averages, to identify high-probability trading opportunities. Equipped with dynamic lot sizing, trailing stops, and performance-based adjustments, it is tailored to optimize trading decisions and manage risk effectively in volatile market conditions.",
+  "author": "Morteza Mohammadi",
+  "author_url": "https://www.mql5.com/en/users/sasan31",
+  "published": "2024-09-15T23:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52152",
+  "files": [
+    "/en/code/download/52152/AdaptiveTrader_Pro_Final_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/52152-adaptivetrader-pro-ea",
+  "saved_files": [
+    "AdaptiveTrader_Pro_Final_EA.mq5"
+  ]
+}

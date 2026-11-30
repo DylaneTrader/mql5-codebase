@@ -1,0 +1,20 @@
+{
+  "id": "49213",
+  "title": "Code blocks for \"Counters\" like Count \"X\" time and pass",
+  "short_description": "Here are some examples of codes for set counters based on \"Count\"",
+  "author": "Hapu Arachchilage Tharindu Lakmal",
+  "author_url": "https://www.mql5.com/en/users/51241974",
+  "published": "2024-04-14T10:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49213",
+  "files": [
+    "/en/code/download/49213/Count_and_Pass.mq5",
+    "/en/code/download/49213/Pass_Wait_then_Pass.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49213-code-blocks-for-counters-like-count-x-time-and-pass",
+  "saved_files": [
+    "Count_and_Pass.mq5",
+    "Pass_Wait_then_Pass.mq5"
+  ]
+}

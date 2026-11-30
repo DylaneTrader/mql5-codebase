@@ -1,0 +1,18 @@
+{
+  "id": "79443",
+  "title": "Repaint Checker - find out whether an indicator repaints",
+  "short_description": "Tests any MT5 indicator for repainting: records what every buffer showed when each bar closed, reads the same bars again later and reports values that changed, signals that appeared late and signals that vanished, with dates.",
+  "author": "OBAFEMI BABATUNDE DESMOND Obafemi",
+  "author_url": "https://www.mql5.com/en/users/478847",
+  "published": "2026-11-11T19:46Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79443",
+  "files": [
+    "/en/code/download/79443/Repaint_Checker.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79443-repaint-checker-find-out-whether-an-indicator-repaints",
+  "saved_files": [
+    "Repaint_Checker.mq5"
+  ]
+}

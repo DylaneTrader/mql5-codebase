@@ -1,0 +1,18 @@
+{
+  "id": "70465",
+  "title": "VR Rsi Robot is a multi-timeframe trading strategy",
+  "short_description": "Just two timeframes H1 and D1 work synchronously to filter out the noise and capture only strong RSI reversals from overbought and oversold zones. No random entries, only a clear confirmation of the direction from the \"big brother.\"",
+  "author": "Vladimir Pastushak",
+  "author_url": "https://www.mql5.com/en/users/voldemar",
+  "published": "2026-03-18T16:49Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70465",
+  "files": [
+    "/en/code/download/70465/VR_Rsi_Robot.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/70465-vr-rsi-robot-is-a-multi-timeframe-trading-strategy",
+  "saved_files": [
+    "VR_Rsi_Robot.mq5"
+  ]
+}

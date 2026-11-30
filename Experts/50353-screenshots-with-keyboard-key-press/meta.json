@@ -1,0 +1,18 @@
+{
+  "id": "50353",
+  "title": "Screenshots with keyboard key press",
+  "short_description": "Capture widescreen screenshots by pressing the 's' hotkey on the keyboard",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2024-06-17T14:17Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50353",
+  "files": [
+    "/en/code/download/50353/Screenshot.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/50353-screenshots-with-keyboard-key-press",
+  "saved_files": [
+    "Screenshot.mq5"
+  ]
+}

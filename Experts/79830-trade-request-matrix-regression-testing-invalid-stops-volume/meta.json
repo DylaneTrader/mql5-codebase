@@ -1,0 +1,19 @@
+{
+  "id": "79830",
+  "title": "Trade-Request Matrix: Regression Testing Invalid Stops, Volume and Close Errors with OrderCheck()",
+  "short_description": "Part 4 of the regression-testing series. An Expert Advisor that builds a fixed matrix of 20 valid and invalid trade requests (stops at and inside the stops level, wrong-side stops, volume outside the symbol rules, oversized and unknown closes, unchanged and wrong-side modifications), checks each one with OrderCheck() without sending anything, and reports PASS, FAIL or INCONCLUSIVE per row with a digest you can compare between runs.",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-20T11:31Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79830",
+  "files": [
+    "/en/code/download/79830/fig1_trade_request_matrix.png",
+    "/en/code/download/79830/TradeRequestMatrix.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79830-trade-request-matrix-regression-testing-invalid-stops-volume",
+  "saved_files": [
+    "TradeRequestMatrix.mq5"
+  ]
+}

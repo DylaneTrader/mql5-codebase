@@ -1,0 +1,19 @@
+{
+  "id": "79402",
+  "title": "Risk Lot Size Calculator Panel",
+  "short_description": "Lot size calculator panel for MT5 on Gold (XAUUSD), forex and indices: risk in percent of balance, percent of equity or money, stop in points, exact loss per lot, one click Buy or Sell with stop and target. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-11-10T12:17Z",
+  "updated": "2026-11-20T15:19Z",
+  "url": "https://www.mql5.com/en/code/79402",
+  "files": [
+    "/en/code/download/79402/Risk_Lot_Size_Calculator_Panel_v1_00.mq5",
+    "/en/code/download/79402/xpro_risk_lot_size_calculator_panel.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79402-risk-lot-size-calculator-panel",
+  "saved_files": [
+    "Risk_Lot_Size_Calculator_Panel_v1_00.mq5"
+  ]
+}

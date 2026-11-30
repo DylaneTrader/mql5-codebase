@@ -1,0 +1,18 @@
+{
+  "id": "48961",
+  "title": "YY_Cross_2_Ma",
+  "short_description": "The two moving averages crossover strategy is one of the most common trading strategies in the financial market. It is based on the use of two moving averages (usually long and short term) and signals an entry into a position based on their crossover.",
+  "author": "Yuriy Yepifanov",
+  "author_url": "https://www.mql5.com/en/users/eurweb",
+  "published": "2025-11-23T13:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48961",
+  "files": [
+    "/en/code/download/48961/yy_cross_ma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/48961-yy-cross-2-ma",
+  "saved_files": [
+    "yy_cross_ma.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "79733",
+  "title": "Gold Trend Breakout Lite — educational XAUUSD trend-following EA",
+  "short_description": "Open-source gold EA built on XAUUSD's multi-day trend persistence: H1 Donchian breakout in the direction of the D1 EMA slope, 3×ATR hard stop, break-even at +1R. Fixed lot, one position, no grid, no martingale.",
+  "author": "Shipra Gupta",
+  "author_url": "https://www.mql5.com/en/users/sgupta30",
+  "published": "2026-11-18T06:05Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79733",
+  "files": [
+    "/en/code/download/79733/GoldTrendBreakoutLite.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79733-gold-trend-breakout-lite-educational-xauusd-trend-following",
+  "saved_files": [
+    "GoldTrendBreakoutLite.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "62784",
+  "title": "Spread lister - current, min, max",
+  "short_description": "EA Spread lister shows the current, min and max values for all symbols / instruments.",
+  "author": "Lars Rompe",
+  "author_url": "https://www.mql5.com/en/users/heinbollo",
+  "published": "2025-08-18T16:34Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62784",
+  "files": [
+    "/en/code/download/62784/Spread_lister_current-min-max.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/62784-spread-lister-current-min-max",
+  "saved_files": [
+    "Spread_lister_current-min-max.mq5"
+  ]
+}

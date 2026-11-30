@@ -1,0 +1,18 @@
+{
+  "id": "76669",
+  "title": "Market Replay Tool",
+  "short_description": "Market Replay Tool is an MT5 utility that seamlessly merges a Market Replay simulator with interactive TradingView-style Long & Short drawing tools. It allows traders to backtest strategies on historical data with adjustable playback speeds, while effortlessly mapping out risk-to-reward setups using dynamic, draggable entry, stop-loss, and take-profit visual boxes directly on the chart.",
+  "author": "Ahmad Arju Sholeh",
+  "author_url": "https://www.mql5.com/en/users/arju0612_",
+  "published": "2026-08-29T00:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76669",
+  "files": [
+    "/en/code/download/76669/Replay_Tool.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76669-market-replay-tool",
+  "saved_files": [
+    "Replay_Tool.mq5"
+  ]
+}

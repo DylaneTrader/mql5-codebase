@@ -1,0 +1,18 @@
+{
+  "id": "75743",
+  "title": "Quantora Position Size Calculator MT5",
+  "short_description": "Professional open-source Position Size Calculator for MetaTrader 5. Calculates broker-compatible lot size using account value, risk percentage, fixed risk amount and Stop Loss distance.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-06T13:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75743",
+  "files": [
+    "/en/code/download/75743/Quantora_Position_Size_Calculator_MT5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75743-quantora-position-size-calculator-mt5",
+  "saved_files": [
+    "Quantora_Position_Size_Calculator_MT5.mq5"
+  ]
+}

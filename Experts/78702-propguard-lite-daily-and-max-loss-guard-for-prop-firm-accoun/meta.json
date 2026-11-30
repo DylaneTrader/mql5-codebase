@@ -1,0 +1,19 @@
+{
+  "id": "78702",
+  "title": "PropGuard Lite - daily and max loss guard for prop firm accounts",
+  "short_description": "Risk tool for prop firm accounts: closes all positions and blocks new trades when the daily loss or max loss limit is reached. Never opens trades on a live chart.",
+  "author": "Manit Chin",
+  "author_url": "https://www.mql5.com/en/users/manuay.17",
+  "published": "2026-10-22T17:05Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78702",
+  "files": [
+    "/en/code/download/78702/PropGuard_Lite.mq5",
+    "/en/code/download/78702/PropGuard_panel_750x500.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78702-propguard-lite-daily-and-max-loss-guard-for-prop-firm-accoun",
+  "saved_files": [
+    "PropGuard_Lite.mq5"
+  ]
+}

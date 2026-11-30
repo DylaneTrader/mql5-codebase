@@ -1,0 +1,21 @@
+{
+  "id": "76106",
+  "title": "Trade Transaction Trace Logger MT5",
+  "short_description": "Read-only OnTradeTransaction logger that records MT5 order, deal and position lifecycle events to local CSV and the Experts Journal.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-08-13T15:07Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76106",
+  "files": [
+    "/en/code/download/76106/trade-transaction-trace-cover-750x500.png",
+    "/en/code/download/76106/TradeTransactionTraceCore.mqh",
+    "/en/code/download/76106/TradeTransactionTraceLoggerMT5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76106-trade-transaction-trace-logger-mt5",
+  "saved_files": [
+    "TradeTransactionTraceCore.mqh",
+    "TradeTransactionTraceLoggerMT5.mq5"
+  ]
+}

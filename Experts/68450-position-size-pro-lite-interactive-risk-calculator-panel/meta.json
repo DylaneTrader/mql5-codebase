@@ -1,0 +1,21 @@
+{
+  "id": "68450",
+  "title": "Position Size Pro Lite: Interactive Risk Calculator Panel",
+  "short_description": "A professional on-chart panel for instant lot size and risk calculation. Essential for manual traders using strict risk management.",
+  "author": "Hezekiah Bukola Oyetunde",
+  "author_url": "https://www.mql5.com/en/users/hezetrade",
+  "published": "2026-01-22T15:18Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68450",
+  "files": [
+    "/en/code/download/68450/inputs.png",
+    "/en/code/download/68450/positionsize.png",
+    "/en/code/download/68450/RiskCalc.mq5",
+    "/en/code/download/68450/RiskPanel.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/68450-position-size-pro-lite-interactive-risk-calculator-panel",
+  "saved_files": [
+    "RiskCalc.mq5"
+  ]
+}

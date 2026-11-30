@@ -1,0 +1,24 @@
+{
+  "id": "75178",
+  "title": "Interactive Supply and Demand Zone Trading Prototype",
+  "short_description": "This release introduces a lightweight automated trading prototype built on top of the Interactive Supply and Demand Zone Manager framework. The framework allows traders to draw and manage their own supply and demand zones, while each zone maintains its own lifecycle, interaction history, and evolving state as market conditions change. The hybrid approach combines user-defined zones with automated monitoring, validation, and trade management. The strategy evaluates qualified zones through a structured decision process before generating trade actions. Detailed logging provides visibility into zone behaviour, allowing traders to study interactions and build their own approaches using the collected information.",
+  "author": "Francis Nyoike Thumbi",
+  "author_url": "https://www.mql5.com/en/users/frankenstein123",
+  "published": "2026-07-20T10:27Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75178",
+  "files": [
+    "/en/code/download/75178/DynamicSR4.mq5",
+    "/en/code/download/75178/MasterLog2.mqh",
+    "/en/code/download/75178/TradeManager.mqh",
+    "/en/code/download/75178/ZoneStrategy.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75178-interactive-supply-and-demand-zone-trading-prototype",
+  "saved_files": [
+    "DynamicSR4.mq5",
+    "MasterLog2.mqh",
+    "TradeManager.mqh",
+    "ZoneStrategy.mqh"
+  ]
+}

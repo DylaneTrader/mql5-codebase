@@ -1,0 +1,18 @@
+{
+  "id": "63193",
+  "title": "Quantum Gold Silver Trader",
+  "short_description": "Quantum System - Uses quantum states and probabilities to make decisions.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-09-30T12:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63193",
+  "files": [
+    "/en/code/download/63193/Quantum_Gold_Silver_Trader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/63193-quantum-gold-silver-trader",
+  "saved_files": [
+    "Quantum_Gold_Silver_Trader.mq5"
+  ]
+}

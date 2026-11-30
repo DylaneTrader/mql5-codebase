@@ -1,0 +1,18 @@
+{
+  "id": "58135",
+  "title": "Indiana Jones Mean Reversion EA",
+  "short_description": "This is a simple mean reversion EA",
+  "author": null,
+  "author_url": null,
+  "published": "2025-04-11T13:24Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/58135",
+  "files": [
+    "/en/code/download/58135/MeanReversion.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/58135-indiana-jones-mean-reversion-ea",
+  "saved_files": [
+    "MeanReversion.mq5"
+  ]
+}

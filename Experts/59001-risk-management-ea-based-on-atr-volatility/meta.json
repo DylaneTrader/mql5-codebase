@@ -1,0 +1,18 @@
+{
+  "id": "59001",
+  "title": "Risk Management EA Based on ATR Volatility",
+  "short_description": "Professional Expert Advisor that automatically manages risk and calculates position size based on real market volatility (ATR). Intelligent capital protection system with dynamic stop loss mechanism, suitable for traders who want strict risk control.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2025-05-04T07:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59001",
+  "files": [
+    "/en/code/download/59001/Risk_Management_EA_Based_on_ATR_Volatility.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/59001-risk-management-ea-based-on-atr-volatility",
+  "saved_files": [
+    "Risk_Management_EA_Based_on_ATR_Volatility.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "32243",
+  "title": "KSU_martin",
+  "short_description": "Closing martingale trades",
+  "author": "knyazev30241",
+  "author_url": "https://www.mql5.com/en/users/knyazev30241",
+  "published": "2025-11-19T13:22Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32243",
+  "files": [
+    "/en/code/download/32243/KSU_martin.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/32243-ksu-martin",
+  "saved_files": [
+    "KSU_martin.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "62684",
+  "title": "BotCilento",
+  "short_description": "BotCilento is a sophisticated grid-trading Expert Advisor for MetaTrader 5 that combines trend-following signals with adaptive risk management.",
+  "author": "Lupus Materia",
+  "author_url": "https://www.mql5.com/en/users/princethe",
+  "published": "2025-08-15T21:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62684",
+  "files": [
+    "/en/code/download/62684/BotCilentoV1_35.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/62684-botcilento",
+  "saved_files": [
+    "BotCilentoV1_35.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79506",
+  "title": "History Export from the Strategy Tester (Bars and Ticks)",
+  "short_description": "Exports bars of any timeframe and, optionally, every tick from the Strategy Tester to CSV, without the chart's 100,000-bar limit. Reports gaps inside trading sessions. Places no orders.",
+  "author": "Robit Napit",
+  "author_url": "https://www.mql5.com/en/users/robitnapit",
+  "published": "2026-11-13T12:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79506",
+  "files": [
+    "/en/code/download/79506/HistoryExportTester.mq5",
+    "/en/code/download/79506/screenshot_export.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79506-history-export-from-the-strategy-tester-bars-and-ticks",
+  "saved_files": [
+    "HistoryExportTester.mq5"
+  ]
+}

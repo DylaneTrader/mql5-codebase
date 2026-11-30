@@ -1,0 +1,24 @@
+{
+  "id": "76331",
+  "title": "HybridMicrostructure EA",
+  "short_description": "The Hybrid Microstructure EA is an advanced, high-frequency scalping Expert Advisor designed specifically for XAUUSD (Gold) on the M1 timeframe. Unlike traditional indicators that rely on lagging OHLC mathematics, this EA operates on Tick-Level Microstructure Dynamicstracking tick velocity, volume-weighted average price (VWAP) deviations, and liquidity sweep rejections (stop hunts) executed by institutions.",
+  "author": "Syamsurizal Dimjati",
+  "author_url": "https://www.mql5.com/en/users/ritzfalih",
+  "published": "2026-08-19T21:34Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76331",
+  "files": [
+    "/en/code/download/76331/HybridMicrostructure_EA.mq5",
+    "/en/code/download/76331/AIBridge.mqh",
+    "/en/code/download/76331/AIBridgeUX.mqh",
+    "/en/code/download/76331/ParamUX.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76331-hybridmicrostructure-ea",
+  "saved_files": [
+    "HybridMicrostructure_EA.mq5",
+    "AIBridge.mqh",
+    "AIBridgeUX.mqh",
+    "ParamUX.mqh"
+  ]
+}

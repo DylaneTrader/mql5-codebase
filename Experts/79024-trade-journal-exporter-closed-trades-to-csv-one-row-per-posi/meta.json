@@ -1,0 +1,19 @@
+{
+  "id": "79024",
+  "title": "Trade Journal Exporter - closed trades to CSV, one row per position, with MFE/MAE, R multiple and session",
+  "short_description": "Exports your closed trade history to a CSV file with one row per position (not per deal), ready for Excel, Python or any journal. Each row has ticket, symbol, magic number, comment, side, volume, entry and exit time and price, duration, initial SL and TP when known, gross profit, commission, swap, net result and R multiple. It also calculates MFE and MAE (best and worst price reached while the trade was open, in points and in money) from the M1 bars between entry and exit, plus the entry session (Asia, London, New York) and weekday. Filter by magic number (lists and ranges) and symbol (wildcards), pick the period, the column separator (; or ,) and the decimal mark, and save to MQL5\\Files or the common folder. Tested on hedging accounts and in the Strategy Tester (netting logic included; feedback welcome), where the file is written when the test ends. Read-only: it never opens, modifies or closes a trade. No DLLs, no web requests.",
+  "author": "Jefry Francisco Rodriguez Campos",
+  "author_url": "https://www.mql5.com/en/users/jefryrodriguez",
+  "published": "2026-10-31T17:42Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79024",
+  "files": [
+    "/en/code/download/79024/TradeJournalExporter.mq5",
+    "/en/code/download/79024/TradeJournalExporter.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79024-trade-journal-exporter-closed-trades-to-csv-one-row-per-posi",
+  "saved_files": [
+    "TradeJournalExporter.mq5"
+  ]
+}

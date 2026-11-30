@@ -1,0 +1,19 @@
+{
+  "id": "76288",
+  "title": "Server Clock and Daily Reset Hour",
+  "short_description": "A free, read-only MetaTrader 5 panel that converts your prop firm's daily reset rule (written in whatever time zone the firm uses) into your broker's actual server time, shows a live countdown to the next reset, and warns you before a daylight-saving shift moves the boundary by an hour. Sends no orders, reads no account data, display only.",
+  "author": "Sabarinathan R",
+  "author_url": "https://www.mql5.com/en/users/sabari.kalathur",
+  "published": "2026-08-18T22:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76288",
+  "files": [
+    "/en/code/download/76288/resethour_codebase_screenshot.jpg",
+    "/en/code/download/76288/ResetHourClock.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76288-server-clock-and-daily-reset-hour",
+  "saved_files": [
+    "ResetHourClock.mq5"
+  ]
+}

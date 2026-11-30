@@ -1,0 +1,19 @@
+{
+  "id": "70900",
+  "title": "Stealth Trade Manager (Hidden SL/TP and Spread Protector)",
+  "short_description": "A professional trade management utility that completely hides your Stop Loss and Take Profit levels from brokers. It features a Spread Protector to prevent virtual stop-outs during news events or daily rollovers.",
+  "author": "Amanda Vitoria De Paula Pereira",
+  "author_url": "https://www.mql5.com/en/users/kayruyuta",
+  "published": "2026-03-23T04:46Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/70900",
+  "files": [
+    "/en/code/download/70900/Captura_de_tela_2026-03-23_012901.jpg",
+    "/en/code/download/70900/Stealth_Manager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/70900-stealth-trade-manager-hidden-sl-tp-and-spread-protector",
+  "saved_files": [
+    "Stealth_Manager.mq5"
+  ]
+}

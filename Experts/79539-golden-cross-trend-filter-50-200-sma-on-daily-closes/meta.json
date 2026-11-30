@@ -1,0 +1,18 @@
+{
+  "id": "79539",
+  "title": "Golden Cross Trend Filter (50/200 SMA on daily closes)",
+  "short_description": "Classic 50/200-day Golden Cross trend filter: long while the fast SMA of daily closes is above the slow SMA, flat (or optionally short) otherwise. One decision per completed D1 bar, sizing by % of balance or fixed lot.",
+  "author": "Saad Ferdi",
+  "author_url": "https://www.mql5.com/en/users/saadbig02",
+  "published": "2026-11-15T07:06Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79539",
+  "files": [
+    "/en/code/download/79539/GoldenCross_Trend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79539-golden-cross-trend-filter-50-200-sma-on-daily-closes",
+  "saved_files": [
+    "GoldenCross_Trend.mq5"
+  ]
+}

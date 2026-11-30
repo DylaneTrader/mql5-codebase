@@ -1,0 +1,18 @@
+{
+  "id": "71591",
+  "title": "KSQ CommandCenter Remote Google Sheets Trade Manager",
+  "short_description": "KSQ Command Centre is a production-ready, two-way bridge between MetaTrader 5 and Google Sheets. It was originally designed to help fund managers and quantitative traders remotely monitor and manage large, funded accounts (e.g., Darwinex Zero, Prop Firms, PAM, MAM) directly from a mobile browser, without needing to log in to a VPS. This Expert Advisor not only exports datait actively listens for commands typed into your Google Sheet and executes them in MT5 in near real-time.",
+  "author": "Christopher Adie",
+  "author_url": "https://www.mql5.com/en/users/adiec7",
+  "published": "2026-04-06T14:28Z",
+  "updated": "2026-04-06T14:38Z",
+  "url": "https://www.mql5.com/en/code/71591",
+  "files": [
+    "/en/code/download/71591/KSQuants_CommandCenter.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71591-ksq-commandcenter-remote-google-sheets-trade-manager",
+  "saved_files": [
+    "KSQuants_CommandCenter.mq5"
+  ]
+}

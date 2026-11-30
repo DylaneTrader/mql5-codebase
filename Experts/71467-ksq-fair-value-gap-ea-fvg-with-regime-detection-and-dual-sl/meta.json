@@ -1,0 +1,18 @@
+{
+  "id": "71467",
+  "title": "KSQ Fair Value Gap EA FVG with Regime Detection and Dual SL TP Mode",
+  "short_description": "KSQ Fair Value Gap EA automatically trades institutional FVG zones with built-in regime detection to filter out low-quality setups in ranging markets. STRATEGY Detects 3-bar bullish and bearish FVG patterns. Enters on confirmed pullbacks into the zone. Each FVG fires once only. REGIME FILTER EMA trend bias, ADX strength filter, or both combined. Configurable higher timeframe (M15D1). SL & TP Both support ATR-based or fixed-points mode, set independently. LOT SIZING Fixed lot or % risk-based switchable from inputs. TRADE MANAGEMENT Break-even stop, partial close, and ATR/points trailing stop. RISK PROTECTION Daily and total drawdown kill switches. Max trades per direction cap. Session time filter. It's not yet optimised for any pair",
+  "author": "Christopher Adie",
+  "author_url": "https://www.mql5.com/en/users/adiec7",
+  "published": "2026-04-04T05:48Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71467",
+  "files": [
+    "/en/code/download/71467/KSQ_FVG_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71467-ksq-fair-value-gap-ea-fvg-with-regime-detection-and-dual-sl",
+  "saved_files": [
+    "KSQ_FVG_EA.mq5"
+  ]
+}

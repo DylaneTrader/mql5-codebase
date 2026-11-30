@@ -1,7 +1,88 @@
-# Experts MT5 (71)
+# Experts MT5 (371)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
+| 2026-11-29 | [Prop Firm Risk Manager - daily loss and trailing drawdown guard](Experts/80254-prop-firm-risk-manager-daily-loss-and-trailing-drawdown-guar/README.md) |  | 1 |
+| 2026-11-28 | [News Guard — news filter and slippage log for your existing EA](Experts/80182-news-guard-news-filter-and-slippage-log-for-your-existing-ea/README.md) | Masako Katayama | 2 |
+| 2026-11-28 | [Smart Trade Assistant - MTF Trend Scanner with One-Click Risk Trading](Experts/80165-smart-trade-assistant-mtf-trend-scanner-with-one-click-risk/README.md) | Blessing Samuel Olasunkanmi | 1 |
+| 2026-11-27 | [GSLP Active Research EA for Gold](Experts/80121-gslp-active-research-ea-for-gold/README.md) |  | 1 |
+| 2026-11-26 | [Trailing Stop That Starts at the Take-Profit Level](Experts/80044-trailing-stop-that-starts-at-the-take-profit-level/README.md) | Gilberto Cardona Velez | 1 |
+| 2026-11-26 | [Daily Loss Limit Guard - close all and stay flat after the daily limit](Experts/79996-daily-loss-limit-guard-close-all-and-stay-flat-after-the-dai/README.md) | Saad Ferdi | 1 |
+| 2026-11-26 | [Break-Even Stop Mover with Locked Profit](Experts/79985-break-even-stop-mover-with-locked-profit/README.md) | Saad Ferdi | 1 |
+| 2026-11-24 | [TrailGuard - break-even and trailing stop manager for open trades](Experts/80016-trailguard-break-even-and-trailing-stop-manager-for-open-tra/README.md) | Archie Stuart Clarke | 1 |
+| 2026-11-24 | [EzoO Daily Loss Guard - daily loss limit and profit target for the whole account](Experts/80003-ezoo-daily-loss-guard-daily-loss-limit-and-profit-target-for/README.md) | Vinay Saini | 1 |
+| 2026-11-24 | [EzoO Lot Calculator - risk based lot size panel with one-click BUY / SELL](Experts/80001-ezoo-lot-calculator-risk-based-lot-size-panel-with-one-click/README.md) | Vinay Saini | 1 |
+| 2026-11-24 | [Risk Lot Line: lot size from a draggable stop loss](Experts/79986-risk-lot-line-lot-size-from-a-draggable-stop-loss/README.md) | Bayram Erhan Partal | 1 |
+| 2026-11-23 | [EzoO Trade Manager - break-even and trailing stop for open positions (manual or any EA)](Experts/79952-ezoo-trade-manager-break-even-and-trailing-stop-for-open-pos/README.md) | Vinay Saini | 1 |
+| 2026-11-22 | [Devil Trader AI Lite](Experts/79905-devil-trader-ai-lite/README.md) | Aakash Sour | 1 |
+| 2026-11-22 | [Seven-Bar Pressure Flip (SBPF)](Experts/79887-seven-bar-pressure-flip-sbpf/README.md) | Duy Van Nguy | 1 |
+| 2026-11-21 | [Noise Band Momentum - intraday Nasdaq breakout of the noise area (Zarattini 2024 rules)](Experts/79868-noise-band-momentum-intraday-nasdaq-breakout-of-the-noise-ar/README.md) | Augusto Martin D'anna | 1 |
+| 2026-11-21 | [MT5 New-Bar and Connection Event Logger](Experts/79845-mt5-new-bar-and-connection-event-logger/README.md) | Savia Forex Software Solutions | 1 |
+| 2026-11-20 | [Basket Guard - closes a basket of positions at loss or profit in percent of balance](Experts/79773-basket-guard-closes-a-basket-of-positions-at-loss-or-profit/README.md) | Roman Meskhidze | 1 |
+| 2026-11-20 | [Trade-Request Matrix: Regression Testing Invalid Stops, Volume and Close Errors with OrderCheck()](Experts/79830-trade-request-matrix-regression-testing-invalid-stops-volume/README.md) | Victor Oluwasomidotun Akindipe | 1 |
+| 2026-11-20 | [Trailing Stop and Break-Even Manager (points or ATR)](Experts/79831-trailing-stop-and-break-even-manager-points-or-atr/README.md) | Gilberto Cardona Velez | 1 |
+| 2026-11-20 | [Close All at Total Profit or Loss (money)](Experts/79808-close-all-at-total-profit-or-loss-money/README.md) | Gilberto Cardona Velez | 1 |
+| 2026-11-20 | [News Straddle EA Economic Calendar](Experts/79828-news-straddle-ea-economic-calendar/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-11-20 | [Daily Loss and Profit Lock](Experts/79825-daily-loss-and-profit-lock/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-11-20 | [Opening Range Breakout EA Gold](Experts/79822-opening-range-breakout-ea-gold/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-11-19 | [Trailing Stop Manager - ATR, Chandelier, swing, SAR, MA, break-even with costs](Experts/79803-trailing-stop-manager-atr-chandelier-swing-sar-ma-break-even/README.md) | Muhammad Muqeem Korejo | 1 |
+| 2026-11-19 | [EventTracer](Experts/79802-eventtracer/README.md) | Rico Hehl | 1 |
+| 2026-11-18 | [H4 Breakout Retest EA for Gold (XAUUSD)](Experts/78537-h4-breakout-retest-ea-for-gold-xauusd/README.md) | Valerio Sgro' | 1 |
+| 2026-11-18 | [Breakeven and R-Trail Manager — break-even at +1R and R-multiple trailing for any trade](Experts/79740-breakeven-and-r-trail-manager-break-even-at-1r-and-r-multipl/README.md) | Shipra Gupta | 1 |
+| 2026-11-18 | [Gold Trend Breakout Lite — educational XAUUSD trend-following EA](Experts/79733-gold-trend-breakout-lite-educational-xauusd-trend-following/README.md) | Shipra Gupta | 1 |
+| 2026-11-17 | [News Day Blocker - no new trades on US CPI and FOMC days](Experts/79683-news-day-blocker-no-new-trades-on-us-cpi-and-fomc-days/README.md) | Augusto Martin D'anna | 2 |
+| 2026-11-17 | [No Hedge Guard - close the newer side when a buy and a sell are open on one symbol](Experts/79682-no-hedge-guard-close-the-newer-side-when-a-buy-and-a-sell-ar/README.md) | Augusto Martin D'anna | 1 |
+| 2026-11-16 | [Giano Session Range Breakout EA](Experts/79679-giano-session-range-breakout-ea/README.md) | Alessandro Lupi | 2 |
+| 2026-11-15 | [Smart Break-Even and Partial Close - R-based trade manager](Experts/79579-smart-break-even-and-partial-close-r-based-trade-manager/README.md) |  | 1 |
+| 2026-11-15 | [Prop Firm Equity Guard - daily loss and max drawdown protection](Experts/79578-prop-firm-equity-guard-daily-loss-and-max-drawdown-protectio/README.md) |  | 1 |
+| 2026-11-15 | [Golden Cross Trend Filter (50/200 SMA on daily closes)](Experts/79539-golden-cross-trend-filter-50-200-sma-on-daily-closes/README.md) | Saad Ferdi | 1 |
+| 2026-11-15 | [Spread and Slippage Tracker](Experts/79555-spread-and-slippage-tracker/README.md) | Omowumi Deborah Adebayo | 1 |
+| 2026-11-14 | [MZ Smart Trail Manager - Break-even, Stepped Trailing Stop and Profit Lock](Experts/79420-mz-smart-trail-manager-break-even-stepped-trailing-stop-and/README.md) | Mazin Haqi Ismail Ismail | 1 |
+| 2026-11-14 | [Supertrend EA Gold Breakeven](Experts/79531-supertrend-ea-gold-breakeven/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-11-14 | [Daily Drawdown Guard](Experts/79526-daily-drawdown-guard/README.md) | Pavel Polikarpov | 1 |
+| 2026-11-14 | [Risk Lot Calculator](Experts/79522-risk-lot-calculator/README.md) | Pavel Polikarpov | 1 |
+| 2026-11-13 | [NY Open Candle: The Basics](Experts/78392-ny-open-candle-the-basics/README.md) | Aleksei Labuzin | 1 |
+| 2026-11-13 | [History Export from the Strategy Tester (Bars and Ticks)](Experts/79506-history-export-from-the-strategy-tester-bars-and-ticks/README.md) | Robit Napit | 1 |
+| 2026-11-12 | [Trade Pad](Experts/79486-trade-pad/README.md) | Gabriele Volpato | 1 |
+| 2026-11-12 | [Common Folder Copier - copy positions between MT5 terminals on the same PC](Experts/79438-common-folder-copier-copy-positions-between-mt5-terminals-on/README.md) | Augusto Martin D'anna | 1 |
+| 2026-11-12 | [Execution Quality Logger - slippage, fill delay and spread of every deal](Experts/79437-execution-quality-logger-slippage-fill-delay-and-spread-of-e/README.md) | Augusto Martin D'anna | 1 |
+| 2026-11-12 | [Equity Target Closer - close all trades at a profit or loss level](Experts/79432-equity-target-closer-close-all-trades-at-a-profit-or-loss-le/README.md) | Augusto Martin D'anna | 1 |
+| 2026-11-12 | [Prop Firm Guardian - daily loss, max loss and profit target lock](Experts/79430-prop-firm-guardian-daily-loss-max-loss-and-profit-target-loc/README.md) | Augusto Martin D'anna | 1 |
+| 2026-11-12 | [Spread Session Recorder](Experts/79460-spread-session-recorder/README.md) | BRAINGRAIN TECHNOLOGIES LLP | 1 |
+| 2026-11-11 | [Prop Risk Guard - daily loss and drawdown protection](Experts/79372-prop-risk-guard-daily-loss-and-drawdown-protection/README.md) | OBAFEMI BABATUNDE DESMOND Obafemi | 1 |
+| 2026-11-11 | [Repaint Checker - find out whether an indicator repaints](Experts/79443-repaint-checker-find-out-whether-an-indicator-repaints/README.md) | OBAFEMI BABATUNDE DESMOND Obafemi | 1 |
+| 2026-11-11 | [London Breakout EA: simple and transparent/London Breakout Expert Advisor: simple and transparent](Experts/78293-london-breakout-ea-simple-and-transparent-london-breakout-ex/README.md) | Aleksei Labuzin | 1 |
+| 2026-11-10 | [Risk Lot Size Calculator Panel](Experts/79402-risk-lot-size-calculator-panel/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-11-09 | [Basket Close Manager - close a group of trades at a money or percent target, loss limit, trailing lock or set time](Experts/79294-basket-close-manager-close-a-group-of-trades-at-a-money-or-p/README.md) | Parinya Aonpradit | 1 |
+| 2026-11-08 | [G7 FVG OB Confluence AutoTrader and Institutional SMC Dashboard](Experts/79285-g7-fvg-ob-confluence-autotrader-and-institutional-smc-dashbo/README.md) | Sophea Khin | 1 |
+| 2026-11-07 | [G7 Pro Trade Manager and Prop Firm Equity Protector Auto-BE Trailing Stop 1-Click HUD)](Experts/79265-g7-pro-trade-manager-and-prop-firm-equity-protector-auto-be/README.md) | Sophea Khin | 1 |
+| 2026-11-06 | [Moving Average Crossover EA Gold](Experts/79234-moving-average-crossover-ea-gold/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-11-04 | [VrDz Bot Scalp and Swing EA with Always ON Secure Layer Pro Panel](Experts/79181-vrdz-bot-scalp-and-swing-ea-with-always-on-secure-layer-pro/README.md) | Rami Abdelouahab | 1 |
+| 2026-11-04 | [Tick Scalper Pro - tick chart and one-click trading panel for MetaTrader 5](Experts/79151-tick-scalper-pro-tick-chart-and-one-click-trading-panel-for/README.md) | classicaltrading | 1 |
+| 2026-11-02 | [Algo: EMA Trend Cross on Closed Bars — XAUUSD M30](Experts/78968-algo-ema-trend-cross-on-closed-bars-xauusd-m30/README.md) | Christophe Trouillas | 1 |
+| 2026-11-02 | [Leverage Monitor – Real Leverage, Margin Tiers, Swap, Commission and Spread](Experts/79074-leverage-monitor-real-leverage-margin-tiers-swap-commission/README.md) | classicaltrading | 1 |
+| 2026-11-02 | [Prop-firm Guard - daily loss and max drawdown protection for challenge accounts](Experts/78946-prop-firm-guard-daily-loss-and-max-drawdown-protection-for-c/README.md) | Parinya Aonpradit | 1 |
+| 2026-11-02 | [Restart-Safe EA Template - no duplicate entries after a restart](Experts/78715-restart-safe-ea-template-no-duplicate-entries-after-a-restar/README.md) | Jefry Francisco Rodriguez Campos | 1 |
+| 2026-11-01 | [Trailing Stop Breakeven Manager](Experts/79064-trailing-stop-breakeven-manager/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-10-31 | [Daily Loss Guard - daily loss and total drawdown limits for funded / prop-firm accounts](Experts/79035-daily-loss-guard-daily-loss-and-total-drawdown-limits-for-fu/README.md) | Jefry Francisco Rodriguez Campos | 1 |
+| 2026-10-31 | [Trade Journal Exporter - closed trades to CSV, one row per position, with MFE/MAE, R multiple and session](Experts/79024-trade-journal-exporter-closed-trades-to-csv-one-row-per-posi/README.md) | Jefry Francisco Rodriguez Campos | 1 |
+| 2026-10-31 | [Xander Grid RSI Gold](Experts/79021-xander-grid-rsi-gold/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-10-31 | [Trade Manager Utility](Experts/79017-trade-manager-utility/README.md) | Vira Ohloblia | 1 |
+| 2026-10-30 | [Close All Positions Panel](Experts/78991-close-all-positions-panel/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-10-30 | [BotWatchdog - phone alerts when your EAs silently stop working](Experts/78982-botwatchdog-phone-alerts-when-your-eas-silently-stop-working/README.md) | PROSPRA IQ ENTERPRISES (PTY) LTD | 1 |
+| 2026-10-29 | [Daily Loss Guard](Experts/78920-daily-loss-guard/README.md) | Themistokli Kola | 2 |
+| 2026-10-27 | [Awesome Oscillator Pullback EA for EURUSD, +209 Percent in a 2021-2026 Backtest](Experts/78891-awesome-oscillator-pullback-ea-for-eurusd-209-percent-in-a-2/README.md) | Bruno Nunes Myrrha Ribeiro | 1 |
+| 2026-10-26 | [Tick Scalper Helper - tick chart and one-click trading panel for MetaTrader 5](Experts/78842-tick-scalper-helper-tick-chart-and-one-click-trading-panel-f/README.md) | classicaltrading | 1 |
+| 2026-10-26 | [Supertrend Scalper with Breakeven Win Rate Panel](Experts/78778-supertrend-scalper-with-breakeven-win-rate-panel/README.md) | Wycliffe Wanjala Wanyonyi | 1 |
+| 2026-10-25 | [Partial Close Multi TP Manager](Experts/78821-partial-close-multi-tp-manager/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-10-25 | [Basket Pair Closer](Experts/78799-basket-pair-closer/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-10-23 | [Order Watchdog - alerts on unknown magic, duplicates, no SL, stop outs (read-only)](Experts/78748-order-watchdog-alerts-on-unknown-magic-duplicates-no-sl-stop/README.md) | Manit Chin | 1 |
+| 2026-10-22 | [Live Test Bench: automated checks of an EA on a demo account](Experts/78680-live-test-bench-automated-checks-of-an-ea-on-a-demo-account/README.md) | Mohamed-amine Baddir | 3 |
+| 2026-10-22 | [PropGuard Lite - daily and max loss guard for prop firm accounts](Experts/78702-propguard-lite-daily-and-max-loss-guard-for-prop-firm-accoun/README.md) | Manit Chin | 1 |
+| 2026-10-22 | [Spread Monitor](Experts/78689-spread-monitor/README.md) |  | 1 |
+| 2026-10-22 | [FxCraft Example EA – Range Breakout with pending orders](Experts/78688-fxcraft-example-ea-range-breakout-with-pending-orders/README.md) | Jan Jablonski | 1 |
+| 2026-10-22 | [FxCraft Example EA – Bollinger Bands mean reversion](Experts/78687-fxcraft-example-ea-bollinger-bands-mean-reversion/README.md) | Jan Jablonski | 1 |
+| 2026-10-22 | [FxCraft Example EA – MA Cross](Experts/78686-fxcraft-example-ea-ma-cross/README.md) | Jan Jablonski | 1 |
 | 2026-10-21 | [News Lines Utility – Economic Calendar Lines and Event Panel](Experts/78672-news-lines-utility-economic-calendar-lines-and-event-panel/README.md) | classicaltrading | 1 |
 | 2026-10-21 | [Pending Panel MT5 — One-Click Pending Orders with OCO](Experts/78307-pending-panel-mt5-one-click-pending-orders-with-oco/README.md) | QuantDev _CN | 1 |
 | 2026-10-20 | [GM Matrix Monitor — read-only risk dashboard for your EA matrix](Experts/78640-gm-matrix-monitor-read-only-risk-dashboard-for-your-ea-matri/README.md) | QuantDev _CN | 1 |
@@ -73,3 +154,222 @@
 | 2026-09-09 | [PulseStrike Scalper - Statistical Burst Detection EA](Experts/77167-pulsestrike-scalper-statistical-burst-detection-ea/README.md) |  | 1 |
 | 2026-09-08 | [GDS Renko Replay Trainer](Experts/77128-gds-renko-replay-trainer/README.md) | Andrey Goida | 1 |
 | 2026-09-07 | [SMC Liquidity Sweep Scalper (Order Block EA with Live Win-Rate Tracking)](Experts/77094-smc-liquidity-sweep-scalper-order-block-ea-with-live-win-rat/README.md) |  | 1 |
+| 2026-09-07 | [RiskPilot Pro — Drag-to-Trade Risk Panel with Break-Even, Trailing and a Daily Loss Guard](Experts/77090-riskpilot-pro-drag-to-trade-risk-panel-with-break-even-trail/README.md) |  | 1 |
+| 2026-09-07 | [Extract information from the MT5 broker](Experts/75827-extract-information-from-the-mt5-broker/README.md) |  | 1 |
+| 2026-09-07 | [SessionReopenEA](Experts/77060-sessionreopenea/README.md) |  | 1 |
+| 2026-09-06 | [GDS Renko Donchian Demo EA](Experts/76813-gds-renko-donchian-demo-ea/README.md) | Andrey Goida | 1 |
+| 2026-09-06 | [TrueCostReport](Experts/77015-truecostreport/README.md) |  | 1 |
+| 2026-09-06 | [SuperTrend TV EA](Experts/77009-supertrend-tv-ea/README.md) |  | 2 |
+| 2026-09-05 | [GridCapitalCalculator](Experts/76972-gridcapitalcalculator/README.md) |  | 1 |
+| 2026-09-04 | [Trade Guardian - stop loss watchdog and drawdown limiter that re-arms](Experts/76947-trade-guardian-stop-loss-watchdog-and-drawdown-limiter-that/README.md) | Petr Kostal | 1 |
+| 2026-09-04 | [CalendarExport](Experts/76951-calendarexport/README.md) |  | 1 |
+| 2026-09-04 | [TradeHistoryLogger](Experts/76950-tradehistorylogger/README.md) |  | 1 |
+| 2026-09-04 | [Position Peak Logger - how far your trades actually travelled, in R](Experts/76934-position-peak-logger-how-far-your-trades-actually-travelled/README.md) | Petr Kostal | 1 |
+| 2026-09-03 | [Session Range Desk MT5](Experts/76927-session-range-desk-mt5/README.md) | Erdem Mumin Kaynak | 1 |
+| 2026-09-02 | [PropFirmGuard](Experts/76767-propfirmguard/README.md) | German Andres Soto Castro | 3 |
+| 2026-09-01 | [GDS Renko SuperTrend Demo EA](Experts/76811-gds-renko-supertrend-demo-ea/README.md) | Andrey Goida | 1 |
+| 2026-09-01 | [Trading Tool Assistant v2](Experts/76806-trading-tool-assistant-v2/README.md) | Gusti Risyadi Noor | 1 |
+| 2026-08-31 | [GDS Renko Zones Demo EA](Experts/76794-gds-renko-zones-demo-ea/README.md) | Andrey Goida | 1 |
+| 2026-08-31 | [GDS Renko Fast Demo EA](Experts/76793-gds-renko-fast-demo-ea/README.md) | Andrey Goida | 1 |
+| 2026-08-29 | [Market Replay Tool](Experts/76669-market-replay-tool/README.md) | Ahmad Arju Sholeh | 1 |
+| 2026-08-26 | [Sniper Gold Hybrid Recovery EA](Experts/76605-sniper-gold-hybrid-recovery-ea/README.md) | Waseem Shahrukh | 1 |
+| 2026-08-24 | [Interactive On-Chart Risk Management and Execution Panel](Experts/76534-interactive-on-chart-risk-management-and-execution-panel/README.md) | Jose Alejandro Albornoz Serrano | 1 |
+| 2026-08-24 | [Chaos Theory Lyapunov Exponent EA](Experts/76446-chaos-theory-lyapunov-exponent-ea/README.md) | Jose Alejandro Albornoz Serrano | 1 |
+| 2026-08-24 | [Basket Protective Close](Experts/76518-basket-protective-close/README.md) | Judi Gosal | 1 |
+| 2026-08-19 | [HybridMicrostructure EA](Experts/76331-hybridmicrostructure-ea/README.md) | Syamsurizal Dimjati | 4 |
+| 2026-08-19 | [AAPL cfd - ORB strategy](Experts/76333-aapl-cfd-orb-strategy/README.md) | Andrew Pun Magar | 1 |
+| 2026-08-18 | [Server Clock and Daily Reset Hour](Experts/76288-server-clock-and-daily-reset-hour/README.md) | Sabarinathan R | 1 |
+| 2026-08-15 | [Session Opening Range Breakout EA](Experts/76153-session-opening-range-breakout-ea/README.md) | Olamide Daniel Adebayo | 1 |
+| 2026-08-14 | [Quantora Spread Monitor MT5 -  Professional Live Spread Monitoring Tool](Experts/75749-quantora-spread-monitor-mt5-professional-live-spread-monitor/README.md) | Bilal Gunay | 1 |
+| 2026-08-13 | [Round Trip Cost Reconciler MT5](Experts/76117-round-trip-cost-reconciler-mt5/README.md) |  | 2 |
+| 2026-08-13 | [Trade Transaction Trace Logger MT5](Experts/76106-trade-transaction-trace-logger-mt5/README.md) |  | 2 |
+| 2026-08-10 | [Daily Zone Recovery EA mt5 for GOLD](Experts/75922-daily-zone-recovery-ea-mt5-for-gold/README.md) | Ramil Kireev | 1 |
+| 2026-08-09 | [Smart Trade Manager for MT5](Experts/75916-smart-trade-manager-for-mt5/README.md) | Waseem Shahrukh | 1 |
+| 2026-08-09 | [Trend Execution Planner - Regime and Risk Panel](Experts/75877-trend-execution-planner-regime-and-risk-panel/README.md) | Guad Bibar | 1 |
+| 2026-08-08 | [Risk Position Size Calculator](Experts/75686-risk-position-size-calculator/README.md) | Radoslaw Karol Lubas | 1 |
+| 2026-08-07 | [Trade Adjustment Panel](Experts/75818-trade-adjustment-panel/README.md) | Kayode Michael Oyetunde | 1 |
+| 2026-08-06 | [Professional Margin Requirement Calculator for MetaTrader 5](Experts/75747-professional-margin-requirement-calculator-for-metatrader-5/README.md) | Bilal Gunay | 1 |
+| 2026-08-06 | [Quantora Risk Calculator MT5 - Professional Trade Risk and Reward Calculator](Experts/75745-quantora-risk-calculator-mt5-professional-trade-risk-and-rew/README.md) | Bilal Gunay | 1 |
+| 2026-08-06 | [Quantora Position Size Calculator MT5](Experts/75743-quantora-position-size-calculator-mt5/README.md) | Bilal Gunay | 1 |
+| 2026-08-06 | [Professional Automatic Trailing Stop Utility for MetaTrader 5](Experts/75739-professional-automatic-trailing-stop-utility-for-metatrader/README.md) | Bilal Gunay | 1 |
+| 2026-08-06 | [Quantora Break Even Manager MT5 - Professional Automatic Break Even Utility](Experts/75735-quantora-break-even-manager-mt5-professional-automatic-break/README.md) | Bilal Gunay | 1 |
+| 2026-08-06 | [Quantora Trade Manager MT5 - Professional Position Management Utility](Experts/75729-quantora-trade-manager-mt5-professional-position-management/README.md) | Bilal Gunay | 1 |
+| 2026-08-05 | [Trade Manager Panel Simple Interactive Chart Trading Tool with Risk Management for MT5](Experts/75690-trade-manager-panel-simple-interactive-chart-trading-tool-wi/README.md) | Ahmad Arju Sholeh | 1 |
+| 2026-08-03 | [GoldScalpBot — Autonomous XAUUSD Scalper with Local App Bridge (IC Markets)](Experts/75652-goldscalpbot-autonomous-xauusd-scalper-with-local-app-bridge/README.md) |  | 1 |
+| 2026-08-01 | [GoldLondonBreakout](Experts/75586-goldlondonbreakout/README.md) | Adeolu Kayode Gbadebo | 1 |
+| 2026-07-30 | [Relative Moving Average EA](Experts/75473-relative-moving-average-ea/README.md) | Muhammad Minhas Qamar | 10 |
+| 2026-07-30 | [Trading Panel EA](Experts/75487-trading-panel-ea/README.md) | Nhat Vy Vu | 1 |
+| 2026-07-27 | [SteepMA Steep Moving Average Trend EA](Experts/74379-steepma-steep-moving-average-trend-ea/README.md) | BigBoyka | 1 |
+| 2026-07-24 | [Nikkei 225 Gap Continuation EA](Experts/75301-nikkei-225-gap-continuation-ea/README.md) | Francesc Jordi Mallol Nolden | 1 |
+| 2026-07-22 | [BlueMoon](Experts/75264-bluemoon/README.md) | Henry Asaba Achankeng | 1 |
+| 2026-07-21 | [EA Money Management](Experts/74208-ea-money-management/README.md) | Aleksej Poljakov | 2 |
+| 2026-07-20 | [Interactive Supply and Demand Zone Trading Prototype](Experts/75178-interactive-supply-and-demand-zone-trading-prototype/README.md) | Francis Nyoike Thumbi | 4 |
+| 2026-07-18 | [Trading Performance journal](Experts/75112-trading-performance-journal/README.md) | Israr Hussain Shah | 1 |
+| 2026-07-15 | [Aegis Quantum Lite](Experts/75002-aegis-quantum-lite/README.md) | Cheng Kah Seng | 1 |
+| 2026-07-12 | [SuperTrend_Amarnath_Kondiyan_Mohan](Experts/74894-supertrend-amarnath-kondiyan-mohan/README.md) | Amarnath Kondiyan Mohan | 1 |
+| 2026-07-10 | [EA KCI N-Matrix engine](Experts/74840-ea-kci-n-matrix-engine/README.md) | Syamsurizal Dimjati | 1 |
+| 2026-07-09 | [Market Miner](Experts/74818-market-miner/README.md) | Amarnath Kondiyan Mohan | 1 |
+| 2026-07-09 | [MA + Envelope Breakouts](Experts/74815-ma-envelope-breakouts/README.md) | Amarnath Kondiyan Mohan | 1 |
+| 2026-07-09 | [T5Copier - MT 5 client to client Local trade copier](Experts/74807-t5copier-mt-5-client-to-client-local-trade-copier/README.md) | Amarnath Kondiyan Mohan | 2 |
+| 2026-07-06 | [Stochastic Protector](Experts/74661-stochastic-protector/README.md) | Isaac Uriel Arenas Caldera | 1 |
+| 2026-07-02 | [EA KCI Embeded Sniper](Experts/74582-ea-kci-embeded-sniper/README.md) | Syamsurizal Dimjati | 1 |
+| 2026-06-29 | [Equity Guard — Daily Loss Limit Guardian with Panic Panel](Experts/73870-equity-guard-daily-loss-limit-guardian-with-panic-panel/README.md) | Francisco Javier Mesa Diez | 1 |
+| 2026-06-20 | [RealCost Spread P95 Logger MT5](Experts/74148-realcost-spread-p95-logger-mt5/README.md) | Song Bo Zhong | 1 |
+| 2026-06-19 | [003 - Weekly Day Reversal](Experts/74137-003-weekly-day-reversal/README.md) | Sergey Ermolov | 1 |
+| 2026-06-19 | [Simple EMA Cross EA with SL/TP and Magic Number](Experts/74135-simple-ema-cross-ea-with-sl-tp-and-magic-number/README.md) | Edgar Alexis Benitez | 1 |
+| 2026-06-18 | [V1N1 LONNY MT5](Experts/73210-v1n1-lonny-mt5/README.md) | Vinicius Pereira De Oliveira | 1 |
+| 2026-06-14 | [ADX Trend Pullback EA](Experts/73958-adx-trend-pullback-ea/README.md) | Duy Van Nguy | 1 |
+| 2026-06-11 | [002 - Inside Bar](Experts/73884-002-inside-bar/README.md) | Sergey Ermolov | 1 |
+| 2026-06-08 | [Universal Breakout Study](Experts/73711-universal-breakout-study/README.md) | Sergey Ermolov | 2 |
+| 2026-06-05 | [MSNR v5.31Plus AEU EA](Experts/73680-msnr-v5-31plus-aeu-ea/README.md) |  | 1 |
+| 2026-06-05 | [001 - Turnaround Tuesday](Experts/73674-001-turnaround-tuesday/README.md) | Sergey Ermolov | 1 |
+| 2026-06-03 | [Long-Only Trend Breakout with Dynamic Risk Management](Experts/73638-long-only-trend-breakout-with-dynamic-risk-management/README.md) |  | 1 |
+| 2026-06-02 | [Quantum XAUUSD Silver Trader](Experts/73622-quantum-xauusd-silver-trader/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-05-02 | [Prime Quantum AI —  TRADE WITH AI (Anthropic Claude, OpenAI GPT, Google Gemini, DeepSeek, xAI Grok).](Experts/72527-prime-quantum-ai-trade-with-ai-anthropic-claude-openai-gpt-g/README.md) |  | 1 |
+| 2026-04-24 | [Frontend EA : UI cleanup + quick-trading layer for MT5](Experts/72316-frontend-ea-ui-cleanup-quick-trading-layer-for-mt5/README.md) | Elie Baptiste Granger | 1 |
+| 2026-04-23 | [XANDER Gold Recovery](Experts/72278-xander-gold-recovery/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-04-21 | [Easy Range Breakout EA - MT5](Experts/68764-easy-range-breakout-ea-mt5/README.md) | Osmar Sandoval Espinosa | 1 |
+| 2026-04-10 | [Easy Range Breakout EA - MT5](Experts/71460-easy-range-breakout-ea-mt5/README.md) | Osmar Sandoval Espinosa | 1 |
+| 2026-04-10 | [XANDER Grid XAUUSD](Experts/71776-xander-grid-xauusd/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-04-09 | [BEC Lockin Dashboard Manager](Experts/71761-bec-lockin-dashboard-manager/README.md) | Shafiq Ur Rehman Siddiqui | 1 |
+| 2026-04-09 | [XPro Trade Panel — Full Trade Management Panel for MT5/MT4](Experts/71728-xpro-trade-panel-full-trade-management-panel-for-mt5-mt4/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-04-08 | [RSI Grid EA Pro](Experts/71700-rsi-grid-ea-pro/README.md) | Vivek Kumar | 1 |
+| 2026-04-07 | [BEC Trade Breakeven Trail Manager](Experts/71657-bec-trade-breakeven-trail-manager/README.md) | Shafiq Ur Rehman Siddiqui | 1 |
+| 2026-04-07 | [Hon Matrix](Experts/71645-hon-matrix/README.md) | Christopher Adie | 1 |
+| 2026-04-06 | [Hon APS Advanced Pattern Scanner with DOM and  News Integration](Experts/71521-hon-aps-advanced-pattern-scanner-with-dom-and-news-integrati/README.md) | Christopher Adie | 3 |
+| 2026-04-06 | [KSQ CommandCenter Remote Google Sheets Trade Manager](Experts/71591-ksq-commandcenter-remote-google-sheets-trade-manager/README.md) | Christopher Adie | 1 |
+| 2026-04-06 | [ASQ Command Desk](Experts/71583-asq-command-desk/README.md) |  | 1 |
+| 2026-04-04 | [KSQ Fair Value Gap EA FVG with Regime Detection and Dual SL TP Mode](Experts/71467-ksq-fair-value-gap-ea-fvg-with-regime-detection-and-dual-sl/README.md) | Christopher Adie | 1 |
+| 2026-03-30 | [Dominance EA](Experts/71195-dominance-ea/README.md) | Chukwubuikem Okeke | 1 |
+| 2026-03-30 | [ASQ Safe Scalping v1.20](Experts/71189-asq-safe-scalping-v1-20/README.md) | Muharrem Rogova | 1 |
+| 2026-03-28 | [ASQ RiskGuard Professional Risk Management EA](Experts/71120-asq-riskguard-professional-risk-management-ea/README.md) | Muharrem Rogova | 1 |
+| 2026-03-28 | [ASQ FlowDesk One Click Execution Position Management Panel](Experts/71119-asq-flowdesk-one-click-execution-position-management-panel/README.md) | Muharrem Rogova | 1 |
+| 2026-03-23 | [Pro MA Crossover EA for MT5](Experts/70916-pro-ma-crossover-ea-for-mt5/README.md) | Vivek Kumar | 1 |
+| 2026-03-23 | [Liquidity Sweep H4 - M15 (Swing Highs and Lows) / MQL5](Experts/68951-liquidity-sweep-h4-m15-swing-highs-and-lows-mql5/README.md) | Osmar Sandoval Espinosa | 1 |
+| 2026-03-23 | [Stealth Trade Manager (Hidden SL/TP and Spread Protector)](Experts/70900-stealth-trade-manager-hidden-sl-tp-and-spread-protector/README.md) | Amanda Vitoria De Paula Pereira | 1 |
+| 2026-03-22 | [PlayDOOM](Experts/70893-playdoom/README.md) | Muhammad Minhas Qamar | 1 |
+| 2026-03-20 | [BGC Grid EA](Experts/70764-bgc-grid-ea/README.md) | Muhammad Minhas Qamar | 10 |
+| 2026-03-20 | [OHLCMTF Scalper EA - Multi-Timeframe Price Action](Experts/70796-ohlcmtf-scalper-ea-multi-timeframe-price-action/README.md) | Amanda Vitoria De Paula Pereira | 1 |
+| 2026-03-18 | [VR Rsi Robot is a multi-timeframe trading strategy](Experts/70465-vr-rsi-robot-is-a-multi-timeframe-trading-strategy/README.md) | Vladimir Pastushak | 1 |
+| 2026-03-10 | [ExMachina Telegram Bridge](Experts/70383-exmachina-telegram-bridge/README.md) |  | 1 |
+| 2026-03-08 | [SilviosEAbest26](Experts/68934-silvioseabest26/README.md) | Joachim Silvio Kellermann | 1 |
+| 2026-03-07 | [ExMachina TradePilot](Experts/70266-exmachina-tradepilot/README.md) |  | 1 |
+| 2026-03-01 | [ExMachina SafeScalping](Experts/70052-exmachina-safescalping/README.md) |  | 1 |
+| 2026-02-23 | [VR Breakdown level - Trading strategy based on a breakout of the previous High or Low](Experts/69545-vr-breakdown-level-trading-strategy-based-on-a-breakout-of-t/README.md) | Vladimir Pastushak | 1 |
+| 2026-02-21 | [MASTER-WINNERFX-Asim](Experts/69712-master-winnerfx-asim/README.md) |  | 1 |
+| 2026-02-19 | [ICE (Impulse Confirmation Engine)](Experts/69651-ice-impulse-confirmation-engine/README.md) | Syamsurizal Dimjati | 1 |
+| 2026-01-30 | [Price Action Intraday Trading - Expert for MT5](Experts/68704-price-action-intraday-trading-expert-for-mt5/README.md) | Lakshya Pandey | 1 |
+| 2026-01-26 | [VR Locker Lite - Trading strategy based on a positive lock](Experts/68602-vr-locker-lite-trading-strategy-based-on-a-positive-lock/README.md) | Vladimir Pastushak | 1 |
+| 2026-01-23 | [Sideways Martingale](Experts/68537-sideways-martingale/README.md) | Taufiqurrachman Assauqi | 1 |
+| 2026-01-23 | [Market Structure Onnx](Experts/68535-market-structure-onnx/README.md) | Taufiqurrachman Assauqi | 1 |
+| 2026-01-22 | [TrendMomentumEA](Experts/68512-trendmomentumea/README.md) | mazen nafee | 1 |
+| 2026-01-22 | [Position Size Pro Lite: Interactive Risk Calculator Panel](Experts/68450-position-size-pro-lite-interactive-risk-calculator-panel/README.md) | Hezekiah Bukola Oyetunde | 1 |
+| 2026-01-21 | [Trading strategy Heads or Tails](Experts/11637-trading-strategy-heads-or-tails/README.md) | Vladimir Pastushak | 1 |
+| 2026-01-21 | [RiskSizer Panel Lite MT5 - Risk Percent Lot Calculator With One Click Buy Sell](Experts/68458-risksizer-panel-lite-mt5-risk-percent-lot-calculator-with-on/README.md) | The Hung Ngo | 1 |
+| 2026-01-20 | [Larry Williams XGBoost Onnx](Experts/68424-larry-williams-xgboost-onnx/README.md) | Taufiqurrachman Assauqi | 1 |
+| 2026-01-11 | [The Playground Series v1 to V4 - A combination of trading concepts](Experts/68125-the-playground-series-v1-to-v4-a-combination-of-trading-conc/README.md) | Jade Ethan Terblanche | 8 |
+| 2026-01-10 | [Viral (1M+ views) 4 Hour Range Strategy coded and tested](Experts/68082-viral-1m-views-4-hour-range-strategy-coded-and-tested/README.md) | Peter Mueller | 1 |
+| 2026-01-08 | [MT5 Telegram Trade Notifier (Bot API) — Deal Alerts](Experts/68014-mt5-telegram-trade-notifier-bot-api-deal-alerts/README.md) | The Hung Ngo | 1 |
+| 2025-12-29 | [Professional Order Manager](Experts/67691-professional-order-manager/README.md) | Zbynek Liska | 1 |
+| 2025-12-24 | [Simple_Pending_Orders_Time](Experts/47664-simple-pending-orders-time/README.md) | MrBrooklin | 1 |
+| 2025-12-23 | [Simple_Price_EA](Experts/48035-simple-price-ea/README.md) | MrBrooklin | 1 |
+| 2025-12-22 | [Grid Master](Experts/67355-grid-master/README.md) | Zbynek Liska | 1 |
+| 2025-12-15 | [Indices Tester](Experts/48137-indices-tester/README.md) |  | 1 |
+| 2025-12-09 | [Professional Close All Positions Panel](Experts/67011-professional-close-all-positions-panel/README.md) | Hezekiah Bukola Oyetunde | 1 |
+| 2025-12-09 | [Function for calculating lot size from risk per deposit](Experts/48222-function-for-calculating-lot-size-from-risk-per-deposit/README.md) | Anton Iaroshenko | 1 |
+| 2025-12-08 | [Clickable button excample (close all positions)](Experts/48267-clickable-button-excample-close-all-positions/README.md) | Aleksandr Davydov | 1 |
+| 2025-12-01 | [ONNX Trader](Experts/48482-onnx-trader/README.md) |  | 9 |
+| 2025-11-23 | [YY_Cross_2_Ma](Experts/48961-yy-cross-2-ma/README.md) | Yuriy Yepifanov | 1 |
+| 2025-11-19 | [KSU_martin](Experts/32243-ksu-martin/README.md) | knyazev30241 | 1 |
+| 2025-11-13 | [Caculater Margin](Experts/65978-caculater-margin/README.md) | Nhat Vy Vu | 1 |
+| 2025-11-09 | [Simple_Three_Inside_Pattern_EA](Experts/49448-simple-three-inside-pattern-ea/README.md) | MrBrooklin | 1 |
+| 2025-11-04 | [Probability Theory Expert Advisor for Forex](Experts/49770-probability-theory-expert-advisor-for-forex/README.md) | Yevgeniy Koshtenko | 1 |
+| 2025-11-03 | [KopierMaschineMT5](Experts/49892-kopiermaschinemt5/README.md) | Denis Nikolaev | 1 |
+| 2025-10-22 | [ExpPinBar - Expert Advisor for Pin Bar Price Action patterns](Experts/63971-exppinbar-expert-advisor-for-pin-bar-price-action-patterns/README.md) | Artyom Trishkin | 3 |
+| 2025-10-22 | [Real time market intelligence](Experts/65181-real-time-market-intelligence/README.md) | Israr Hussain Shah | 3 |
+| 2025-10-21 | [Simple Expert Advisor based on WPR, Bollinger Bands and ATR indicators](Experts/63916-simple-expert-advisor-based-on-wpr-bollinger-bands-and-atr-i/README.md) | Artyom Trishkin | 1 |
+| 2025-10-17 | [Indicator loader for strategy testing](Experts/64995-indicator-loader-for-strategy-testing/README.md) | Conor Mcnamara | 1 |
+| 2025-10-08 | [Assisted position closing tool](Experts/51095-assisted-position-closing-tool/README.md) | Ling Yang | 1 |
+| 2025-10-04 | [Babi Ngepet](Experts/64444-babi-ngepet/README.md) | Taufiqurrachman Assauqi | 1 |
+| 2025-10-01 | [Simple_Grid](Experts/63244-simple-grid/README.md) | MrBrooklin | 1 |
+| 2025-09-30 | [Quantum Gold Silver Trader](Experts/63193-quantum-gold-silver-trader/README.md) |  | 1 |
+| 2025-09-13 | [The RSI Engine](Experts/63698-the-rsi-engine/README.md) | Md Abdul Manann | 1 |
+| 2025-09-09 | [Martingale Pulse EA](Experts/63569-martingale-pulse-ea/README.md) | Md Abdul Manann | 1 |
+| 2025-09-03 | [Risk Calculator](Experts/63316-risk-calculator/README.md) | Jhonatan Wilson Dos Santos De Morais | 1 |
+| 2025-09-02 | [HedgeCover EA](Experts/63299-hedgecover-ea/README.md) | Lupus Materia | 1 |
+| 2025-08-22 | [Manual Scalping With Keyboard](Experts/62920-manual-scalping-with-keyboard/README.md) | Thibauld Charles Ghislain Robin | 1 |
+| 2025-08-20 | [TardioBot](Experts/62857-tardiobot/README.md) | Lupus Materia | 1 |
+| 2025-08-20 | [EMA_RSI_RISK-EA](Experts/62732-ema-rsi-risk-ea/README.md) | Islam Mokhtar Hussein Emam | 1 |
+| 2025-08-19 | [Cincin EA](Experts/62812-cincin-ea/README.md) | Lupus Materia | 1 |
+| 2025-08-19 | [Close All Orders](Experts/62811-close-all-orders/README.md) | Duy Van Nguy | 1 |
+| 2025-08-18 | [Spread lister - current, min, max](Experts/62784-spread-lister-current-min-max/README.md) | Lars Rompe | 1 |
+| 2025-08-17 | [Multi_Divergence_EA](Experts/62742-multi-divergence-ea/README.md) | Le Trung Kien Hoang | 1 |
+| 2025-08-16 | [Tarantella](Experts/62713-tarantella/README.md) | Lupus Materia | 1 |
+| 2025-08-15 | [BotCilento](Experts/62684-botcilento/README.md) | Lupus Materia | 1 |
+| 2025-08-11 | [Outbreak Trader 1.0](Experts/54611-outbreak-trader-1-0/README.md) |  | 1 |
+| 2025-08-04 | [MT5-BuildYourGridEA](Experts/62248-mt5-buildyourgridea/README.md) | Nikolaos Pantzos | 1 |
+| 2025-07-28 | [Popular MACD Strategy from Viral YouTube Video (3.5M+ Views)](Experts/61998-popular-macd-strategy-from-viral-youtube-video-3-5m-views/README.md) | Peter Mueller | 3 |
+| 2025-07-26 | [Seven strategies in One expert](Experts/61921-seven-strategies-in-one-expert/README.md) | Nikolaos Pantzos | 1 |
+| 2025-07-10 | [Pending tread EA (Best for Gold)](Experts/61319-pending-tread-ea-best-for-gold/README.md) | Mir Mostofa Kamal | 1 |
+| 2025-07-04 | [Auto Tp](Experts/61119-auto-tp/README.md) | Mir Mostofa Kamal | 1 |
+| 2025-06-29 | [Tuyul Uncensored](Experts/60961-tuyul-uncensored/README.md) | Taufiqurrachman Assauqi | 1 |
+| 2025-06-27 | [Risk management and bot ict daily bias](Experts/59714-risk-management-and-bot-ict-daily-bias/README.md) | Niquel Mendoza | 1 |
+| 2025-06-22 | [CryptoTrend](Experts/56107-cryptotrend/README.md) | Anatoliy Migachyov | 1 |
+| 2025-06-22 | [Moving Average x Relative Strength Indicator EA](Experts/60730-moving-average-x-relative-strength-indicator-ea/README.md) |  | 1 |
+| 2025-06-13 | [EXSR](Experts/60413-exsr/README.md) | Le Trung Kien Hoang | 1 |
+| 2025-06-11 | [Tuyul GAP](Experts/60347-tuyul-gap/README.md) | Taufiqurrachman Assauqi | 1 |
+| 2025-06-02 | [Indicator based on 2 MAs](Experts/57157-indicator-based-on-2-mas/README.md) | Korollkov | 1 |
+| 2025-05-28 | [Triangular Arbitrage](Experts/57272-triangular-arbitrage/README.md) | Джованни Орсани | 1 |
+| 2025-05-22 | [Basket Manager EA](Experts/59651-basket-manager-ea/README.md) |  | 1 |
+| 2025-05-20 | [Butterfly Strategy Expert Advisor with Multiple TimeFrames](Experts/59529-butterfly-strategy-expert-advisor-with-multiple-timeframes/README.md) | Jaco Mostert | 1 |
+| 2025-05-16 | [Bands R-squared](Experts/58268-bands-r-squared/README.md) | Korollkov | 1 |
+| 2025-05-14 | [AutoCloseOnProfitLoss Expert - Automatically Close All Positions on Profit/Loss](Experts/59371-autocloseonprofitloss-expert-automatically-close-all-positio/README.md) | Duy Van Nguy | 1 |
+| 2025-05-12 | [RSI Ea MT5](Experts/59303-rsi-ea-mt5/README.md) | Duy Van Nguy | 1 |
+| 2025-05-04 | [Risk Management EA Based on ATR Volatility](Experts/59001-risk-management-ea-based-on-atr-volatility/README.md) | Duy Van Nguy | 1 |
+| 2025-04-29 | [Random Trader with Customizable Risk/Reward Ratio, Break-Even](Experts/46309-random-trader-with-customizable-risk-reward-ratio-break-even/README.md) | Salman Soltaniyan | 1 |
+| 2025-04-17 | [ICT_conceptsEA by Emil](Experts/58361-ict-conceptsea-by-emil/README.md) | Emil Paul Jacob | 1 |
+| 2025-04-17 | [RiskManager with InfoPanel and Support](Experts/56126-riskmanager-with-infopanel-and-support/README.md) | Anatoliy Migachyov | 1 |
+| 2025-04-11 | [Indiana Jones Mean Reversion EA](Experts/58135-indiana-jones-mean-reversion-ea/README.md) |  | 1 |
+| 2025-04-04 | [iCHO Trend CCIDualOnMA Filter](Experts/37799-icho-trend-ccidualonma-filter/README.md) | Vladimir Karputov | 2 |
+| 2025-04-04 | [Manual Position Tracking Panel](Experts/36412-manual-position-tracking-panel/README.md) | Vladimir Karputov | 2 |
+| 2025-04-04 | [MA Trend 2](Experts/23632-ma-trend-2/README.md) | Vladimir Karputov | 1 |
+| 2025-04-04 | [Back kick](Experts/23628-back-kick/README.md) |  | 1 |
+| 2025-04-03 | [New Candle or Bar formation.](Experts/57849-new-candle-or-bar-formation/README.md) | Clinton Dennis Edem | 1 |
+| 2025-04-03 | [Detecting the start of a new bar or candle](Experts/41601-detecting-the-start-of-a-new-bar-or-candle/README.md) |  | 1 |
+| 2025-03-31 | [Candlestick Analysis EA R1](Experts/57689-candlestick-analysis-ea-r1/README.md) | jacklmp | 1 |
+| 2025-03-30 | [Withdrawal Tracking](Experts/57676-withdrawal-tracking/README.md) | Daniel Opoku | 1 |
+| 2025-03-13 | [MeanReversionTrendEA](Experts/57020-meanreversiontrendea/README.md) |  | 1 |
+| 2025-03-09 | [BreakRevertPro EA Adaptive Trading Edge for Breakout Mean Reversion](Experts/56773-breakrevertpro-ea-adaptive-trading-edge-for-breakout-mean-re/README.md) |  | 1 |
+| 2025-02-24 | [Multiple EA Tracking with a Magic Number Based Profit and Loss Live Dashboard in MQL5](Experts/56409-multiple-ea-tracking-with-a-magic-number-based-profit-and-lo/README.md) | Sivakumar Paul Suyambu | 1 |
+| 2025-02-22 | [Download all ticks of a symbol's history](Experts/56324-download-all-ticks-of-a-symbol-s-history/README.md) | Lorentzos Roussos | 1 |
+| 2025-02-04 | [Smart Trend Follower](Experts/53022-smart-trend-follower/README.md) | Yulianto Hiu | 1 |
+| 2025-01-21 | [Forex news events reaction EA: An mql5 calendar introduction.](Experts/55064-forex-news-events-reaction-ea-an-mql5-calendar-introduction/README.md) | Peter Mueller | 1 |
+| 2025-01-18 | [Symbol Swap Panel Utility](Experts/55006-symbol-swap-panel-utility/README.md) | Tien Long Tu | 1 |
+| 2025-01-01 | [BollingerBandsEA](Experts/54612-bollingerbandsea/README.md) |  | 2 |
+| 2024-12-25 | [Perfect Trailing StopLoss](Experts/54456-perfect-trailing-stoploss/README.md) | Lamont Simone Reynecke | 1 |
+| 2024-12-21 | [Profit labels for closed trades (deals)](Experts/54352-profit-labels-for-closed-trades-deals/README.md) | Conor Mcnamara | 1 |
+| 2024-12-11 | [MarketPredictor](Experts/54127-marketpredictor/README.md) |  | 1 |
+| 2024-11-29 | [CloseAgent](Experts/53889-closeagent/README.md) | Pedro Roberto Diez San Jose | 1 |
+| 2024-11-15 | [SUPERMACBOT](Experts/53526-supermacbot/README.md) | Simon Githiri Kamau | 1 |
+| 2024-11-11 | [simple mt5 trade copier](Experts/53406-simple-mt5-trade-copier/README.md) | Allan Maurice Mwesigwa | 1 |
+| 2024-09-23 | [Dashboard Panel for displaying information on the chart](Experts/52318-dashboard-panel-for-displaying-information-on-the-chart/README.md) | Omega J Msigwa | 2 |
+| 2024-09-16 | [Market Watch Panel Utility](Experts/52166-market-watch-panel-utility/README.md) | Tien Long Tu | 1 |
+| 2024-09-15 | [AdaptiveTrader Pro EA](Experts/52152-adaptivetrader-pro-ea/README.md) | Morteza Mohammadi | 1 |
+| 2024-09-15 | [Neurotest](Experts/52148-neurotest/README.md) | Mustafa Seyyid Sahin | 1 |
+| 2024-09-13 | [QuickTrend Scalper](Experts/52105-quicktrend-scalper/README.md) | Morteza Mohammadi | 1 |
+| 2024-09-10 | [2-Pair Correlation EA](Experts/52043-2-pair-correlation-ea/README.md) | Morteza Mohammadi | 1 |
+| 2024-09-02 | [Max trade volume checker for your trading account](Experts/51877-max-trade-volume-checker-for-your-trading-account/README.md) | Conor Mcnamara | 1 |
+| 2024-07-24 | [Arbitrage Triangle EURGBP-EURUSD-GBPUSD](Experts/51014-arbitrage-triangle-eurgbp-eurusd-gbpusd/README.md) | Peter Mueller | 1 |
+| 2024-07-14 | [Raymond Cloudy Day For EA](Experts/50850-raymond-cloudy-day-for-ea/README.md) | The Hung Ngo | 1 |
+| 2024-06-17 | [Screenshots with keyboard key press](Experts/50353-screenshots-with-keyboard-key-press/README.md) | Conor Mcnamara | 1 |
+| 2024-06-10 | [Beginner Programming: Moving Average Crossover with and without Martingale functionality](Experts/50198-beginner-programming-moving-average-crossover-with-and-witho/README.md) | Peter Mueller | 3 |
+| 2024-05-11 | [Breakout Strategy with Prop Firm Helper Functions](Experts/49713-breakout-strategy-with-prop-firm-helper-functions/README.md) | Anh Quan Duong | 1 |
+| 2024-05-05 | [Get Nth Closed Trade from the end in MT5](Experts/49615-get-nth-closed-trade-from-the-end-in-mt5/README.md) | Biswarup Banerjee | 1 |
+| 2024-05-05 | [Get Nth Active Trade from the end in MT5](Experts/49611-get-nth-active-trade-from-the-end-in-mt5/README.md) | Biswarup Banerjee | 1 |
+| 2024-04-21 | [Check Last Closed Trade (Profit / Type / Symbol etc.)](Experts/49374-check-last-closed-trade-profit-type-symbol-etc/README.md) | Hapu Arachchilage Tharindu Lakmal | 1 |
+| 2024-04-20 | [Trailing with Close by Button and Profit](Experts/49365-trailing-with-close-by-button-and-profit/README.md) | Gusti Risyadi Noor | 1 |
+| 2024-04-19 | [QuickTradeKeys123](Experts/49343-quicktradekeys123/README.md) | Mustafa Seyyid Sahin | 1 |
+| 2024-04-17 | [Simple Yet Effective Breakout Strategy](Experts/49272-simple-yet-effective-breakout-strategy/README.md) | Anh Quan Duong | 1 |
+| 2024-04-14 | [Code blocks for "Counters" like Count "X" time and pass](Experts/49213-code-blocks-for-counters-like-count-x-time-and-pass/README.md) | Hapu Arachchilage Tharindu Lakmal | 2 |
+| 2024-04-11 | [A Code block to detect A "New Candle/Bar" using bars history (very effective way)](Experts/49171-a-code-block-to-detect-a-new-candle-bar-using-bars-history-v/README.md) | Hapu Arachchilage Tharindu Lakmal | 1 |
+| 2024-04-04 | [Code Block for "Trailing Stop" based on current market price. (Ask / Bid)](Experts/49021-code-block-for-trailing-stop-based-on-current-market-price-a/README.md) | Hapu Arachchilage Tharindu Lakmal | 1 |

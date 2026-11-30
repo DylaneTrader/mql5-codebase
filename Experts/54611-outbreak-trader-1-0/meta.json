@@ -1,0 +1,18 @@
+{
+  "id": "54611",
+  "title": "Outbreak Trader 1.0",
+  "short_description": "Breakout Trader 1.0 trades breakouts from the range.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-08-11T12:34Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/54611",
+  "files": [
+    "/en/code/download/54611/Ausbruch_Trader_1_0.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/54611-outbreak-trader-1-0",
+  "saved_files": [
+    "Ausbruch_Trader_1_0.mq5"
+  ]
+}

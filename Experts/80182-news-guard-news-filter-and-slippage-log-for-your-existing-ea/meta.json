@@ -1,0 +1,21 @@
+{
+  "id": "80182",
+  "title": "News Guard — news filter and slippage log for your existing EA",
+  "short_description": "A bolt-on module (.mqh) plus a ready integration example: a news filter that keeps your EA out of new entries around economic releases using only the built-in MT5 calendar, no DLL and no WebRequest and a slippage log that records, for every fill, the difference between the price you asked for and the price you got.",
+  "author": "Masako Katayama",
+  "author_url": "https://www.mql5.com/en/users/htstar_trader",
+  "published": "2026-11-28T16:09Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80182",
+  "files": [
+    "/en/code/download/80182/NewsGuardExampleEA.mq5",
+    "/en/code/download/80182/screenshot.png",
+    "/en/code/download/80182/NewsGuard.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80182-news-guard-news-filter-and-slippage-log-for-your-existing-ea",
+  "saved_files": [
+    "NewsGuardExampleEA.mq5",
+    "NewsGuard.mqh"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "78688",
+  "title": "FxCraft Example EA – Range Breakout with pending orders",
+  "short_description": "Educational Expert Advisor: daily range breakout with BuyStop/SellStop pending orders, risk-reward take profit and trading days. Clean, commented MQL5 code with margin and stop level checks. Demo and Strategy Tester only.",
+  "author": "Jan Jablonski",
+  "author_url": "https://www.mql5.com/en/users/fxcraft",
+  "published": "2026-10-22T09:45Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78688",
+  "files": [
+    "/en/code/download/78688/FxCraft_Example_RangeBreakout.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78688-fxcraft-example-ea-range-breakout-with-pending-orders",
+  "saved_files": [
+    "FxCraft_Example_RangeBreakout.mq5"
+  ]
+}

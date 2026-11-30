@@ -1,0 +1,18 @@
+{
+  "id": "49770",
+  "title": "Probability Theory Expert Advisor for Forex",
+  "short_description": "Probability Theory Advisor",
+  "author": "Yevgeniy Koshtenko",
+  "author_url": "https://www.mql5.com/en/users/koshtenko",
+  "published": "2025-11-04T13:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49770",
+  "files": [
+    "/en/code/download/49770/QUANT_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49770-probability-theory-expert-advisor-for-forex",
+  "saved_files": [
+    "QUANT_EA.mq5"
+  ]
+}

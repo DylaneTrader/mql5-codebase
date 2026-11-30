@@ -1,0 +1,18 @@
+{
+  "id": "53022",
+  "title": "Smart Trend Follower",
+  "short_description": "This EA is designed to automatically follow market trends using signals from the Moving Average and Stochastic Oscillator indicators. The EA detects buy and sell signals by utilizing MA crossovers and confirms the trend with Stochastic. Additionally, the EA includes automatic position management, such as setting Take Profit, Stop Loss, and lot size doubling to enhance trading effectiveness in trending markets.",
+  "author": "Yulianto Hiu",
+  "author_url": "https://www.mql5.com/en/users/signalforex.id",
+  "published": "2025-02-04T03:53Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/53022",
+  "files": [
+    "/en/code/download/53022/Smart_Trend_Follower.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/53022-smart-trend-follower",
+  "saved_files": [
+    "Smart_Trend_Follower.mq5"
+  ]
+}

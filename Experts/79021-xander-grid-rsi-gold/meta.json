@@ -1,0 +1,18 @@
+{
+  "id": "79021",
+  "title": "Xander Grid RSI Gold",
+  "short_description": "XAUUSD grid EA that opens a basket when RSI leaves oversold or overbought on a closed candle, adds levels with a lot multiplier and closes the basket at a money or points target. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-10-31T13:52Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79021",
+  "files": [
+    "/en/code/download/79021/Xander_Grid_RSI_Gold.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79021-xander-grid-rsi-gold",
+  "saved_files": [
+    "Xander_Grid_RSI_Gold.mq5"
+  ]
+}

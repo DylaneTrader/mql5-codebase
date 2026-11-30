@@ -1,0 +1,18 @@
+{
+  "id": "78991",
+  "title": "Close All Positions Panel",
+  "short_description": "Close all positions panel for MT5: seven buttons to close all, buys, sells, winners, losers, the chart symbol or delete pending orders, on Gold (XAUUSD), forex or any symbol, for manual trades and any EA. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-10-30T14:56Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78991",
+  "files": [
+    "/en/code/download/78991/Close_All_Positions_Panel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78991-close-all-positions-panel",
+  "saved_files": [
+    "Close_All_Positions_Panel.mq5"
+  ]
+}

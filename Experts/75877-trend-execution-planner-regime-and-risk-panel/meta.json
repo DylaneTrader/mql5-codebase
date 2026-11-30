@@ -1,0 +1,18 @@
+{
+  "id": "75877",
+  "title": "Trend Execution Planner - Regime and Risk Panel",
+  "short_description": "Free open-source MT5 read-only chart utility that scores current trend conditions and builds broker-normalized long and short risk plans. It uses moving-average direction and slope, ADX, Efficiency Ratio, ATR, spread, account currency and symbol specifications. It never opens, modifies or closes trades.",
+  "author": "Guad Bibar",
+  "author_url": "https://www.mql5.com/en/users/jojobar",
+  "published": "2026-08-09T04:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75877",
+  "files": [
+    "/en/code/download/75877/TrendExecutionPlanner.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75877-trend-execution-planner-regime-and-risk-panel",
+  "saved_files": [
+    "TrendExecutionPlanner.mq5"
+  ]
+}

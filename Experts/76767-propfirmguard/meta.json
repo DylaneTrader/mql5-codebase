@@ -1,0 +1,24 @@
+{
+  "id": "76767",
+  "title": "PropFirmGuard",
+  "short_description": "Equity guard that enforces a daily loss limit and a total drawdown limit, flattens the account on breach and blocks trading until the next daily reset. Includes the guard as a reusable include file plus a self-test expert that proves the behaviour in the strategy tester.",
+  "author": "German Andres Soto Castro",
+  "author_url": "https://www.mql5.com/en/users/germanandressoto",
+  "published": "2026-09-02T19:13Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76767",
+  "files": [
+    "/en/code/download/76767/PropFirmGuard.mqh",
+    "/en/code/download/76767/PropFirmGuardEA.mq5",
+    "/en/code/download/76767/PropFirmGuardSelfTest.mq5",
+    "/en/code/download/76767/selftest_balance.png",
+    "/en/code/download/76767/selftest_entries_by_hour.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76767-propfirmguard",
+  "saved_files": [
+    "PropFirmGuard.mqh",
+    "PropFirmGuardEA.mq5",
+    "PropFirmGuardSelfTest.mq5"
+  ]
+}

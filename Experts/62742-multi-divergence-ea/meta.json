@@ -1,0 +1,18 @@
+{
+  "id": "62742",
+  "title": "Multi_Divergence_EA",
+  "short_description": "The EA identifies trade setups by waiting for a user-defined number of indicators (e.g., 2 out of 3) to show divergence simultaneously. This multi-layer confirmation approach filters out market noise. Key Features: Triple Confirmation Engine: Analyzes RSI, MACD, & Stochastic divergence. Advanced Filters: Optional Trend Filter (MA) and Volume Filter for superior signal quality. Full Customization: Control all indicator settings, divergence sensitivity, and trade logic. Professional Risk Management: Use fixed lots or percentage-based money management with SL/TP.",
+  "author": "Le Trung Kien Hoang",
+  "author_url": "https://www.mql5.com/en/users/kienasiy123",
+  "published": "2025-08-17T16:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62742",
+  "files": [
+    "/en/code/download/62742/Multi_Divergence.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/62742-multi-divergence-ea",
+  "saved_files": [
+    "Multi_Divergence.mq5"
+  ]
+}

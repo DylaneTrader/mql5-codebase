@@ -1,0 +1,18 @@
+{
+  "id": "68934",
+  "title": "SilviosEAbest26",
+  "short_description": "SilviosEAbest26 is a high-precision Expert Advisor for MetaTrader 5, designed to trade market reversals using a sophisticated combination of dynamic price channels and momentum filters. The system is engineered for consistent returns while maintaining strict risk management protocols.",
+  "author": "Joachim Silvio Kellermann",
+  "author_url": "https://www.mql5.com/en/users/silvio7933",
+  "published": "2026-03-08T13:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68934",
+  "files": [
+    "/en/code/download/68934/SilviosEAbest26.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/68934-silvioseabest26",
+  "saved_files": [
+    "SilviosEAbest26.mq5"
+  ]
+}

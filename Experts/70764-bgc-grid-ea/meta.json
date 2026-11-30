@@ -1,0 +1,38 @@
+{
+  "id": "70764",
+  "title": "BGC Grid EA",
+  "short_description": "Regime-adaptive grid EA with three operating modes (BGT/TGT/MGT), ATR-dynamic spacing, CUSUM change-point detection, equity-based cycle management, and a full CSV diagnostics pipeline. Based on the Bi-Directional Grid Constrained (BGC) stochastic process research by Taranto & Khan (20202022).",
+  "author": "Muhammad Minhas Qamar",
+  "author_url": "https://www.mql5.com/en/users/ayantrader",
+  "published": "2026-03-20T23:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70764",
+  "files": [
+    "/en/code/download/70764/analyze_backtest.py",
+    "/en/code/download/70764/calibrate_parameters.py",
+    "/en/code/download/70764/CPDEngine.mqh",
+    "/en/code/download/70764/Defines.mqh",
+    "/en/code/download/70764/DiagnosticLog.mqh",
+    "/en/code/download/70764/GridCore.mqh",
+    "/en/code/download/70764/GridEA.mq5",
+    "/en/code/download/70764/LotEngine.mqh",
+    "/en/code/download/70764/LtMonitor.mqh",
+    "/en/code/download/70764/ProfitMonitor.mqh",
+    "/en/code/download/70764/StateManager.mqh",
+    "/en/code/download/70764/VolatilityGate.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/70764-bgc-grid-ea",
+  "saved_files": [
+    "CPDEngine.mqh",
+    "Defines.mqh",
+    "DiagnosticLog.mqh",
+    "GridCore.mqh",
+    "GridEA.mq5",
+    "LotEngine.mqh",
+    "LtMonitor.mqh",
+    "ProfitMonitor.mqh",
+    "StateManager.mqh",
+    "VolatilityGate.mqh"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "53406",
+  "title": "simple mt5 trade copier",
+  "short_description": "this is a copier template",
+  "author": "Allan Maurice Mwesigwa",
+  "author_url": "https://www.mql5.com/en/users/mwesigwaallanmaurice123",
+  "published": "2024-11-11T12:14Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/53406",
+  "files": [
+    "/en/code/download/53406/allanmaug_TRADECOPIER.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/53406-simple-mt5-trade-copier",
+  "saved_files": [
+    "allanmaug_TRADECOPIER.mq5"
+  ]
+}

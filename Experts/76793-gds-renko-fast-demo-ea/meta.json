@@ -1,0 +1,18 @@
+{
+  "id": "76793",
+  "title": "GDS Renko Fast Demo EA",
+  "short_description": "GDS Renko Fast Demo is a small educational Expert Advisor for MetaTrader 5. It demonstrates how two internal fixed-size Renko streams can be used in a simple mechanical trading example without offline charts or custom symbols.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-08-31T19:17Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76793",
+  "files": [
+    "/en/code/download/76793/GDS_Renko_Fast_Demo.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76793-gds-renko-fast-demo-ea",
+  "saved_files": [
+    "GDS_Renko_Fast_Demo.mq5"
+  ]
+}

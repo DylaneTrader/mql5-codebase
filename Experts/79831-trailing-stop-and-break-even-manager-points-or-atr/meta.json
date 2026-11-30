@@ -1,0 +1,19 @@
+{
+  "id": "79831",
+  "title": "Trailing Stop and Break-Even Manager (points or ATR)",
+  "short_description": "Utility EA that moves the stop loss of positions you already have open: break-even with locked profit and trailing stop in points or ATR. It never opens trades.",
+  "author": "Gilberto Cardona Velez",
+  "author_url": "https://www.mql5.com/en/users/futurostrader",
+  "published": "2026-11-20T11:07Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79831",
+  "files": [
+    "/en/code/download/79831/Lab_Trailing_BreakEven.mq5",
+    "/en/code/download/79831/trailing_breakeven.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79831-trailing-stop-and-break-even-manager-points-or-atr",
+  "saved_files": [
+    "Lab_Trailing_BreakEven.mq5"
+  ]
+}

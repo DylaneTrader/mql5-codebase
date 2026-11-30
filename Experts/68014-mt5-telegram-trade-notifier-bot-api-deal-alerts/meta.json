@@ -1,0 +1,18 @@
+{
+  "id": "68014",
+  "title": "MT5 Telegram Trade Notifier (Bot API) — Deal Alerts",
+  "short_description": "Utility MT5 EA that sends BUY/SELL deal notifications to Telegram via Bot API (WebRequest)",
+  "author": "The Hung Ngo",
+  "author_url": "https://www.mql5.com/en/users/thehung21",
+  "published": "2026-01-08T11:35Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68014",
+  "files": [
+    "/en/code/download/68014/TelegramTradeNotify.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/68014-mt5-telegram-trade-notifier-bot-api-deal-alerts",
+  "saved_files": [
+    "TelegramTradeNotify.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "79420",
+  "title": "MZ Smart Trail Manager - Break-even, Stepped Trailing Stop and Profit Lock",
+  "short_description": "Trade manager for MT5: break-even, stepped trailing stop and progressive profit lock. Works with manual trades or any EA. Distances in ATR, so it fits any symbol. Bilingual panel (EN/AR).",
+  "author": "Mazin Haqi Ismail Ismail",
+  "author_url": "https://www.mql5.com/en/users/mazin55",
+  "published": "2026-11-14T20:54Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79420",
+  "files": [
+    "/en/code/download/79420/MZ_Trail_EURUSD_buy.png",
+    "/en/code/download/79420/MZ_Trail_EURUSD_sell.png",
+    "/en/code/download/79420/MZ_Smart_Trail_Manager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79420-mz-smart-trail-manager-break-even-stepped-trailing-stop-and",
+  "saved_files": [
+    "MZ_Smart_Trail_Manager.mq5"
+  ]
+}

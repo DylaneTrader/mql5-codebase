@@ -1,0 +1,18 @@
+{
+  "id": "49713",
+  "title": "Breakout Strategy with Prop Firm Helper Functions",
+  "short_description": "This is an update of the \"Simple Yet Effective Breakout Strategy\". In this code, I have added some helper functions for prop firm challenges.",
+  "author": "Anh Quan Duong",
+  "author_url": "https://www.mql5.com/en/users/quanduong",
+  "published": "2024-05-11T03:45Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49713",
+  "files": [
+    "/en/code/download/49713/PropFirmHelper.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49713-breakout-strategy-with-prop-firm-helper-functions",
+  "saved_files": [
+    "PropFirmHelper.mq5"
+  ]
+}

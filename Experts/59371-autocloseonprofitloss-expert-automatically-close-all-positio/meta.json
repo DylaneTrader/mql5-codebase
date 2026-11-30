@@ -1,0 +1,18 @@
+{
+  "id": "59371",
+  "title": "AutoCloseOnProfitLoss Expert - Automatically Close All Positions on Profit/Loss",
+  "short_description": "The AutoCloseOnProfitLoss Expert Advisor (EA) is a powerful automation tool for MetaTrader 5, designed to close all open positions when predefined profit or loss targets are reached",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2025-05-14T04:17Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59371",
+  "files": [
+    "/en/code/download/59371/AutoCloseOnProfitLoss.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/59371-autocloseonprofitloss-expert-automatically-close-all-positio",
+  "saved_files": [
+    "AutoCloseOnProfitLoss.mq5"
+  ]
+}

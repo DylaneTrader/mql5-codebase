@@ -1,0 +1,18 @@
+{
+  "id": "49611",
+  "title": "Get Nth Active Trade from the end in MT5",
+  "short_description": "This EA will scan all the open trades and then print the nth trade from the end",
+  "author": "Biswarup Banerjee",
+  "author_url": "https://www.mql5.com/en/users/biswait50",
+  "published": "2024-05-05T09:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49611",
+  "files": [
+    "/en/code/download/49611/Get_Last_Nth_Open_Trade.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49611-get-nth-active-trade-from-the-end-in-mt5",
+  "saved_files": [
+    "Get_Last_Nth_Open_Trade.mq5"
+  ]
+}

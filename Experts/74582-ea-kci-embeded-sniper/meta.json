@@ -1,0 +1,18 @@
+{
+  "id": "74582",
+  "title": "EA KCI Embeded Sniper",
+  "short_description": "The KCI Embedded Sniper is an algorithmic trading solution designed for high-precision reversal entries. Unlike conventional Expert Advisors that rely on external indicator dependencies (which often suffer from thread desynchronization and latency), this EA features a fully embedded Kinetic Compression Index (KCI) engine. By transplanting the entire mathematical framework of the KCIcalculating Velocity Quotients, Kinetic Displacement, Energy Dispersion, and Phase Velocitydirectly into the EAs core logic, we have eliminated \"asynchronous lag.\" The result is a lightning-fast sniper engine that validates market exhaustion (Singularity) and momentum extremes (Williams %R) with micro-second precision, operating solely on completed bars to ensure zero-repaint performance.",
+  "author": "Syamsurizal Dimjati",
+  "author_url": "https://www.mql5.com/en/users/ritzfalih",
+  "published": "2026-07-02T12:00Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74582",
+  "files": [
+    "/en/code/download/74582/KCI_Embeded_EA_Sniper_Ver_1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/74582-ea-kci-embeded-sniper",
+  "saved_files": [
+    "KCI_Embeded_EA_Sniper_Ver_1.mq5"
+  ]
+}

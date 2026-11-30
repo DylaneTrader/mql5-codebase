@@ -1,0 +1,19 @@
+{
+  "id": "70796",
+  "title": "OHLCMTF Scalper EA - Multi-Timeframe Price Action",
+  "short_description": "A strict Multi-Timeframe Price Action Expert Advisor that trades based on precise OHLC conditions across different timeframes simultaneously. It features pending order entries, role reversals, and dynamic risk management without using any lagging indicators.",
+  "author": "Amanda Vitoria De Paula Pereira",
+  "author_url": "https://www.mql5.com/en/users/kayruyuta",
+  "published": "2026-03-20T04:42Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70796",
+  "files": [
+    "/en/code/download/70796/ohlcmtf_candlesticks.jpg",
+    "/en/code/download/70796/OHLCMTF_Scalper_MAIN.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/70796-ohlcmtf-scalper-ea-multi-timeframe-price-action",
+  "saved_files": [
+    "OHLCMTF_Scalper_MAIN.mq5"
+  ]
+}

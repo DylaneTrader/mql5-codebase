@@ -1,0 +1,18 @@
+{
+  "id": "76806",
+  "title": "Trading Tool Assistant v2",
+  "short_description": "Manage orders, existing orders, limit orders, trailing, break event & Lot size calculator in one tool",
+  "author": "Gusti Risyadi Noor",
+  "author_url": "https://www.mql5.com/en/users/risyadi",
+  "published": "2026-09-01T06:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76806",
+  "files": [
+    "/en/code/download/76806/ToolAssistantV2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76806-trading-tool-assistant-v2",
+  "saved_files": [
+    "ToolAssistantV2.mq5"
+  ]
+}

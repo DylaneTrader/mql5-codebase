@@ -1,0 +1,18 @@
+{
+  "id": "71583",
+  "title": "ASQ Command Desk",
+  "short_description": "ASQ CommandDesk is a professional order management panel for manual traders on MetaTrader 5. You make the trading decisions CommandDesk handles execution, risk control, and exit management automatically.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-04-06T08:49Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71583",
+  "files": [
+    "/en/code/download/71583/ASQ_CommandDesk_v1_00.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71583-asq-command-desk",
+  "saved_files": [
+    "ASQ_CommandDesk_v1_00.mq5"
+  ]
+}

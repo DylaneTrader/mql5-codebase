@@ -1,0 +1,19 @@
+{
+  "id": "79579",
+  "title": "Smart Break-Even and Partial Close - R-based trade manager",
+  "short_description": "Trade manager for manual trades and other EAs: moves the stop to break-even at a chosen R multiple, closes part of the position at a second target, then trails the stop in steps. Survives terminal restarts.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-11-15T17:09Z",
+  "updated": "2026-11-16T08:24Z",
+  "url": "https://www.mql5.com/en/code/79579",
+  "files": [
+    "/en/code/download/79579/SmartBreakEvenPartialClose.mq5",
+    "/en/code/download/79579/SmartBreakEvenPartialClose.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79579-smart-break-even-and-partial-close-r-based-trade-manager",
+  "saved_files": [
+    "SmartBreakEvenPartialClose.mq5"
+  ]
+}

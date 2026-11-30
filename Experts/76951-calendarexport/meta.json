@@ -1,0 +1,18 @@
+{
+  "id": "76951",
+  "title": "CalendarExport",
+  "short_description": "This Expert Advisor is that missing bridge. Attach it to any chart and it periodically writes the calendar to a CSV file in `MQL5\\Files`, where anything outside the terminal can read it.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-04T12:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76951",
+  "files": [
+    "/en/code/download/76951/CalendarExport.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76951-calendarexport",
+  "saved_files": [
+    "CalendarExport.mq5"
+  ]
+}

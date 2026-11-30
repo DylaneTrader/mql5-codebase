@@ -1,0 +1,18 @@
+{
+  "id": "57689",
+  "title": "Candlestick Analysis EA R1",
+  "short_description": "This MT5 Expert Advisor combines multi-timeframe candlestick pattern analysis with fundamental event filtering to execute trades with disciplined risk management.",
+  "author": "jacklmp",
+  "author_url": "https://www.mql5.com/en/users/jacklmp",
+  "published": "2025-03-31T06:34Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/57689",
+  "files": [
+    "/en/code/download/57689/mp_candlestick.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/57689-candlestick-analysis-ea-r1",
+  "saved_files": [
+    "mp_candlestick.mq5"
+  ]
+}

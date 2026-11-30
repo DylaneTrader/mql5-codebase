@@ -1,0 +1,18 @@
+{
+  "id": "75735",
+  "title": "Quantora Break Even Manager MT5 - Professional Automatic Break Even Utility",
+  "short_description": "Professional open-source Break Even manager for MetaTrader 5. Automatically moves Stop Loss to Break Even with adjustable trigger, offset, Magic Number filtering and a modern Quantora dashboard.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-06T12:27Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75735",
+  "files": [
+    "/en/code/download/75735/Quantora_Break_Even_Manager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75735-quantora-break-even-manager-mt5-professional-automatic-break",
+  "saved_files": [
+    "Quantora_Break_Even_Manager.mq5"
+  ]
+}

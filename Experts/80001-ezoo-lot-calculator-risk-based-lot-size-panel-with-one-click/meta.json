@@ -1,0 +1,18 @@
+{
+  "id": "80001",
+  "title": "EzoO Lot Calculator - risk based lot size panel with one-click BUY / SELL",
+  "short_description": "Risk-based lot size panel: risk (% of balance, % of equity or money) and stop loss in points give the lot. Shows money at risk, reward and margin and opens BUY / SELL with SL and TP in one click.",
+  "author": "Vinay Saini",
+  "author_url": "https://www.mql5.com/en/users/ezoobots",
+  "published": "2026-11-24T12:39Z",
+  "updated": "2026-11-24T14:32Z",
+  "url": "https://www.mql5.com/en/code/80001",
+  "files": [
+    "/en/code/download/80001/EzoO_Lot_Calculator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80001-ezoo-lot-calculator-risk-based-lot-size-panel-with-one-click",
+  "saved_files": [
+    "EzoO_Lot_Calculator.mq5"
+  ]
+}

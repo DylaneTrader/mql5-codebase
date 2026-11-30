@@ -1,0 +1,18 @@
+{
+  "id": "23632",
+  "title": "MA Trend 2",
+  "short_description": "Trading system by iMA indicator (Moving Average, MA). Development of MA Trend.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2025-04-04T10:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23632",
+  "files": [
+    "/en/code/download/23632/MA_Trend_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23632-ma-trend-2",
+  "saved_files": [
+    "MA_Trend_2.mq5"
+  ]
+}

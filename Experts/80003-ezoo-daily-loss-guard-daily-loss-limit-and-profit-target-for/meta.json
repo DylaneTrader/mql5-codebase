@@ -1,0 +1,18 @@
+{
+  "id": "80003",
+  "title": "EzoO Daily Loss Guard - daily loss limit and profit target for the whole account",
+  "short_description": "Daily loss limit and daily profit target for the whole account (prop firm style). When a limit is hit it closes positions, deletes pending orders and keeps the account flat until the next daily reset.",
+  "author": "Vinay Saini",
+  "author_url": "https://www.mql5.com/en/users/ezoobots",
+  "published": "2026-11-24T12:56Z",
+  "updated": "2026-11-24T14:32Z",
+  "url": "https://www.mql5.com/en/code/80003",
+  "files": [
+    "/en/code/download/80003/EzoO_Daily_Loss_Guard.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80003-ezoo-daily-loss-guard-daily-loss-limit-and-profit-target-for",
+  "saved_files": [
+    "EzoO_Daily_Loss_Guard.mq5"
+  ]
+}

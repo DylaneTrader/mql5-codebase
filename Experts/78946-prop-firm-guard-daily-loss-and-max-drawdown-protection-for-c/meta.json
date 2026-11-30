@@ -1,0 +1,19 @@
+{
+  "id": "78946",
+  "title": "Prop-firm Guard - daily loss and max drawdown protection for challenge accounts",
+  "short_description": "Watches the whole account and closes everything before the daily loss or max drawdown limit is breached, then keeps the account flat until the block ends. Does not trade.",
+  "author": "Parinya Aonpradit",
+  "author_url": "https://www.mql5.com/en/users/parinyaaonpradi",
+  "published": "2026-11-02T05:18Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78946",
+  "files": [
+    "/en/code/download/78946/PropFirm_Guard.mq5",
+    "/en/code/download/78946/prop_firm_guard_panel.gif"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78946-prop-firm-guard-daily-loss-and-max-drawdown-protection-for-c",
+  "saved_files": [
+    "PropFirm_Guard.mq5"
+  ]
+}

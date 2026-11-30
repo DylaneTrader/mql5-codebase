@@ -1,0 +1,18 @@
+{
+  "id": "52105",
+  "title": "QuickTrend Scalper",
+  "short_description": "This Expert Advisor (EA) is designed for high-frequency trading on the 1-minute (M1) chart in both forex and crypto markets. It uses RSI and candlestick patterns to identify buy and sell signals, automatically executing trades with dynamic stop loss, take profit, and trailing stop levels based on market volatility.",
+  "author": "Morteza Mohammadi",
+  "author_url": "https://www.mql5.com/en/users/sasan31",
+  "published": "2024-09-13T10:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52105",
+  "files": [
+    "/en/code/download/52105/revised_self_adaptive_ea.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/52105-quicktrend-scalper",
+  "saved_files": [
+    "revised_self_adaptive_ea.mq5"
+  ]
+}

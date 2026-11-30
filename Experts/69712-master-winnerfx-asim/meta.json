@@ -1,0 +1,19 @@
+{
+  "id": "69712",
+  "title": "MASTER-WINNERFX-Asim",
+  "short_description": "Trend based grid Expert Advisor for MetaTrader 5 using EMA and RSI indicators. Dynamic lot size is calculated from account balance with minimum and maximum lot protection. Initial trade opens when price confirms trend direction relative to EMA and RSI levels. Grid orders are added at fixed point distance using controlled multiplier. All trades are managed as a basket and closed at defined profit target or maximum loss level. Includes optional news hour pause and market close filter. No DLL or external services required.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-02-21T04:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/69712",
+  "files": [
+    "/en/code/download/69712/EA.mq5",
+    "/en/code/download/69712/Results_in_15MIn_Chart_XAUUSD_2023-2024-5.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/69712-master-winnerfx-asim",
+  "saved_files": [
+    "EA.mq5"
+  ]
+}

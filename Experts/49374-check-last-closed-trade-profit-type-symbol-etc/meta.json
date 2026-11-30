@@ -1,0 +1,18 @@
+{
+  "id": "49374",
+  "title": "Check Last Closed Trade (Profit / Type / Symbol etc.)",
+  "short_description": "Select the last closed deal (trade) to further work.",
+  "author": "Hapu Arachchilage Tharindu Lakmal",
+  "author_url": "https://www.mql5.com/en/users/51241974",
+  "published": "2024-04-21T18:51Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49374",
+  "files": [
+    "/en/code/download/49374/Last_Closed_Trade.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49374-check-last-closed-trade-profit-type-symbol-etc",
+  "saved_files": [
+    "Last_Closed_Trade.mq5"
+  ]
+}

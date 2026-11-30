@@ -1,0 +1,20 @@
+{
+  "id": "74148",
+  "title": "RealCost Spread P95 Logger MT5",
+  "short_description": "Open source MT5 spread logger with average, p50, p90, p95, p99, maximum spread, alerts and CSV export.",
+  "author": "Song Bo Zhong",
+  "author_url": "https://www.mql5.com/en/users/a1066832477",
+  "published": "2026-06-20T10:42Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74148",
+  "files": [
+    "/en/code/download/74148/01-panel-overview-750x422.png",
+    "/en/code/download/74148/02-csv-example-750x422.png",
+    "/en/code/download/74148/RealCostSpreadP95LoggerMT5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/74148-realcost-spread-p95-logger-mt5",
+  "saved_files": [
+    "RealCostSpreadP95LoggerMT5.mq5"
+  ]
+}

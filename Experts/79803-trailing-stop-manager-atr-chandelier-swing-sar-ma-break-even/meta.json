@@ -1,0 +1,18 @@
+{
+  "id": "79803",
+  "title": "Trailing Stop Manager - ATR, Chandelier, swing, SAR, MA, break-even with costs",
+  "short_description": "Trails the stop loss of open positions with one of seven methods plus a break-even that includes the commission. Moves a stop only on a real improvement, never back, respects stop and freeze levels, limits requests. Restart-safe.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-11-19T17:29Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79803",
+  "files": [
+    "/en/code/download/79803/TrailingStopManager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79803-trailing-stop-manager-atr-chandelier-swing-sar-ma-break-even",
+  "saved_files": [
+    "TrailingStopManager.mq5"
+  ]
+}

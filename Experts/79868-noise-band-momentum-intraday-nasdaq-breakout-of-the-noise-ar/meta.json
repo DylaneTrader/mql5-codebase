@@ -1,0 +1,18 @@
+{
+  "id": "79868",
+  "title": "Noise Band Momentum - intraday Nasdaq breakout of the noise area (Zarattini 2024 rules)",
+  "short_description": "Intraday momentum EA for the Nasdaq 100: trades breakouts of a noise band around the New York open (rules of Zarattini, Aziz and Barbon, 2024), exits inside the band or across the session VWAP, flat at 16:00 New York.",
+  "author": "Augusto Martin D'anna",
+  "author_url": "https://www.mql5.com/en/users/augustodanna",
+  "published": "2026-11-21T18:55Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79868",
+  "files": [
+    "/en/code/download/79868/NoiseBandMomentum.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79868-noise-band-momentum-intraday-nasdaq-breakout-of-the-noise-ar",
+  "saved_files": [
+    "NoiseBandMomentum.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "78821",
+  "title": "Partial Close Multi TP Manager",
+  "short_description": "Partial close expert advisor for MetaTrader 5: closes a percent of the position at TP1, TP2, TP3, TP4 and TP5, moves the stop loss to breakeven and trails it. Works on manual trades and on positions of any EA, on any symbol, Gold (XAUUSD) included. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-10-25T16:31Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78821",
+  "files": [
+    "/en/code/download/78821/Partial_Close_Multi_TP_Manager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78821-partial-close-multi-tp-manager",
+  "saved_files": [
+    "Partial_Close_Multi_TP_Manager.mq5"
+  ]
+}

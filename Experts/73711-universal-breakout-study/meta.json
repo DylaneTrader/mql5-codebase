@@ -1,0 +1,21 @@
+{
+  "id": "73711",
+  "title": "Universal Breakout Study",
+  "short_description": "Universal Breakout Study is a research-focused Expert Advisor for MetaTrader 5 designed to analyze and optimize range breakout strategies. It provides flexible parameter testing, fast optimization, and a structured framework for validating trading ideas using historical data and forward testing.",
+  "author": "Sergey Ermolov",
+  "author_url": "https://www.mql5.com/en/users/dj_ermoloff",
+  "published": "2026-06-08T05:58Z",
+  "updated": "2026-06-08T13:53Z",
+  "url": "https://www.mql5.com/en/code/73711",
+  "files": [
+    "/en/code/download/73711/CBoxSession.mqh",
+    "/en/code/download/73711/Universal_Breakout_Research_Guide.zip",
+    "/en/code/download/73711/Universal_Breakout_Study.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/73711-universal-breakout-study",
+  "saved_files": [
+    "CBoxSession.mqh",
+    "Universal_Breakout_Study.mq5"
+  ]
+}

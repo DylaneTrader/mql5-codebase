@@ -1,0 +1,18 @@
+{
+  "id": "72278",
+  "title": "XANDER Gold Recovery",
+  "short_description": "Keltner style reversal EA for Gold (XAUUSD) with dual EMA filter and optional recovery basket. Basket take profit and hard stop in money, session and spread filters, trailing stop. Updated October 2026 (v1.2). Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-04-23T12:20Z",
+  "updated": "2026-10-25T10:06Z",
+  "url": "https://www.mql5.com/en/code/72278",
+  "files": [
+    "/en/code/download/72278/XANDER_Gold_Recovery.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/72278-xander-gold-recovery",
+  "saved_files": [
+    "XANDER_Gold_Recovery.mq5"
+  ]
+}

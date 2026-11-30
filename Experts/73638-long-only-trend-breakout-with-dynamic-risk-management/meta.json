@@ -1,0 +1,21 @@
+{
+  "id": "73638",
+  "title": "Long-Only Trend Breakout with Dynamic Risk Management",
+  "short_description": "Breakout is a clean, automated MetaTrader 5 expert advisor designed to capture algorithmic breakout momentum in structural bull markets.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-06-03T09:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73638",
+  "files": [
+    "/en/code/download/73638/BreakoutEA.mq5",
+    "/en/code/download/73638/curve.png",
+    "/en/code/download/73638/report.png",
+    "/en/code/download/73638/setting.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/73638-long-only-trend-breakout-with-dynamic-risk-management",
+  "saved_files": [
+    "BreakoutEA.mq5"
+  ]
+}

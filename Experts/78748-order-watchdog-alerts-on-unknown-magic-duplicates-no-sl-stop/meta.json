@@ -1,0 +1,19 @@
+{
+  "id": "78748",
+  "title": "Order Watchdog - alerts on unknown magic, duplicates, no SL, stop outs (read-only)",
+  "short_description": "Read-only watchdog for MT5: alerts on unknown magic numbers, duplicate positions after reconnects, missing SL, stop outs and what happened while it was off. Never trades.",
+  "author": "Manit Chin",
+  "author_url": "https://www.mql5.com/en/users/manuay.17",
+  "published": "2026-10-23T18:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78748",
+  "files": [
+    "/en/code/download/78748/OrderWatchdog.mq5",
+    "/en/code/download/78748/OrderWatchdog_750x500.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78748-order-watchdog-alerts-on-unknown-magic-duplicates-no-sl-stop",
+  "saved_files": [
+    "OrderWatchdog.mq5"
+  ]
+}

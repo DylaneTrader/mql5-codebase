@@ -1,0 +1,18 @@
+{
+  "id": "74379",
+  "title": "SteepMA Steep Moving Average Trend EA",
+  "short_description": "SteepMA V0.7 is a trend-following EA that uses moving average steepness as its core entry criterion. It screens for high-certainty market conditions by quantifying trend strength, and locks in profits through a dynamic stop-loss system that tightens progressively. It also features a built-in SQLite database to ensure full traceability of the entire trading process.(Some code has been omitted to facilitate approval.)",
+  "author": "BigBoyka",
+  "author_url": "https://www.mql5.com/en/users/bigboyka",
+  "published": "2026-07-27T14:36Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/74379",
+  "files": [
+    "/en/code/download/74379/SteepMA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/74379-steepma-steep-moving-average-trend-ea",
+  "saved_files": [
+    "SteepMA.mq5"
+  ]
+}

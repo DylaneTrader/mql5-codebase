@@ -1,0 +1,18 @@
+{
+  "id": "79845",
+  "title": "MT5 New-Bar and Connection Event Logger",
+  "short_description": "A lightweight MetaTrader 5 Expert Advisor that records new-bar events and terminal connection-state changes to a local CSV file. Designed for developers and traders who need reliable event logging, diagnostics and monitoring without executing trades.",
+  "author": "Savia Forex Software Solutions",
+  "author_url": "https://www.mql5.com/en/users/tumelothudi",
+  "published": "2026-11-21T05:34Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79845",
+  "files": [
+    "/en/code/download/79845/NewBarConnectionEventLogger.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79845-mt5-new-bar-and-connection-event-logger",
+  "saved_files": [
+    "NewBarConnectionEventLogger.mq5"
+  ]
+}

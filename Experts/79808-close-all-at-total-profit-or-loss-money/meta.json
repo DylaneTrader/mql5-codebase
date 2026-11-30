@@ -1,0 +1,19 @@
+{
+  "id": "79808",
+  "title": "Close All at Total Profit or Loss (money)",
+  "short_description": "Utility EA that closes all positions (and optionally deletes pending orders) when the total floating profit reaches your target or the total floating loss reaches your limit, in account currency. It never opens trades.",
+  "author": "Gilberto Cardona Velez",
+  "author_url": "https://www.mql5.com/en/users/futurostrader",
+  "published": "2026-11-20T10:59Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79808",
+  "files": [
+    "/en/code/download/79808/Lab_Close_All_Profit_Loss.mq5",
+    "/en/code/download/79808/close_all_profit_loss.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79808-close-all-at-total-profit-or-loss-money",
+  "saved_files": [
+    "Lab_Close_All_Profit_Loss.mq5"
+  ]
+}

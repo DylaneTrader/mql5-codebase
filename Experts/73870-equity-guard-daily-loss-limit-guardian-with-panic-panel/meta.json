@@ -1,0 +1,18 @@
+{
+  "id": "73870",
+  "title": "Equity Guard — Daily Loss Limit Guardian with Panic Panel",
+  "short_description": "Account-level daily loss guardian: when your daily loss reaches a configurable trigger, it closes all positions and pending orders and keeps the account flat until the next daily reset. Limits in percent or money, configurable reset time (server time), draggable visual panel with live gauge, and manual CLOSE ALL / LOCK buttons with click-to-confirm. Works on any broker, symbol, account size and currency hedging and netting, no DLLs.",
+  "author": "Francisco Javier Mesa Diez",
+  "author_url": "https://www.mql5.com/en/users/kairoslab",
+  "published": "2026-06-29T18:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73870",
+  "files": [
+    "/en/code/download/73870/EquityGuardPanel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/73870-equity-guard-daily-loss-limit-guardian-with-panic-panel",
+  "saved_files": [
+    "EquityGuardPanel.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "46309",
+  "title": "Random Trader with Customizable Risk/Reward Ratio, Break-Even",
+  "short_description": "The EA opens positions randomly (50/50 chance for Buy or Sell) when no position is open.",
+  "author": "Salman Soltaniyan",
+  "author_url": "https://www.mql5.com/en/users/salmansoltaniyan",
+  "published": "2025-04-29T12:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/46309",
+  "files": [
+    "/en/code/download/46309/random_trader_codebase.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/46309-random-trader-with-customizable-risk-reward-ratio-break-even",
+  "saved_files": [
+    "random_trader_codebase.mq5"
+  ]
+}

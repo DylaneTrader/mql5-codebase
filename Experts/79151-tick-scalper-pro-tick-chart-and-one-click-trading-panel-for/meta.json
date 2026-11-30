@@ -1,0 +1,19 @@
+{
+  "id": "79151",
+  "title": "Tick Scalper Pro - tick chart and one-click trading panel for MetaTrader 5",
+  "short_description": "Tick Scalper Helper is a manual trading utility for traders who work on very short time frames and want to see every price change.",
+  "author": "classicaltrading",
+  "author_url": "https://www.mql5.com/en/users/classicaltrading",
+  "published": "2026-11-04T06:13Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79151",
+  "files": [
+    "/en/code/download/79151/TickScalper_v2_6.mq5",
+    "/en/code/download/79151/Screenshot_2026-11-04_160931.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79151-tick-scalper-pro-tick-chart-and-one-click-trading-panel-for",
+  "saved_files": [
+    "TickScalper_v2_6.mq5"
+  ]
+}

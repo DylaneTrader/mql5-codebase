@@ -1,0 +1,18 @@
+{
+  "id": "61119",
+  "title": "Auto Tp",
+  "short_description": "Set Auto TP and SL: The Set Auto TP and SL (Take Profit and Stop Loss) feature is a crucial tool in any trading strategy, designed to automate risk and reward management. It allows traders to define fixed price levels where a trade should be automatically closed to either secure profits (TP) or limit losses (SL), removing the need for constant manual monitoring. When this feature is enabled, each position you open will automatically include a predefined Take Profit and Stop Loss level based on your custom parameters, such as a specific number of pips, percentage of balance, or technical levels. This not only saves time but also ensures that your trades are protected from sudden market movements and emotional decision-making.",
+  "author": "Mir Mostofa Kamal",
+  "author_url": "https://www.mql5.com/en/users/bokul",
+  "published": "2025-07-04T07:07Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61119",
+  "files": [
+    "/en/code/download/61119/Auto_Tp.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/61119-auto-tp",
+  "saved_files": [
+    "Auto_Tp.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "64995",
+  "title": "Indicator loader for strategy testing",
+  "short_description": "A system to test up to four indicators concurrently in the strategy tester",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-10-17T20:27Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/64995",
+  "files": [
+    "/en/code/download/64995/Indicator_Loader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/64995-indicator-loader-for-strategy-testing",
+  "saved_files": [
+    "Indicator_Loader.mq5"
+  ]
+}

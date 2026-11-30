@@ -1,0 +1,19 @@
+{
+  "id": "70893",
+  "title": "PlayDOOM",
+  "short_description": "This Expert Allows You To Run and Play DOOM (The Game) on MetaTrader5! It's A Take On The Infamous \"Can It Run Doom?\" Challenge.",
+  "author": "Muhammad Minhas Qamar",
+  "author_url": "https://www.mql5.com/en/users/ayantrader",
+  "published": "2026-03-22T20:44Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70893",
+  "files": [
+    "/en/code/download/70893/DoomEA.mq5",
+    "/en/code/download/70893/MQL5.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/70893-playdoom",
+  "saved_files": [
+    "DoomEA.mq5"
+  ]
+}

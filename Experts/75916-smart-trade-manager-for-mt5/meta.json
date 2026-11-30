@@ -1,0 +1,20 @@
+{
+  "id": "75916",
+  "title": "Smart Trade Manager for MT5",
+  "short_description": "Automatic structure-based SL, breakeven, ATR trailing, and dollar-based profit protection for manual MT5 trades and pending orders on Gold and selected FX pairs.",
+  "author": "Waseem Shahrukh",
+  "author_url": "https://www.mql5.com/en/users/shahrukhktk",
+  "published": "2026-08-09T17:38Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75916",
+  "files": [
+    "/en/code/download/75916/SmartTradeManager.mq5",
+    "/en/code/download/75916/SmartTradeManager_CodeBase_Screenshot.png",
+    "/en/code/download/75916/SmartTradeManager_MT5_Settings.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75916-smart-trade-manager-for-mt5",
+  "saved_files": [
+    "SmartTradeManager.mq5"
+  ]
+}

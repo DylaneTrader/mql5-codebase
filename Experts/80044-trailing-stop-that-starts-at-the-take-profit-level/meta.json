@@ -1,0 +1,19 @@
+{
+  "id": "80044",
+  "title": "Trailing Stop That Starts at the Take-Profit Level",
+  "short_description": "Starts a trailing stop when the price reaches the take-profit zone of a position you already have open. The take profit is removed, extended or kept. It never opens trades.",
+  "author": "Gilberto Cardona Velez",
+  "author_url": "https://www.mql5.com/en/users/futurostrader",
+  "published": "2026-11-26T15:14Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80044",
+  "files": [
+    "/en/code/download/80044/Lab_Trailing_At_TP.mq5",
+    "/en/code/download/80044/trailing_at_tp.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80044-trailing-stop-that-starts-at-the-take-profit-level",
+  "saved_files": [
+    "Lab_Trailing_At_TP.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79773",
+  "title": "Basket Guard - closes a basket of positions at loss or profit in percent of balance",
+  "short_description": "Free Expert Advisor that watches a basket of open positions (all, by Magic number or by symbols) and closes the whole basket when floating loss or profit reaches a set percent of balance. Works next to any EA or manual trading.",
+  "author": "Roman Meskhidze",
+  "author_url": "https://www.mql5.com/en/users/roman_zif",
+  "published": "2026-11-20T17:26Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79773",
+  "files": [
+    "/en/code/download/79773/BasketGuard.mq5",
+    "/en/code/download/79773/basket-guard-panel.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79773-basket-guard-closes-a-basket-of-positions-at-loss-or-profit",
+  "saved_files": [
+    "BasketGuard.mq5"
+  ]
+}

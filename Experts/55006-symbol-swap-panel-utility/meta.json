@@ -1,0 +1,18 @@
+{
+  "id": "55006",
+  "title": "Symbol Swap Panel Utility",
+  "short_description": "Symbol Swap Panel: Effortlessly switch the active symbol on your chart while simultaneously adding the new symbol to Market Watch. This tool ensures seamless integration and access to real-time market data, optimizing your trading workflow.",
+  "author": "Tien Long Tu",
+  "author_url": "https://www.mql5.com/en/users/longtu290",
+  "published": "2025-01-18T16:11Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55006",
+  "files": [
+    "/en/code/download/55006/Symbol_Swap.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/55006-symbol-swap-panel-utility",
+  "saved_files": [
+    "Symbol_Swap.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "58361",
+  "title": "ICT_conceptsEA by Emil",
+  "short_description": "Takes trades based on ICT silverbullet and 2022 model with trailing stops and partials, also keeps entry according to OTE, and risk minimal. It works in a small time window of silver bullet especially NY session, and if no trade found, 2022 model and fibonacci OTE jumps in to get a trade. But entry is so only after confirmation with these models being there, hence trades will be less for minimal drawdown and high winrate. To know more about these strategies, you may visit Inner Circle Trader YouTube channel.",
+  "author": "Emil Paul Jacob",
+  "author_url": "https://www.mql5.com/en/users/ephemeraljacob",
+  "published": "2025-04-17T16:26Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/58361",
+  "files": [
+    "/en/code/download/58361/StellarLite_ICT_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/58361-ict-conceptsea-by-emil",
+  "saved_files": [
+    "StellarLite_ICT_EA.mq5"
+  ]
+}

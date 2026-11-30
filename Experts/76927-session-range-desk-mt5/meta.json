@@ -1,0 +1,19 @@
+{
+  "id": "76927",
+  "title": "Session Range Desk MT5",
+  "short_description": "Session-range breakout EA with ATR filtering, stop-distance sizing, optional break-even/partial close, and a shared chart desk. Hedging accounts; educational source with documented execution and coordination limits.",
+  "author": "Erdem Mumin Kaynak",
+  "author_url": "https://www.mql5.com/en/users/erdemmmkaynak",
+  "published": "2026-09-03T22:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76927",
+  "files": [
+    "/en/code/download/76927/01-native-panel-armed.png",
+    "/en/code/download/76927/SessionRangeDesk.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76927-session-range-desk-mt5",
+  "saved_files": [
+    "SessionRangeDesk.mq5"
+  ]
+}

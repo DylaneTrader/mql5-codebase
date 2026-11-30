@@ -1,0 +1,21 @@
+{
+  "id": "78920",
+  "title": "Daily Loss Guard",
+  "short_description": "Closes all trades when your daily loss reaches your limit.",
+  "author": "Themistokli Kola",
+  "author_url": "https://www.mql5.com/en/users/themis13melpw",
+  "published": "2026-10-29T04:30Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78920",
+  "files": [
+    "/en/code/download/78920/DailyLossGuard.mq5",
+    "/en/code/download/78920/DailyLossGuard_750x500.png",
+    "/en/code/download/78920/DailyLossGuard.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78920-daily-loss-guard",
+  "saved_files": [
+    "DailyLossGuard.mq5",
+    "DailyLossGuard.mqh"
+  ]
+}

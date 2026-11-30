@@ -1,0 +1,19 @@
+{
+  "id": "70052",
+  "title": "ExMachina SafeScalping",
+  "short_description": "ExMachina Safe Scalping is a professional-grade Expert Advisor built for conservative breakout scalping on Gold (XAUUSD), Silver (XAGUSD), and Forex majors.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-01T17:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70052",
+  "files": [
+    "/en/code/download/70052/A1.png",
+    "/en/code/download/70052/ExMachina_SafeScalping_CB_l1j.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/70052-exmachina-safescalping",
+  "saved_files": [
+    "ExMachina_SafeScalping_CB_l1j.mq5"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "76117",
+  "title": "Round Trip Cost Reconciler MT5",
+  "short_description": "Read-only MT5 history utility that groups partial fills by position identifier and separates gross result from commission, swap, fee, and net result.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-08-13T21:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76117",
+  "files": [
+    "/en/code/download/76117/round-trip-cost-reconciler-cover-750x500.png",
+    "/en/code/download/76117/RoundTripCostCore.mqh",
+    "/en/code/download/76117/RoundTripCostReconcilerMT5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76117-round-trip-cost-reconciler-mt5",
+  "saved_files": [
+    "RoundTripCostCore.mqh",
+    "RoundTripCostReconcilerMT5.mq5"
+  ]
+}

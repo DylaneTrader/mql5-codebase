@@ -1,0 +1,19 @@
+{
+  "id": "59714",
+  "title": "Risk management and bot ict daily bias",
+  "short_description": "The RiskManagement library in MQL5 provides efficient and dynamic risk management, optimised to minimise resources. It allows setting maximum profit and loss limits with customisable modifiers. It includes OCO order control and tools for candlestick management and price conversions.",
+  "author": "Niquel Mendoza",
+  "author_url": "https://www.mql5.com/en/users/nique_372",
+  "published": "2025-06-27T12:08Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59714",
+  "files": [
+    "/en/code/download/59714/Bias_Ea.mq5",
+    "/en/code/download/59714/MQL5.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/59714-risk-management-and-bot-ict-daily-bias",
+  "saved_files": [
+    "Bias_Ea.mq5"
+  ]
+}

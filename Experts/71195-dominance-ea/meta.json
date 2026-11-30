@@ -1,0 +1,18 @@
+{
+  "id": "71195",
+  "title": "Dominance EA",
+  "short_description": "A daily bias Expert Advisor that trades market dominance, analyzing previous day bullish vs bearish control with MA confirmation, and executing a single, minimum-volume trade with ATR-based risk management.",
+  "author": "Chukwubuikem Okeke",
+  "author_url": "https://www.mql5.com/en/users/bikeen",
+  "published": "2026-03-30T08:13Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/71195",
+  "files": [
+    "/en/code/download/71195/Dominance_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71195-dominance-ea",
+  "saved_files": [
+    "Dominance_EA.mq5"
+  ]
+}

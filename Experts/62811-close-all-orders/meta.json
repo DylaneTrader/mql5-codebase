@@ -1,0 +1,18 @@
+{
+  "id": "62811",
+  "title": "Close All Orders",
+  "short_description": "CloseAllOrders is a powerful and user-friendly Expert Advisor designed to simplify trade management in MetaTrader 5. With an intuitive button interface directly on your chart, you can close all market positions and pending orders instantly with just one click.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2025-08-19T11:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62811",
+  "files": [
+    "/en/code/download/62811/Close_all_orders.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/62811-close-all-orders",
+  "saved_files": [
+    "Close_all_orders.mq5"
+  ]
+}

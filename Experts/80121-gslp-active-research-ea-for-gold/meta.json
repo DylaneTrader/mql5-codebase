@@ -1,0 +1,20 @@
+{
+  "id": "80121",
+  "title": "GSLP Active Research EA for Gold",
+  "short_description": "Free MT5 research EA with three closed-bar entry models, ATR stops, fixed-R targets and a tester cost ledger. Version 2.31 uses the chart symbol and timeframe. Historical research: XAUUSD M5. Educational source; published tests were loss-making.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-11-27T04:23Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80121",
+  "files": [
+    "/en/code/download/80121/gslp_active_hero.png",
+    "/en/code/download/80121/gslp_active_logo.png",
+    "/en/code/download/80121/GSLP_Active_Research_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80121-gslp-active-research-ea-for-gold",
+  "saved_files": [
+    "GSLP_Active_Research_EA.mq5"
+  ]
+}

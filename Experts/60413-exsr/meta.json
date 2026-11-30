@@ -1,0 +1,18 @@
+{
+  "id": "60413",
+  "title": "EXSR",
+  "short_description": "EXSR.mq5: A countertrend MT5 EA that catches reversals by combining RSI(14) extremes with Bollinger Band breakouts and a reversal candlestick, placing one trade per symbol with fixed SL/TP.",
+  "author": "Le Trung Kien Hoang",
+  "author_url": "https://www.mql5.com/en/users/kienasiy123",
+  "published": "2025-06-13T12:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/60413",
+  "files": [
+    "/en/code/download/60413/EXSR_42g.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/60413-exsr",
+  "saved_files": [
+    "EXSR_42g.mq5"
+  ]
+}

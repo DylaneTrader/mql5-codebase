@@ -1,0 +1,18 @@
+{
+  "id": "53526",
+  "title": "SUPERMACBOT",
+  "short_description": "The SUPERMACBOT is a fully automated trading robot that combines the power of the Moving Average Crossover strategy with the MACD Indicator to deliver precise and reliable trade signals. This Expert Advisor is designed to work seamlessly on all symbols and timeframes, offering versatility and adaptability for traders across various market conditions.",
+  "author": "Simon Githiri Kamau",
+  "author_url": "https://www.mql5.com/en/users/thedecapolis",
+  "published": "2024-11-15T12:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/53526",
+  "files": [
+    "/en/code/download/53526/SUPERMACBOT_BY_THE_GUARDIAN_FOREX_TVT.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/53526-supermacbot",
+  "saved_files": [
+    "SUPERMACBOT_BY_THE_GUARDIAN_FOREX_TVT.mq5"
+  ]
+}

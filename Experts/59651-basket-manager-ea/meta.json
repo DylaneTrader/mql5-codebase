@@ -1,0 +1,18 @@
+{
+  "id": "59651",
+  "title": "Basket Manager EA",
+  "short_description": "This EA is meant to impose a few rules to manage baskets.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-05-22T08:35Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59651",
+  "files": [
+    "/en/code/download/59651/Basket_Manager_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/59651-basket-manager-ea",
+  "saved_files": [
+    "Basket_Manager_EA.mq5"
+  ]
+}

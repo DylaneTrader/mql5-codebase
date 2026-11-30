@@ -1,0 +1,18 @@
+{
+  "id": "63299",
+  "title": "HedgeCover EA",
+  "short_description": "Intelligent position protection with one-hedge-per-position logic. Features magic number separation, cooldown timer, and max hedges limit. Prevents infinite hedging loops. Free MIT license.",
+  "author": "Lupus Materia",
+  "author_url": "https://www.mql5.com/en/users/princethe",
+  "published": "2025-09-02T17:04Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63299",
+  "files": [
+    "/en/code/download/63299/HedgeCoverV1_04.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/63299-hedgecover-ea",
+  "saved_files": [
+    "HedgeCoverV1_04.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "74840",
+  "title": "EA KCI N-Matrix engine",
+  "short_description": "The Apex of Algorithmic Grid & Kinetic Momentum. Welcome to the KCI Native Matrix Enginea merciless, mathematically driven algorithmic behemoth built natively for MetaTrader 5. Engineered for High-Frequency Trading (HFT) environments, this EA strips away bloated standard libraries and operates directly at the server routing level.",
+  "author": "Syamsurizal Dimjati",
+  "author_url": "https://www.mql5.com/en/users/ritzfalih",
+  "published": "2026-07-10T11:14Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74840",
+  "files": [
+    "/en/code/download/74840/EA_KCI_N-Matrix_engine.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/74840-ea-kci-n-matrix-engine",
+  "saved_files": [
+    "EA_KCI_N-Matrix_engine.mq5"
+  ]
+}

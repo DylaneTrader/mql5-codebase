@@ -1,0 +1,18 @@
+{
+  "id": "78293",
+  "title": "London Breakout EA: simple and transparent/London Breakout Expert Advisor: simple and transparent",
+  "short_description": "Free breakout EA: Asian range, London breakout, one trade a day, stop loss always set, lot size based on risk percentage. No grid, no martingale. / Free EA: Asian range breakout during the London session, one trade a day, stop loss always set, lot size based on risk percentage. No grid or martingale.",
+  "author": "Aleksei Labuzin",
+  "author_url": "https://www.mql5.com/en/users/leshii",
+  "published": "2026-11-11T14:20Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78293",
+  "files": [
+    "/en/code/download/78293/LondonBreakoutEA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78293-london-breakout-ea-simple-and-transparent-london-breakout-ex",
+  "saved_files": [
+    "LondonBreakoutEA.mq5"
+  ]
+}

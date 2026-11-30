@@ -1,0 +1,18 @@
+{
+  "id": "75301",
+  "title": "Nikkei 225 Gap Continuation EA",
+  "short_description": "The Nikkei 225 Gap Continuation EA is a MetaTrader 5 Expert Advisor that trades bullish and bearish continuation movements after the cash-session opening gap. It combines an opening-range breakout with VWAP confirmation, automatic risk-based position sizing, partial profit-taking, break-even management and a forced session exit. The EA supports both netting and hedging accounts.",
+  "author": "Francesc Jordi Mallol Nolden",
+  "author_url": "https://www.mql5.com/en/users/mauriykiku",
+  "published": "2026-07-24T10:56Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75301",
+  "files": [
+    "/en/code/download/75301/Nikkei225_Gap_Continuation_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75301-nikkei-225-gap-continuation-ea",
+  "saved_files": [
+    "Nikkei225_Gap_Continuation_EA.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "52043",
+  "title": "2-Pair Correlation EA",
+  "short_description": "The 2-Pair Correlation EA is a free Expert Advisor that trades BTC/USD and ETH/USD, capitalizing on their price correlation. The EA opens trades when the pairs diverge and closes them as they realign, automating your trading with minimal effort.",
+  "author": "Morteza Mohammadi",
+  "author_url": "https://www.mql5.com/en/users/sasan31",
+  "published": "2024-09-10T19:14Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52043",
+  "files": [
+    "/en/code/download/52043/2-Pair_Correlation_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/52043-2-pair-correlation-ea",
+  "saved_files": [
+    "2-Pair_Correlation_EA.mq5"
+  ]
+}

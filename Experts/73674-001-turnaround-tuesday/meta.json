@@ -1,0 +1,18 @@
+{
+  "id": "73674",
+  "title": "001 - Turnaround Tuesday",
+  "short_description": "Expert Advisor for testing the Turnaround Tuesday hypothesis. If Monday closes bullish, a Sell position is opened on Tuesday. If Monday closes bearish, a Buy position is opened. The EA supports an ATR-based filter, ATR-based Stop Loss and Take Profit levels, as well as position sizing using either a fixed lot size or percentage risk.",
+  "author": "Sergey Ermolov",
+  "author_url": "https://www.mql5.com/en/users/dj_ermoloff",
+  "published": "2026-06-05T04:57Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/73674",
+  "files": [
+    "/en/code/download/73674/001-Turnaround-Tuesday.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/73674-001-turnaround-tuesday",
+  "saved_files": [
+    "001-Turnaround-Tuesday.mq5"
+  ]
+}

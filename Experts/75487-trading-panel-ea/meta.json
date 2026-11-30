@@ -1,0 +1,18 @@
+{
+  "id": "75487",
+  "title": "Trading Panel EA",
+  "short_description": "Pro Manager is an all-in-one MT5 trading assistant built for prop firm and professional traders. Execute trades faster, manage positions smarter, control risk efficiently, and automate daily trading tasks with powerful tools such as Break-even, Average TP, Magic Number management, and Auto Grid.",
+  "author": "Nhat Vy Vu",
+  "author_url": "https://www.mql5.com/en/users/nhatvy7799",
+  "published": "2026-07-30T12:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75487",
+  "files": [
+    "/en/code/download/75487/ES_Manager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75487-trading-panel-ea",
+  "saved_files": [
+    "ES_Manager.mq5"
+  ]
+}

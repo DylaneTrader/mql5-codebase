@@ -1,0 +1,18 @@
+{
+  "id": "74815",
+  "title": "MA + Envelope Breakouts",
+  "short_description": "Breakouts based on envelope channel or band, multi EA logic in One EA",
+  "author": "Amarnath Kondiyan Mohan",
+  "author_url": "https://www.mql5.com/en/users/amarfx",
+  "published": "2026-07-09T16:10Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74815",
+  "files": [
+    "/en/code/download/74815/FC_Env_Breakout.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/74815-ma-envelope-breakouts",
+  "saved_files": [
+    "FC_Env_Breakout.mq5"
+  ]
+}

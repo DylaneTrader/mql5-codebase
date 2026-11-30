@@ -1,0 +1,19 @@
+{
+  "id": "75827",
+  "title": "Extract information from the MT5 broker",
+  "short_description": "This MT5 EA is a diagnostic tool that does not execute trades, but collects and displays technical specifications relating to the broker and the trading environment. The code is structured into four main blocks: Data Collection (CollectAll): Retrieves information on the account (leverage, currency), the symbol (digits, spread, swap, volumes, stop levels), latency (ping) and time zone (Server-UTC difference). Calculates the swap in real currency. Sampling (OnTick): Updates spread statistics (minimum, average, maximum) in real time. Output: Prints the data to the Experts log, saves it to a CSV file and displays it on a graphical panel on the chart (UpdatePanel). Helper: Functions such as CalcSwapInCurrency and various *ToStr functions convert the brokers raw numerical data into readable strings.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-07T14:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75827",
+  "files": [
+    "/en/code/download/75827/infobroker.mq5",
+    "/en/code/download/75827/Screenshot_2026-08-07_191918.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75827-extract-information-from-the-mt5-broker",
+  "saved_files": [
+    "infobroker.mq5"
+  ]
+}

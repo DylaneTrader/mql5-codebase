@@ -1,0 +1,22 @@
+{
+  "id": "61998",
+  "title": "Popular MACD Strategy from Viral YouTube Video (3.5M+ Views)",
+  "short_description": "An automated Expert Advisor that implements a popular MACD-based strategy as seen in a viral YouTube video with over 3.5 million views. Combines MACD crossovers, trend filtering with the 200 MA, and support/resistance detection.",
+  "author": "Peter Mueller",
+  "author_url": "https://www.mql5.com/en/users/mullerp04",
+  "published": "2025-07-28T11:02Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61998",
+  "files": [
+    "/en/code/download/61998/ExpertFunctions.mqh",
+    "/en/code/download/61998/SupportResistance.mq5",
+    "/en/code/download/61998/TradingLab_Best_MACD_Strategy.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/61998-popular-macd-strategy-from-viral-youtube-video-3-5m-views",
+  "saved_files": [
+    "ExpertFunctions.mqh",
+    "SupportResistance.mq5",
+    "TradingLab_Best_MACD_Strategy.mq5"
+  ]
+}

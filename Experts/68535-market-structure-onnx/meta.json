@@ -1,0 +1,19 @@
+{
+  "id": "68535",
+  "title": "Market Structure Onnx",
+  "short_description": "Market Structure Expert Advisor use LightGBM (Light Gradient Boosting Machine)",
+  "author": "Taufiqurrachman Assauqi",
+  "author_url": "https://www.mql5.com/en/users/zvickyhac",
+  "published": "2026-01-23T06:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68535",
+  "files": [
+    "/en/code/download/68535/MarketStructure.mq5",
+    "/en/code/download/68535/market_structure.onnx"
+  ],
+  "category": "Experts",
+  "folder": "Experts/68535-market-structure-onnx",
+  "saved_files": [
+    "MarketStructure.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "62812",
+  "title": "Cincin EA",
+  "short_description": "The Cincin EA (v2.24) is an automated trading system for MetaTrader 5 that executes conservative random trades on a specified symbol (e.g., EURUSD), with features like basket management, hedging, and position control.",
+  "author": "Lupus Materia",
+  "author_url": "https://www.mql5.com/en/users/princethe",
+  "published": "2025-08-19T13:38Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62812",
+  "files": [
+    "/en/code/download/62812/CincinV2_24.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/62812-cincin-ea",
+  "saved_files": [
+    "CincinV2_24.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "75729",
+  "title": "Quantora Trade Manager MT5 - Professional Position Management Utility",
+  "short_description": "Professional open-source trade management utility for MetaTrader 5. Automatically manages Stop Loss, Take Profit, Break Even and Trailing Stop for existing positions while providing a professional real-time dashboard.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-06T10:44Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75729",
+  "files": [
+    "/en/code/download/75729/Quantora_Trade_Manager_MT5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75729-quantora-trade-manager-mt5-professional-position-management",
+  "saved_files": [
+    "Quantora_Trade_Manager_MT5.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "49343",
+  "title": "QuickTradeKeys123",
+  "short_description": "QuickTradeKeys 123 is a user-friendly Expert Advisor (EA) for MetaTrader 5, enabling traders to execute buy and sell operations quickly by simply pressing the numbers '1' and '2' on their keyboard. Pressing '3' closes all open positions. This EA is ideal for swift trading and testing purposes where manual intervention is required without using the mouse.",
+  "author": "Mustafa Seyyid Sahin",
+  "author_url": "https://www.mql5.com/en/users/seyyidsahin2834",
+  "published": "2024-04-19T19:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49343",
+  "files": [
+    "/en/code/download/49343/QuickTradeKeys123.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49343-quicktradekeys123",
+  "saved_files": [
+    "QuickTradeKeys123.mq5"
+  ]
+}

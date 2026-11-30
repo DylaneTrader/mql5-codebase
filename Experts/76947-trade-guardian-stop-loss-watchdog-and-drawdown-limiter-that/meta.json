@@ -1,0 +1,19 @@
+{
+  "id": "76947",
+  "title": "Trade Guardian - stop loss watchdog and drawdown limiter that re-arms",
+  "short_description": "A safety EA that watches every open position on the chart symbol: it reports any position left without a stop loss, optionally attaches an ATR-based stop, and enforces a daily and a total drawdown limit that re-arms after a cooldown.",
+  "author": "Petr Kostal",
+  "author_url": "https://www.mql5.com/en/users/petrkostal",
+  "published": "2026-09-04T12:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76947",
+  "files": [
+    "/en/code/download/76947/TradeGuardian.mq5",
+    "/en/code/download/76947/tradeguardian.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76947-trade-guardian-stop-loss-watchdog-and-drawdown-limiter-that",
+  "saved_files": [
+    "TradeGuardian.mq5"
+  ]
+}

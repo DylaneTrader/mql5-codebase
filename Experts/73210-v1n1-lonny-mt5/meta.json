@@ -1,0 +1,18 @@
+{
+  "id": "73210",
+  "title": "V1N1 LONNY MT5",
+  "short_description": "Asian Range Breakout day-trading EA. Multi-symbol, M15/M30/H1. Places pending stop orders during the London session outside the pre-London Asian range, using PSAR + MACD + Stochastic signals, with automatic London/NY DST handling, structural stops, trailing and break-even.",
+  "author": "Vinicius Pereira De Oliveira",
+  "author_url": "https://www.mql5.com/en/users/vinicius-fx",
+  "published": "2026-06-18T22:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73210",
+  "files": [
+    "/en/code/download/73210/V1N1_LONNY.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/73210-v1n1-lonny-mt5",
+  "saved_files": [
+    "V1N1_LONNY.mq5"
+  ]
+}

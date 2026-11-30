@@ -1,0 +1,18 @@
+{
+  "id": "23628",
+  "title": "Back kick",
+  "short_description": "Algorithm cycle: when there are no open positions, open two opposite positions. Wait for both positions to close.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-04-04T10:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23628",
+  "files": [
+    "/en/code/download/23628/Back_kick.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/23628-back-kick",
+  "saved_files": [
+    "Back_kick.mq5"
+  ]
+}

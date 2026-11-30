@@ -1,0 +1,19 @@
+{
+  "id": "80016",
+  "title": "TrailGuard - break-even and trailing stop manager for open trades",
+  "short_description": "Moves the stop loss to break-even and then trails it on trades that are already open. It never opens or closes a trade.",
+  "author": "Archie Stuart Clarke",
+  "author_url": "https://www.mql5.com/en/users/actrades83",
+  "published": "2026-11-24T17:52Z",
+  "updated": "2026-11-26T08:56Z",
+  "url": "https://www.mql5.com/en/code/80016",
+  "files": [
+    "/en/code/download/80016/TrailGuard-stop-moves.png",
+    "/en/code/download/80016/TrailGuard.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80016-trailguard-break-even-and-trailing-stop-manager-for-open-tra",
+  "saved_files": [
+    "TrailGuard.mq5"
+  ]
+}

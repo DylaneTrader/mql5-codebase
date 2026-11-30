@@ -1,0 +1,18 @@
+{
+  "id": "79802",
+  "title": "EventTracer",
+  "short_description": "An Expert Advisor for MetaTrader 5 that prints one line each time one of its event handlers runs, on a chart, in the Strategy Tester and during an optimization. It never trades.",
+  "author": "Rico Hehl",
+  "author_url": "https://www.mql5.com/en/users/posido",
+  "published": "2026-11-19T17:20Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79802",
+  "files": [
+    "/en/code/download/79802/EventTracer.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79802-eventtracer",
+  "saved_files": [
+    "EventTracer.mq5"
+  ]
+}

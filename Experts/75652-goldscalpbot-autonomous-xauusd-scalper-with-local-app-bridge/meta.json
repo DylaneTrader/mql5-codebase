@@ -1,0 +1,18 @@
+{
+  "id": "75652",
+  "title": "GoldScalpBot — Autonomous XAUUSD Scalper with Local App Bridge (IC Markets)",
+  "short_description": "What it does DEMO = unlimited free. LIVE = 7-day trial, then rent GoldScalping Pro on MQL5 Market: https://www.mql5.com/en/market/product/190166 Trades XAUUSD on M5 during London / New York sessions Entry logic: EMA momentum + short breakout/retest filters Exits: ATR-based Stop Loss / Take Profit + optional time-stop Risk: fixed % of equity per base trade Lot scaling: increases only after consecutive wins (capped) no martingale after losses Daily loss stop and max spread filter Optional local HTTP bridge for a companion mobile/web app (monitor, pause, close, modify SL/TP)",
+  "author": null,
+  "author_url": null,
+  "published": "2026-08-03T23:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75652",
+  "files": [
+    "/en/code/download/75652/GoldScalpBot.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75652-goldscalpbot-autonomous-xauusd-scalper-with-local-app-bridge",
+  "saved_files": [
+    "GoldScalpBot.mq5"
+  ]
+}

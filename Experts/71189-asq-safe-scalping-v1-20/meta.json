@@ -1,0 +1,23 @@
+{
+  "id": "71189",
+  "title": "ASQ Safe Scalping v1.20",
+  "short_description": "A free, open-source breakout scalping Expert Advisor for MetaTrader 5 by AlgoSphere Quant. It implements a strict seven-condition entry system where every condition must align simultaneously before any trade is taken.",
+  "author": "Muharrem Rogova",
+  "author_url": "https://www.mql5.com/en/users/robin2.0",
+  "published": "2026-03-30T06:16Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71189",
+  "files": [
+    "/en/code/download/71189/ASQ_SafeScalping_CodeBase.mq5",
+    "/en/code/download/71189/ASQ_SafeScalping_XAUUSD_M5_v2.set",
+    "/en/code/download/71189/Phase1_Structure_FIXED.set",
+    "/en/code/download/71189/Phase2_SL_TP_Risk.set",
+    "/en/code/download/71189/Phase3_Exit_Management.set",
+    "/en/code/download/71189/Phase4_Session_DayCap.set"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71189-asq-safe-scalping-v1-20",
+  "saved_files": [
+    "ASQ_SafeScalping_CodeBase.mq5"
+  ]
+}

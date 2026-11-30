@@ -1,0 +1,19 @@
+{
+  "id": "69651",
+  "title": "ICE (Impulse Confirmation Engine)",
+  "short_description": "ICE Pro v1.0: Momentum Intelligence System. ICE isn't just a static indicator-based EA (Expert Advisor). It's an Adaptive Trading engine that uses volatility (ATR) and volume profiles as primary filters to determine which price movements are \"True Impulses\" and which are simply \"Market Noise.\"",
+  "author": "Syamsurizal Dimjati",
+  "author_url": "https://www.mql5.com/en/users/ritzfalih",
+  "published": "2026-02-19T18:12Z",
+  "updated": "2026-07-10T02:26Z",
+  "url": "https://www.mql5.com/en/code/69651",
+  "files": [
+    "/en/code/download/69651/ice-v1.jpg",
+    "/en/code/download/69651/Impulse_Continuation_Engine.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/69651-ice-impulse-confirmation-engine",
+  "saved_files": [
+    "Impulse_Continuation_Engine.mq5"
+  ]
+}

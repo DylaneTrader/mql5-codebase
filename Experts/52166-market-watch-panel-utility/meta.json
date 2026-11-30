@@ -1,0 +1,18 @@
+{
+  "id": "52166",
+  "title": "Market Watch Panel Utility",
+  "short_description": "A real-time monitoring tool for MetaTrader 5 that displays key financial data, allows quick symbol switching, and customizable symbol lists. Save and reload symbols, reset lists, and customize text and panel colors for a personalized trading experience.",
+  "author": "Tien Long Tu",
+  "author_url": "https://www.mql5.com/en/users/longtu290",
+  "published": "2024-09-16T14:51Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52166",
+  "files": [
+    "/en/code/download/52166/Market_Watch_Panel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/52166-market-watch-panel-utility",
+  "saved_files": [
+    "Market_Watch_Panel.mq5"
+  ]
+}

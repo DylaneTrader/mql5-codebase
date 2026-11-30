@@ -1,0 +1,19 @@
+{
+  "id": "78715",
+  "title": "Restart-Safe EA Template - no duplicate entries after a restart",
+  "short_description": "Expert Advisor template that shows safe execution practices: closed-bar signals once per bar, no duplicate entries after an MT5 or VPS restart, spread and stop-level checks, normalised volume and a log line for every decision.",
+  "author": "Jefry Francisco Rodriguez Campos",
+  "author_url": "https://www.mql5.com/en/users/jefryrodriguez",
+  "published": "2026-11-02T04:13Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78715",
+  "files": [
+    "/en/code/download/78715/RestartSafeEA_log.png",
+    "/en/code/download/78715/RestartSafeEA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78715-restart-safe-ea-template-no-duplicate-entries-after-a-restar",
+  "saved_files": [
+    "RestartSafeEA.mq5"
+  ]
+}

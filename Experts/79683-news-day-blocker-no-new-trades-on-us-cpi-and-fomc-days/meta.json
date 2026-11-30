@@ -1,0 +1,21 @@
+{
+  "id": "79683",
+  "title": "News Day Blocker - no new trades on US CPI and FOMC days",
+  "short_description": "Blocks new trades on US CPI and FOMC days (New York date). Built-in calendar 2015-2027, works in the Strategy Tester. Never opens trades.",
+  "author": "Augusto Martin D'anna",
+  "author_url": "https://www.mql5.com/en/users/augustodanna",
+  "published": "2026-11-17T00:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79683",
+  "files": [
+    "/en/code/download/79683/NewsDayBlocker.mq5",
+    "/en/code/download/79683/cb_newsday.png",
+    "/en/code/download/79683/NyTime.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79683-news-day-blocker-no-new-trades-on-us-cpi-and-fomc-days",
+  "saved_files": [
+    "NewsDayBlocker.mq5",
+    "NyTime.mqh"
+  ]
+}

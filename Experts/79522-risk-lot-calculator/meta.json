@@ -1,0 +1,19 @@
+{
+  "id": "79522",
+  "title": "Risk Lot Calculator",
+  "short_description": "Chart panel that calculates position size from risk % and stop-loss in points, with tick value, margin and money at risk. Does not place orders.",
+  "author": "Pavel Polikarpov",
+  "author_url": "https://www.mql5.com/en/users/krechet233",
+  "published": "2026-11-14T11:05Z",
+  "updated": "2026-11-26T16:55Z",
+  "url": "https://www.mql5.com/en/code/79522",
+  "files": [
+    "/en/code/download/79522/RiskLotCalculator.mq5",
+    "/en/code/download/79522/screenshot_750x500.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79522-risk-lot-calculator",
+  "saved_files": [
+    "RiskLotCalculator.mq5"
+  ]
+}

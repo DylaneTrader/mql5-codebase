@@ -1,0 +1,18 @@
+{
+  "id": "71761",
+  "title": "BEC Lockin Dashboard Manager",
+  "short_description": "BEC Trade Manager helps you manage active positions on the current symbol using one-click controls for breakeven, trailing logic, partial close, stop-loss removal, profit-side closing, loss-side closing, and fast scalp entries. It also displays key account and symbol information on the chart, including equity, floating profit, daily profit, stop-loss labels, and basket breakeven preview.",
+  "author": "Shafiq Ur Rehman Siddiqui",
+  "author_url": "https://www.mql5.com/en/users/1890945701",
+  "published": "2026-04-09T22:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71761",
+  "files": [
+    "/en/code/download/71761/BEC_Lockin_Dashboard_Manager_V2_71.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71761-bec-lockin-dashboard-manager",
+  "saved_files": [
+    "BEC_Lockin_Dashboard_Manager_V2_71.mq5"
+  ]
+}

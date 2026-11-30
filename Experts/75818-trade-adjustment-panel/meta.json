@@ -1,0 +1,21 @@
+{
+  "id": "75818",
+  "title": "Trade Adjustment Panel",
+  "short_description": "On-chart trade management utility for MetaTrader 5 designed exclusively to adjust existing manual or EA positions. Features one-click controls for Break-Even placement, point offsets, profit locking, trailing stops, Risk-to-Reward (1R3R) Take Profit targets, and volume-validated partial closures (25%100%). Includes a draggable chart GUI and filtering by symbol and direction. Does not open new trades.",
+  "author": "Kayode Michael Oyetunde",
+  "author_url": "https://www.mql5.com/en/users/kayodem",
+  "published": "2026-08-07T13:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75818",
+  "files": [
+    "/en/code/download/75818/Panel_Inputs.png",
+    "/en/code/download/75818/Panel_minimized.png",
+    "/en/code/download/75818/SmartTradeAdjustmentPanel.mq5",
+    "/en/code/download/75818/Trade_adjustment_panel.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75818-trade-adjustment-panel",
+  "saved_files": [
+    "SmartTradeAdjustmentPanel.mq5"
+  ]
+}

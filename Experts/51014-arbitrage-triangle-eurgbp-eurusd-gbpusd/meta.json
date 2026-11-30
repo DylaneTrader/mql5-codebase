@@ -1,0 +1,18 @@
+{
+  "id": "51014",
+  "title": "Arbitrage Triangle EURGBP-EURUSD-GBPUSD",
+  "short_description": "The EA identifies discrepancies between theoretical and actual currency exchange rates to execute risk-minimized trading opportunities.",
+  "author": "Peter Mueller",
+  "author_url": "https://www.mql5.com/en/users/mullerp04",
+  "published": "2024-07-24T14:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/51014",
+  "files": [
+    "/en/code/download/51014/Arbitrage.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/51014-arbitrage-triangle-eurgbp-eurusd-gbpusd",
+  "saved_files": [
+    "Arbitrage.mq5"
+  ]
+}

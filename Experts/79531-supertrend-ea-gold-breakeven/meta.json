@@ -1,0 +1,19 @@
+{
+  "id": "79531",
+  "title": "Supertrend EA Gold Breakeven",
+  "short_description": "Supertrend expert advisor for MT5 on Gold (XAUUSD), forex and indices: entry on the closed candle of the flip, stop at the Supertrend line, target by stop multiple, breakeven and lot by risk percent. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-11-14T14:29Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79531",
+  "files": [
+    "/en/code/download/79531/Supertrend_EA_Gold_Breakeven.mq5",
+    "/en/code/download/79531/xpro_supertrend_ea_gold_breakeven.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79531-supertrend-ea-gold-breakeven",
+  "saved_files": [
+    "Supertrend_EA_Gold_Breakeven.mq5"
+  ]
+}

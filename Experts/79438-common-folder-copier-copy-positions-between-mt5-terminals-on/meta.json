@@ -1,0 +1,18 @@
+{
+  "id": "79438",
+  "title": "Common Folder Copier - copy positions between MT5 terminals on the same PC",
+  "short_description": "Local MT5-to-MT5 trade copier through the Common files folder. One EA in Master or Slave mode: lot multiplier or fixed lot, symbol prefix/suffix, reverse, SL/TP and partial close sync.",
+  "author": "Augusto Martin D'anna",
+  "author_url": "https://www.mql5.com/en/users/augustodanna",
+  "published": "2026-11-12T19:04Z",
+  "updated": "2026-11-12T22:46Z",
+  "url": "https://www.mql5.com/en/code/79438",
+  "files": [
+    "/en/code/download/79438/CommonFolderCopier.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79438-common-folder-copier-copy-positions-between-mt5-terminals-on",
+  "saved_files": [
+    "CommonFolderCopier.mq5"
+  ]
+}

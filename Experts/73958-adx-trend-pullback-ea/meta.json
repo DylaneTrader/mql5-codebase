@@ -1,0 +1,18 @@
+{
+  "id": "73958",
+  "title": "ADX Trend Pullback EA",
+  "short_description": "This Expert Advisor combines an ADX-based trend strength filter with an EMA pullback entry technique, using ATR for dynamic stop loss and take profit sizing. It is designed for trading a single symbol with one position open at a time.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2026-06-14T04:49Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/73958",
+  "files": [
+    "/en/code/download/73958/ADX_Trend_Pullback_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/73958-adx-trend-pullback-ea",
+  "saved_files": [
+    "ADX_Trend_Pullback_EA.mq5"
+  ]
+}

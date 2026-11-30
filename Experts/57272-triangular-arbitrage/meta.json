@@ -1,0 +1,18 @@
+{
+  "id": "57272",
+  "title": "Triangular Arbitrage",
+  "short_description": "This Expert Advisor (EA) implements a triangular arbitrage strategy between three currency pairs: EURUSD, USDJPY and EURJPY",
+  "author": "Джованни Орсани",
+  "author_url": "https://www.mql5.com/en/users/lupin.trader",
+  "published": "2025-05-28T11:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/57272",
+  "files": [
+    "/en/code/download/57272/Triangular_Arbitrage.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/57272-triangular-arbitrage",
+  "saved_files": [
+    "Triangular_Arbitrage.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "49365",
+  "title": "Trailing with Close by Button and Profit",
+  "short_description": "This EA help you for Auto set the TP & SL by default parameter, Auto trailing stop & step for any order that you place from any device, Easy way to close all orders with 5 Button \"Close All\", \"Close Profit\", \"Close Lose\", \"Close BUY\", \"Close SELL\", Auto close all orders by profit or lose treshold value",
+  "author": "Gusti Risyadi Noor",
+  "author_url": "https://www.mql5.com/en/users/risyadi",
+  "published": "2024-04-20T23:56Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49365",
+  "files": [
+    "/en/code/download/49365/Trailing_Only_with_Close_All_Button_v2_1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/49365-trailing-with-close-by-button-and-profit",
+  "saved_files": [
+    "Trailing_Only_with_Close_All_Button_v2_1.mq5"
+  ]
+}

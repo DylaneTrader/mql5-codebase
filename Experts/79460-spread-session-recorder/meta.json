@@ -1,0 +1,19 @@
+{
+  "id": "79460",
+  "title": "Spread Session Recorder",
+  "short_description": "Records the spread of one or many symbols to CSV every minute (min, time-weighted average, max), with ready tables per hour of day and per trading session. Restart-safe, never trades.",
+  "author": "BRAINGRAIN TECHNOLOGIES LLP",
+  "author_url": "https://www.mql5.com/en/users/amul1",
+  "published": "2026-11-12T08:47Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79460",
+  "files": [
+    "/en/code/download/79460/SpreadSessionRecorder.mq5",
+    "/en/code/download/79460/screenshot-750x500.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79460-spread-session-recorder",
+  "saved_files": [
+    "SpreadSessionRecorder.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "60730",
+  "title": "Moving Average x Relative Strength Indicator EA",
+  "short_description": "A Simple RSI and Moving Average-Based Expert Advisor for MQL5",
+  "author": null,
+  "author_url": null,
+  "published": "2025-06-22T02:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/60730",
+  "files": [
+    "/en/code/download/60730/marsi_ea.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/60730-moving-average-x-relative-strength-indicator-ea",
+  "saved_files": [
+    "marsi_ea.mq5"
+  ]
+}

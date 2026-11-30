@@ -1,0 +1,18 @@
+{
+  "id": "71645",
+  "title": "Hon Matrix",
+  "short_description": "Hon-Matrix is an advanced algorithmic trading system that combines Price Action, Volatility Analysis, and Real-Time News Filtering. Unlike standard \"static\" EAs, Hon-Matrix utilises a dynamic decision-making engine that identifies the current market phase (Trending vs. Ranging) and switches its entry logic accordingly. It features a professional-grade on-chart dashboard allowing for live parameter adjustments without restarting the EA, making it a powerful tool for both automated prop-firm passing and personal capital growth.",
+  "author": "Christopher Adie",
+  "author_url": "https://www.mql5.com/en/users/adiec7",
+  "published": "2026-04-07T15:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71645",
+  "files": [
+    "/en/code/download/71645/Hon-Matrix.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71645-hon-matrix",
+  "saved_files": [
+    "Hon-Matrix.mq5"
+  ]
+}

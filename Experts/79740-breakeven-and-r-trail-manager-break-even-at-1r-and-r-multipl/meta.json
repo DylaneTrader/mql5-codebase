@@ -1,0 +1,18 @@
+{
+  "id": "79740",
+  "title": "Breakeven and R-Trail Manager — break-even at +1R and R-multiple trailing for any trade",
+  "short_description": "Utility EA that moves the stop to break-even plus a small lock once a trade reaches +X R, then trails it N R behind price. Manual trades or any EA by magic number. Never opens trades and never widens a stop.",
+  "author": "Shipra Gupta",
+  "author_url": "https://www.mql5.com/en/users/sgupta30",
+  "published": "2026-11-18T07:45Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79740",
+  "files": [
+    "/en/code/download/79740/BreakevenTrailManager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79740-breakeven-and-r-trail-manager-break-even-at-1r-and-r-multipl",
+  "saved_files": [
+    "BreakevenTrailManager.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "76153",
+  "title": "Session Opening Range Breakout EA",
+  "short_description": "An Expert Advisor that measures the high/low of a defined session opening window, then trades the confirmed breakout of that range with risk-based position sizing and a one-trade-per-session cap.",
+  "author": "Olamide Daniel Adebayo",
+  "author_url": "https://www.mql5.com/en/users/stridz_z",
+  "published": "2026-08-15T00:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76153",
+  "files": [
+    "/en/code/download/76153/SessionORB_EA_04x.mq5",
+    "/en/code/download/76153/SessionORB_EA_Fig1.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76153-session-opening-range-breakout-ea",
+  "saved_files": [
+    "SessionORB_EA_04x.mq5"
+  ]
+}

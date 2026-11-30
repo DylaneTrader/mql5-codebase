@@ -1,0 +1,18 @@
+{
+  "id": "78687",
+  "title": "FxCraft Example EA – Bollinger Bands mean reversion",
+  "short_description": "Educational Expert Advisor: Bollinger Bands return to the mean with an optional RSI filter and trading hours. Clean, commented MQL5 code with margin, volume and stop level checks. Demo and Strategy Tester only.",
+  "author": "Jan Jablonski",
+  "author_url": "https://www.mql5.com/en/users/fxcraft",
+  "published": "2026-10-22T09:38Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78687",
+  "files": [
+    "/en/code/download/78687/FxCraft_Example_BollingerReversion.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78687-fxcraft-example-ea-bollinger-bands-mean-reversion",
+  "saved_files": [
+    "FxCraft_Example_BollingerReversion.mq5"
+  ]
+}

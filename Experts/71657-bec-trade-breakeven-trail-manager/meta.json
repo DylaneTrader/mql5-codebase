@@ -1,0 +1,18 @@
+{
+  "id": "71657",
+  "title": "BEC Trade Breakeven Trail Manager",
+  "short_description": "BEC is an advanced trade management Expert Advisor designed to automate breakeven, trailing stop, and position control all from a powerful on-chart dashboard.",
+  "author": "Shafiq Ur Rehman Siddiqui",
+  "author_url": "https://www.mql5.com/en/users/1890945701",
+  "published": "2026-04-07T18:49Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71657",
+  "files": [
+    "/en/code/download/71657/BEC_Combined_BE_Trail.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71657-bec-trade-breakeven-trail-manager",
+  "saved_files": [
+    "BEC_Combined_BE_Trail.mq5"
+  ]
+}

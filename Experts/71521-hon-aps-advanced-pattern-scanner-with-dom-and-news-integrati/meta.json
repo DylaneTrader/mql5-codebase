@@ -1,0 +1,22 @@
+{
+  "id": "71521",
+  "title": "Hon APS Advanced Pattern Scanner with DOM and  News Integration",
+  "short_description": "Hon-APS (Advanced Pattern Scanner) is a sophisticated, open-source Expert Advisor for MT5. Unlike typical retail bots relying on lagging indicators, Hon-APS trades structural breakouts backed by quantitative Order Flow algorithms. It actively scans for classical chart patterns (e.g., Head & Shoulders, Bottoms, Triangles) and validates entries using L2 Order Book absorption and bid/ask imbalances. Complete with a polished on-chart UI, true Kelly Criterion risk management, and a robust macroeconomic news scraper, it's designed for prop-firm viability and high-end capital preservation.",
+  "author": "Christopher Adie",
+  "author_url": "https://www.mql5.com/en/users/adiec7",
+  "published": "2026-04-06T17:21Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71521",
+  "files": [
+    "/en/code/download/71521/Hon-APS.mq5",
+    "/en/code/download/71521/Hon-APS-Dashboard.mqh",
+    "/en/code/download/71521/Hon-NewsTrader.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71521-hon-aps-advanced-pattern-scanner-with-dom-and-news-integrati",
+  "saved_files": [
+    "Hon-APS.mq5",
+    "Hon-APS-Dashboard.mqh",
+    "Hon-NewsTrader.mqh"
+  ]
+}

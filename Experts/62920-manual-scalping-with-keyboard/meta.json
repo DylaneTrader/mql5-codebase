@@ -1,0 +1,18 @@
+{
+  "id": "62920",
+  "title": "Manual Scalping With Keyboard",
+  "short_description": "A lightweight tool for manual scalping in MT5 using keyboard shortcuts",
+  "author": "Thibauld Charles Ghislain Robin",
+  "author_url": "https://www.mql5.com/en/users/candlexbomb",
+  "published": "2025-08-22T07:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62920",
+  "files": [
+    "/en/code/download/62920/scalping_dashboard_V2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/62920-manual-scalping-with-keyboard",
+  "saved_files": [
+    "scalping_dashboard_V2.mq5"
+  ]
+}

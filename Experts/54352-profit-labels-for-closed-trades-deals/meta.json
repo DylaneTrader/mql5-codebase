@@ -1,0 +1,18 @@
+{
+  "id": "54352",
+  "title": "Profit labels for closed trades (deals)",
+  "short_description": "Creating profit labels on deals (closed trades) which also show in the strategy tester",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2024-12-21T01:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/54352",
+  "files": [
+    "/en/code/download/54352/Profit_Labels.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/54352-profit-labels-for-closed-trades-deals",
+  "saved_files": [
+    "Profit_Labels.mq5"
+  ]
+}

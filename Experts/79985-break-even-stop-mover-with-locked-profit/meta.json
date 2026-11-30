@@ -1,0 +1,19 @@
+{
+  "id": "79985",
+  "title": "Break-Even Stop Mover with Locked Profit",
+  "short_description": "Moves the stop loss of open positions to break-even plus a small locked profit once they reach a profit trigger. Works on manual trades and on trades from any other EA (magic filter). Never opens or closes trades and never moves a stop backwards.",
+  "author": "Saad Ferdi",
+  "author_url": "https://www.mql5.com/en/users/saadbig02",
+  "published": "2026-11-26T07:42Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79985",
+  "files": [
+    "/en/code/download/79985/Break_Even_Manager.mq5",
+    "/en/code/download/79985/break_even_mover_diagram.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79985-break-even-stop-mover-with-locked-profit",
+  "saved_files": [
+    "Break_Even_Manager.mq5"
+  ]
+}

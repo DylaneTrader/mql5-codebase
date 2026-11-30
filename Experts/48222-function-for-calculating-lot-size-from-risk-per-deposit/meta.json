@@ -1,0 +1,18 @@
+{
+  "id": "48222",
+  "title": "Function for calculating lot size from risk per deposit",
+  "short_description": "The function calculates the lot size of an open position. The opening price of a deal, the price of stop loss level and the risk per deal in per cent of the deposit are passed as parameters",
+  "author": "Anton Iaroshenko",
+  "author_url": "https://www.mql5.com/en/users/topseller",
+  "published": "2025-12-09T13:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48222",
+  "files": [
+    "/en/code/download/48222/Exp_get_vol.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/48222-function-for-calculating-lot-size-from-risk-per-deposit",
+  "saved_files": [
+    "Exp_get_vol.mq5"
+  ]
+}

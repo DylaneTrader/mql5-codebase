@@ -1,0 +1,18 @@
+{
+  "id": "76950",
+  "title": "TradeHistoryLogger",
+  "short_description": "Exporting your deal history is easy and a dozen scripts already do it..",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-04T12:01Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76950",
+  "files": [
+    "/en/code/download/76950/TradeHistoryLogger.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76950-tradehistorylogger",
+  "saved_files": [
+    "TradeHistoryLogger.mq5"
+  ]
+}

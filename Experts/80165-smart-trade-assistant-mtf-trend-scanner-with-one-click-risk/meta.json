@@ -1,0 +1,18 @@
+{
+  "id": "80165",
+  "title": "Smart Trade Assistant - MTF Trend Scanner with One-Click Risk Trading",
+  "short_description": "Scans the trend on M5, M15, H1, H4 and D1, shows market bias, volatility, session and previous-day levels in one clean panel, and opens trades with one click using a risk-based lot, ATR stop loss and R:R take profit.",
+  "author": "Blessing Samuel Olasunkanmi",
+  "author_url": "https://www.mql5.com/en/users/samuelolasunkan",
+  "published": "2026-11-28T03:44Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80165",
+  "files": [
+    "/en/code/download/80165/SmartTradeAssistant.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80165-smart-trade-assistant-mtf-trend-scanner-with-one-click-risk",
+  "saved_files": [
+    "SmartTradeAssistant.mq5"
+  ]
+}

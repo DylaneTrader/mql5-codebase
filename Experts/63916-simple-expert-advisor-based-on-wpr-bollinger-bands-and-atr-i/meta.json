@@ -1,0 +1,18 @@
+{
+  "id": "63916",
+  "title": "Simple Expert Advisor based on WPR, Bollinger Bands and ATR indicators",
+  "short_description": "A simple strategy based on the signals of two indicators: Williams' Percent Range (WPR) and Bollinger Bands (BB). A position is opened only when the signals of both indicators coincide.",
+  "author": "Artyom Trishkin",
+  "author_url": "https://www.mql5.com/en/users/artmedia70",
+  "published": "2025-10-21T13:02Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63916",
+  "files": [
+    "/en/code/download/63916/ExpWPRBB.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/63916-simple-expert-advisor-based-on-wpr-bollinger-bands-and-atr-i",
+  "saved_files": [
+    "ExpWPRBB.mq5"
+  ]
+}

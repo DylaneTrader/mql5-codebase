@@ -1,0 +1,18 @@
+{
+  "id": "75745",
+  "title": "Quantora Risk Calculator MT5 - Professional Trade Risk and Reward Calculator",
+  "short_description": "Professional open-source Risk Calculator for MetaTrader 5. Calculates money risk, account risk percentage, potential profit, Reward-to-Risk ratio, margin requirement and risk level.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-06T13:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75745",
+  "files": [
+    "/en/code/download/75745/Quantora_Risk_Calculator_MT5_v1_00.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75745-quantora-risk-calculator-mt5-professional-trade-risk-and-rew",
+  "saved_files": [
+    "Quantora_Risk_Calculator_MT5_v1_00.mq5"
+  ]
+}

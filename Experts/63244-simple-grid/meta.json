@@ -1,0 +1,18 @@
+{
+  "id": "63244",
+  "title": "Simple_Grid",
+  "short_description": "Simple_Grid is the simplest \"grid\" EA.",
+  "author": "MrBrooklin",
+  "author_url": "https://www.mql5.com/en/users/mrbrooklin",
+  "published": "2025-10-01T12:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63244",
+  "files": [
+    "/en/code/download/63244/Simple_Grid.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/63244-simple-grid",
+  "saved_files": [
+    "Simple_Grid.mq5"
+  ]
+}

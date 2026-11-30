@@ -1,0 +1,19 @@
+{
+  "id": "76605",
+  "title": "Sniper Gold Hybrid Recovery EA",
+  "short_description": "XAUUSD M15 basket recovery EA with adaptive ATR spacing, LL/LH structure validation, dynamic RSI gating, crash detection, news filter, and smart trade trimming.",
+  "author": "Waseem Shahrukh",
+  "author_url": "https://www.mql5.com/en/users/shahrukhktk",
+  "published": "2026-08-26T18:08Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76605",
+  "files": [
+    "/en/code/download/76605/Sniper_Gold_Hybrid_Recovery_EA.mq5",
+    "/en/code/download/76605/Sniper_Gold_Hybrid_Recovery_EA_CodeBase_750x422.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76605-sniper-gold-hybrid-recovery-ea",
+  "saved_files": [
+    "Sniper_Gold_Hybrid_Recovery_EA.mq5"
+  ]
+}

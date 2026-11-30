@@ -1,0 +1,18 @@
+{
+  "id": "75749",
+  "title": "Quantora Spread Monitor MT5 -  Professional Live Spread Monitoring Tool",
+  "short_description": "Professional open-source Spread Monitor for MetaTrader 5. Displays live spread, minimum, maximum, average spread, history graph and configurable high-spread alerts with a modern Quantora dashboard.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-14T12:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75749",
+  "files": [
+    "/en/code/download/75749/Quantora_Spread_Monitor_MT5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75749-quantora-spread-monitor-mt5-professional-live-spread-monitor",
+  "saved_files": [
+    "Quantora_Spread_Monitor_MT5.mq5"
+  ]
+}

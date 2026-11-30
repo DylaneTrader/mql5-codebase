@@ -1,0 +1,18 @@
+{
+  "id": "72316",
+  "title": "Frontend EA : UI cleanup + quick-trading layer for MT5",
+  "short_description": "A chart-cleanup + quick-trading layer for MT5",
+  "author": "Elie Baptiste Granger",
+  "author_url": "https://www.mql5.com/en/users/elieg",
+  "published": "2026-04-24T23:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72316",
+  "files": [
+    "/en/code/download/72316/Frontend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/72316-frontend-ea-ui-cleanup-quick-trading-layer-for-mt5",
+  "saved_files": [
+    "Frontend.mq5"
+  ]
+}

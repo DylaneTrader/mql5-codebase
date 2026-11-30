@@ -1,0 +1,18 @@
+{
+  "id": "79017",
+  "title": "Trade Manager Utility",
+  "short_description": "Manages positions that are already open: it adds a missing SL/TP, moves the stop to break even, trails it, caps the position count and applies daily equity limits. It never opens trades.",
+  "author": "Vira Ohloblia",
+  "author_url": "https://www.mql5.com/en/users/gepabene",
+  "published": "2026-10-31T08:51Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79017",
+  "files": [
+    "/en/code/download/79017/TradeManagerUtility.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79017-trade-manager-utility",
+  "saved_files": [
+    "TradeManagerUtility.mq5"
+  ]
+}

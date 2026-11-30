@@ -1,0 +1,19 @@
+{
+  "id": "76934",
+  "title": "Position Peak Logger - how far your trades actually travelled, in R",
+  "short_description": "Records the maximum favourable and adverse excursion of every position in R multiples and writes one CSV row per closed trade.",
+  "author": "Petr Kostal",
+  "author_url": "https://www.mql5.com/en/users/petrkostal",
+  "published": "2026-09-04T10:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76934",
+  "files": [
+    "/en/code/download/76934/peaklogger.png",
+    "/en/code/download/76934/PositionPeakLogger.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76934-position-peak-logger-how-far-your-trades-actually-travelled",
+  "saved_files": [
+    "PositionPeakLogger.mq5"
+  ]
+}

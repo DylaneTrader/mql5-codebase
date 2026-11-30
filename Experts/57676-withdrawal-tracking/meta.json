@@ -1,0 +1,18 @@
+{
+  "id": "57676",
+  "title": "Withdrawal Tracking",
+  "short_description": "This is a piece of code to add to an existing Expert advisor to track withdrawals from your account where the EA is running. It helps the user to monitor his or her withdrawals from a particular account.",
+  "author": "Daniel Opoku",
+  "author_url": "https://www.mql5.com/en/users/wamek",
+  "published": "2025-03-30T16:13Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/57676",
+  "files": [
+    "/en/code/download/57676/WithdrawalTracker.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/57676-withdrawal-tracking",
+  "saved_files": [
+    "WithdrawalTracker.mq5"
+  ]
+}

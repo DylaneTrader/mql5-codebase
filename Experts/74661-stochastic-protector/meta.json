@@ -1,0 +1,18 @@
+{
+  "id": "74661",
+  "title": "Stochastic Protector",
+  "short_description": "This Expert Advisor monitors the Stochastic oscillator to automatically close positions based on user-selected conditions: crossovers above overbought or below oversold, entry into overbought/oversold zones, or exit from those zones. Positions are filtered for closure by profit state (loss, profit, or both). An optional Test Mode enables basic entry signals when the %D line crosses configurable offset levels around the midline (50).",
+  "author": "Isaac Uriel Arenas Caldera",
+  "author_url": "https://www.mql5.com/en/users/isaacuriel1401",
+  "published": "2026-07-06T05:04Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74661",
+  "files": [
+    "/en/code/download/74661/Stochastic_Protector.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/74661-stochastic-protector",
+  "saved_files": [
+    "Stochastic_Protector.mq5"
+  ]
+}

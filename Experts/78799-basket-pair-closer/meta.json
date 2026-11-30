@@ -1,0 +1,18 @@
+{
+  "id": "78799",
+  "title": "Basket Pair Closer",
+  "short_description": "Position manager for MT5 that closes the best winner together with the worst loser when their combined result reaches your minimum. Basket take profit and stop loss in money, magic filter, simple panel. Works with grid, martingale and manual trades. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-10-25T06:27Z",
+  "updated": "2026-10-26T07:45Z",
+  "url": "https://www.mql5.com/en/code/78799",
+  "files": [
+    "/en/code/download/78799/Basket_Pair_Closer.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78799-basket-pair-closer",
+  "saved_files": [
+    "Basket_Pair_Closer.mq5"
+  ]
+}

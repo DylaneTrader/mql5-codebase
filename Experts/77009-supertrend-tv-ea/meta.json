@@ -1,0 +1,21 @@
+{
+  "id": "77009",
+  "title": "SuperTrend TV EA",
+  "short_description": "An Expert Advisor that trades the SuperTrend TV indicator through iCustom on closed bars only, shipped with the audit that proves every trade matches a signal and no signal was missed",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-06T07:10Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77009",
+  "files": [
+    "/en/code/download/77009/audit_trades.py",
+    "/en/code/download/77009/SuperTrendTV.mq5",
+    "/en/code/download/77009/SuperTrendEA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/77009-supertrend-tv-ea",
+  "saved_files": [
+    "SuperTrendTV.mq5",
+    "SuperTrendEA.mq5"
+  ]
+}

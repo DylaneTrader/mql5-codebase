@@ -1,0 +1,18 @@
+{
+  "id": "58268",
+  "title": "Bands R-squared",
+  "short_description": "Simple Expert Advisor with custom R-squared optimisation function",
+  "author": "Korollkov",
+  "author_url": "https://www.mql5.com/en/users/korollkov",
+  "published": "2025-05-16T11:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/58268",
+  "files": [
+    "/en/code/download/58268/Bands.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/58268-bands-r-squared",
+  "saved_files": [
+    "Bands.mq5"
+  ]
+}

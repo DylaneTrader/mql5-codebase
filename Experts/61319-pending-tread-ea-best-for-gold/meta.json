@@ -1,0 +1,18 @@
+{
+  "id": "61319",
+  "title": "Pending tread EA (Best for Gold)",
+  "short_description": "The Pending_tread EA is a versatile and easy-to-use trading robot designed to automate the placement and management of multiple pending orders arranged in a grid pattern above and below the current market price. This EA is well-suited for scalping strategies and can operate on any timeframe or currency pair, making it highly flexible for various trading styles.",
+  "author": "Mir Mostofa Kamal",
+  "author_url": "https://www.mql5.com/en/users/bokul",
+  "published": "2025-07-10T08:49Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61319",
+  "files": [
+    "/en/code/download/61319/Pending_tread.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/61319-pending-tread-ea-best-for-gold",
+  "saved_files": [
+    "Pending_tread.mq5"
+  ]
+}

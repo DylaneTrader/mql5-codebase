@@ -1,0 +1,18 @@
+{
+  "id": "63569",
+  "title": "Martingale Pulse EA",
+  "short_description": "Introducing MP by SPLpulse, a sophisticated and highly versatile Expert Advisor designed for the modern trader. Whether you are a scalper, a trend follower, or a reversal trader, MP by SPLpulse combines multiple trading strategies with an institutional-grade risk management suite to adapt to your unique trading style. Take control of your trading with unparalleled customization and powerful automation.",
+  "author": "Md Abdul Manann",
+  "author_url": "https://www.mql5.com/en/users/spulse",
+  "published": "2025-09-09T07:44Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63569",
+  "files": [
+    "/en/code/download/63569/MartingalePulse.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/63569-martingale-pulse-ea",
+  "saved_files": [
+    "MartingalePulse.mq5"
+  ]
+}

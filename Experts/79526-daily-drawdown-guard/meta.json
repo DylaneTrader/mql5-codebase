@@ -1,0 +1,19 @@
+{
+  "id": "79526",
+  "title": "Daily Drawdown Guard",
+  "short_description": "An account-wide MetaTrader 5 utility that tracks daily loss from the chosen start-of-day equity and intraday equity peak. Shows warning and critical levels with optional money and percent limits plus terminal, sound or push alerts. It never places, modifies or closes trades.",
+  "author": "Pavel Polikarpov",
+  "author_url": "https://www.mql5.com/en/users/krechet233",
+  "published": "2026-11-14T12:28Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79526",
+  "files": [
+    "/en/code/download/79526/DailyDrawdownGuard.mq5",
+    "/en/code/download/79526/screenshot_750x500.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79526-daily-drawdown-guard",
+  "saved_files": [
+    "DailyDrawdownGuard.mq5"
+  ]
+}

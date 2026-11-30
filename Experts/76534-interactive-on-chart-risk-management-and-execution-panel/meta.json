@@ -1,0 +1,18 @@
+{
+  "id": "76534",
+  "title": "Interactive On-Chart Risk Management and Execution Panel",
+  "short_description": "An interactive GUI panel for MetaTrader 5 designed for manual traders and quant developers. It automates dynamic position sizing based on exact account equity risk percentage, features one-click order execution (Buy/Sell), instant BreakEven, Close All functionality, and continuous real-time Trailing Stop management.",
+  "author": "Jose Alejandro Albornoz Serrano",
+  "author_url": "https://www.mql5.com/en/users/jojoale",
+  "published": "2026-08-24T15:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76534",
+  "files": [
+    "/en/code/download/76534/RiskDashboardPanel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/76534-interactive-on-chart-risk-management-and-execution-panel",
+  "saved_files": [
+    "RiskDashboardPanel.mq5"
+  ]
+}

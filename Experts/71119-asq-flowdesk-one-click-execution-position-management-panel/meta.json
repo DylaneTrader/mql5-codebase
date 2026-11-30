@@ -1,0 +1,18 @@
+{
+  "id": "71119",
+  "title": "ASQ FlowDesk One Click Execution Position Management Panel",
+  "short_description": "ASQ FlowDesk is a streamlined trading panel for MetaTrader 5 that provides one-click order execution, scaled take-profit exits, adaptive trailing stops, auto-breakeven, and a live analytics dashboard all from a clean on-chart GUI.",
+  "author": "Muharrem Rogova",
+  "author_url": "https://www.mql5.com/en/users/robin2.0",
+  "published": "2026-03-28T06:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71119",
+  "files": [
+    "/en/code/download/71119/ASQ_FlowDesk.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/71119-asq-flowdesk-one-click-execution-position-management-panel",
+  "saved_files": [
+    "ASQ_FlowDesk.mq5"
+  ]
+}

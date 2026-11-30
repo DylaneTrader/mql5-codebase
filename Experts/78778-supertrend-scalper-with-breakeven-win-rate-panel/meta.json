@@ -1,0 +1,18 @@
+{
+  "id": "78778",
+  "title": "Supertrend Scalper with Breakeven Win Rate Panel",
+  "short_description": "A Supertrend scalping EA with 14 switchable filters and a self-measuring panel that shows the actual win rate next to the win rate needed to break even after real spread, so you can see whether a setting has an edge or only a high percentage.",
+  "author": "Wycliffe Wanjala Wanyonyi",
+  "author_url": "https://www.mql5.com/en/users/wycliffewanyonyi",
+  "published": "2026-10-26T06:42Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78778",
+  "files": [
+    "/en/code/download/78778/SupertrendScalper.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78778-supertrend-scalper-with-breakeven-win-rate-panel",
+  "saved_files": [
+    "SupertrendScalper.mq5"
+  ]
+}

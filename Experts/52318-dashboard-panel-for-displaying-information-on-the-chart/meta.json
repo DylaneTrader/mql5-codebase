@@ -1,0 +1,20 @@
+{
+  "id": "52318",
+  "title": "Dashboard Panel for displaying information on the chart",
+  "short_description": "This code shows how you can create a dashboard to display all the relevant information on the chart",
+  "author": "Omega J Msigwa",
+  "author_url": "https://www.mql5.com/en/users/omegajoctan",
+  "published": "2024-09-23T11:21Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52318",
+  "files": [
+    "/en/code/download/52318/Informative_Dashboard_EA.mq5",
+    "/en/code/download/52318/Informative_dashboard.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/52318-dashboard-panel-for-displaying-information-on-the-chart",
+  "saved_files": [
+    "Informative_Dashboard_EA.mq5",
+    "Informative_dashboard.mqh"
+  ]
+}

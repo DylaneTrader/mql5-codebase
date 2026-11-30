@@ -1,0 +1,18 @@
+{
+  "id": "75586",
+  "title": "GoldLondonBreakout",
+  "short_description": "Locks in the Asian session range on XAUUSD, then places an OCO breakout pair (BuyStop/SellStop) for the London open, with ATR-based stops and risk-percent position sizing. No indicators, no discretion the range is measured, not guessed.",
+  "author": "Adeolu Kayode Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adeolu01",
+  "published": "2026-08-01T21:53Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75586",
+  "files": [
+    "/en/code/download/75586/GoldLondonBreakout.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75586-goldlondonbreakout",
+  "saved_files": [
+    "GoldLondonBreakout.mq5"
+  ]
+}

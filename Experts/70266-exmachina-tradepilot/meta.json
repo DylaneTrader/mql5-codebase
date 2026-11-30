@@ -1,0 +1,20 @@
+{
+  "id": "70266",
+  "title": "ExMachina TradePilot",
+  "short_description": "Professional trade management panel: one-click Buy/Sell with auto lot sizing, smart trailing stop (ATR/Fixed/Candle), automatic breakeven, multi-TP partial close system (TP1/TP2/TP3), and one-click pending orders. All-in-one order management for serious traders.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-07T10:00Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70266",
+  "files": [
+    "/en/code/download/70266/ExMachina_TradePilot_Screenshot.png",
+    "/en/code/download/70266/ExMachina_TradePilot_v1_30.mq5",
+    "/en/code/download/70266/TradePilot_HowItWorks.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/70266-exmachina-tradepilot",
+  "saved_files": [
+    "ExMachina_TradePilot_v1_30.mq5"
+  ]
+}

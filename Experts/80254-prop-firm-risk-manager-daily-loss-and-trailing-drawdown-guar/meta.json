@@ -1,0 +1,18 @@
+{
+  "id": "80254",
+  "title": "Prop Firm Risk Manager - daily loss and trailing drawdown guard",
+  "short_description": "Account guard for prop-firm challenges. It does not open trades: it watches the whole account (manual trades and any EA) and closes everything before the firm's limits are broken. - Daily loss limit: closes all and blocks trading until the next day. - Max drawdown: static or trailing (can lock at the start balance); closes all and locks the account. - Optional profit-target lock, max lots / max positions, Friday close. - On-chart panel (equity, today's P/L, daily and drawdown room left) and push alerts. - Equity peak and lock are saved per account, so a restart does not reset the protection. Main inputs: StartBalance, DailyLossUSD, DDMode, MaxDDUSD, LockAtStart, safety buffers, TargetUSD, MaxOpenLots, MaxOpenPositions, FridayCloseOn, ResetLock. Attach to any one chart, any symbol and timeframe, with Algo Trading enabled.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-11-29T22:05Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80254",
+  "files": [
+    "/en/code/download/80254/PropFirm_Risk_Manager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80254-prop-firm-risk-manager-daily-loss-and-trailing-drawdown-guar",
+  "saved_files": [
+    "PropFirm_Risk_Manager.mq5"
+  ]
+}

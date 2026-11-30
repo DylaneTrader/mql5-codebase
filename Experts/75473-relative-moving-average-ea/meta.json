@@ -1,0 +1,36 @@
+{
+  "id": "75473",
+  "title": "Relative Moving Average EA",
+  "short_description": "An MQL5 implementation of all four cross-strategies from Bloch's Relative Moving Average framework, with his Adaptive Crossover Exit switching rules by volatility regime. Entries and exits are taken in fractile space, so thresholds mean the same thing on every symbol.",
+  "author": "Muhammad Minhas Qamar",
+  "author_url": "https://www.mql5.com/en/users/ayantrader",
+  "published": "2026-07-30T15:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75473",
+  "files": [
+    "/en/code/download/75473/AdverseMonitor.mqh",
+    "/en/code/download/75473/RegimeDetector.mqh",
+    "/en/code/download/75473/RmaCore.mqh",
+    "/en/code/download/75473/RmaDisplay.mqh",
+    "/en/code/download/75473/RmaTypes.mqh",
+    "/en/code/download/75473/SignalEngine.mqh",
+    "/en/code/download/75473/TradeManager.mqh",
+    "/en/code/download/75473/RMA.mq5",
+    "/en/code/download/75473/RMA_Engine.mq5",
+    "/en/code/download/75473/RMA_Panel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75473-relative-moving-average-ea",
+  "saved_files": [
+    "AdverseMonitor.mqh",
+    "RegimeDetector.mqh",
+    "RmaCore.mqh",
+    "RmaDisplay.mqh",
+    "RmaTypes.mqh",
+    "SignalEngine.mqh",
+    "TradeManager.mqh",
+    "RMA.mq5",
+    "RMA_Engine.mq5",
+    "RMA_Panel.mq5"
+  ]
+}

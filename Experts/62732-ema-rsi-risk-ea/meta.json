@@ -1,0 +1,18 @@
+{
+  "id": "62732",
+  "title": "EMA_RSI_RISK-EA",
+  "short_description": "Expert Advisor for MetaTrader 5 that combines Exponential Moving Averages (EMA) and Relative Strength Index (RSI) to generate trading signals. Includes risk management features and trading time filter.",
+  "author": "Islam Mokhtar Hussein Emam",
+  "author_url": "https://www.mql5.com/en/users/solyemam",
+  "published": "2025-08-20T12:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62732",
+  "files": [
+    "/en/code/download/62732/EMA_RSI_RISK_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/62732-ema-rsi-risk-ea",
+  "saved_files": [
+    "EMA_RSI_RISK_EA.mq5"
+  ]
+}

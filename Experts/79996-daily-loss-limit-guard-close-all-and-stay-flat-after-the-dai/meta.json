@@ -1,0 +1,18 @@
+{
+  "id": "79996",
+  "title": "Daily Loss Limit Guard - close all and stay flat after the daily limit",
+  "short_description": "A simple account guard: once the day's loss (equity against the balance at the start of the day) reaches your limit, it closes all positions, deletes pending orders and keeps the account flat until the next day. Works on manual trades and on any EA. Never opens trades.",
+  "author": "Saad Ferdi",
+  "author_url": "https://www.mql5.com/en/users/saadbig02",
+  "published": "2026-11-26T07:42Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79996",
+  "files": [
+    "/en/code/download/79996/Daily_Loss_Limit_Guard.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79996-daily-loss-limit-guard-close-all-and-stay-flat-after-the-dai",
+  "saved_files": [
+    "Daily_Loss_Limit_Guard.mq5"
+  ]
+}

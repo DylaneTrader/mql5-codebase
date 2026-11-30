@@ -1,0 +1,18 @@
+{
+  "id": "75747",
+  "title": "Professional Margin Requirement Calculator for MetaTrader 5",
+  "short_description": "Professional open-source Margin Calculator for MetaTrader 5. Calculates required margin, Free Margin impact, Margin Level, position value and margin safety with a modern Quantora dashboard.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-06T14:04Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75747",
+  "files": [
+    "/en/code/download/75747/Quantora_Margin_Calculator_MT5_v1_00.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75747-professional-margin-requirement-calculator-for-metatrader-5",
+  "saved_files": [
+    "Quantora_Margin_Calculator_MT5_v1_00.mq5"
+  ]
+}

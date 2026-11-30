@@ -1,0 +1,18 @@
+{
+  "id": "74135",
+  "title": "Simple EMA Cross EA with SL/TP and Magic Number",
+  "short_description": "A simple Expert Advisor based on the crossover of two EMAs (fast and slow), with configurable Stop Loss, Take Profit, lot size, and Magic Number.",
+  "author": "Edgar Alexis Benitez",
+  "author_url": "https://www.mql5.com/en/users/edgarbenitez20",
+  "published": "2026-06-19T01:20Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74135",
+  "files": [
+    "/en/code/download/74135/EMA_Cross_EA5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/74135-simple-ema-cross-ea-with-sl-tp-and-magic-number",
+  "saved_files": [
+    "EMA_Cross_EA5.mq5"
+  ]
+}

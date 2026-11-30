@@ -1,0 +1,20 @@
+{
+  "id": "79372",
+  "title": "Prop Risk Guard - daily loss and drawdown protection",
+  "short_description": "Protects your account from a prop-firm rule breach: daily loss limit, max drawdown (static or trailing) and profit-target lock. On a breach it closes all positions and pending orders, then blocks new trades until the lock resets.",
+  "author": "OBAFEMI BABATUNDE DESMOND Obafemi",
+  "author_url": "https://www.mql5.com/en/users/478847",
+  "published": "2026-11-11T19:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79372",
+  "files": [
+    "/en/code/download/79372/prop_risk_guard_locked.png",
+    "/en/code/download/79372/prop_risk_guard_protected.png",
+    "/en/code/download/79372/Prop_Risk_Guard.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79372-prop-risk-guard-daily-loss-and-drawdown-protection",
+  "saved_files": [
+    "Prop_Risk_Guard.mq5"
+  ]
+}

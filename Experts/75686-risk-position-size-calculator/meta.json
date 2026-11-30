@@ -1,0 +1,18 @@
+{
+  "id": "75686",
+  "title": "Risk Position Size Calculator",
+  "short_description": "Set your risk %, drag the stop, and get the exact lot size priced in your account currency margin and target included. Calculates only, never trades.",
+  "author": "Radoslaw Karol Lubas",
+  "author_url": "https://www.mql5.com/en/users/zanczo",
+  "published": "2026-08-08T19:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75686",
+  "files": [
+    "/en/code/download/75686/RiskPositionSizeCalculator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/75686-risk-position-size-calculator",
+  "saved_files": [
+    "RiskPositionSizeCalculator.mq5"
+  ]
+}

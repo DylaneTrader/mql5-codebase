@@ -1,0 +1,18 @@
+{
+  "id": "79064",
+  "title": "Trailing Stop Breakeven Manager",
+  "short_description": "Trailing stop and breakeven manager for Gold (XAUUSD), forex and any symbol: moves the stop to breakeven with an offset, then trails it in points or ATR multiples on manual trades and on any EA, filtered by magic and symbol. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-11-01T17:08Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79064",
+  "files": [
+    "/en/code/download/79064/Trailing_Stop_Breakeven_Manager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/79064-trailing-stop-breakeven-manager",
+  "saved_files": [
+    "Trailing_Stop_Breakeven_Manager.mq5"
+  ]
+}
