@@ -1,0 +1,18 @@
+{
+  "id": "20554",
+  "title": "Firebird v0.60",
+  "short_description": "The EA trades on the iMA (Moving Average, MA) indicator. At the same time, there is a parameter of the indicator indent from price, set in percents.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T10:04Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20554",
+  "files": [
+    "/en/code/download/20554/Firebird_v0_60.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20554-firebird-v0-60",
+  "saved_files": [
+    "Firebird_v0_60.mq5"
+  ]
+}

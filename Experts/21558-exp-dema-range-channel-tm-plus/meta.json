@@ -1,0 +1,22 @@
+{
+  "id": "21558",
+  "title": "Exp_DEMA_Range_Channel_Tm_Plus",
+  "short_description": "The trading system based on DEMA_Range_Channel indicator signals with the possibility to set a fixed position holding time.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-08-23T13:46Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21558",
+  "files": [
+    "/en/code/download/21558/Exp_DEMA_Range_Channel_Tm_Plus.mq5",
+    "/en/code/download/21558/TradeAlgorithms.mqh",
+    "/en/code/download/21558/DEMA_Range_Channel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21558-exp-dema-range-channel-tm-plus",
+  "saved_files": [
+    "Exp_DEMA_Range_Channel_Tm_Plus.mq5",
+    "TradeAlgorithms.mqh",
+    "DEMA_Range_Channel.mq5"
+  ]
+}

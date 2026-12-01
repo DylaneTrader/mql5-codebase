@@ -1,0 +1,18 @@
+{
+  "id": "19781",
+  "title": "VR---ZVER v.2",
+  "short_description": "It is a further development of the first VR---ZVER version. The new version features trailing stop, a separate flag for allowing/prohibiting BUY positions, a separate flag for allowing/prohibiting SELL positions.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-03-01T11:25Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19781",
+  "files": [
+    "/en/code/download/19781/VR---ZVER_v_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19781-vr-zver-v-2",
+  "saved_files": [
+    "VR---ZVER_v_2.mq5"
+  ]
+}

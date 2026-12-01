@@ -1,0 +1,24 @@
+{
+  "id": "21794",
+  "title": "Exp_ColorXPWMA_Digit_NN3_MMRec",
+  "short_description": "Three independent trading systems using ColorXPWMA_Digit indicators within a single EA with an ability to change the volume of a forthcoming trade depending on the results of the previous trades for this trading system",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-09-27T15:54Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21794",
+  "files": [
+    "/en/code/download/21794/Exp_ColorXPWMA_Digit_NN3_MMRec.mq5",
+    "/en/code/download/21794/SmoothAlgorithms.mqh",
+    "/en/code/download/21794/TradeAlgorithms.mqh",
+    "/en/code/download/21794/ColorXPWMA_Digit.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21794-exp-colorxpwma-digit-nn3-mmrec",
+  "saved_files": [
+    "Exp_ColorXPWMA_Digit_NN3_MMRec.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorXPWMA_Digit.mq5"
+  ]
+}

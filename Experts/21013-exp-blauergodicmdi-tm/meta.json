@@ -1,0 +1,24 @@
+{
+  "id": "21013",
+  "title": "Exp_BlauErgodicMDI_Tm",
+  "short_description": "A trading system using oscillator BlauErgodicMDI with the option of strictly setting a trading time interval",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-07-09T11:09Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21013",
+  "files": [
+    "/en/code/download/21013/Exp_BlauErgodicMDI_Tm.mq5",
+    "/en/code/download/21013/SmoothAlgorithms.mqh",
+    "/en/code/download/21013/TradeAlgorithms.mqh",
+    "/en/code/download/21013/BlauErgodicMDI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21013-exp-blauergodicmdi-tm",
+  "saved_files": [
+    "Exp_BlauErgodicMDI_Tm.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "BlauErgodicMDI.mq5"
+  ]
+}

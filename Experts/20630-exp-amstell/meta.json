@@ -1,0 +1,18 @@
+{
+  "id": "20630",
+  "title": "exp_Amstell",
+  "short_description": "The EA uses a virtual Take Profit for closing gaining positions. Opening positions with a step. Catch the type of the last position and its price in OnTradeTransaction.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T10:25Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20630",
+  "files": [
+    "/en/code/download/20630/exp_Amstell.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20630-exp-amstell",
+  "saved_files": [
+    "exp_Amstell.mq5"
+  ]
+}

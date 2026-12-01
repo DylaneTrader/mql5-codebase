@@ -1,0 +1,18 @@
+{
+  "id": "19498",
+  "title": "Daily BreakPoint",
+  "short_description": "A daily bar breakout strategy.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:54Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19498",
+  "files": [
+    "/en/code/download/19498/Daily_BreakPoint.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19498-daily-breakpoint",
+  "saved_files": [
+    "Daily_BreakPoint.mq5"
+  ]
+}

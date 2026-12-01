@@ -1,0 +1,24 @@
+{
+  "id": "21210",
+  "title": "Exp_BrainTrend2_AbsolutelyNoLagLwma",
+  "short_description": "Two independent trading systems using indicators BrainTrend2 and AbsolutelyNoLagLWMA within one EA.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-07-13T15:25Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21210",
+  "files": [
+    "/en/code/download/21210/Exp_BrainTrend2_AbsolutelyNoLagLwma.mq5",
+    "/en/code/download/21210/TradeAlgorithms.mqh",
+    "/en/code/download/21210/AbsolutelyNoLagLwma.mq5",
+    "/en/code/download/21210/BrainTrend2_V2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21210-exp-braintrend2-absolutelynolaglwma",
+  "saved_files": [
+    "Exp_BrainTrend2_AbsolutelyNoLagLwma.mq5",
+    "TradeAlgorithms.mqh",
+    "AbsolutelyNoLagLwma.mq5",
+    "BrainTrend2_V2.mq5"
+  ]
+}

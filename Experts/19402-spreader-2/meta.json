@@ -1,0 +1,18 @@
+{
+  "id": "19402",
+  "title": "Spreader 2",
+  "short_description": "An Expert Advisor for two currency pairs",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:41Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19402",
+  "files": [
+    "/en/code/download/19402/Spreader_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19402-spreader-2",
+  "saved_files": [
+    "Spreader_2.mq5"
+  ]
+}

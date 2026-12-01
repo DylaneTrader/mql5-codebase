@@ -1,0 +1,18 @@
+{
+  "id": "20721",
+  "title": "TST",
+  "short_description": "The Expert Advisor does not use any indicators. It only uses the current price and the OHLC of zero bar.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T11:09Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20721",
+  "files": [
+    "/en/code/download/20721/TST.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20721-tst",
+  "saved_files": [
+    "TST.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "19637",
+  "title": "Martin for small deposits",
+  "short_description": "Martingale based Expert Advisor specially designed for small deposits.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-03-01T09:37Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19637",
+  "files": [
+    "/en/code/download/19637/Martin_for_small_deposits.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19637-martin-for-small-deposits",
+  "saved_files": [
+    "Martin_for_small_deposits.mq5"
+  ]
+}

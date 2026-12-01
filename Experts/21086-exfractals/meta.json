@@ -1,0 +1,20 @@
+{
+  "id": "21086",
+  "title": "ExFractals",
+  "short_description": "An Expert Advisor based on iFractals (Fractals) and on custom indicator ExVol.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-09T13:38Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21086",
+  "files": [
+    "/en/code/download/21086/ExFractals.mq5",
+    "/en/code/download/21086/exvol.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21086-exfractals",
+  "saved_files": [
+    "ExFractals.mq5",
+    "exvol.mq5"
+  ]
+}

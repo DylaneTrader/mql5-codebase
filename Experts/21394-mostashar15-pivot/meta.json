@@ -1,0 +1,18 @@
+{
+  "id": "21394",
+  "title": "MostasHaR15 Pivot",
+  "short_description": "The EA uses the following indicators: iADX (Average Directional Movement Index, ADX), two iMAs (Moving Average,MA) - one indicator at CLOSE prices and another one at OPEN prices, iOsMA (Moving Average of Oscillator, OsMA).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-08-23T11:32Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21394",
+  "files": [
+    "/en/code/download/21394/MostasHaR15_Pivot.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21394-mostashar15-pivot",
+  "saved_files": [
+    "MostasHaR15_Pivot.mq5"
+  ]
+}

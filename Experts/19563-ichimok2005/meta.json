@@ -1,0 +1,18 @@
+{
+  "id": "19563",
+  "title": "ichimok2005",
+  "short_description": "An Expert Advisor based on the iIchimoku (Ichimoku Kinko Hyo) indicator. Fixed lot.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T10:02Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19563",
+  "files": [
+    "/en/code/download/19563/ichimok2005.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19563-ichimok2005",
+  "saved_files": [
+    "ichimok2005.mq5"
+  ]
+}

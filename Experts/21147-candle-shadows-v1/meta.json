@@ -1,0 +1,18 @@
+{
+  "id": "21147",
+  "title": "Candle shadows v1",
+  "short_description": "Candlestick size and shadow analysis. In OnTradeTransaction, opening (DEAL_ENTRY_IN) and closing (DEAL_ENTRY_OUT) the positions are intercepted, as well as closing by Stop loss (DEAL_REASON_SL).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-13T15:11Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21147",
+  "files": [
+    "/en/code/download/21147/Candle_shadows_v1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21147-candle-shadows-v1",
+  "saved_files": [
+    "Candle_shadows_v1.mq5"
+  ]
+}

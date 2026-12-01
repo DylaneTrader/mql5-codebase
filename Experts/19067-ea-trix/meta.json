@@ -1,0 +1,20 @@
+{
+  "id": "19067",
+  "title": "EA Trix",
+  "short_description": "An expert advisor based on the TRIX ARROWS indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:31Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19067",
+  "files": [
+    "/en/code/download/19067/EA_Trix.mq5",
+    "/en/code/download/19067/TRIX_ARROWS.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19067-ea-trix",
+  "saved_files": [
+    "EA_Trix.mq5",
+    "TRIX_ARROWS.mq5"
+  ]
+}

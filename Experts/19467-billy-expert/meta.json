@@ -1,0 +1,18 @@
+{
+  "id": "19467",
+  "title": "Billy expert",
+  "short_description": "A trading strategy \"three bars down, Stochastic up\".",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:53Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19467",
+  "files": [
+    "/en/code/download/19467/Billy_expert.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19467-billy-expert",
+  "saved_files": [
+    "Billy_expert.mq5"
+  ]
+}

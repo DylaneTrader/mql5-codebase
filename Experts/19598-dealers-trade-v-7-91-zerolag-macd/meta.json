@@ -1,0 +1,20 @@
+{
+  "id": "19598",
+  "title": "Dealers Trade v 7.91 ZeroLag MACD",
+  "short_description": "A further development of code \"Dealers Trade v 7.74 MACD\" (https://www.mql5.com/en/code/19535). \"Zero-lag MACD\" (https://www.mql5.com/en/code/170) is used. When the number of positions increases, the following is also increased: step between positions, lot size, take profit (martingale).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T10:03Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19598",
+  "files": [
+    "/en/code/download/19598/Dealers_Trade_v_7_91_ZeroLag_MACD.mq5",
+    "/en/code/download/19598/zerolag_macd.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19598-dealers-trade-v-7-91-zerolag-macd",
+  "saved_files": [
+    "Dealers_Trade_v_7_91_ZeroLag_MACD.mq5",
+    "zerolag_macd.mq5"
+  ]
+}

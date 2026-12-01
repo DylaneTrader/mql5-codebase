@@ -1,0 +1,24 @@
+{
+  "id": "21627",
+  "title": "Exp_XWAMI_MMRec",
+  "short_description": "The trading system based on the XWAMI indicator signals with an ability to change the volume of a forthcoming trade depending on the results of the previous trades for this trading system.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-08-23T14:10Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21627",
+  "files": [
+    "/en/code/download/21627/Exp_XWAMI_MMRec.mq5",
+    "/en/code/download/21627/SmoothAlgorithms.mqh",
+    "/en/code/download/21627/TradeAlgorithms.mqh",
+    "/en/code/download/21627/XWAMI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21627-exp-xwami-mmrec",
+  "saved_files": [
+    "Exp_XWAMI_MMRec.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XWAMI.mq5"
+  ]
+}

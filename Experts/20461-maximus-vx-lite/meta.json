@@ -1,0 +1,18 @@
+{
+  "id": "20461",
+  "title": "maximus_vX lite",
+  "short_description": "The Expert Advisor trades using levels. It can have a maximum of two positions of each type (Buy and Sell) in the market.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-06T14:35Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20461",
+  "files": [
+    "/en/code/download/20461/maximus_vX_lite.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20461-maximus-vx-lite",
+  "saved_files": [
+    "maximus_vX_lite.mq5"
+  ]
+}

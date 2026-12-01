@@ -1,0 +1,18 @@
+{
+  "id": "20827",
+  "title": "MACD and SAR",
+  "short_description": "A trading system based on indicators MACD and SAR. The signal receiving formula is completely optimizable.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-18T10:52Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20827",
+  "files": [
+    "/en/code/download/20827/MACD_and_SAR.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20827-macd-and-sar",
+  "saved_files": [
+    "MACD_and_SAR.mq5"
+  ]
+}

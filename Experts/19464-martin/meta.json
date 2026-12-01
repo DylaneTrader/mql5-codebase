@@ -1,0 +1,18 @@
+{
+  "id": "19464",
+  "title": "Martin",
+  "short_description": "A trading system based on the Martingale technique.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:52Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19464",
+  "files": [
+    "/en/code/download/19464/Martin_1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19464-martin",
+  "saved_files": [
+    "Martin_1.mq5"
+  ]
+}

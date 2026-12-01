@@ -1,0 +1,18 @@
+{
+  "id": "19916",
+  "title": "TimeEA",
+  "short_description": "A Simple Expert Advisor The EA opens a position of the specified type at the time specified in the EA parameters. The position is closed at the time specified in the appropriate parameter.",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-03-01T11:54Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19916",
+  "files": [
+    "/en/code/download/19916/TimeEA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19916-timeea",
+  "saved_files": [
+    "TimeEA.mq5"
+  ]
+}

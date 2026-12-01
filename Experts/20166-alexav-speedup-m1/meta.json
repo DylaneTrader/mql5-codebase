@@ -1,0 +1,18 @@
+{
+  "id": "20166",
+  "title": "Alexav SpeedUp M1",
+  "short_description": "Simultaneous opening of two opposite positions. Trailing Stop.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-04-18T17:13Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20166",
+  "files": [
+    "/en/code/download/20166/Alexav_SpeedUp_M1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20166-alexav-speedup-m1",
+  "saved_files": [
+    "Alexav_SpeedUp_M1.mq5"
+  ]
+}

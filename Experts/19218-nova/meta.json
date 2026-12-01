@@ -1,0 +1,18 @@
+{
+  "id": "19218",
+  "title": "Nova",
+  "short_description": "The Expert Advisor checks the direction in which the price has been moving for the last 10 seconds, and opens a position in accordance with the movement. The EA sets Stop Loss and Take Profit.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:38Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19218",
+  "files": [
+    "/en/code/download/19218/Nova.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19218-nova",
+  "saved_files": [
+    "Nova.mq5"
+  ]
+}

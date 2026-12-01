@@ -1,0 +1,18 @@
+{
+  "id": "21452",
+  "title": "ZigZag EA",
+  "short_description": "Expert Advisor based on ZigZag indicator. Working with pending Buy Stop and Sell Stop orders.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-08-23T13:06Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21452",
+  "files": [
+    "/en/code/download/21452/ZigZag_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21452-zigzag-ea",
+  "saved_files": [
+    "ZigZag_EA.mq5"
+  ]
+}

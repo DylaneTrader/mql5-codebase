@@ -1,0 +1,18 @@
+{
+  "id": "20132",
+  "title": "BHS system",
+  "short_description": "The EA trades using pending Buy Stop and Sell Stop orders, applying the iAMA (Adaptive Moving Average, AMA) indicator based on a \"round price\". Position trailing.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-04-18T17:07Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20132",
+  "files": [
+    "/en/code/download/20132/BHS_system.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20132-bhs-system",
+  "saved_files": [
+    "BHS_system.mq5"
+  ]
+}

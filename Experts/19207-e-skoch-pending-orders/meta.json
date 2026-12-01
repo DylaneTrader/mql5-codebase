@@ -1,0 +1,18 @@
+{
+  "id": "19207",
+  "title": "e-Skoch pending orders",
+  "short_description": "Works with pending stop orders (Buy Stop and Sell Stop). Monitors spread %.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:38Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19207",
+  "files": [
+    "/en/code/download/19207/e-Skoch_pending_orders.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19207-e-skoch-pending-orders",
+  "saved_files": [
+    "e-Skoch_pending_orders.mq5"
+  ]
+}

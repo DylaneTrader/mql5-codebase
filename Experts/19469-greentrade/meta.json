@@ -1,0 +1,18 @@
+{
+  "id": "19469",
+  "title": "GreenTrade",
+  "short_description": "The Expert Advisor trades based on iMA and iRSI signals. Values of iMA on four bars are compared. Indices of these bars can be optimized.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:53Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19469",
+  "files": [
+    "/en/code/download/19469/GreenTrade.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19469-greentrade",
+  "saved_files": [
+    "GreenTrade.mq5"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "21214",
+  "title": "Exp_SilverTrend_ColorJFatl_Digit",
+  "short_description": "Two independent trading systems using indicators SilverTrend_V2 and ColorJFatl_Digit within one EA.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-07-13T15:31Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21214",
+  "files": [
+    "/en/code/download/21214/Exp_SilverTrend_ColorJFatl_Digit.mq5",
+    "/en/code/download/21214/SmoothAlgorithms.mqh",
+    "/en/code/download/21214/TradeAlgorithms.mqh",
+    "/en/code/download/21214/ColorJFatl_Digit.mq5",
+    "/en/code/download/21214/SilverTrend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21214-exp-silvertrend-colorjfatl-digit",
+  "saved_files": [
+    "Exp_SilverTrend_ColorJFatl_Digit.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorJFatl_Digit.mq5",
+    "SilverTrend.mq5"
+  ]
+}

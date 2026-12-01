@@ -1,0 +1,26 @@
+{
+  "id": "21216",
+  "title": "Exp_BykovTrend_ColorX2MA",
+  "short_description": "Two independent trading systems using indicators BykovTrend_V2 and ColorX2MA within one EA.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-07-13T15:31Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21216",
+  "files": [
+    "/en/code/download/21216/Exp_BykovTrend_ColorX2MA.mq5",
+    "/en/code/download/21216/SmoothAlgorithms.mqh",
+    "/en/code/download/21216/TradeAlgorithms.mqh",
+    "/en/code/download/21216/BykovTrend_V2.mq5",
+    "/en/code/download/21216/ColorX2MA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21216-exp-bykovtrend-colorx2ma",
+  "saved_files": [
+    "Exp_BykovTrend_ColorX2MA.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "BykovTrend_V2.mq5",
+    "ColorX2MA.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "19414",
+  "title": "RSI Eraser",
+  "short_description": "The Expert Advisor is based on the iRSI (Relative Strength Index, RSI) indicator signals.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-01-22T09:41Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19414",
+  "files": [
+    "/en/code/download/19414/RSI_Eraser.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19414-rsi-eraser",
+  "saved_files": [
+    "RSI_Eraser.mq5"
+  ]
+}

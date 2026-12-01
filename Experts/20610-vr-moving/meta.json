@@ -1,0 +1,20 @@
+{
+  "id": "20610",
+  "title": "VR---Moving",
+  "short_description": "An Expert Advisor based on indicator iMA (Moving Average, MA) and implemented as a class.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T10:15Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20610",
+  "files": [
+    "/en/code/download/20610/Moving.mqh",
+    "/en/code/download/20610/VR---Moving.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20610-vr-moving",
+  "saved_files": [
+    "Moving.mqh",
+    "VR---Moving.mq5"
+  ]
+}

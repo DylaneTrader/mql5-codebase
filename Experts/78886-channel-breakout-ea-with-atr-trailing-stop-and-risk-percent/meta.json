@@ -1,0 +1,19 @@
+{
+  "id": "78886",
+  "title": "Channel Breakout EA with ATR trailing stop and risk-percent sizing",
+  "short_description": "Donchian channel breakout Expert Advisor with EMA trend filter, ATR stop, ATR trailing stop, break-even and position size from risk % of balance.",
+  "author": "Bolot Aliev",
+  "author_url": "https://www.mql5.com/en/users/alikantar",
+  "published": "2026-12-01T16:46Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78886",
+  "files": [
+    "/en/code/download/78886/ChannelBreakoutEA.mq5",
+    "/en/code/download/78886/ChannelBreakoutEA_balance.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/78886-channel-breakout-ea-with-atr-trailing-stop-and-risk-percent",
+  "saved_files": [
+    "ChannelBreakoutEA.mq5"
+  ]
+}

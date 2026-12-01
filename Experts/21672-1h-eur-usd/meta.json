@@ -1,0 +1,18 @@
+{
+  "id": "21672",
+  "title": "1H EUR_USD",
+  "short_description": "The Expert Advisor utilizes the High and Low analysis, as well as one iMACD (Moving Average Convergence/Divergence, MACD) and two iMAs (Moving Average, MA).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-09-27T15:10Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21672",
+  "files": [
+    "/en/code/download/21672/1H_EUR_USD.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21672-1h-eur-usd",
+  "saved_files": [
+    "1H_EUR_USD.mq5"
+  ]
+}

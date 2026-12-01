@@ -1,0 +1,18 @@
+{
+  "id": "20881",
+  "title": "EA Stochastic",
+  "short_description": "Trading based on indicator iStochastic (Stochastic Oscillator, Stochastic). Stop Loss, Take Profit, and Trailing of a position can be enabled/disabled.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-18T16:14Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20881",
+  "files": [
+    "/en/code/download/20881/EA_Stochastic.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20881-ea-stochastic",
+  "saved_files": [
+    "EA_Stochastic.mq5"
+  ]
+}

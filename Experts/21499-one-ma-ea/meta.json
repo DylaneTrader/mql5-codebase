@@ -1,0 +1,18 @@
+{
+  "id": "21499",
+  "title": "One MA EA",
+  "short_description": "The EA based on single iMA (Moving Average, MA) indicator signals.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-08-23T13:17Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21499",
+  "files": [
+    "/en/code/download/21499/One_MA_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21499-one-ma-ea",
+  "saved_files": [
+    "One_MA_EA.mq5"
+  ]
+}

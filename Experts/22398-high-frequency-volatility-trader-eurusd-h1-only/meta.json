@@ -1,0 +1,18 @@
+{
+  "id": "22398",
+  "title": "High frequency volatility trader ( EURUSD H1 ONLY)",
+  "short_description": "Expert advisor uses the difference between bar closes and a close moving average to detect unusual activity, it will then buy arbitrary volatility spikes. This is a prototype that I will be expanding on in the future, at the moment the user can input an arbitrary level to buy at. In future developments I plan on building a neural network in the EA that detects and compares volatility levels.",
+  "author": "QuantStrategies",
+  "author_url": "https://www.mql5.com/en/users/quantstrategies",
+  "published": "2018-09-19T12:57Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22398",
+  "files": [
+    "/en/code/download/22398/Volatility_HFT_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22398-high-frequency-volatility-trader-eurusd-h1-only",
+  "saved_files": [
+    "Volatility_HFT_EA.mq5"
+  ]
+}

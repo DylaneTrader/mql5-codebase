@@ -1,0 +1,18 @@
+{
+  "id": "20493",
+  "title": "EMA_WMA v2",
+  "short_description": "EMA_WMA - Expert Advisor for MetaTrader 5. Intersection of two iMA (MA). Position trailing.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-06-06T14:40Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20493",
+  "files": [
+    "/en/code/download/20493/EMA_WMA_v2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20493-ema-wma-v2",
+  "saved_files": [
+    "EMA_WMA_v2.mq5"
+  ]
+}

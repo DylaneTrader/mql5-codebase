@@ -1,0 +1,24 @@
+{
+  "id": "19666",
+  "title": "Exp_ColorJJRSX_Tm_Plus",
+  "short_description": "A trading system based on ColorJJRSX indicator signals with the possibility to set a fixed position holding time.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-03-01T11:11Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19666",
+  "files": [
+    "/en/code/download/19666/Exp_ColorJJRSX_Tm_Plus.mq5",
+    "/en/code/download/19666/SmoothAlgorithms.mqh",
+    "/en/code/download/19666/TradeAlgorithms.mqh",
+    "/en/code/download/19666/ColorJJRSX.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19666-exp-colorjjrsx-tm-plus",
+  "saved_files": [
+    "Exp_ColorJJRSX_Tm_Plus.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorJJRSX.mq5"
+  ]
+}

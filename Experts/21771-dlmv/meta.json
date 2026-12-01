@@ -1,0 +1,20 @@
+{
+  "id": "21771",
+  "title": "DLMv",
+  "short_description": "A trading system based on the FX Fish 2MA indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-09-27T15:50Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21771",
+  "files": [
+    "/en/code/download/21771/DLMv.mq5",
+    "/en/code/download/21771/FX_Fish_2MA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21771-dlmv",
+  "saved_files": [
+    "DLMv.mq5",
+    "FX_Fish_2MA.mq5"
+  ]
+}

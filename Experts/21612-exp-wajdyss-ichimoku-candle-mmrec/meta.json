@@ -1,0 +1,22 @@
+{
+  "id": "21612",
+  "title": "Exp_wajdyss_Ichimoku_Candle_MMRec",
+  "short_description": "The trading system based on the Wajdyss_Ichimoku_Candle indicator signals with an ability to change the volume of a forthcoming trade depending on the results of the previous trades for this trading system.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-08-23T14:07Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21612",
+  "files": [
+    "/en/code/download/21612/Exp_wajdyss_Ichimoku_Candle_MMRec.mq5",
+    "/en/code/download/21612/TradeAlgorithms.mqh",
+    "/en/code/download/21612/wajdyss_Ichimoku_Candle.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21612-exp-wajdyss-ichimoku-candle-mmrec",
+  "saved_files": [
+    "Exp_wajdyss_Ichimoku_Candle_MMRec.mq5",
+    "TradeAlgorithms.mqh",
+    "wajdyss_Ichimoku_Candle.mq5"
+  ]
+}

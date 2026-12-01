@@ -1,0 +1,20 @@
+{
+  "id": "19829",
+  "title": "Fractals at Close prices EA",
+  "short_description": "An Expert Advisor based on the \"Fractals at Close prices\" indicator.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-03-01T11:32Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19829",
+  "files": [
+    "/en/code/download/19829/Fractals_at_Close_prices_EA.mq5",
+    "/en/code/download/19829/Fractals_at_Close_prices.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19829-fractals-at-close-prices-ea",
+  "saved_files": [
+    "Fractals_at_Close_prices_EA.mq5",
+    "Fractals_at_Close_prices.mq5"
+  ]
+}

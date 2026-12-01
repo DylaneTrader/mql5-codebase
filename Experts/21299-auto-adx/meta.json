@@ -1,0 +1,18 @@
+{
+  "id": "21299",
+  "title": "Auto ADX",
+  "short_description": "An Expert Advisor based on indicator iADX (Average Directional Movement Index, ADX).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-13T15:53Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21299",
+  "files": [
+    "/en/code/download/21299/Auto_ADX.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21299-auto-adx",
+  "saved_files": [
+    "Auto_ADX.mq5"
+  ]
+}

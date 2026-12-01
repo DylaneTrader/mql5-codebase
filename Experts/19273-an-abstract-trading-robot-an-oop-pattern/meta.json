@@ -1,0 +1,18 @@
+{
+  "id": "19273",
+  "title": "An abstract trading robot, an OOP pattern",
+  "short_description": "An example of a template for developing automated trading systems.",
+  "author": "Sergey Pavlov",
+  "author_url": "https://www.mql5.com/en/users/dc2008",
+  "published": "2018-01-22T09:19Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19273",
+  "files": [
+    "/en/code/download/19273/pattern.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19273-an-abstract-trading-robot-an-oop-pattern",
+  "saved_files": [
+    "pattern.mq5"
+  ]
+}

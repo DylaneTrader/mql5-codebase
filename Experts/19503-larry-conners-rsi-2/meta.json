@@ -1,0 +1,18 @@
+{
+  "id": "19503",
+  "title": "Larry Conners RSI 2",
+  "short_description": "Simple Expert Advisor based on the Larry Conners RSI 2 strategy.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-12-13T14:18Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19503",
+  "files": [
+    "/en/code/download/19503/LarryConnersRSI2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19503-larry-conners-rsi-2",
+  "saved_files": [
+    "LarryConnersRSI2.mq5"
+  ]
+}

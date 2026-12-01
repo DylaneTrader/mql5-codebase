@@ -1,0 +1,18 @@
+{
+  "id": "20636",
+  "title": "e_Breakeven_v4",
+  "short_description": "An assistant Expert Advisor. It moves positions to a breakeven and then enables trailing.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T10:29Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20636",
+  "files": [
+    "/en/code/download/20636/e_Breakeven_v4.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20636-e-breakeven-v4",
+  "saved_files": [
+    "e_Breakeven_v4.mq5"
+  ]
+}

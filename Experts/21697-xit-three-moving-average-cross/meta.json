@@ -1,0 +1,18 @@
+{
+  "id": "21697",
+  "title": "XIT Three Moving Average Cross",
+  "short_description": "Three moving average cross with MACD signal verification before opening order. Updated 8/30/2018:",
+  "author": "Jeffrey West",
+  "author_url": "https://www.mql5.com/en/users/jeff10278",
+  "published": "2018-08-02T13:06Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21697",
+  "files": [
+    "/en/code/download/21697/XIT_THREE_MA_CROSS.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21697-xit-three-moving-average-cross",
+  "saved_files": [
+    "XIT_THREE_MA_CROSS.mq5"
+  ]
+}

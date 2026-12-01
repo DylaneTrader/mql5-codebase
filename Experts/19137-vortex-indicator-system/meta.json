@@ -1,0 +1,18 @@
+{
+  "id": "19137",
+  "title": "Vortex Indicator System",
+  "short_description": "A trading system based on the Vortex indicator signals.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:35Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19137",
+  "files": [
+    "/en/code/download/19137/Vortex_Indicator_System.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19137-vortex-indicator-system",
+  "saved_files": [
+    "Vortex_Indicator_System.mq5"
+  ]
+}

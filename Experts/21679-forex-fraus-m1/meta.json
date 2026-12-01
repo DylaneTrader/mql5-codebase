@@ -1,0 +1,18 @@
+{
+  "id": "21679",
+  "title": "Forex Fraus M1",
+  "short_description": "An Expert Advisor based on the iWPR (Williams' Percent Range, %R) indicator with the operation time control.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-09-27T15:16Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21679",
+  "files": [
+    "/en/code/download/21679/Forex_Fraus_M1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21679-forex-fraus-m1",
+  "saved_files": [
+    "Forex_Fraus_M1.mq5"
+  ]
+}

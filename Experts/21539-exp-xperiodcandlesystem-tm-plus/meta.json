@@ -1,0 +1,24 @@
+{
+  "id": "21539",
+  "title": "Exp_XPeriodCandleSystem_Tm_Plus",
+  "short_description": "The trading system based on XPeriodCandleSystem indicator signals with the possibility to set a fixed position holding time.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-08-23T13:34Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21539",
+  "files": [
+    "/en/code/download/21539/Exp_XPeriodCandleSystem_Tm_Plus.mq5",
+    "/en/code/download/21539/SmoothAlgorithms.mqh",
+    "/en/code/download/21539/TradeAlgorithms.mqh",
+    "/en/code/download/21539/XPeriodCandleSystem.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21539-exp-xperiodcandlesystem-tm-plus",
+  "saved_files": [
+    "Exp_XPeriodCandleSystem_Tm_Plus.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XPeriodCandleSystem.mq5"
+  ]
+}

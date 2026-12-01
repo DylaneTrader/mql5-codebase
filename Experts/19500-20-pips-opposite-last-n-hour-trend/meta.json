@@ -1,0 +1,18 @@
+{
+  "id": "19500",
+  "title": "20 Pips Opposite Last N Hour Trend",
+  "short_description": "Trading against the trend direction as of N hours ago.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19500",
+  "files": [
+    "/en/code/download/19500/20_Pips_Opposite_Last_N_Hour_Trend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19500-20-pips-opposite-last-n-hour-trend",
+  "saved_files": [
+    "20_Pips_Opposite_Last_N_Hour_Trend.mq5"
+  ]
+}

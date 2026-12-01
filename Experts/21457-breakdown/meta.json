@@ -1,0 +1,18 @@
+{
+  "id": "21457",
+  "title": "breakdown",
+  "short_description": "At the beginning of a new day, the EA places pending Buy Stop and Sell Stop orders by High and Low of the previous day.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-08-23T13:08Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21457",
+  "files": [
+    "/en/code/download/21457/breakdown.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21457-breakdown",
+  "saved_files": [
+    "breakdown.mq5"
+  ]
+}

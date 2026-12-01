@@ -1,0 +1,21 @@
+{
+  "id": "19646",
+  "title": "ExpertZZLWA",
+  "short_description": "The Expert Advisor allows checking the potential profitability of the ZigZagLW Addition indicator.",
+  "author": "Gayrat Madumarov",
+  "author_url": "https://www.mql5.com/en/users/gara",
+  "published": "2018-03-01T10:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19646",
+  "files": [
+    "/en/code/download/19646/ExpertZZLWA.mq5",
+    "/en/code/download/19646/isnewbar.mqh",
+    "/en/code/download/19646/optimization_result.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19646-expertzzlwa",
+  "saved_files": [
+    "ExpertZZLWA.mq5",
+    "isnewbar.mqh"
+  ]
+}

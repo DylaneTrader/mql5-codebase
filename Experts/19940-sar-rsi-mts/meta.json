@@ -1,0 +1,18 @@
+{
+  "id": "19940",
+  "title": "SAR RSI MTS",
+  "short_description": "A trading system based on two indicators: iSAR (Parabolic SAR) and iRSI (Relative Strength Index, RSI). Lot calculation based on the risk value as a percentage of free margin.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-03-01T11:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19940",
+  "files": [
+    "/en/code/download/19940/SAR_RSI_MTS.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19940-sar-rsi-mts",
+  "saved_files": [
+    "SAR_RSI_MTS.mq5"
+  ]
+}

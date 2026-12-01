@@ -1,0 +1,18 @@
+{
+  "id": "21387",
+  "title": "Arttrader_v1_5",
+  "short_description": "The EA is based on iMA (Moving Average, MA) indicator and analyzes the last six bars.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-08-23T11:23Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21387",
+  "files": [
+    "/en/code/download/21387/Arttrader_v1_5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21387-arttrader-v1-5",
+  "saved_files": [
+    "Arttrader_v1_5.mq5"
+  ]
+}

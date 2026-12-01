@@ -1,0 +1,24 @@
+{
+  "id": "21092",
+  "title": "Exp_WAMI_Cloud_X2",
+  "short_description": "A trend-following trading system Exp_WAMI_Cloud_X2 based on the sisgnals of two indicators WAMI.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-07-09T13:40Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21092",
+  "files": [
+    "/en/code/download/21092/Exp_WAMI_Cloud_X2.mq5",
+    "/en/code/download/21092/TradeAlgorithms.mqh",
+    "/en/code/download/21092/WAMI.mq5",
+    "/en/code/download/21092/WAMI_Cloud_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21092-exp-wami-cloud-x2",
+  "saved_files": [
+    "Exp_WAMI_Cloud_X2.mq5",
+    "TradeAlgorithms.mqh",
+    "WAMI.mq5",
+    "WAMI_Cloud_HTF.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "21420",
+  "title": "Exp_AbsolutelyNoLagLwma_Digit_NN3_MMRec",
+  "short_description": "Three independent trading systems using AbsolutelyNoLagLwma_Digit indicators within a single EA with an ability to change the volume of a forthcoming trade depending on the results of the previous trades for this trading system",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-08-23T12:47Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21420",
+  "files": [
+    "/en/code/download/21420/Exp_AbsolutelyNoLagLwma_Digit_NN3_MMRec.mq5",
+    "/en/code/download/21420/TradeAlgorithms.mqh",
+    "/en/code/download/21420/AbsolutelyNoLagLwma_Digit.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21420-exp-absolutelynolaglwma-digit-nn3-mmrec",
+  "saved_files": [
+    "Exp_AbsolutelyNoLagLwma_Digit_NN3_MMRec.mq5",
+    "TradeAlgorithms.mqh",
+    "AbsolutelyNoLagLwma_Digit.mq5"
+  ]
+}

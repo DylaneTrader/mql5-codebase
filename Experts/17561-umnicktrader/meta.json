@@ -1,0 +1,18 @@
+{
+  "id": "17561",
+  "title": "UmnickTrader",
+  "short_description": "An MQL5 implementation of the adaptive UmnickTrade Expert Advisor.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-04-18T15:40Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17561",
+  "files": [
+    "/en/code/download/17561/UmnickTrader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17561-umnicktrader",
+  "saved_files": [
+    "UmnickTrader.mq5"
+  ]
+}

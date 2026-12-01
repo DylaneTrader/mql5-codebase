@@ -1,0 +1,18 @@
+{
+  "id": "19906",
+  "title": "Diff_TF_MA_EA",
+  "short_description": "An Expert Advisor based on the Diff_TF_MA indicator.",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-03-01T11:53Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19906",
+  "files": [
+    "/en/code/download/19906/Diff_TF_MA_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19906-diff-tf-ma-ea",
+  "saved_files": [
+    "Diff_TF_MA_EA.mq5"
+  ]
+}

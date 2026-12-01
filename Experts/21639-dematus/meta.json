@@ -1,0 +1,18 @@
+{
+  "id": "21639",
+  "title": "Dematus",
+  "short_description": "Increasing a position volume. Entry signal by iDeMarker (DeMarker, DeM) indicator. Regular trailing and trailing by equity.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-08-23T14:11Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21639",
+  "files": [
+    "/en/code/download/21639/Dematus.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21639-dematus",
+  "saved_files": [
+    "Dematus.mq5"
+  ]
+}

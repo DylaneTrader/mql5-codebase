@@ -1,0 +1,18 @@
+{
+  "id": "22087",
+  "title": "Sensitive",
+  "short_description": "The Expert Advisor based on iMACD(). Displaying MACD values via Point().",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T15:30Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22087",
+  "files": [
+    "/en/code/download/22087/Sensitive.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22087-sensitive",
+  "saved_files": [
+    "Sensitive.mq5"
+  ]
+}

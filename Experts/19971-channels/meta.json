@@ -1,0 +1,18 @@
+{
+  "id": "19971",
+  "title": "Channels",
+  "short_description": "Trading in a channel based on a Moving Average with the period of 220 and three Envelopes with the periods of 220 and different heights. Position trailing.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-03-01T12:00Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19971",
+  "files": [
+    "/en/code/download/19971/Channels.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19971-channels",
+  "saved_files": [
+    "Channels.mq5"
+  ]
+}

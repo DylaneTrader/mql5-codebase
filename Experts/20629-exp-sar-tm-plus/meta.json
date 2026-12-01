@@ -1,0 +1,20 @@
+{
+  "id": "20629",
+  "title": "Exp_Sar_Tm_Plus",
+  "short_description": "A trading system based on indicator signals Parabolic Stop and Reverse system with the possibility to set a fixed position holding time.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-06-16T10:25Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20629",
+  "files": [
+    "/en/code/download/20629/Exp_Sar_Tm_Plus.mq5",
+    "/en/code/download/20629/TradeAlgorithms.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20629-exp-sar-tm-plus",
+  "saved_files": [
+    "Exp_Sar_Tm_Plus.mq5",
+    "TradeAlgorithms.mqh"
+  ]
+}

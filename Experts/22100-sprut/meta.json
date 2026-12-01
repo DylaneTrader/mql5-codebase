@@ -1,0 +1,18 @@
+{
+  "id": "22100",
+  "title": "Sprut",
+  "short_description": "Grid of Stop and Limit pending orders.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T15:02Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22100",
+  "files": [
+    "/en/code/download/22100/Sprut.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22100-sprut",
+  "saved_files": [
+    "Sprut.mq5"
+  ]
+}

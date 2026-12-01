@@ -1,0 +1,18 @@
+{
+  "id": "19945",
+  "title": "EMA Cross Contest Hedged",
+  "short_description": "A trading system based on three indicators: two iMAs (Moving Average) and iMACD (Moving Average Convergence/Divergence, MACD).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-03-01T11:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19945",
+  "files": [
+    "/en/code/download/19945/EMA_Cross_Contest_Hedged.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19945-ema-cross-contest-hedged",
+  "saved_files": [
+    "EMA_Cross_Contest_Hedged.mq5"
+  ]
+}

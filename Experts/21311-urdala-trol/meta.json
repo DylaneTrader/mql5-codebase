@@ -1,0 +1,18 @@
+{
+  "id": "21311",
+  "title": "Urdala_Trol",
+  "short_description": "The EA performs initial opening in both directions. Then it tries to pull the remaining side into profit.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-08-23T11:13Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21311",
+  "files": [
+    "/en/code/download/21311/Urdala_Trol.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21311-urdala-trol",
+  "saved_files": [
+    "Urdala_Trol.mq5"
+  ]
+}

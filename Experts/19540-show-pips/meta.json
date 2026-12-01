@@ -1,0 +1,18 @@
+{
+  "id": "19540",
+  "title": "Show Pips",
+  "short_description": "Information about profit, points, percent, spread and time remaining until the close the bar on the current currency pair and timeframe in a compact and convenient form.",
+  "author": "Roman Podpora",
+  "author_url": "https://www.mql5.com/en/users/admintps",
+  "published": "2018-01-22T10:00Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19540",
+  "files": [
+    "/en/code/download/19540/Show_Pips.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19540-show-pips",
+  "saved_files": [
+    "Show_Pips.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "20565",
+  "title": "Absorption",
+  "short_description": "The EA trades with the Absorption pattern. Working with pending orders Buy Stop and Sell Stop.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T10:06Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20565",
+  "files": [
+    "/en/code/download/20565/Absorption.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20565-absorption",
+  "saved_files": [
+    "Absorption.mq5"
+  ]
+}

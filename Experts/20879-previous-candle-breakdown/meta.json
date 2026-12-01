@@ -1,0 +1,18 @@
+{
+  "id": "20879",
+  "title": "Previous Candle Breakdown",
+  "short_description": "Expert Advisor \"Previous Candle Breakdown.\"",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-18T16:12Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20879",
+  "files": [
+    "/en/code/download/20879/Previous_Candle_Breakdown.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20879-previous-candle-breakdown",
+  "saved_files": [
+    "Previous_Candle_Breakdown.mq5"
+  ]
+}

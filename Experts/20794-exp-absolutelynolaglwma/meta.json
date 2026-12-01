@@ -1,0 +1,22 @@
+{
+  "id": "20794",
+  "title": "Exp_AbsolutelyNoLagLwma",
+  "short_description": "A trading system based on the AbsolutelyNoLagLwma indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-06-18T10:25Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20794",
+  "files": [
+    "/en/code/download/20794/Exp_AbsolutelyNoLagLwma.mq5",
+    "/en/code/download/20794/TradeAlgorithms.mqh",
+    "/en/code/download/20794/AbsolutelyNoLagLwma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20794-exp-absolutelynolaglwma",
+  "saved_files": [
+    "Exp_AbsolutelyNoLagLwma.mq5",
+    "TradeAlgorithms.mqh",
+    "AbsolutelyNoLagLwma.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22122",
+  "title": "Tunnel Method",
+  "short_description": "Trading based on three iMAs (Moving Average, MA)",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T14:50Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22122",
+  "files": [
+    "/en/code/download/22122/Tunnel_Method.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22122-tunnel-method",
+  "saved_files": [
+    "Tunnel_Method.mq5"
+  ]
+}

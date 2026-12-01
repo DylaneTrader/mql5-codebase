@@ -1,0 +1,18 @@
+{
+  "id": "16952",
+  "title": "JS-MA-Day",
+  "short_description": "Working with indicator iMA (Moving Average, MA) with a rigidly defined timeframe: D1.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-09T10:29Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16952",
+  "files": [
+    "/en/code/download/16952/JS-MA-Day.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16952-js-ma-day",
+  "saved_files": [
+    "JS-MA-Day.mq5"
+  ]
+}

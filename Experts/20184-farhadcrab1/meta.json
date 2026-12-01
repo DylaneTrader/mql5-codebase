@@ -1,0 +1,18 @@
+{
+  "id": "20184",
+  "title": "FarhadCrab1",
+  "short_description": "An Expert Advisor based on two iMAs (Moving Average, MA) and one iSAR (Parabolic SAR). Position trailing.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-04-18T17:14Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20184",
+  "files": [
+    "/en/code/download/20184/FarhadCrab1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20184-farhadcrab1",
+  "saved_files": [
+    "FarhadCrab1.mq5"
+  ]
+}

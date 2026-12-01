@@ -1,0 +1,22 @@
+{
+  "id": "20074",
+  "title": "Patterns_EA",
+  "short_description": "The Expert Advisor is based on 30 popular candlestick patterns.",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-04-18T16:56Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20074",
+  "files": [
+    "/en/code/download/20074/Include.mqh",
+    "/en/code/download/20074/Patterns.mqh",
+    "/en/code/download/20074/Patterns_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20074-patterns-ea",
+  "saved_files": [
+    "Include.mqh",
+    "Patterns.mqh",
+    "Patterns_EA.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "21032",
+  "title": "FullDump",
+  "short_description": "A trading strategy based on indicators iBands (Bollinger Bands, BB) and iRSI (Relative Strength Index, RSI).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-09T12:51Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21032",
+  "files": [
+    "/en/code/download/21032/FullDump_.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21032-fulldump",
+  "saved_files": [
+    "FullDump_.mq5"
+  ]
+}

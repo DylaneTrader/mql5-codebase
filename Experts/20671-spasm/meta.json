@@ -1,0 +1,18 @@
+{
+  "id": "20671",
+  "title": "Spasm",
+  "short_description": "A trading system based on detecting the market volatility.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T10:41Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20671",
+  "files": [
+    "/en/code/download/20671/Spasm.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20671-spasm",
+  "saved_files": [
+    "Spasm.mq5"
+  ]
+}

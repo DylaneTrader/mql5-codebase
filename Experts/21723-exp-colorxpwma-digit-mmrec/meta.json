@@ -1,0 +1,22 @@
+{
+  "id": "21723",
+  "title": "Exp_ColorXPWMA_Digit_MMRec",
+  "short_description": "A trading system based on the ColorXPWMA_Digit indicator signals with an ability to change the volume of a forthcoming trade depending on the results of the previous trades for this trading system.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-09-27T15:37Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21723",
+  "files": [
+    "/en/code/download/21723/Exp_ColorXPWMA_Digit_MMRec.mq5",
+    "/en/code/download/21723/SmoothAlgorithms.mqh",
+    "/en/code/download/21723/ColorXPWMA_Digit.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21723-exp-colorxpwma-digit-mmrec",
+  "saved_files": [
+    "Exp_ColorXPWMA_Digit_MMRec.mq5",
+    "SmoothAlgorithms.mqh",
+    "ColorXPWMA_Digit.mq5"
+  ]
+}

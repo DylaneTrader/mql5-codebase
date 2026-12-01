@@ -1,0 +1,22 @@
+{
+  "id": "19343",
+  "title": "Exp_NRTR_ATR_STOP_Tm",
+  "short_description": "A trading system based on the NRTR_ATR_STOP indicator signals with the possibility to set a strict trading time interval.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-01-22T09:33Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19343",
+  "files": [
+    "/en/code/download/19343/Exp_NRTR_ATR_STOP_Tm.mq5",
+    "/en/code/download/19343/TradeAlgorithms.mqh",
+    "/en/code/download/19343/NRTR_ATR_STOP.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19343-exp-nrtr-atr-stop-tm",
+  "saved_files": [
+    "Exp_NRTR_ATR_STOP_Tm.mq5",
+    "TradeAlgorithms.mqh",
+    "NRTR_ATR_STOP.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "20779",
+  "title": "AIS2 Trading Robot",
+  "short_description": "An automated trading system with a data panel in form of the OBJ_LABEL objects.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-18T10:22Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20779",
+  "files": [
+    "/en/code/download/20779/AIS2_Trading_Robot.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20779-ais2-trading-robot",
+  "saved_files": [
+    "AIS2_Trading_Robot.mq5"
+  ]
+}

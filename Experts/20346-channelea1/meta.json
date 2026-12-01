@@ -1,0 +1,18 @@
+{
+  "id": "20346",
+  "title": "ChannelEA1",
+  "short_description": "ChannelEA1 - an Expert Advisor working in a channel, using pending limit orders",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-06-06T13:29Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20346",
+  "files": [
+    "/en/code/download/20346/ChannelEA1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20346-channelea1",
+  "saved_files": [
+    "ChannelEA1.mq5"
+  ]
+}

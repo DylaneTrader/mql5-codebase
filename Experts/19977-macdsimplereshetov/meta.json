@@ -1,0 +1,18 @@
+{
+  "id": "19977",
+  "title": "MACDSimpleReshetov",
+  "short_description": "An Expert Advisor trading MACD signals. For those who prefer trading CFDs and futures symbols.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-04-18T16:15Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19977",
+  "files": [
+    "/en/code/download/19977/MACDSimpleReshetov.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19977-macdsimplereshetov",
+  "saved_files": [
+    "MACDSimpleReshetov.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "19514",
+  "title": "Precipice MartIn",
+  "short_description": "A trading strategy using the Martingale system.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:56Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19514",
+  "files": [
+    "/en/code/download/19514/Precipice_MartIn.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19514-precipice-martin",
+  "saved_files": [
+    "Precipice_MartIn.mq5"
+  ]
+}

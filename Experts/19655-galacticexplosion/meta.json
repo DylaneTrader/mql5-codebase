@@ -1,0 +1,18 @@
+{
+  "id": "19655",
+  "title": "GalacticExplosion",
+  "short_description": "Buy or Sell signals are generated when the price is above iMA (Miving Average, MA) with a very large period. As the number of open positions increases, the distance between trades (during which entry signals are skipped) also increases. The EA trades in the specified time interval.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-03-01T10:57Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19655",
+  "files": [
+    "/en/code/download/19655/GalacticExplosion.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19655-galacticexplosion",
+  "saved_files": [
+    "GalacticExplosion.mq5"
+  ]
+}

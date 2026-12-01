@@ -1,0 +1,18 @@
+{
+  "id": "19578",
+  "title": "ma-shift Puria method",
+  "short_description": "The Expert Advisor is based on Puria method with a few changes. It uses two iMA (Moving Average, MA) indicators and one iMACD (Moving Average Convergence/Divergence, MACD).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T10:03Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19578",
+  "files": [
+    "/en/code/download/19578/ma-shift_Puria_method.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19578-ma-shift-puria-method",
+  "saved_files": [
+    "ma-shift_Puria_method.mq5"
+  ]
+}

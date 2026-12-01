@@ -1,0 +1,18 @@
+{
+  "id": "20705",
+  "title": "RSI Bollinger Bands EA",
+  "short_description": "The EA determines the overbought (OB) and oversold (OS) zones, for which it generates trading signals for selling or buying.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T11:04Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20705",
+  "files": [
+    "/en/code/download/20705/RSI_Bollinger_Bands_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20705-rsi-bollinger-bands-ea",
+  "saved_files": [
+    "RSI_Bollinger_Bands_EA.mq5"
+  ]
+}

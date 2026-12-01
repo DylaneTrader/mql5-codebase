@@ -1,0 +1,18 @@
+{
+  "id": "20591",
+  "title": "BSS 1_0",
+  "short_description": "An Expert Advisor based on three iMA (Moving Average, MA) indicators.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T10:12Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20591",
+  "files": [
+    "/en/code/download/20591/BSS_1_0.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20591-bss-1-0",
+  "saved_files": [
+    "BSS_1_0.mq5"
+  ]
+}

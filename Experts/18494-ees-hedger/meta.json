@@ -1,0 +1,18 @@
+{
+  "id": "18494",
+  "title": "EES Hedger",
+  "short_description": "This utility tracks positions opened manually or by another EA for the current symbol and opens an opposite position. Opening the positions is tracked in OnTradeTransaction.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-09T10:29Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18494",
+  "files": [
+    "/en/code/download/18494/EES_Hedger.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18494-ees-hedger",
+  "saved_files": [
+    "EES_Hedger.mq5"
+  ]
+}

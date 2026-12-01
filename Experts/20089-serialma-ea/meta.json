@@ -1,0 +1,20 @@
+{
+  "id": "20089",
+  "title": "SerialMA_EA",
+  "short_description": "The Expert Advisor is based on a dynamic moving average.",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-04-18T16:57Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20089",
+  "files": [
+    "/en/code/download/20089/SerialMA.mq5",
+    "/en/code/download/20089/SerialMA_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20089-serialma-ea",
+  "saved_files": [
+    "SerialMA.mq5",
+    "SerialMA_EA.mq5"
+  ]
+}

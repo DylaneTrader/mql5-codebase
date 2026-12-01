@@ -1,0 +1,26 @@
+{
+  "id": "21001",
+  "title": "Exp_ColorX2MA_X2",
+  "short_description": "Trend-following trading system Exp_ColorX2MA_X2 based on the signals of two indicators ColorX2MA",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-07-09T11:08Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21001",
+  "files": [
+    "/en/code/download/21001/Exp_ColorX2MA_X2.mq5",
+    "/en/code/download/21001/SmoothAlgorithms.mqh",
+    "/en/code/download/21001/TradeAlgorithms.mqh",
+    "/en/code/download/21001/ColorX2MA.mq5",
+    "/en/code/download/21001/ColorX2MA_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21001-exp-colorx2ma-x2",
+  "saved_files": [
+    "Exp_ColorX2MA_X2.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorX2MA.mq5",
+    "ColorX2MA_HTF.mq5"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "20739",
+  "title": "Exp_2XMA_Ichimoku_Oscillator",
+  "short_description": "A trading system based on the 2XMA_Ichimoku_Oscilator indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-06-16T11:10Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20739",
+  "files": [
+    "/en/code/download/20739/Exp_2XMA_Ichimoku_Oscillator.mq5",
+    "/en/code/download/20739/SmoothAlgorithms.mqh",
+    "/en/code/download/20739/TradeAlgorithms.mqh",
+    "/en/code/download/20739/2XMA_Ichimoku_Oscillator.mq5",
+    "/en/code/download/20739/XMA_Ichimoku.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20739-exp-2xma-ichimoku-oscillator",
+  "saved_files": [
+    "Exp_2XMA_Ichimoku_Oscillator.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "2XMA_Ichimoku_Oscillator.mq5",
+    "XMA_Ichimoku.mq5"
+  ]
+}

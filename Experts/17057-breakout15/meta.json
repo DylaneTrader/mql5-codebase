@@ -1,0 +1,18 @@
+{
+  "id": "17057",
+  "title": "BreakOut15",
+  "short_description": "An Expert Advisor based on two indicators iMA (Moving Average, MA). At crossing, we move back from the price at a certain distance and then expect the level obtained to be broken through.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-09T10:29Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17057",
+  "files": [
+    "/en/code/download/17057/BreakOut15.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17057-breakout15",
+  "saved_files": [
+    "BreakOut15.mq5"
+  ]
+}

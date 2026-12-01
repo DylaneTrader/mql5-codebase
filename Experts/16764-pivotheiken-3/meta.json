@@ -1,0 +1,22 @@
+{
+  "id": "16764",
+  "title": "PivotHeiken 3",
+  "short_description": "The EA uses indicators Pivot-2 and Heiken Ashi Smoothed Oscillator.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T09:50Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16764",
+  "files": [
+    "/en/code/download/16764/Heiken_ashi_smoothed_oscillator.mq5",
+    "/en/code/download/16764/pivot-2.mq5",
+    "/en/code/download/16764/PivotHeiken_3.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16764-pivotheiken-3",
+  "saved_files": [
+    "Heiken_ashi_smoothed_oscillator.mq5",
+    "pivot-2.mq5",
+    "PivotHeiken_3.mq5"
+  ]
+}

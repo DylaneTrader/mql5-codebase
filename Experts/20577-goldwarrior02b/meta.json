@@ -1,0 +1,20 @@
+{
+  "id": "20577",
+  "title": "GoldWarrior02b",
+  "short_description": "This EA uses indicators iCCI (Commodity Channel Index, CCI), ZigZag, and Impulse. Position trailing is possible.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T10:11Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20577",
+  "files": [
+    "/en/code/download/20577/GoldWarrior02b.mq5",
+    "/en/code/download/20577/Impulse.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20577-goldwarrior02b",
+  "saved_files": [
+    "GoldWarrior02b.mq5",
+    "Impulse.mq5"
+  ]
+}

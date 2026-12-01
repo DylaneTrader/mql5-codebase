@@ -1,0 +1,18 @@
+{
+  "id": "80350",
+  "title": "Prop Firm Equity Guard",
+  "short_description": "Protects prop firm challenge and funded accounts: watches equity in real time and closes all trades before the daily loss or maximum loss limit is broken, with an optional profit target lock and a live progress panel.",
+  "author": "Blessing Samuel Olasunkanmi",
+  "author_url": "https://www.mql5.com/en/users/samuelolasunkan",
+  "published": "2026-12-01T16:25Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80350",
+  "files": [
+    "/en/code/download/80350/PropFirmEquityGuard_n1w.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80350-prop-firm-equity-guard",
+  "saved_files": [
+    "PropFirmEquityGuard_n1w.mq5"
+  ]
+}

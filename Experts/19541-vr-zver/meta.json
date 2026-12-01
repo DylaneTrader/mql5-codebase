@@ -1,0 +1,18 @@
+{
+  "id": "19541",
+  "title": "VR---ZVER",
+  "short_description": "The EA uses three iMAs (Moving Average, MA), one iStochastic (Stochastic Oscillator) and one iRSI (RSI, Relative Strength Index). Positions are opened by market, as well as Buy Stop and Sell Stop pending orders are placed.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T10:00Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19541",
+  "files": [
+    "/en/code/download/19541/VR---ZVER.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19541-vr-zver",
+  "saved_files": [
+    "VR---ZVER.mq5"
+  ]
+}

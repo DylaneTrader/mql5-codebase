@@ -1,0 +1,18 @@
+{
+  "id": "21300",
+  "title": "Bollinger Band Two MA and ZigZag",
+  "short_description": "The Expert Advisor uses indicator iBands (Bollinger Bands, BB), two iMAs (Moving Average, MA) from different timeframes, and custom indicator ZigZag.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-13T15:54Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21300",
+  "files": [
+    "/en/code/download/21300/Bollinger_Band_Two_MA_and_Zig-Zag.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21300-bollinger-band-two-ma-and-zigzag",
+  "saved_files": [
+    "Bollinger_Band_Two_MA_and_Zig-Zag.mq5"
+  ]
+}

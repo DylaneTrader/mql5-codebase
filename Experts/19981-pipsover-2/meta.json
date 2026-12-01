@@ -1,0 +1,18 @@
+{
+  "id": "19981",
+  "title": "Pipsover 2",
+  "short_description": "The Expert Advisor works based on the iChaikin (Chaikin Oscillator) and iMA (Moving Average, MA) indicators.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-04-18T16:16Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19981",
+  "files": [
+    "/en/code/download/19981/Pipsover_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19981-pipsover-2",
+  "saved_files": [
+    "Pipsover_2.mq5"
+  ]
+}

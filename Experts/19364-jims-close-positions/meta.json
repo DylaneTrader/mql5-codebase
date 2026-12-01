@@ -1,0 +1,18 @@
+{
+  "id": "19364",
+  "title": "Jims Close Positions",
+  "short_description": "Closing positions: all, only profitable or only losing positions.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:36Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19364",
+  "files": [
+    "/en/code/download/19364/Jims_Close_Positions.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19364-jims-close-positions",
+  "saved_files": [
+    "Jims_Close_Positions.mq5"
+  ]
+}

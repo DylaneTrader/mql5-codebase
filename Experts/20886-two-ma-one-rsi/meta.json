@@ -1,0 +1,19 @@
+{
+  "id": "20886",
+  "title": "Two MA one RSI",
+  "short_description": "Two indicators iMA (Moving Average, MA) and one iRSI (Relative Strength Index, RSI). Many settings and optimization of trade signals formula.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-18T16:15Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20886",
+  "files": [
+    "/en/code/download/20886/Two_MA_one_RSI_M15_Start.set",
+    "/en/code/download/20886/Two_MA_one_RSI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20886-two-ma-one-rsi",
+  "saved_files": [
+    "Two_MA_one_RSI.mq5"
+  ]
+}

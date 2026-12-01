@@ -1,0 +1,18 @@
+{
+  "id": "19166",
+  "title": "HarVesteR",
+  "short_description": "The Expert Advisor uses the following indicators: Moving Average Convergence/Divergence, MACD; Moving Average, MA; Average Directional Movement Index, ADX. It closes half of the profitable position.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:36Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19166",
+  "files": [
+    "/en/code/download/19166/HarVesteR.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19166-harvester",
+  "saved_files": [
+    "HarVesteR.mq5"
+  ]
+}

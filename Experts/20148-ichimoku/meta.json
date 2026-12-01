@@ -1,0 +1,18 @@
+{
+  "id": "20148",
+  "title": "Ichimoku",
+  "short_description": "An Expert Advisor based on the iIchimoku (Ichimoku Kinko Hyo) indicator. Separate Stop Loss, Take Profit and Trailing Stop for BUY and SELL positions. The EA operation time is configurable. A check is performed on the current bar: only one position can be opened.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-04-18T17:07Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20148",
+  "files": [
+    "/en/code/download/20148/Ichimoku.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20148-ichimoku",
+  "saved_files": [
+    "Ichimoku.mq5"
+  ]
+}

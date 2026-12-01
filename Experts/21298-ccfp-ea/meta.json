@@ -1,0 +1,20 @@
+{
+  "id": "21298",
+  "title": "CCFp EA",
+  "short_description": "An Expert Advisor based on cluster indicator CCFp (Complex Common Frames percent)",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-13T15:53Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21298",
+  "files": [
+    "/en/code/download/21298/CCFp_EA.mq5",
+    "/en/code/download/21298/CCFp.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21298-ccfp-ea",
+  "saved_files": [
+    "CCFp_EA.mq5",
+    "CCFp.mq5"
+  ]
+}

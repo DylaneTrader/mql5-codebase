@@ -1,0 +1,18 @@
+{
+  "id": "20844",
+  "title": "Binario",
+  "short_description": "Working with pending orders Buy Stop and Sell Stop. A channel of two indicators iMA (Moving Average, MA).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-18T12:34Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20844",
+  "files": [
+    "/en/code/download/20844/Binario.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20844-binario",
+  "saved_files": [
+    "Binario.mq5"
+  ]
+}

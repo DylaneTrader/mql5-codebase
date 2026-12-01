@@ -1,0 +1,18 @@
+{
+  "id": "19510",
+  "title": "N Candles v5",
+  "short_description": "The Expert Advisor searches for N identical candlesticks in a row. It buys on bullish candlesticks and sells on bearish ones.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-01-22T09:56Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19510",
+  "files": [
+    "/en/code/download/19510/N_Candles_v5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19510-n-candles-v5",
+  "saved_files": [
+    "N_Candles_v5.mq5"
+  ]
+}

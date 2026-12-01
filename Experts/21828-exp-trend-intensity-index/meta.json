@@ -1,0 +1,24 @@
+{
+  "id": "21828",
+  "title": "Exp_Trend_Intensity_Index",
+  "short_description": "A trading system based on the Trend_Intensity_Index oscillator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-09-27T15:57Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21828",
+  "files": [
+    "/en/code/download/21828/Exp_Trend_Intensity_Index.mq5",
+    "/en/code/download/21828/SmoothAlgorithms.mqh",
+    "/en/code/download/21828/TradeAlgorithms.mqh",
+    "/en/code/download/21828/Trend_Intensity_Index.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21828-exp-trend-intensity-index",
+  "saved_files": [
+    "Exp_Trend_Intensity_Index.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "Trend_Intensity_Index.mq5"
+  ]
+}

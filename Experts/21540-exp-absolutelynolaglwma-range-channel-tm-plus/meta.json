@@ -1,0 +1,22 @@
+{
+  "id": "21540",
+  "title": "Exp_AbsolutelyNoLagLwma_Range_Channel_Tm_Plus",
+  "short_description": "The trading system based on AbsolutelyNoLagLwma_Range_Channel indicator signals with the possibility to set a fixed position holding time.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-08-23T13:34Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21540",
+  "files": [
+    "/en/code/download/21540/Exp_AbsolutelyNoLagLwma_Range_Channel_Tm_Plus.mq5",
+    "/en/code/download/21540/TradeAlgorithms.mqh",
+    "/en/code/download/21540/AbsolutelyNoLagLwma_Range_Channel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21540-exp-absolutelynolaglwma-range-channel-tm-plus",
+  "saved_files": [
+    "Exp_AbsolutelyNoLagLwma_Range_Channel_Tm_Plus.mq5",
+    "TradeAlgorithms.mqh",
+    "AbsolutelyNoLagLwma_Range_Channel.mq5"
+  ]
+}

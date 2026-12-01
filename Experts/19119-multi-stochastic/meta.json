@@ -1,0 +1,18 @@
+{
+  "id": "19119",
+  "title": "Multi Stochastic",
+  "short_description": "A multi-currency Expert Advisor based on the iStochastic (Stochastic Oscillator) indicator signals.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:34Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19119",
+  "files": [
+    "/en/code/download/19119/Multi_Stochastic.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19119-multi-stochastic",
+  "saved_files": [
+    "Multi_Stochastic.mq5"
+  ]
+}

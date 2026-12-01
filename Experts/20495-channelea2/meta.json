@@ -1,0 +1,18 @@
+{
+  "id": "20495",
+  "title": "ChannelEA2",
+  "short_description": "ChannelEA2 - an Expert Advisor working in a channel, using pending stop orders.",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-06-16T09:52Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20495",
+  "files": [
+    "/en/code/download/20495/ChannelEA2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20495-channelea2",
+  "saved_files": [
+    "ChannelEA2.mq5"
+  ]
+}

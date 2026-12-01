@@ -1,0 +1,18 @@
+{
+  "id": "20149",
+  "title": "Hans123_Trader",
+  "short_description": "Pending Buy Stop and Sell Stop orders. The EA trades in the specified time period. Determines the highest and lowest prices in the specified range of bars. Position trailing.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-04-18T17:08Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20149",
+  "files": [
+    "/en/code/download/20149/Hans123_Trader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20149-hans123-trader",
+  "saved_files": [
+    "Hans123_Trader.mq5"
+  ]
+}

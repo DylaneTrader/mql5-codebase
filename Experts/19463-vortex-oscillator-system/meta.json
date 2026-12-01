@@ -1,0 +1,18 @@
+{
+  "id": "19463",
+  "title": "Vortex Oscillator System",
+  "short_description": "A trading system based on the Vortex Oscillator signals.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:52Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19463",
+  "files": [
+    "/en/code/download/19463/Vortex_Oscillator_System.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19463-vortex-oscillator-system",
+  "saved_files": [
+    "Vortex_Oscillator_System.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "21852",
+  "title": "Russian20-hp1",
+  "short_description": "An Expert Advisor based on iMA (Moving Average, MA) and iMomentum (Momentum).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-09-27T16:11Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21852",
+  "files": [
+    "/en/code/download/21852/Russian20-hp1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21852-russian20-hp1",
+  "saved_files": [
+    "Russian20-hp1.mq5"
+  ]
+}

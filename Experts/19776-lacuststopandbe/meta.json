@@ -1,0 +1,18 @@
+{
+  "id": "19776",
+  "title": "LacusTstopandBE",
+  "short_description": "An assistant EA for manual trading. Sets Stop loss, Take profit, moves positions to breakeven and applies trailing.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-03-01T11:23Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19776",
+  "files": [
+    "/en/code/download/19776/LacusTstopandBE.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19776-lacuststopandbe",
+  "saved_files": [
+    "LacusTstopandBE.mq5"
+  ]
+}

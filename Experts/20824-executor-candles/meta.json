@@ -1,0 +1,18 @@
+{
+  "id": "20824",
+  "title": "Executor Candles",
+  "short_description": "Trading on several candlestick patterns. The levels of Take Profit, Stop Loss, and Trailing are separate for BUY and SELL.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-18T10:32Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20824",
+  "files": [
+    "/en/code/download/20824/Executor_Candles.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20824-executor-candles",
+  "saved_files": [
+    "Executor_Candles.mq5"
+  ]
+}

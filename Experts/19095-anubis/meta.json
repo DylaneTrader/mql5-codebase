@@ -1,0 +1,18 @@
+{
+  "id": "19095",
+  "title": "Anubis",
+  "short_description": "The Expert Advisor trades using the signals of the following indicators: iStdDev (two indicators), iMACD, iCCI, iATR. Moving positions to breakeven.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:32Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19095",
+  "files": [
+    "/en/code/download/19095/Anubis.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19095-anubis",
+  "saved_files": [
+    "Anubis.mq5"
+  ]
+}

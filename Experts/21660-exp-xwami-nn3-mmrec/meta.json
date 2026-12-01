@@ -1,0 +1,24 @@
+{
+  "id": "21660",
+  "title": "Exp_XWAMI_NN3_MMRec",
+  "short_description": "Three independent trading systems using XWAMI indicators within a single EA with an ability to change the volume of a forthcoming trade depending on the results of the previous trades for this trading system.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-09-27T15:03Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21660",
+  "files": [
+    "/en/code/download/21660/Exp_XWAMI_NN3_MMRec.mq5",
+    "/en/code/download/21660/SmoothAlgorithms.mqh",
+    "/en/code/download/21660/TradeAlgorithms.mqh",
+    "/en/code/download/21660/XWAMI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21660-exp-xwami-nn3-mmrec",
+  "saved_files": [
+    "Exp_XWAMI_NN3_MMRec.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XWAMI.mq5"
+  ]
+}

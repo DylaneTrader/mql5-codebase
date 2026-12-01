@@ -1,0 +1,22 @@
+{
+  "id": "20708",
+  "title": "NeuroNirvamanEA",
+  "short_description": "The trading system is based on a simple neural network.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T11:06Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20708",
+  "files": [
+    "/en/code/download/20708/NeuroNirvamanEA.mq5",
+    "/en/code/download/20708/laguerre_plusdi.mq5",
+    "/en/code/download/20708/silvertrend_signal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20708-neuronirvamanea",
+  "saved_files": [
+    "NeuroNirvamanEA.mq5",
+    "laguerre_plusdi.mq5",
+    "silvertrend_signal.mq5"
+  ]
+}

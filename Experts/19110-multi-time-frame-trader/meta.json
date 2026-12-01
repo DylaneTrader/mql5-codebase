@@ -1,0 +1,18 @@
+{
+  "id": "19110",
+  "title": "Multi Time Frame Trader",
+  "short_description": "The Expert Advisor trades based on the i-Regr indicator signals.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:33Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19110",
+  "files": [
+    "/en/code/download/19110/Multi_Time_Frame_Trader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19110-multi-time-frame-trader",
+  "saved_files": [
+    "Multi_Time_Frame_Trader.mq5"
+  ]
+}

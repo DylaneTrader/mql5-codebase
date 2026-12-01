@@ -1,0 +1,18 @@
+{
+  "id": "20936",
+  "title": "Interceptor",
+  "short_description": "Moving averages on charts M5, M15, H1 are analyzed. The presence of the iMA (Moving Average, MA) \"fan\" is checked simultaneously on all three charts (M5, M15, and H1).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-09T10:30Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20936",
+  "files": [
+    "/en/code/download/20936/Interceptor.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20936-interceptor",
+  "saved_files": [
+    "Interceptor.mq5"
+  ]
+}

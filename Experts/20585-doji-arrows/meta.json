@@ -1,0 +1,18 @@
+{
+  "id": "20585",
+  "title": "Doji Arrows",
+  "short_description": "An EA based on the Doji pattern. Position trailing.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T10:12Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20585",
+  "files": [
+    "/en/code/download/20585/Doji_Arrows.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20585-doji-arrows",
+  "saved_files": [
+    "Doji_Arrows.mq5"
+  ]
+}

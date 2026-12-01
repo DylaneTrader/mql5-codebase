@@ -1,0 +1,18 @@
+{
+  "id": "21124",
+  "title": "Area MACD",
+  "short_description": "An unorthodox approach to indicator MACD: The EA calculates the indicator's area displayed above and below zero line.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-07-13T15:11Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21124",
+  "files": [
+    "/en/code/download/21124/Area_MACD.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21124-area-macd",
+  "saved_files": [
+    "Area_MACD.mq5"
+  ]
+}

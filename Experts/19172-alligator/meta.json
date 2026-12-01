@@ -1,0 +1,18 @@
+{
+  "id": "19172",
+  "title": "Alligator",
+  "short_description": "A trading system based on the Alligator indicator. If possible, the EA moves positions to breakeven and then enables trailing stop.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:36Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19172",
+  "files": [
+    "/en/code/download/19172/Alligator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19172-alligator",
+  "saved_files": [
+    "Alligator.mq5"
+  ]
+}

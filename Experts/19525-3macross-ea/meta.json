@@ -1,0 +1,18 @@
+{
+  "id": "19525",
+  "title": "3MACross EA",
+  "short_description": "An Expert Advisor based on indicators \"MA Cross 3MACross Alert WarnSig\" (https://www.mql5.com/en/code/19519) and \"Price Channel\" (https://www.mql5.com/en/code/44)",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:57Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19525",
+  "files": [
+    "/en/code/download/19525/3MACross_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19525-3macross-ea",
+  "saved_files": [
+    "3MACross_EA.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "19378",
+  "title": "JS-Chaos",
+  "short_description": "The Expert Advisor is based on Bill Williams' strategy.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:39Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19378",
+  "files": [
+    "/en/code/download/19378/JS-Chaos.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19378-js-chaos",
+  "saved_files": [
+    "JS-Chaos.mq5"
+  ]
+}

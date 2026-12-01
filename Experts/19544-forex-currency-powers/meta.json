@@ -1,0 +1,20 @@
+{
+  "id": "19544",
+  "title": "FOREX Currency Powers",
+  "short_description": "MetaTrader 5 allows creating synthetic instruments. The price of such instruments can depend on the current values of a number of financial instruments. In trading, such symbols allow spotting the beginning and end of global market movements at an early stage. In this example we create synthetic instruments to analyze the strength of Forex currencies EUR, USD, GBP, JPY and CHF.",
+  "author": "Quantum",
+  "author_url": "https://www.mql5.com/en/users/quantum",
+  "published": "2018-01-22T10:01Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19544",
+  "files": [
+    "/en/code/download/19544/FOREX_Currency_Power.mq5",
+    "/en/code/download/19544/CurrencyPowerIndex.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19544-forex-currency-powers",
+  "saved_files": [
+    "FOREX_Currency_Power.mq5",
+    "CurrencyPowerIndex.mqh"
+  ]
+}

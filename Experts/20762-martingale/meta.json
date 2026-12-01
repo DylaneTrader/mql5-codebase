@@ -1,0 +1,18 @@
+{
+  "id": "20762",
+  "title": "Martingale",
+  "short_description": "Dynamic managing the lot size depending on the balance.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-18T10:20Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20762",
+  "files": [
+    "/en/code/download/20762/Martingale.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20762-martingale",
+  "saved_files": [
+    "Martingale.mq5"
+  ]
+}

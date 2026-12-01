@@ -1,0 +1,18 @@
+{
+  "id": "16918",
+  "title": "MACD Stochastic 2",
+  "short_description": "iMACD (Moving Average Convergence/Divergence, MACD) with adjustable timeframes and a Stochastic of the current timeframe.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-09T10:28Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16918",
+  "files": [
+    "/en/code/download/16918/MACD_Stochastic_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16918-macd-stochastic-2",
+  "saved_files": [
+    "MACD_Stochastic_2.mq5"
+  ]
+}

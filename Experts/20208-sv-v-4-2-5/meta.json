@@ -1,0 +1,18 @@
+{
+  "id": "20208",
+  "title": "SV v.4.2.5",
+  "short_description": "The Expert Advisor opens no more than one position per day. Positions are opened at the specified time. It searches for the Highest and Lowest price in an interval. Data of two iMA (Moving Average, MA) indicators are used.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-04-18T17:20Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20208",
+  "files": [
+    "/en/code/download/20208/SV_v_4_2_5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20208-sv-v-4-2-5",
+  "saved_files": [
+    "SV_v_4_2_5.mq5"
+  ]
+}

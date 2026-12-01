@@ -1,0 +1,24 @@
+{
+  "id": "20741",
+  "title": "Exp_XRSIDeMarker_Histogram",
+  "short_description": "A trading system based on the XRSIDeMarker_Histogram indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-06-16T11:11Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20741",
+  "files": [
+    "/en/code/download/20741/Exp_XRSIDeMarker_Histogram.mq5",
+    "/en/code/download/20741/SmoothAlgorithms.mqh",
+    "/en/code/download/20741/TradeAlgorithms.mqh",
+    "/en/code/download/20741/XRSIDeMarker_Histogram.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20741-exp-xrsidemarker-histogram",
+  "saved_files": [
+    "Exp_XRSIDeMarker_Histogram.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XRSIDeMarker_Histogram.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "19512",
+  "title": "BeerGodEA",
+  "short_description": "The Expert Advisor uses signals of the iMA (Moving Average, MA) indicator with a delay from the bar opening time.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:56Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19512",
+  "files": [
+    "/en/code/download/19512/BeerGodEA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19512-beergodea",
+  "saved_files": [
+    "BeerGodEA.mq5"
+  ]
+}

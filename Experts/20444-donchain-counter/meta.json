@@ -1,0 +1,20 @@
+{
+  "id": "20444",
+  "title": "Donchain counter",
+  "short_description": "A trading system based on the Donchian Channel indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-06T14:22Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20444",
+  "files": [
+    "/en/code/download/20444/Donchain_counter.mq5",
+    "/en/code/download/20444/donchian_channel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20444-donchain-counter",
+  "saved_files": [
+    "Donchain_counter.mq5",
+    "donchian_channel.mq5"
+  ]
+}

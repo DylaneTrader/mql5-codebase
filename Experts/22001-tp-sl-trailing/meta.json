@@ -1,0 +1,18 @@
+{
+  "id": "22001",
+  "title": "TP SL Trailing",
+  "short_description": "Stop loss and take profit initial setting. Trailing.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T15:49Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22001",
+  "files": [
+    "/en/code/download/22001/TP_SL_Trailing.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22001-tp-sl-trailing",
+  "saved_files": [
+    "TP_SL_Trailing.mq5"
+  ]
+}

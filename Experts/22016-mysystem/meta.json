@@ -1,0 +1,18 @@
+{
+  "id": "22016",
+  "title": "MySystem",
+  "short_description": "The Expert Advisor based on iBullsPower (Bulls Power) and iBearsPower (Bears Power) indicators.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T15:46Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22016",
+  "files": [
+    "/en/code/download/22016/MySystem.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22016-mysystem",
+  "saved_files": [
+    "MySystem.mq5"
+  ]
+}

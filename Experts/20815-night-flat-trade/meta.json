@@ -1,0 +1,18 @@
+{
+  "id": "20815",
+  "title": "Night Flat Trade",
+  "short_description": "The EA works in the quietest hours (upon closing the American session and before opening the Asian session).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-18T10:31Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20815",
+  "files": [
+    "/en/code/download/20815/Night_Flat_Trade.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20815-night-flat-trade",
+  "saved_files": [
+    "Night_Flat_Trade.mq5"
+  ]
+}

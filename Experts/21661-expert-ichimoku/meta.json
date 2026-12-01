@@ -1,0 +1,18 @@
+{
+  "id": "21661",
+  "title": "Expert Ichimoku",
+  "short_description": "An Expert Advisor based on the iIchimoku (Ichimoku Kinko Hyo) indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-09-27T15:03Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21661",
+  "files": [
+    "/en/code/download/21661/Expert_Ichimoku.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21661-expert-ichimoku",
+  "saved_files": [
+    "Expert_Ichimoku.mq5"
+  ]
+}

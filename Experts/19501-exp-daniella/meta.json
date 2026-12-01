@@ -1,0 +1,22 @@
+{
+  "id": "19501",
+  "title": "Exp_Daniella",
+  "short_description": "A trading system based on the signals of the Daniella semaphore signal indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-01-22T09:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19501",
+  "files": [
+    "/en/code/download/19501/Exp_Daniella.mq5",
+    "/en/code/download/19501/TradeAlgorithms.mqh",
+    "/en/code/download/19501/Daniella.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19501-exp-daniella",
+  "saved_files": [
+    "Exp_Daniella.mq5",
+    "TradeAlgorithms.mqh",
+    "Daniella.mq5"
+  ]
+}

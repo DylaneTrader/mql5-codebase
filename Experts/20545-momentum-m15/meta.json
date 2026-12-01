@@ -1,0 +1,18 @@
+{
+  "id": "20545",
+  "title": "Momentum-M15",
+  "short_description": "An Expert Advisor based on two indicators: iMAs (Moving Average, MA) and iMomentum (Momentum).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-06-16T10:03Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20545",
+  "files": [
+    "/en/code/download/20545/Momentum-M15.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20545-momentum-m15",
+  "saved_files": [
+    "Momentum-M15.mq5"
+  ]
+}

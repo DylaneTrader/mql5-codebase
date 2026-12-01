@@ -1,0 +1,18 @@
+{
+  "id": "21196",
+  "title": "Alexav D1 Profit GBPUSD",
+  "short_description": "The Expert Advisor places four positions with different Take Profit levels per time. As soon as one Take Profit triggers, the other positions will be moved to breakeven.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-07-13T15:24Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21196",
+  "files": [
+    "/en/code/download/21196/Alexav_D1_Profit_GBPUSD.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21196-alexav-d1-profit-gbpusd",
+  "saved_files": [
+    "Alexav_D1_Profit_GBPUSD.mq5"
+  ]
+}

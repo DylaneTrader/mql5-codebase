@@ -1,0 +1,22 @@
+{
+  "id": "20885",
+  "title": "Exp_SilverTrend_CrazyChart",
+  "short_description": "A trading system based on the signals of indicator SilverTrend_CrazyChart.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-06-18T16:14Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20885",
+  "files": [
+    "/en/code/download/20885/Exp_SilverTrend_CrazyChart.mq5",
+    "/en/code/download/20885/TradeAlgorithms.mqh",
+    "/en/code/download/20885/SilverTrend_CrazyChart.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20885-exp-silvertrend-crazychart",
+  "saved_files": [
+    "Exp_SilverTrend_CrazyChart.mq5",
+    "TradeAlgorithms.mqh",
+    "SilverTrend_CrazyChart.mq5"
+  ]
+}

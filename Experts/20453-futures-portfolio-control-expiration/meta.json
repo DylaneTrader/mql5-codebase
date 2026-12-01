@@ -1,0 +1,18 @@
+{
+  "id": "20453",
+  "title": "Futures Portfolio Control Expiration",
+  "short_description": "A portfolio EA for the MOEX FORTS market.",
+  "author": "Sergey Chalyshev",
+  "author_url": "https://www.mql5.com/en/users/serj_che",
+  "published": "2018-06-06T14:34Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20453",
+  "files": [
+    "/en/code/download/20453/Futures_Portfolio_Control_Expiration.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20453-futures-portfolio-control-expiration",
+  "saved_files": [
+    "Futures_Portfolio_Control_Expiration.mq5"
+  ]
+}

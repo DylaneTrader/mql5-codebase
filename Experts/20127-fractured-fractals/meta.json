@@ -1,0 +1,18 @@
+{
+  "id": "20127",
+  "title": "Fractured Fractals",
+  "short_description": "The Expert Advisor uses the Fractals indicator signals to place pending orders and trail the Stop Loss level of positions.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-04-18T17:06Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20127",
+  "files": [
+    "/en/code/download/20127/Fractured_Fractals.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20127-fractured-fractals",
+  "saved_files": [
+    "Fractured_Fractals.mq5"
+  ]
+}

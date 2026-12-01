@@ -1,0 +1,18 @@
+{
+  "id": "19431",
+  "title": "risk",
+  "short_description": "Maximum lot calculated based on free margin.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:48Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19431",
+  "files": [
+    "/en/code/download/19431/risk.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19431-risk",
+  "saved_files": [
+    "risk.mq5"
+  ]
+}

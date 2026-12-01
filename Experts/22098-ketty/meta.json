@@ -1,0 +1,18 @@
+{
+  "id": "22098",
+  "title": "Ketty",
+  "short_description": "Working with Buy stop and Sell stop pending orders.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-10-25T15:05Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22098",
+  "files": [
+    "/en/code/download/22098/Ketty.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22098-ketty",
+  "saved_files": [
+    "Ketty.mq5"
+  ]
+}

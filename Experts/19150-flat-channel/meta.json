@@ -1,0 +1,18 @@
+{
+  "id": "19150",
+  "title": "Flat Channel",
+  "short_description": "The Expert Advisor trades in a channel. When a flat channel is found or when the market slows down, the EA places a pending order expecting the channel breakout.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:36Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19150",
+  "files": [
+    "/en/code/download/19150/Flat_Channel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19150-flat-channel",
+  "saved_files": [
+    "Flat_Channel.mq5"
+  ]
+}

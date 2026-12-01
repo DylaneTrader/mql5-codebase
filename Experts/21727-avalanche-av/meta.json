@@ -1,0 +1,18 @@
+{
+  "id": "21727",
+  "title": "Avalanche AV",
+  "short_description": "One of the variations of the \"Avalanche\" strategy. Martingale is used.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-09-27T15:39Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21727",
+  "files": [
+    "/en/code/download/21727/Avalanche_AV.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21727-avalanche-av",
+  "saved_files": [
+    "Avalanche_AV.mq5"
+  ]
+}

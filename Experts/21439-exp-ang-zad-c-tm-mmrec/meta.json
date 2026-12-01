@@ -1,0 +1,22 @@
+{
+  "id": "21439",
+  "title": "Exp_Ang_Zad_C_Tm_MMRec",
+  "short_description": "A trading system using the Ang_Zad_C trend-following indicator with the possibility to set a strict trading time interval and change the volume of a forthcoming trade depending on the results of the previous trades.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-08-23T13:04Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21439",
+  "files": [
+    "/en/code/download/21439/Exp_Ang_Zad_C_Tm_MMRec.mq5",
+    "/en/code/download/21439/TradeAlgorithms.mqh",
+    "/en/code/download/21439/Ang_Zad_C.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21439-exp-ang-zad-c-tm-mmrec",
+  "saved_files": [
+    "Exp_Ang_Zad_C_Tm_MMRec.mq5",
+    "TradeAlgorithms.mqh",
+    "Ang_Zad_C.mq5"
+  ]
+}

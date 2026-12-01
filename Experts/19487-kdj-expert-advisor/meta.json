@@ -1,0 +1,20 @@
+{
+  "id": "19487",
+  "title": "KDJ Expert Advisor",
+  "short_description": "An Expert Advisor based on \"KDJ Indicator\"",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-22T09:54Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19487",
+  "files": [
+    "/en/code/download/19487/KDJ_Expert_Advisor.mq5",
+    "/en/code/download/19487/KDJ_Indicator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19487-kdj-expert-advisor",
+  "saved_files": [
+    "KDJ_Expert_Advisor.mq5",
+    "KDJ_Indicator.mq5"
+  ]
+}

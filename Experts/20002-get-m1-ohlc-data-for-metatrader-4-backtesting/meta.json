@@ -1,0 +1,18 @@
+{
+  "id": "20002",
+  "title": "Get M1 OHLC data for MetaTrader 4 backtesting",
+  "short_description": "Usually most brokers do not provide M1 data over 3 months in MetaTrader 4, but they provide M1 data over 3 years in MT5. So we can use this tool to obtain the M1 data in MetaTrader 5 tester and save the data into .hst file for MetaTrader 4 backtesting.",
+  "author": "Ziheng Zhuang",
+  "author_url": "https://www.mql5.com/en/users/fxmeter",
+  "published": "2018-02-14T08:12Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20002",
+  "files": [
+    "/en/code/download/20002/GetM1Data_v2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20002-get-m1-ohlc-data-for-metatrader-4-backtesting",
+  "saved_files": [
+    "GetM1Data_v2.mq5"
+  ]
+}

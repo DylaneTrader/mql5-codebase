@@ -1,0 +1,19 @@
+{
+  "id": "19102",
+  "title": "This is a cross-platform МТ45 Expert Advisor",
+  "short_description": "The МТ45 Expert Advisor is based on the Martingale strategy. It is designed for trading in the МetaТrader 4 and МetaТrader 5 terminals.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2017-11-03T12:32Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19102",
+  "files": [
+    "/en/code/download/19102/MT45.mq4",
+    "/en/code/download/19102/MT45.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19102-this-is-a-cross-platform-45-expert-advisor",
+  "saved_files": [
+    "MT45.mq5"
+  ]
+}

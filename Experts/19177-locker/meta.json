@@ -1,0 +1,18 @@
+{
+  "id": "19177",
+  "title": "Locker",
+  "short_description": "The EA lock positions.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:37Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19177",
+  "files": [
+    "/en/code/download/19177/Locker.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19177-locker",
+  "saved_files": [
+    "Locker.mq5"
+  ]
+}

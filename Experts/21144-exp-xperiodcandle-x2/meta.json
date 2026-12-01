@@ -1,0 +1,26 @@
+{
+  "id": "21144",
+  "title": "Exp_XPeriodCandle_X2",
+  "short_description": "Trend-following trading system Exp_XPeriodCandle_X2 is based on the signals of two indicators: XPeriodCandle and XPeriodCandle_HTF.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-07-09T13:59Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21144",
+  "files": [
+    "/en/code/download/21144/Exp_XPeriodCandle_X2.mq5",
+    "/en/code/download/21144/SmoothAlgorithms.mqh",
+    "/en/code/download/21144/TradeAlgorithms.mqh",
+    "/en/code/download/21144/XPeriodCandle.mq5",
+    "/en/code/download/21144/XPeriodCandle_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21144-exp-xperiodcandle-x2",
+  "saved_files": [
+    "Exp_XPeriodCandle_X2.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XPeriodCandle.mq5",
+    "XPeriodCandle_HTF.mq5"
+  ]
+}

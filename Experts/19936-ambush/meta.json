@@ -1,0 +1,18 @@
+{
+  "id": "19936",
+  "title": "Ambush",
+  "short_description": "The Expert Advisor uses Buy Stop and Sell Stop orders to trade news and large price movements.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-03-01T11:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19936",
+  "files": [
+    "/en/code/download/19936/Ambush.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19936-ambush",
+  "saved_files": [
+    "Ambush.mq5"
+  ]
+}

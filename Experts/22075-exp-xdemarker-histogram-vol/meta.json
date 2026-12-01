@@ -1,0 +1,24 @@
+{
+  "id": "22075",
+  "title": "Exp_XDeMarker_Histogram_Vol",
+  "short_description": "The trading system based on XDeMarker_Histogram_Vol indicator signals",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T15:34Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22075",
+  "files": [
+    "/en/code/download/22075/Exp_XDeMarker_Histogram_Vol.mq5",
+    "/en/code/download/22075/SmoothAlgorithms.mqh",
+    "/en/code/download/22075/TradeAlgorithms.mqh",
+    "/en/code/download/22075/XDeMarker_Histogram_Vol.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/22075-exp-xdemarker-histogram-vol",
+  "saved_files": [
+    "Exp_XDeMarker_Histogram_Vol.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XDeMarker_Histogram_Vol.mq5"
+  ]
+}

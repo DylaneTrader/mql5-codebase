@@ -1,0 +1,18 @@
+{
+  "id": "19914",
+  "title": "NTK 07",
+  "short_description": "Implementation of multiple trailing types. Pending Buy Stop and Sell Stop orders. Limitation of the maximum total lot and the total number of positions. Several types of position volume calculation.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-03-01T11:54Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19914",
+  "files": [
+    "/en/code/download/19914/NTK_07.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19914-ntk-07",
+  "saved_files": [
+    "NTK_07.mq5"
+  ]
+}

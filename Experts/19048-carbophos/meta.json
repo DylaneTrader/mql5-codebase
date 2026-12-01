@@ -1,0 +1,18 @@
+{
+  "id": "19048",
+  "title": "Carbophos",
+  "short_description": "The Expert Advisor sets a grid of pending Sell Limit and Buy Limit orders.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:31Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19048",
+  "files": [
+    "/en/code/download/19048/Carbophos.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19048-carbophos",
+  "saved_files": [
+    "Carbophos.mq5"
+  ]
+}

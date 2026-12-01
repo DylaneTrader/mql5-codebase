@@ -1,0 +1,18 @@
+{
+  "id": "20500",
+  "title": "N-_Candles_v7",
+  "short_description": "The Expert Advisor searches for N identical candlesticks in a row. It buys on bullish candlesticks and sells on bearish ones. The account type is taken into consideration, i.e., whether it is a netting or a hedging one.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-06-16T09:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20500",
+  "files": [
+    "/en/code/download/20500/N-_Candles_v7.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20500-n-candles-v7",
+  "saved_files": [
+    "N-_Candles_v7.mq5"
+  ]
+}

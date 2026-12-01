@@ -1,0 +1,22 @@
+{
+  "id": "19425",
+  "title": "Exp_Stopreversal_Tm",
+  "short_description": "The Expert Advisor is based on the signals of the Stopreversal indicator and is provided with the possibility to set a strict trading time interval.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-01-22T09:42Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19425",
+  "files": [
+    "/en/code/download/19425/Exp_Stopreversal_Tm.mq5",
+    "/en/code/download/19425/TradeAlgorithms.mqh",
+    "/en/code/download/19425/Stopreversal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19425-exp-stopreversal-tm",
+  "saved_files": [
+    "Exp_Stopreversal_Tm.mq5",
+    "TradeAlgorithms.mqh",
+    "Stopreversal.mq5"
+  ]
+}

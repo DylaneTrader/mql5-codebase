@@ -1,0 +1,18 @@
+{
+  "id": "80345",
+  "title": "Structural Swing Migration BUY",
+  "short_description": "Structural Swing Migration BUY is an educational Expert Advisor for MetaTrader 5 that opens BUY positions when confirmed swing highs and swing lows move upward together. It evaluates closed M15 candles and combines structural confirmation with a volatility threshold and a bullish candle filter.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2026-12-01T13:14Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80345",
+  "files": [
+    "/en/code/download/80345/Structural_Swing_Migration_BUY_v1_01.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80345-structural-swing-migration-buy",
+  "saved_files": [
+    "Structural_Swing_Migration_BUY_v1_01.mq5"
+  ]
+}

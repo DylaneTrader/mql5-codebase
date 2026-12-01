@@ -1,0 +1,18 @@
+{
+  "id": "19968",
+  "title": "Invest System 4.5",
+  "short_description": "A trading system based on the account balance and the result of the last trade.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-03-01T12:00Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19968",
+  "files": [
+    "/en/code/download/19968/Invest_System_4_5.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19968-invest-system-4-5",
+  "saved_files": [
+    "Invest_System_4_5.mq5"
+  ]
+}

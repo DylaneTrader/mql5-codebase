@@ -1,0 +1,18 @@
+{
+  "id": "19726",
+  "title": "Reduce_risks",
+  "short_description": "This is an MQL5 version of the Expert Advisor described in the article \"How to reduce trader's risks\" (https://www.mql5.com/en/articles/4233).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-01-31T14:04Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19726",
+  "files": [
+    "/en/code/download/19726/Reduce_risks.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19726-reduce-risks",
+  "saved_files": [
+    "Reduce_risks.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "19089",
+  "title": "OpenTime",
+  "short_description": "Opening and closing positions at a specified time.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:32Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19089",
+  "files": [
+    "/en/code/download/19089/OpenTime.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19089-opentime",
+  "saved_files": [
+    "OpenTime.mq5"
+  ]
+}

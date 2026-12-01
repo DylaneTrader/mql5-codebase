@@ -1,0 +1,26 @@
+{
+  "id": "20953",
+  "title": "Exp_Sinewave2_X2",
+  "short_description": "A trend-following trading system Exp_Sinewave2_X2 is based on the signals of two indicators Sinewave2",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-06-18T16:37Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20953",
+  "files": [
+    "/en/code/download/20953/Exp_Sinewave2_X2.mq5",
+    "/en/code/download/20953/TradeAlgorithms.mqh",
+    "/en/code/download/20953/CyclePeriod.mq5",
+    "/en/code/download/20953/Sinewave2.mq5",
+    "/en/code/download/20953/Sinewave2_Cloud_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20953-exp-sinewave2-x2",
+  "saved_files": [
+    "Exp_Sinewave2_X2.mq5",
+    "TradeAlgorithms.mqh",
+    "CyclePeriod.mq5",
+    "Sinewave2.mq5",
+    "Sinewave2_Cloud_HTF.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "20976",
+  "title": "Exp_AbsolutelyNoLagLwma_X2",
+  "short_description": "Trend-following trading system Exp_AbsolutelyNoLagLwma_X2 based on the signals of two indicators AbsolutelyNoLagLwma",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-07-09T10:31Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20976",
+  "files": [
+    "/en/code/download/20976/Exp_AbsolutelyNoLagLwma_X2.mq5",
+    "/en/code/download/20976/TradeAlgorithms.mqh",
+    "/en/code/download/20976/AbsolutelyNoLagLwma.mq5",
+    "/en/code/download/20976/AbsolutelyNoLagLwma_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20976-exp-absolutelynolaglwma-x2",
+  "saved_files": [
+    "Exp_AbsolutelyNoLagLwma_X2.mq5",
+    "TradeAlgorithms.mqh",
+    "AbsolutelyNoLagLwma.mq5",
+    "AbsolutelyNoLagLwma_HTF.mq5"
+  ]
+}

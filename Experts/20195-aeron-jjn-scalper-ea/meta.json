@@ -1,0 +1,18 @@
+{
+  "id": "20195",
+  "title": "Aeron JJN Scalper EA",
+  "short_description": "The Expert Advisor places pending Buy Stop and Sell Stop orders. Includes checks for the minimum distance of orders in points (SYMBOL_TRADE_STOPS_LEVEL).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-04-18T17:18Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/20195",
+  "files": [
+    "/en/code/download/20195/Aeron_JJN_Scalper_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/20195-aeron-jjn-scalper-ea",
+  "saved_files": [
+    "Aeron_JJN_Scalper_EA.mq5"
+  ]
+}

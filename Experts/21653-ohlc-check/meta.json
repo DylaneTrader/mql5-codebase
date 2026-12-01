@@ -1,0 +1,18 @@
+{
+  "id": "21653",
+  "title": "OHLC Check",
+  "short_description": "Checking a trading system: Close > Open → BUY signal, Close < Open → SELL signal.",
+  "author": null,
+  "author_url": null,
+  "published": "2018-09-27T16:16Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/21653",
+  "files": [
+    "/en/code/download/21653/OHLC_Check.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/21653-ohlc-check",
+  "saved_files": [
+    "OHLC_Check.mq5"
+  ]
+}
