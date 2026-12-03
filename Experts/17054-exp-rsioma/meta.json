@@ -1,0 +1,26 @@
+{
+  "id": "17054",
+  "title": "Exp_RSIOMA",
+  "short_description": "The Exp_RSIOMA Expert Advisor based on the signals taken from the RSIOMA histogram.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-26T09:20Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17054",
+  "files": [
+    "/en/code/download/17054/Exp_RSIOMA.mq5",
+    "/en/code/download/17054/SmoothAlgorithms.mqh",
+    "/en/code/download/17054/TradeAlgorithms.mqh",
+    "/en/code/download/17054/RSIOMA.mq5",
+    "/en/code/download/17054/RSIOMA_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17054-exp-rsioma",
+  "saved_files": [
+    "Exp_RSIOMA.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "RSIOMA.mq5",
+    "RSIOMA_HTF.mq5"
+  ]
+}

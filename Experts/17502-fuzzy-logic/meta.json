@@ -1,0 +1,18 @@
+{
+  "id": "17502",
+  "title": "Fuzzy logic",
+  "short_description": "An assessment is made based on the values of five indicators (Gator, WPR, AC, DeMarker and RSI). Uses trapezoidal membership functions. Before sending a trade request, it checks if funds on the account are enough.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T12:13Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17502",
+  "files": [
+    "/en/code/download/17502/Fuzzy_logic.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17502-fuzzy-logic",
+  "saved_files": [
+    "Fuzzy_logic.mq5"
+  ]
+}

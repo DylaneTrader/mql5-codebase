@@ -1,0 +1,19 @@
+{
+  "id": "80280",
+  "title": "RH Trade Panel - Risk-Based One-Click Trading with Session Tracker",
+  "short_description": "Manual one-click trading panel for MetaTrader 5. Calculates the lot size from your risk % and stop loss (always rounded down), places SL/TP by pips and reward:risk, and manages trades with breakeven, trailing stop and Close All (only its own trades). Shows balance, equity, spread, floating P/L and an Asia / London / New York session tracker. No trading strategy inside: trades open only when you click BUY or SELL.",
+  "author": "Rokugen Hidaka",
+  "author_url": "https://www.mql5.com/en/users/mugenhidaka",
+  "published": "2026-12-02T10:47Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80280",
+  "files": [
+    "/en/code/download/80280/panel.png",
+    "/en/code/download/80280/RH_TradePanel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80280-rh-trade-panel-risk-based-one-click-trading-with-session-tra",
+  "saved_files": [
+    "RH_TradePanel.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "17027",
+  "title": "Exp_Fractal_ADX_Cloud",
+  "short_description": "The trading system based on crossing of the DI+ and DI- lines of the Fractal_ADX_Cloud indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-26T09:17Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17027",
+  "files": [
+    "/en/code/download/17027/Exp_Fractal_ADX_Cloud.mq5",
+    "/en/code/download/17027/TradeAlgorithms.mqh",
+    "/en/code/download/17027/Fractal_ADX_Cloud.mq5",
+    "/en/code/download/17027/Fractal_ADX_Cloud_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17027-exp-fractal-adx-cloud",
+  "saved_files": [
+    "Exp_Fractal_ADX_Cloud.mq5",
+    "TradeAlgorithms.mqh",
+    "Fractal_ADX_Cloud.mq5",
+    "Fractal_ADX_Cloud_HTF.mq5"
+  ]
+}

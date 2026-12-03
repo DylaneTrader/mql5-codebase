@@ -1,0 +1,26 @@
+{
+  "id": "17434",
+  "title": "Exp_Fractal_WeightOscillator",
+  "short_description": "The simplest EA based on the Fractal_WeightOscillator weighted oscillator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-03-02T11:51Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17434",
+  "files": [
+    "/en/code/download/17434/Exp_Fractal_WeightOscillator.mq5",
+    "/en/code/download/17434/SmoothAlgorithms.mqh",
+    "/en/code/download/17434/TradeAlgorithms.mqh",
+    "/en/code/download/17434/Fractal_WeightOscillator.mq5",
+    "/en/code/download/17434/Fractal_WeightOscillator_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17434-exp-fractal-weightoscillator",
+  "saved_files": [
+    "Exp_Fractal_WeightOscillator.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "Fractal_WeightOscillator.mq5",
+    "Fractal_WeightOscillator_HTF.mq5"
+  ]
+}

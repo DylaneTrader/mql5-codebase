@@ -1,0 +1,18 @@
+{
+  "id": "17400",
+  "title": "Moving Average Trade System",
+  "short_description": "The strategy is based on Moving Averages with the periods of 5/20/40/60.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T11:37Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17400",
+  "files": [
+    "/en/code/download/17400/Moving_Average_Trade_System.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17400-moving-average-trade-system",
+  "saved_files": [
+    "Moving_Average_Trade_System.mq5"
+  ]
+}

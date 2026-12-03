@@ -1,0 +1,18 @@
+{
+  "id": "17185",
+  "title": "JK BullP AutoTrader",
+  "short_description": "The Expert Advisor uses the iBullsPower (Bulls Power) indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:41Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17185",
+  "files": [
+    "/en/code/download/17185/JK_BullP_AutoTrader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17185-jk-bullp-autotrader",
+  "saved_files": [
+    "JK_BullP_AutoTrader.mq5"
+  ]
+}

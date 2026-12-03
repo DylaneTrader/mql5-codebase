@@ -1,0 +1,18 @@
+{
+  "id": "17277",
+  "title": "Lucky",
+  "short_description": "A tick Expert Advisor. It compares the price on the previous tick and the current price.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:56Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17277",
+  "files": [
+    "/en/code/download/17277/Lucky.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17277-lucky",
+  "saved_files": [
+    "Lucky.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "17438",
+  "title": "New Martin",
+  "short_description": "The New Martin Expert Advisor opens two opposite positions upon start. OnTradeTransaction handling. When Take Profit triggers, it opens a position (one position) in the same direction. The intersection of two MA indicators is a signal to open a position of a larger lot.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-03-02T11:57Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17438",
+  "files": [
+    "/en/code/download/17438/New_Martin.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17438-new-martin",
+  "saved_files": [
+    "New_Martin.mq5"
+  ]
+}

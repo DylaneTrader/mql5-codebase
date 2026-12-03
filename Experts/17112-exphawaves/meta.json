@@ -1,0 +1,19 @@
+{
+  "id": "17112",
+  "title": "ExpHAWaves",
+  "short_description": "ExpHAWaves is a MetaTrader 5 Expert Advisor based on the Heiken Ashi and StepUpDown indicators.",
+  "author": "Roberto Jacobs",
+  "author_url": "https://www.mql5.com/en/users/3rjfx",
+  "published": "2016-12-12T16:22Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17112",
+  "files": [
+    "/en/code/download/17112/ExpHAWaves.mq5",
+    "/en/code/download/17112/Sound-Fx.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17112-exphawaves",
+  "saved_files": [
+    "ExpHAWaves.mq5"
+  ]
+}

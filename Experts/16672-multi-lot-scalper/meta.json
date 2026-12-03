@@ -1,0 +1,18 @@
+{
+  "id": "16672",
+  "title": "Multi Lot Scalper",
+  "short_description": "Multi Lot Scalper Expert Advisor, MetaTrader 5 version.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T16:43Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16672",
+  "files": [
+    "/en/code/download/16672/Multi_Lot_Scalper.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16672-multi-lot-scalper",
+  "saved_files": [
+    "Multi_Lot_Scalper.mq5"
+  ]
+}

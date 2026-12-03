@@ -1,0 +1,24 @@
+{
+  "id": "16958",
+  "title": "Exp_2pbIdealMA_ReOpen",
+  "short_description": "The Exp_2pbIdealMA EA is based on the crossing of Moving Averages with position scaling according to the trend.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-26T09:06Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16958",
+  "files": [
+    "/en/code/download/16958/Exp_2pbIdealMA_ReOpen.mq5",
+    "/en/code/download/16958/TradeAlgorithms.mqh",
+    "/en/code/download/16958/2pbIdeal1MA.mq5",
+    "/en/code/download/16958/2pbideal3ma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16958-exp-2pbidealma-reopen",
+  "saved_files": [
+    "Exp_2pbIdealMA_ReOpen.mq5",
+    "TradeAlgorithms.mqh",
+    "2pbIdeal1MA.mq5",
+    "2pbideal3ma.mq5"
+  ]
+}

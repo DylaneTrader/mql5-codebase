@@ -1,0 +1,18 @@
+{
+  "id": "17246",
+  "title": "Autotrade",
+  "short_description": "The Expert Advisor places two pending orders (BuyStop and SellStop) with the specified expiration.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:53Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17246",
+  "files": [
+    "/en/code/download/17246/Autotrade.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17246-autotrade",
+  "saved_files": [
+    "Autotrade.mq5"
+  ]
+}

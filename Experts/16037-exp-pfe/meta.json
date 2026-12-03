@@ -1,0 +1,24 @@
+{
+  "id": "16037",
+  "title": "Exp_PFE",
+  "short_description": "The Exp_PFE trading system based on the signals of the PFE oscillator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-10-10T15:40Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16037",
+  "files": [
+    "/en/code/download/16037/Exp_PFE.mq5",
+    "/en/code/download/16037/SmoothAlgorithms.mqh",
+    "/en/code/download/16037/TradeAlgorithms.mqh",
+    "/en/code/download/16037/PFE.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16037-exp-pfe",
+  "saved_files": [
+    "Exp_PFE.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "PFE.mq5"
+  ]
+}

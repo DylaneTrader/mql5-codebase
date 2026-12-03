@@ -1,0 +1,18 @@
+{
+  "id": "17744",
+  "title": "Pinball machine",
+  "short_description": "Trade direction is chosen based on a random number generator. Stop Loss and Take Profit are set based on the random number generator. Lot calculation based on the risk value as a percentage of free margin. The code contains protection against the \"not enough money\" error.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:24Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17744",
+  "files": [
+    "/en/code/download/17744/Pinball_machine.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17744-pinball-machine",
+  "saved_files": [
+    "Pinball_machine.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "17684",
+  "title": "Exp_XOSignal_ReOpen",
+  "short_description": "The Exp_XOSignal_ReOpen trading system based on the signals of the XOSignal indicator with trend following scaling",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-03-22T16:17Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17684",
+  "files": [
+    "/en/code/download/17684/Exp_XOSignal_ReOpen.mq5",
+    "/en/code/download/17684/TradeAlgorithms.mqh",
+    "/en/code/download/17684/XOSignal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17684-exp-xosignal-reopen",
+  "saved_files": [
+    "Exp_XOSignal_ReOpen.mq5",
+    "TradeAlgorithms.mqh",
+    "XOSignal.mq5"
+  ]
+}

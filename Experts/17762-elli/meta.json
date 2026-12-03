@@ -1,0 +1,18 @@
+{
+  "id": "17762",
+  "title": "Elli",
+  "short_description": "The Expert Advisor trades based on the ADX Wilder and Ichimoku Kinko Hyo indicators. Lot is calculated based on risk percentage of margin.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:25Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17762",
+  "files": [
+    "/en/code/download/17762/Elli.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17762-elli",
+  "saved_files": [
+    "Elli.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "18089",
+  "title": "Exp_TrailingStop",
+  "short_description": "The Expert Advisor moves trailing stops of all positions on the current symbol.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-05-29T14:21Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18089",
+  "files": [
+    "/en/code/download/18089/Exp_TrailingStop.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18089-exp-trailingstop",
+  "saved_files": [
+    "Exp_TrailingStop.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "16949",
+  "title": "CrossMA",
+  "short_description": "Intersection of two iMA (MA). Uses the iATR indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:05Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16949",
+  "files": [
+    "/en/code/download/16949/CrossMA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16949-crossma",
+  "saved_files": [
+    "CrossMA.mq5"
+  ]
+}

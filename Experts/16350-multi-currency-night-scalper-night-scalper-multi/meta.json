@@ -1,0 +1,18 @@
+{
+  "id": "16350",
+  "title": "Multi-currency night scalper - Night Scalper Multi",
+  "short_description": "Night scalper, trades until 0 am terminal time within a narrow range.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2017-01-18T09:24Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16350",
+  "files": [
+    "/en/code/download/16350/NightScalper.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16350-multi-currency-night-scalper-night-scalper-multi",
+  "saved_files": [
+    "NightScalper.mq5"
+  ]
+}

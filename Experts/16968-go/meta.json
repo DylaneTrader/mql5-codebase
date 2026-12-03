@@ -1,0 +1,18 @@
+{
+  "id": "16968",
+  "title": "GO",
+  "short_description": "Signals based on four iMA (MA) indicators, by PRICE_OPEN, PRICE_HIGH, PRICE_LOW, PRICE_CLOSE prices. Trades only on hedge accounts.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:07Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16968",
+  "files": [
+    "/en/code/download/16968/GO.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16968-go",
+  "saved_files": [
+    "GO.mq5"
+  ]
+}

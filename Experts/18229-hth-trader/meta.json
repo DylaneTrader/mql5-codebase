@@ -1,0 +1,18 @@
+{
+  "id": "18229",
+  "title": "HTH Trader",
+  "short_description": "Hedge The Hedge Trader EA.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-05-02T10:50Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18229",
+  "files": [
+    "/en/code/download/18229/HTH_Trader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18229-hth-trader",
+  "saved_files": [
+    "HTH_Trader.mq5"
+  ]
+}

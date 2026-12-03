@@ -1,0 +1,18 @@
+{
+  "id": "17056",
+  "title": "EMA_WMA",
+  "short_description": "EMA_WMA - Expert Advisor for MetaTrader 5. Intersection of two iMA (MA).",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:21Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17056",
+  "files": [
+    "/en/code/download/17056/EMA_WMA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17056-ema-wma",
+  "saved_files": [
+    "EMA_WMA.mq5"
+  ]
+}

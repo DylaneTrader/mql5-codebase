@@ -1,0 +1,18 @@
+{
+  "id": "17269",
+  "title": "AIS1",
+  "short_description": "The EA works based on the analysis of Open, High and Low.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:55Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17269",
+  "files": [
+    "/en/code/download/17269/AIS1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17269-ais1",
+  "saved_files": [
+    "AIS1.mq5"
+  ]
+}

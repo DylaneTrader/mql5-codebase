@@ -1,0 +1,18 @@
+{
+  "id": "17581",
+  "title": "T3MA",
+  "short_description": "An ExpertAdvisor based on the T3MA-ALARM indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:06Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17581",
+  "files": [
+    "/en/code/download/17581/T3MA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17581-t3ma",
+  "saved_files": [
+    "T3MA.mq5"
+  ]
+}

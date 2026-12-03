@@ -1,0 +1,26 @@
+{
+  "id": "16427",
+  "title": "Exp_JSatlCandle",
+  "short_description": "The Exp_JSatlCandle Expert Advisor based on signals of the JSatlCandle indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-18T09:34Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16427",
+  "files": [
+    "/en/code/download/16427/Exp_JSatlCandle.mq5",
+    "/en/code/download/16427/SmoothAlgorithms.mqh",
+    "/en/code/download/16427/TradeAlgorithms.mqh",
+    "/en/code/download/16427/JSatl.mq5",
+    "/en/code/download/16427/JSatlCandle.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16427-exp-jsatlcandle",
+  "saved_files": [
+    "Exp_JSatlCandle.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "JSatl.mq5",
+    "JSatlCandle.mq5"
+  ]
+}

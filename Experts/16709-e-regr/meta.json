@@ -1,0 +1,20 @@
+{
+  "id": "16709",
+  "title": "e-Regr",
+  "short_description": "e-Regr MetaTrader 5 Expert Advisor. Trading by i-Regr (Regression Channel). Extensive use of the standard library classes.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T16:53Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16709",
+  "files": [
+    "/en/code/download/16709/e-Regr.mq5",
+    "/en/code/download/16709/i-Regr.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16709-e-regr",
+  "saved_files": [
+    "e-Regr.mq5",
+    "i-Regr.mq5"
+  ]
+}

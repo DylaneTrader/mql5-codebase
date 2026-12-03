@@ -1,0 +1,18 @@
+{
+  "id": "18677",
+  "title": "ExpertClor_v01",
+  "short_description": "An assistant Expert Advisor. Only CLOSING positions.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-08-10T12:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18677",
+  "files": [
+    "/en/code/download/18677/ExpertClor_v01.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18677-expertclor-v01",
+  "saved_files": [
+    "ExpertClor_v01.mq5"
+  ]
+}

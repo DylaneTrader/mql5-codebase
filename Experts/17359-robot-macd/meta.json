@@ -1,0 +1,18 @@
+{
+  "id": "17359",
+  "title": "Robot_MACD",
+  "short_description": "MACD based Expert Advisor",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T11:15Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17359",
+  "files": [
+    "/en/code/download/17359/Robot_MACD.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17359-robot-macd",
+  "saved_files": [
+    "Robot_MACD.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "17506",
+  "title": "ADX & MA",
+  "short_description": "The strategy is based on two indicators: ADX and MA, and the close of the first bar. Also, different TakeProfit, StopLoss and Trailing levels are used for Buy and Sell.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T12:14Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17506",
+  "files": [
+    "/en/code/download/17506/ADX_s_MA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17506-adx-ma",
+  "saved_files": [
+    "ADX_s_MA.mq5"
+  ]
+}

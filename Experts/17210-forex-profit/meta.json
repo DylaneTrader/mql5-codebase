@@ -1,0 +1,18 @@
+{
+  "id": "17210",
+  "title": "Forex Profit",
+  "short_description": "The Expert Advisor uses Parabolic SAR and three EMAs (with the periods of 10, 25 and 50).",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:50Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17210",
+  "files": [
+    "/en/code/download/17210/Forex_Profit.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17210-forex-profit",
+  "saved_files": [
+    "Forex_Profit.mq5"
+  ]
+}

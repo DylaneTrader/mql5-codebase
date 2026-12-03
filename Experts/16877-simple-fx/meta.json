@@ -1,0 +1,18 @@
+{
+  "id": "16877",
+  "title": "Simple FX",
+  "short_description": "The Expert Advisor is based on moving averages crossing.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T17:07Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16877",
+  "files": [
+    "/en/code/download/16877/Simple_FX.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16877-simple-fx",
+  "saved_files": [
+    "Simple_FX.mq5"
+  ]
+}

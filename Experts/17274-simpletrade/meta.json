@@ -1,0 +1,18 @@
+{
+  "id": "17274",
+  "title": "SimpleTrade",
+  "short_description": "Comparing open prices of the zero and third bar.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:55Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17274",
+  "files": [
+    "/en/code/download/17274/SimpleTrade_.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17274-simpletrade",
+  "saved_files": [
+    "SimpleTrade_.mq5"
+  ]
+}

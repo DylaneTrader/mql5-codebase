@@ -1,0 +1,18 @@
+{
+  "id": "17357",
+  "title": "MQL5 Wizard MACD Parabolic SAR",
+  "short_description": "The Expert Advisor has been created using the MQL5 Wizard, on the basis of MACD (Moving Average Convergence/Divergence) signals and the Parabolic SAR trend indicator.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-03-02T11:14Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17357",
+  "files": [
+    "/en/code/download/17357/MQL5_Wizard_MACD_Parabolic_SAR.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17357-mql5-wizard-macd-parabolic-sar",
+  "saved_files": [
+    "MQL5_Wizard_MACD_Parabolic_SAR.mq5"
+  ]
+}

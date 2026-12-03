@@ -1,0 +1,18 @@
+{
+  "id": "18776",
+  "title": "iCCI iMA",
+  "short_description": "The iMA (Moving Average) indicator based on iCCI (Commodity Channel Index). It is an analogue of Previous Indicator's Data in the terminal.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T11:47Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18776",
+  "files": [
+    "/en/code/download/18776/iCCI_iMA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18776-icci-ima",
+  "saved_files": [
+    "iCCI_iMA.mq5"
+  ]
+}

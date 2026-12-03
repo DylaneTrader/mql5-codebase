@@ -1,0 +1,24 @@
+{
+  "id": "17042",
+  "title": "Exp_Fractal_Force_Index",
+  "short_description": "The simplest EA based on the fractal Force_Index.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-26T09:18Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17042",
+  "files": [
+    "/en/code/download/17042/Exp_Fractal_Force_Index.mq5",
+    "/en/code/download/17042/TradeAlgorithms.mqh",
+    "/en/code/download/17042/Fractal_Force_Index.mq5",
+    "/en/code/download/17042/Fractal_Force_Index_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17042-exp-fractal-force-index",
+  "saved_files": [
+    "Exp_Fractal_Force_Index.mq5",
+    "TradeAlgorithms.mqh",
+    "Fractal_Force_Index.mq5",
+    "Fractal_Force_Index_HTF.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "17178",
+  "title": "10 pips EURUSD",
+  "short_description": "The Expert Advisor trades the High and Low breakouts of the previous day.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:35Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17178",
+  "files": [
+    "/en/code/download/17178/10_pips_EURUSD.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17178-10-pips-eurusd",
+  "saved_files": [
+    "10_pips_EURUSD.mq5"
+  ]
+}

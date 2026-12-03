@@ -1,0 +1,18 @@
+{
+  "id": "17910",
+  "title": "Exp_CloseAllPositionsByTime",
+  "short_description": "The Expert Advisor closes all positions opened on the account, if the current server time has exceeded the time limit specified in the input variables.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-05-29T13:49Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17910",
+  "files": [
+    "/en/code/download/17910/Exp_CloseAllPositionsByTime.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17910-exp-closeallpositionsbytime",
+  "saved_files": [
+    "Exp_CloseAllPositionsByTime.mq5"
+  ]
+}

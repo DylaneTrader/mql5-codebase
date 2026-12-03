@@ -1,0 +1,24 @@
+{
+  "id": "17692",
+  "title": "Exp_IBS_RSI_CCI_v4_X2",
+  "short_description": "The Exp_IBS_RSI_CCI_v4_X2 trend-following trading system is based on the signals of two IBS_RSI_CCI_v4 indicators.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-03-22T16:18Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17692",
+  "files": [
+    "/en/code/download/17692/Exp_IBS_RSI_CCI_v4_X2.mq5",
+    "/en/code/download/17692/TradeAlgorithms.mqh",
+    "/en/code/download/17692/IBS_RSI_CCI_v4.mq5",
+    "/en/code/download/17692/IBS_RSI_CCI_v4_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17692-exp-ibs-rsi-cci-v4-x2",
+  "saved_files": [
+    "Exp_IBS_RSI_CCI_v4_X2.mq5",
+    "TradeAlgorithms.mqh",
+    "IBS_RSI_CCI_v4.mq5",
+    "IBS_RSI_CCI_v4_HTF.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "16898",
+  "title": "VR---SETKA---3",
+  "short_description": "VR---SETKA---3 - MetaTrader 5 Expert Advisor. This is a continuation of VR---SETKA . The EA is based on the martingale principle. Grid. Martingale. Use only on hedge accounts.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T17:10Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16898",
+  "files": [
+    "/en/code/download/16898/VR---SETKA---3.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16898-vr-setka-3",
+  "saved_files": [
+    "VR---SETKA---3.mq5"
+  ]
+}

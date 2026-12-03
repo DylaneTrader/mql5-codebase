@@ -1,0 +1,18 @@
+{
+  "id": "17866",
+  "title": "20PRExp-3",
+  "short_description": "Intraday volatility breakthrough system. The Parabolic SAR indicator is used.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:35Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17866",
+  "files": [
+    "/en/code/download/17866/20PRExp-3.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17866-20prexp-3",
+  "saved_files": [
+    "20PRExp-3.mq5"
+  ]
+}

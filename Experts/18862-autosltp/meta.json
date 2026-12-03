@@ -1,0 +1,18 @@
+{
+  "id": "18862",
+  "title": "AutoSLTP",
+  "short_description": "This assistant tool sets Stop Loss and Take Profit for all open orders. Symbol settings, position type, Stop Loss and Take Profit are specified in an external file.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:23Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18862",
+  "files": [
+    "/en/code/download/18862/AutoSLTP.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18862-autosltp",
+  "saved_files": [
+    "AutoSLTP.mq5"
+  ]
+}

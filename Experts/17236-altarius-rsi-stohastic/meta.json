@@ -1,0 +1,18 @@
+{
+  "id": "17236",
+  "title": "Altarius RSI Stohastic",
+  "short_description": "Uses two iStochastic (Stochastic Oscillator) indicators and one iRSI (RSI, Relative Strength Index). Calculates the lot size based on the analysis of closed trades.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:51Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17236",
+  "files": [
+    "/en/code/download/17236/Altarius_RSI_Stohastic.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17236-altarius-rsi-stohastic",
+  "saved_files": [
+    "Altarius_RSI_Stohastic.mq5"
+  ]
+}

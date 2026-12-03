@@ -1,0 +1,18 @@
+{
+  "id": "18487",
+  "title": "Bullish and Bearish Engulfing",
+  "short_description": "The EA trades based on the \"Bullish and Bearish Engulfing\" pattern.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-08-10T12:34Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18487",
+  "files": [
+    "/en/code/download/18487/Bullish_and_Bearish_Engulfing.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18487-bullish-and-bearish-engulfing",
+  "saved_files": [
+    "Bullish_and_Bearish_Engulfing.mq5"
+  ]
+}

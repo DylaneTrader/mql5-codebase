@@ -1,0 +1,18 @@
+{
+  "id": "16027",
+  "title": "ZZ Fibo Trader",
+  "short_description": "The ZZ Fibo Trader is a simple illustration of the use of the Simple ZZ Fibo, which plots Fibonacci lines on long impulse waves of the ZigZag. In addition, the algorithm illustrates operation of the parabolic system for moving the stop loss.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-18T09:06Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16027",
+  "files": [
+    "/en/code/download/16027/ZZFiboTrader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16027-zz-fibo-trader",
+  "saved_files": [
+    "ZZFiboTrader.mq5"
+  ]
+}

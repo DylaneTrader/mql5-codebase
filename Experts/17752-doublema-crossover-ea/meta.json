@@ -1,0 +1,18 @@
+{
+  "id": "17752",
+  "title": "DoubleMA Crossover EA",
+  "short_description": "Trailing, pending orders. Signals of two indicators (Moving Average, MA). Trades only during a certain period of the day.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:24Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17752",
+  "files": [
+    "/en/code/download/17752/DoubleMA_Crossover_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17752-doublema-crossover-ea",
+  "saved_files": [
+    "DoubleMA_Crossover_EA.mq5"
+  ]
+}

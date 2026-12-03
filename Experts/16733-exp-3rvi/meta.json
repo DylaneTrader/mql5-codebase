@@ -1,0 +1,20 @@
+{
+  "id": "16733",
+  "title": "Exp_3RVI",
+  "short_description": "The trading system based on the three RVI oscillator signals from three different timeframes.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T16:54Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16733",
+  "files": [
+    "/en/code/download/16733/exp_3rvi.mq5",
+    "/en/code/download/16733/tradealgorithms.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16733-exp-3rvi",
+  "saved_files": [
+    "exp_3rvi.mq5",
+    "tradealgorithms.mqh"
+  ]
+}

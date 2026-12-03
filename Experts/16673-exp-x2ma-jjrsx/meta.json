@@ -1,0 +1,30 @@
+{
+  "id": "16673",
+  "title": "Exp_X2MA_JJRSX",
+  "short_description": "Exp_X2MA_JJRSX trend-following trading system is based on ColorX2MA and ColorJJRSX indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T16:43Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16673",
+  "files": [
+    "/en/code/download/16673/exp_x2ma_jjrsx.mq5",
+    "/en/code/download/16673/SmoothAlgorithms.mqh",
+    "/en/code/download/16673/TradeAlgorithms.mqh",
+    "/en/code/download/16673/ColorJJRSX.mq5",
+    "/en/code/download/16673/ColorJJRSX_HTF.mq5",
+    "/en/code/download/16673/ColorX2MA.mq5",
+    "/en/code/download/16673/ColorX2MA_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16673-exp-x2ma-jjrsx",
+  "saved_files": [
+    "exp_x2ma_jjrsx.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorJJRSX.mq5",
+    "ColorJJRSX_HTF.mq5",
+    "ColorX2MA.mq5",
+    "ColorX2MA_HTF.mq5"
+  ]
+}

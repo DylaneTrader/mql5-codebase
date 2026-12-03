@@ -1,0 +1,18 @@
+{
+  "id": "17841",
+  "title": "Steve Cartwright Trader Camel CCI MACD",
+  "short_description": "The EA uses two Moving Averages, one MACD and one CCI. OnTradeTransaction is used to receive position opening time.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:33Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17841",
+  "files": [
+    "/en/code/download/17841/Steve_Cartwright_Trader_Camel_CCI_MACD.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17841-steve-cartwright-trader-camel-cci-macd",
+  "saved_files": [
+    "Steve_Cartwright_Trader_Camel_CCI_MACD.mq5"
+  ]
+}

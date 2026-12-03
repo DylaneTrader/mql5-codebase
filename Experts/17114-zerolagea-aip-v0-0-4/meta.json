@@ -1,0 +1,20 @@
+{
+  "id": "17114",
+  "title": "ZeroLagEA-AIP v0.0.4",
+  "short_description": "Trading based on the ZeroLag MACD custom indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:29Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17114",
+  "files": [
+    "/en/code/download/17114/zerolag_macd.mq5",
+    "/en/code/download/17114/ZeroLagEA-AIP_v0_0_4.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17114-zerolagea-aip-v0-0-4",
+  "saved_files": [
+    "zerolag_macd.mq5",
+    "ZeroLagEA-AIP_v0_0_4.mq5"
+  ]
+}

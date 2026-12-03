@@ -1,0 +1,18 @@
+{
+  "id": "17476",
+  "title": "e-Smart_Trailing",
+  "short_description": "Modification of StopLoss of any positions. Trailing. Trailing.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T12:11Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17476",
+  "files": [
+    "/en/code/download/17476/e-Smart_Trailing.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17476-e-smart-trailing",
+  "saved_files": [
+    "e-Smart_Trailing.mq5"
+  ]
+}

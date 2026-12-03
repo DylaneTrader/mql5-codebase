@@ -1,0 +1,22 @@
+{
+  "id": "18749",
+  "title": "Exp_Omni_Trend",
+  "short_description": "A trading system based on the Omni_Trend indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-11-03T11:30Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18749",
+  "files": [
+    "/en/code/download/18749/Exp_Omni_Trend.mq5",
+    "/en/code/download/18749/TradeAlgorithms.mqh",
+    "/en/code/download/18749/Omni_Trend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18749-exp-omni-trend",
+  "saved_files": [
+    "Exp_Omni_Trend.mq5",
+    "TradeAlgorithms.mqh",
+    "Omni_Trend.mq5"
+  ]
+}

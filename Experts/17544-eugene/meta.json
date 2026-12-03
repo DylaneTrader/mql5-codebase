@@ -1,0 +1,18 @@
+{
+  "id": "17544",
+  "title": "Eugene",
+  "short_description": "Analysis of OHLC on 0, 1, 2 and 3 bars.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T12:31Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17544",
+  "files": [
+    "/en/code/download/17544/Eugene.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17544-eugene",
+  "saved_files": [
+    "Eugene.mq5"
+  ]
+}

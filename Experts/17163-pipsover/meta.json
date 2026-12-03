@@ -1,0 +1,18 @@
+{
+  "id": "17163",
+  "title": "Pipsover",
+  "short_description": "Pipsing Expert Advisor. It works based on the iChaikin (Chaikin Oscillator) and iMA (Moving Average, MA) indicators.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:34Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17163",
+  "files": [
+    "/en/code/download/17163/Pipsover.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17163-pipsover",
+  "saved_files": [
+    "Pipsover.mq5"
+  ]
+}

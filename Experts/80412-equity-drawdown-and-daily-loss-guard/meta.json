@@ -1,0 +1,19 @@
+{
+  "id": "80412",
+  "title": "Equity Drawdown and Daily Loss Guard",
+  "short_description": "Utility Expert Advisor that closes all open positions when equity falls a set percentage below its peak or when today's loss reaches a limit. It never opens trades.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-12-02T23:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80412",
+  "files": [
+    "/en/code/download/80412/EquityDrawdownGuard.mq5",
+    "/en/code/download/80412/cb5_EquityDrawdownGuard.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80412-equity-drawdown-and-daily-loss-guard",
+  "saved_files": [
+    "EquityDrawdownGuard.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "17849",
+  "title": "Trade on qualified RSI",
+  "short_description": "A trade strategy based on the RSI indicator. Checks if there is enough money before opening a position.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:35Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17849",
+  "files": [
+    "/en/code/download/17849/Trade_on_qualified_RSI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17849-trade-on-qualified-rsi",
+  "saved_files": [
+    "Trade_on_qualified_RSI.mq5"
+  ]
+}

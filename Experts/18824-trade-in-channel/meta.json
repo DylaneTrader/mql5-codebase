@@ -1,0 +1,18 @@
+{
+  "id": "18824",
+  "title": "Trade in Channel",
+  "short_description": "The Price Channel trading system.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T11:56Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18824",
+  "files": [
+    "/en/code/download/18824/Trade_in_Channel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18824-trade-in-channel",
+  "saved_files": [
+    "Trade_in_Channel.mq5"
+  ]
+}

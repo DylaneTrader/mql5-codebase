@@ -1,0 +1,18 @@
+{
+  "id": "16920",
+  "title": "Simplest Hedging EA ever",
+  "short_description": "Only for hedge accounts. Opening two opposite positions on a new bar.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T17:12Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16920",
+  "files": [
+    "/en/code/download/16920/Simplest_Hedging_EA_ever.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16920-simplest-hedging-ea-ever",
+  "saved_files": [
+    "Simplest_Hedging_EA_ever.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "17156",
+  "title": "Alligator",
+  "short_description": "Alligator - Expert Advisor for MetaTrader 5. Trading based on indicators: iAlligator (Alligator), iFractals (Fractals). Martingale.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:33Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17156",
+  "files": [
+    "/en/code/download/17156/Alligator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17156-alligator",
+  "saved_files": [
+    "Alligator.mq5"
+  ]
+}

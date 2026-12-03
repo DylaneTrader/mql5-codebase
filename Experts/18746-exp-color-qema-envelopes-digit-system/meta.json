@@ -1,0 +1,24 @@
+{
+  "id": "18746",
+  "title": "Exp_Color_QEMA_Envelopes_Digit_System",
+  "short_description": "A breakout trading system based on the signals of the Color_QEMA_Envelopes_Digit_System indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-11-03T11:30Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18746",
+  "files": [
+    "/en/code/download/18746/Exp_Color_QEMA_Envelopes_Digit_System.mq5",
+    "/en/code/download/18746/SmoothAlgorithms.mqh",
+    "/en/code/download/18746/TradeAlgorithms.mqh",
+    "/en/code/download/18746/Color_QEMA_Envelopes_Digit_System.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18746-exp-color-qema-envelopes-digit-system",
+  "saved_files": [
+    "Exp_Color_QEMA_Envelopes_Digit_System.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "Color_QEMA_Envelopes_Digit_System.mq5"
+  ]
+}

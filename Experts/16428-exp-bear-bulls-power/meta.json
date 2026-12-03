@@ -1,0 +1,24 @@
+{
+  "id": "16428",
+  "title": "Exp_Bear_Bulls_Power",
+  "short_description": "The Exp_Bear_Bulls_Power Expert Advisor is based on the Bear_Bulls_Power indicator color change.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-18T09:34Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16428",
+  "files": [
+    "/en/code/download/16428/Exp_Bear_Bulls_Power.mq5",
+    "/en/code/download/16428/SmoothAlgorithms.mqh",
+    "/en/code/download/16428/TradeAlgorithms.mqh",
+    "/en/code/download/16428/Bear_Bulls_Power.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16428-exp-bear-bulls-power",
+  "saved_files": [
+    "Exp_Bear_Bulls_Power.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "Bear_Bulls_Power.mq5"
+  ]
+}

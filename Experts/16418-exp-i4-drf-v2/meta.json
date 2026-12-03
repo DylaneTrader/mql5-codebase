@@ -1,0 +1,24 @@
+{
+  "id": "16418",
+  "title": "Exp_i4_DRF_v2",
+  "short_description": "The Exp_i4_DRF_v2 Expert Advisor is based on the i4_DRF_v2 indicator color change.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-18T09:33Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16418",
+  "files": [
+    "/en/code/download/16418/Exp_i4_DRF_v2.mq5",
+    "/en/code/download/16418/SmoothAlgorithms.mqh",
+    "/en/code/download/16418/TradeAlgorithms.mqh",
+    "/en/code/download/16418/i4_DRF_v2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16418-exp-i4-drf-v2",
+  "saved_files": [
+    "Exp_i4_DRF_v2.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "i4_DRF_v2.mq5"
+  ]
+}

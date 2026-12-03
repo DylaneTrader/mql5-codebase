@@ -1,0 +1,20 @@
+{
+  "id": "16811",
+  "title": "Exp_TimesDirection",
+  "short_description": "The Expert Advisor opens and closes positions at the predefined moments in time.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T16:58Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16811",
+  "files": [
+    "/en/code/download/16811/Exp_TimesDirection.mq5",
+    "/en/code/download/16811/TradeAlgorithms.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16811-exp-timesdirection",
+  "saved_files": [
+    "Exp_TimesDirection.mq5",
+    "TradeAlgorithms.mqh"
+  ]
+}

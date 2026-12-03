@@ -1,0 +1,18 @@
+{
+  "id": "80411",
+  "title": "Prop Firm Daily Profit Lock",
+  "short_description": "Daily Profit Lock is a free utility EA that protects a good trading day. Once today's profit hits your cap, it closes your trades, deletes pending orders and blocks new trades until the next day. You can set the cap as a fixed amount, a percent of balance, or a share of total profit, which suits prop-firm consistency rules. Dry run is on by default, so it only alerts until you're ready, and it never opens a trade itself.",
+  "author": "Keanu Robin Kyle Jetha Alexander",
+  "author_url": "https://www.mql5.com/en/users/kikas22090322",
+  "published": "2026-12-03T00:16Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80411",
+  "files": [
+    "/en/code/download/80411/DailyProfitLock.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80411-prop-firm-daily-profit-lock",
+  "saved_files": [
+    "DailyProfitLock.mq5"
+  ]
+}

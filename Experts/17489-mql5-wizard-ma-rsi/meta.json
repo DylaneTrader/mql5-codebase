@@ -1,0 +1,18 @@
+{
+  "id": "17489",
+  "title": "MQL5 Wizard MA RSI",
+  "short_description": "The \"MQL5 Wizard MA RSI\" Expert Advisor has been generated using the MQL5 Wizard based on the signals of the trend MA (Moving Average) indicator and of the RSI (Relative Strength Index) oscillator.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-03-02T12:12Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17489",
+  "files": [
+    "/en/code/download/17489/MQL5_Wizard_MA_RSI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17489-mql5-wizard-ma-rsi",
+  "saved_files": [
+    "MQL5_Wizard_MA_RSI.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "17428",
+  "title": "MARE5.1",
+  "short_description": "The MARE5.1 Expert Advisor is very easy to use. It uses the values of two Moving Averages (SMA) at the close of 0th, 2nd and 5th bar. The EA is configured to work on the M1 timeframe.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T11:50Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17428",
+  "files": [
+    "/en/code/download/17428/MARE5_1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17428-mare5-1",
+  "saved_files": [
+    "MARE5_1.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "16814",
+  "title": "DVD Level",
+  "short_description": "The Expert Advisor opens trades when the price approaches an integer cent, for example, 1.39, 1.40 or 1.41.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T16:58Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16814",
+  "files": [
+    "/en/code/download/16814/DVD_Level.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16814-dvd-level",
+  "saved_files": [
+    "DVD_Level.mq5"
+  ]
+}

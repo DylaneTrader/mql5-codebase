@@ -1,0 +1,18 @@
+{
+  "id": "18153",
+  "title": "Piano",
+  "short_description": "Shows an appropriate value for the last three bars on each timeframe: \"1\" if the bar is bullish, and \"0\" if the bar is bearish.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-05-29T15:46Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18153",
+  "files": [
+    "/en/code/download/18153/Piano.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18153-piano",
+  "saved_files": [
+    "Piano.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "16787",
+  "title": "OpenTicks",
+  "short_description": "Non-indicator system based on the analysis of the four previous bars. Implemented partial closing.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T16:57Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16787",
+  "files": [
+    "/en/code/download/16787/PartialClosing.mqh",
+    "/en/code/download/16787/OpenTicks.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16787-openticks",
+  "saved_files": [
+    "PartialClosing.mqh",
+    "OpenTicks.mq5"
+  ]
+}

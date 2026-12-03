@@ -1,0 +1,18 @@
+{
+  "id": "18024",
+  "title": "Breakdown signaling",
+  "short_description": "A semi-automated Expert Advisor which signals of breakouts of specified horizontal levels.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-05-29T14:09Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18024",
+  "files": [
+    "/en/code/download/18024/exp_breakout_signals.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18024-breakdown-signaling",
+  "saved_files": [
+    "exp_breakout_signals.mq5"
+  ]
+}

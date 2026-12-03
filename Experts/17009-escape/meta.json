@@ -1,0 +1,18 @@
+{
+  "id": "17009",
+  "title": "escape",
+  "short_description": "The Expert Advisor trades based on two iMA: iMA(5) and iMA(4) on the M5 timeframe.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:14Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17009",
+  "files": [
+    "/en/code/download/17009/escape.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17009-escape",
+  "saved_files": [
+    "escape.mq5"
+  ]
+}

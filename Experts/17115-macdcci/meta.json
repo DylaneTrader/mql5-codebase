@@ -1,0 +1,18 @@
+{
+  "id": "17115",
+  "title": "MACDCCI",
+  "short_description": "Works based on two indicators: iCCI (Commodity Channel Index, CCI) and iMACD (Moving Average Convergence/Divergence, MACD). OnTradeTransaction().",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:29Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17115",
+  "files": [
+    "/en/code/download/17115/MACDCCI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17115-macdcci",
+  "saved_files": [
+    "MACDCCI.mq5"
+  ]
+}

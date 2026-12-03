@@ -1,0 +1,18 @@
+{
+  "id": "17341",
+  "title": "up3x1_premium_v2M",
+  "short_description": "Two iMAs on the current period and one on PERIOD_D1.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T10:57Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17341",
+  "files": [
+    "/en/code/download/17341/up3x1_premium_v2M.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17341-up3x1-premium-v2m",
+  "saved_files": [
+    "up3x1_premium_v2M.mq5"
+  ]
+}

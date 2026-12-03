@@ -1,0 +1,18 @@
+{
+  "id": "18294",
+  "title": "cheduecoglioni",
+  "short_description": "The EA waits for a TP or SL to trigger, and then opens a position in the opposite direction. It checks if there is enough money before sending a trade request. OnTradeTransaction.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-08-10T09:48Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18294",
+  "files": [
+    "/en/code/download/18294/cheduecoglioni.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18294-cheduecoglioni",
+  "saved_files": [
+    "cheduecoglioni.mq5"
+  ]
+}

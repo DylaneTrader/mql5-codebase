@@ -1,0 +1,24 @@
+{
+  "id": "16993",
+  "title": "Exp_Zonal_Trading",
+  "short_description": "The Expert Advisor which uses the AO and AC indicators in its operation, which were proposed by the Bill Williams.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-26T09:09Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16993",
+  "files": [
+    "/en/code/download/16993/Exp_Zonal_Trading.mq5",
+    "/en/code/download/16993/TradeAlgorithms.mqh",
+    "/en/code/download/16993/AC_HTF.mq5",
+    "/en/code/download/16993/AO_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16993-exp-zonal-trading",
+  "saved_files": [
+    "Exp_Zonal_Trading.mq5",
+    "TradeAlgorithms.mqh",
+    "AC_HTF.mq5",
+    "AO_HTF.mq5"
+  ]
+}

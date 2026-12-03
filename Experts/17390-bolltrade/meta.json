@@ -1,0 +1,18 @@
+{
+  "id": "17390",
+  "title": "BollTrade",
+  "short_description": "Trading based on the Bollinger Bands indicator. Chart time-frame M30 and higher.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T11:30Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17390",
+  "files": [
+    "/en/code/download/17390/BollTrade.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17390-bolltrade",
+  "saved_files": [
+    "BollTrade.mq5"
+  ]
+}

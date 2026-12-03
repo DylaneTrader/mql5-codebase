@@ -1,0 +1,18 @@
+{
+  "id": "16727",
+  "title": "Artificial Intelligence",
+  "short_description": "The Expert Advisor using artificial intelligence - a single-layer neural network. The \"Perceptron\" is used for identification of the quotes movement direction. Both iAC indicator and CopyTime calls are used.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T16:53Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16727",
+  "files": [
+    "/en/code/download/16727/Artificial_Intelligence.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16727-artificial-intelligence",
+  "saved_files": [
+    "Artificial_Intelligence.mq5"
+  ]
+}

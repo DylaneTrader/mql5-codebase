@@ -1,0 +1,18 @@
+{
+  "id": "17079",
+  "title": "Universum 3.0",
+  "short_description": "Increasing the lot after a losing trade. Entry signals are based on the DeMarker indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:24Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17079",
+  "files": [
+    "/en/code/download/17079/Universum_3_0.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17079-universum-3-0",
+  "saved_files": [
+    "Universum_3_0.mq5"
+  ]
+}

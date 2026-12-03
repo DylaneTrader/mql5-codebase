@@ -1,0 +1,18 @@
+{
+  "id": "17528",
+  "title": "EA High and Low last 24 hours",
+  "short_description": "An example of receiving the High and Low prices of bars over the past 24 hours.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-03-02T12:21Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17528",
+  "files": [
+    "/en/code/download/17528/EA_High_and_Low_last_24_hours.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17528-ea-high-and-low-last-24-hours",
+  "saved_files": [
+    "EA_High_and_Low_last_24_hours.mq5"
+  ]
+}

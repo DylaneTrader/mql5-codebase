@@ -1,0 +1,18 @@
+{
+  "id": "16967",
+  "title": "Expert MACD EURUSD 1 Hour",
+  "short_description": "Works based on the iMACD (MACD) indicators",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:07Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16967",
+  "files": [
+    "/en/code/download/16967/Expert_MACD_EURUSD_1_Hour.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16967-expert-macd-eurusd-1-hour",
+  "saved_files": [
+    "Expert_MACD_EURUSD_1_Hour.mq5"
+  ]
+}

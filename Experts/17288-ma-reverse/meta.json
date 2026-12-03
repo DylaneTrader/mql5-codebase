@@ -1,0 +1,18 @@
+{
+  "id": "17288",
+  "title": "MA Reverse",
+  "short_description": "Trading by Moving Average. Checking for sufficiency of funds.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T10:00Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17288",
+  "files": [
+    "/en/code/download/17288/MA_Reverse.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17288-ma-reverse",
+  "saved_files": [
+    "MA_Reverse.mq5"
+  ]
+}

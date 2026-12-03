@@ -1,0 +1,22 @@
+{
+  "id": "16081",
+  "title": "Exp_CandlesticksBW",
+  "short_description": "The Exp_CandlesticksBW Expert Advisor based on signals of the CandlesticksBW indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-10-10T15:47Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16081",
+  "files": [
+    "/en/code/download/16081/Exp_CandlesticksBW.mq5",
+    "/en/code/download/16081/TradeAlgorithms.mqh",
+    "/en/code/download/16081/CandlesticksBW.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16081-exp-candlesticksbw",
+  "saved_files": [
+    "Exp_CandlesticksBW.mq5",
+    "TradeAlgorithms.mqh",
+    "CandlesticksBW.mq5"
+  ]
+}

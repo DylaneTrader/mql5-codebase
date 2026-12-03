@@ -1,0 +1,20 @@
+{
+  "id": "16732",
+  "title": "Exp_3STO",
+  "short_description": "The trading system based on the three Stochastics signals from three different timeframes.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T16:54Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16732",
+  "files": [
+    "/en/code/download/16732/exp_3sto.mq5",
+    "/en/code/download/16732/TradeAlgorithms.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16732-exp-3sto",
+  "saved_files": [
+    "exp_3sto.mq5",
+    "TradeAlgorithms.mqh"
+  ]
+}

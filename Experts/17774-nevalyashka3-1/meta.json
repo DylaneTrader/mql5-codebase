@@ -1,0 +1,18 @@
+{
+  "id": "17774",
+  "title": "Nevalyashka3_1",
+  "short_description": "The \"Nevalyashka\" Expert Advisor.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:26Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17774",
+  "files": [
+    "/en/code/download/17774/Nevalyashka3_1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17774-nevalyashka3-1",
+  "saved_files": [
+    "Nevalyashka3_1.mq5"
+  ]
+}

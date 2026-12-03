@@ -1,0 +1,18 @@
+{
+  "id": "16741",
+  "title": "RobotPowerM5 meta4V12",
+  "short_description": "Analyzing iBullsPower and iBearsPower indicators on the first bar.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T16:55Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16741",
+  "files": [
+    "/en/code/download/16741/RobotPowerM5_meta4V12.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16741-robotpowerm5-meta4v12",
+  "saved_files": [
+    "RobotPowerM5_meta4V12.mq5"
+  ]
+}

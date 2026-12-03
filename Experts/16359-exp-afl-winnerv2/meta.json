@@ -1,0 +1,24 @@
+{
+  "id": "16359",
+  "title": "Exp_AFL_WinnerV2",
+  "short_description": "The Exp_AFL_WinnerV2 Expert Advisor that uses the AFL_WinnerV2 indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-18T09:25Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16359",
+  "files": [
+    "/en/code/download/16359/Exp_AFL_WinnerV2.mq5",
+    "/en/code/download/16359/SmoothAlgorithms.mqh",
+    "/en/code/download/16359/TradeAlgorithms.mqh",
+    "/en/code/download/16359/AFL_WinnerV2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16359-exp-afl-winnerv2",
+  "saved_files": [
+    "Exp_AFL_WinnerV2.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "AFL_WinnerV2.mq5"
+  ]
+}

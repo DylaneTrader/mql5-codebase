@@ -1,0 +1,18 @@
+{
+  "id": "16995",
+  "title": "The MasterMind",
+  "short_description": "The Expert Advisor uses the iStochastic (Stochastic) Oscillator, iWPR (Larry Williams' Percent Range) indicators.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:10Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16995",
+  "files": [
+    "/en/code/download/16995/The_MasterMind.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16995-the-mastermind",
+  "saved_files": [
+    "The_MasterMind.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "16561",
+  "title": "Exp_MFI_Slowdown",
+  "short_description": "Trading system based on the signals of the MFI_Slowdown indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-18T10:08Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16561",
+  "files": [
+    "/en/code/download/16561/Exp_MFI_Slowdown.mq5",
+    "/en/code/download/16561/TradeAlgorithms.mqh",
+    "/en/code/download/16561/MFI_Slowdown.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16561-exp-mfi-slowdown",
+  "saved_files": [
+    "Exp_MFI_Slowdown.mq5",
+    "TradeAlgorithms.mqh",
+    "MFI_Slowdown.mq5"
+  ]
+}

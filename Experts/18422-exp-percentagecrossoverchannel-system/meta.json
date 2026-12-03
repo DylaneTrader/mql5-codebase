@@ -1,0 +1,22 @@
+{
+  "id": "18422",
+  "title": "Exp_PercentageCrossoverChannel_System",
+  "short_description": "The trading system is based on the PercentageCrossoverChannel_System indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-08-10T10:28Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18422",
+  "files": [
+    "/en/code/download/18422/Exp_PercentageCrossoverChannel_System.mq5",
+    "/en/code/download/18422/TradeAlgorithms.mqh",
+    "/en/code/download/18422/PercentageCrossoverChannel_System.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18422-exp-percentagecrossoverchannel-system",
+  "saved_files": [
+    "Exp_PercentageCrossoverChannel_System.mq5",
+    "TradeAlgorithms.mqh",
+    "PercentageCrossoverChannel_System.mq5"
+  ]
+}

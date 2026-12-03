@@ -1,0 +1,18 @@
+{
+  "id": "17773",
+  "title": "MACD",
+  "short_description": "The implementation of the MACD pattern \"Trend continuation\".",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:26Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17773",
+  "files": [
+    "/en/code/download/17773/MACD.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17773-macd",
+  "saved_files": [
+    "MACD.mq5"
+  ]
+}

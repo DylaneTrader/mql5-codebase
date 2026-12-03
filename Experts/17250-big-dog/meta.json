@@ -1,0 +1,18 @@
+{
+  "id": "17250",
+  "title": "BIG DOG",
+  "short_description": "The EA places pending stop orders BUY_STOP and SELL_STOP.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:54Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17250",
+  "files": [
+    "/en/code/download/17250/BIG_DOG.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17250-big-dog",
+  "saved_files": [
+    "BIG_DOG.mq5"
+  ]
+}

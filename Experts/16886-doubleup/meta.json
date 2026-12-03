@@ -1,0 +1,18 @@
+{
+  "id": "16886",
+  "title": "DoubleUp с изгибом",
+  "short_description": "The Expert Advisor works comparing iCCI and iMACD indicators.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T17:09Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16886",
+  "files": [
+    "/en/code/download/16886/DoubleUp2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16886-doubleup",
+  "saved_files": [
+    "DoubleUp2.mq5"
+  ]
+}

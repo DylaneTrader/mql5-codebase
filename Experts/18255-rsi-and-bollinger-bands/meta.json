@@ -1,0 +1,18 @@
+{
+  "id": "18255",
+  "title": "RSI and Bollinger Bands",
+  "short_description": "A trading strategy based on RSI and Bollinger Bands.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-05-29T16:13Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18255",
+  "files": [
+    "/en/code/download/18255/RSI_and_Bollinger_Bands.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18255-rsi-and-bollinger-bands",
+  "saved_files": [
+    "RSI_and_Bollinger_Bands.mq5"
+  ]
+}

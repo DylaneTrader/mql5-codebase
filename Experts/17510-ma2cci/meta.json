@@ -1,0 +1,18 @@
+{
+  "id": "17510",
+  "title": "MA2CCI",
+  "short_description": "The trading strategy uses two MA indicators, one ATR and one CCI.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T12:14Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17510",
+  "files": [
+    "/en/code/download/17510/MA2CCI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17510-ma2cci",
+  "saved_files": [
+    "MA2CCI.mq5"
+  ]
+}

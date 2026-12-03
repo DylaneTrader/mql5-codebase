@@ -1,0 +1,18 @@
+{
+  "id": "19046",
+  "title": "Burg Extrapolator",
+  "short_description": "The Expert Advisor uses Burg's method for linear prediction.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:30Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/19046",
+  "files": [
+    "/en/code/download/19046/Burg_Extrapolator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/19046-burg-extrapolator",
+  "saved_files": [
+    "Burg_Extrapolator.mq5"
+  ]
+}

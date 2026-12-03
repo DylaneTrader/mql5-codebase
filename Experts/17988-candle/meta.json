@@ -1,0 +1,18 @@
+{
+  "id": "17988",
+  "title": "Candle",
+  "short_description": "Trades based on the previous candlestick.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-05-29T13:57Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17988",
+  "files": [
+    "/en/code/download/17988/Candle.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17988-candle",
+  "saved_files": [
+    "Candle.mq5"
+  ]
+}

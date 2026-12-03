@@ -1,0 +1,18 @@
+{
+  "id": "18710",
+  "title": "Get_Rich_or_Die_Trying_GBP",
+  "short_description": "Trades on PERIOD_M1 (M1). Calculates bullish and bearish candlesticks.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-08-10T12:56Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18710",
+  "files": [
+    "/en/code/download/18710/Get_Rich_or_Die_Trying_GBP.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18710-get-rich-or-die-trying-gbp",
+  "saved_files": [
+    "Get_Rich_or_Die_Trying_GBP.mq5"
+  ]
+}

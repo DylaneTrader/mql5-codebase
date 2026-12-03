@@ -1,0 +1,24 @@
+{
+  "id": "17713",
+  "title": "Exp_ICHI_OSC",
+  "short_description": "Trading system based on the signals of the ICHI_OSC indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-03-22T16:22Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17713",
+  "files": [
+    "/en/code/download/17713/Exp_ICHI_OSC.mq5",
+    "/en/code/download/17713/SmoothAlgorithms.mqh",
+    "/en/code/download/17713/TradeAlgorithms.mqh",
+    "/en/code/download/17713/ICHI_OSC.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17713-exp-ichi-osc",
+  "saved_files": [
+    "Exp_ICHI_OSC.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ICHI_OSC.mq5"
+  ]
+}

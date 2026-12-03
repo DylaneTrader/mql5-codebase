@@ -1,0 +1,18 @@
+{
+  "id": "18507",
+  "title": "EveningStar",
+  "short_description": "The EveningStar Expert Advisor trades the \"Evening Star\" pattern. Lot is calculated based on the risk value as a percentage of free margin.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-08-10T12:38Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18507",
+  "files": [
+    "/en/code/download/18507/EveningStar.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18507-eveningstar",
+  "saved_files": [
+    "EveningStar.mq5"
+  ]
+}

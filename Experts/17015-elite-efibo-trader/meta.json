@@ -1,0 +1,18 @@
+{
+  "id": "17015",
+  "title": "Elite eFibo Trader",
+  "short_description": "Grid with a constant step. Grid lot sizes based on Fibonacci.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:14Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17015",
+  "files": [
+    "/en/code/download/17015/Elite_eFibo_Trader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17015-elite-efibo-trader",
+  "saved_files": [
+    "Elite_eFibo_Trader.mq5"
+  ]
+}

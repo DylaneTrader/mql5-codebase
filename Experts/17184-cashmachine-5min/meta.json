@@ -1,0 +1,18 @@
+{
+  "id": "17184",
+  "title": "CashMachine 5min",
+  "short_description": "The Expert Advisor uses the iDeMarker (DeMarker, DeM) and iStochastic (Stochastic Oscillator) indicators. Three virtual levels to protect profit.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:35Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17184",
+  "files": [
+    "/en/code/download/17184/CashMachine_5min.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17184-cashmachine-5min",
+  "saved_files": [
+    "CashMachine_5min.mq5"
+  ]
+}

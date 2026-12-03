@@ -1,0 +1,22 @@
+{
+  "id": "18323",
+  "title": "Exp_PercentageCrossover",
+  "short_description": "The Exp_PercentageCrossover Expert Advisor is based on the change of the PercentageCrossover color, and provides the possibility to set a strict trading time interval.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-08-10T09:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18323",
+  "files": [
+    "/en/code/download/18323/Exp_PercentageCrossover.mq5",
+    "/en/code/download/18323/TradeAlgorithms.mqh",
+    "/en/code/download/18323/PercentageCrossover.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18323-exp-percentagecrossover",
+  "saved_files": [
+    "Exp_PercentageCrossover.mq5",
+    "TradeAlgorithms.mqh",
+    "PercentageCrossover.mq5"
+  ]
+}

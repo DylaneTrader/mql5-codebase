@@ -1,0 +1,18 @@
+{
+  "id": "16851",
+  "title": "Fibo iSAR",
+  "short_description": "The Expert Advisor uses Fibo levels and iSAR indicator - Parabolic Stop and Reverse system. Trading is performed using BuyLimit and SellLimit orders.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T17:01Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16851",
+  "files": [
+    "/en/code/download/16851/Fibo_iSAR.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16851-fibo-isar",
+  "saved_files": [
+    "Fibo_iSAR.mq5"
+  ]
+}

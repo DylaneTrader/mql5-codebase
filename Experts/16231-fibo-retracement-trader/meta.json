@@ -1,0 +1,18 @@
+{
+  "id": "16231",
+  "title": "Fibo Retracement Trader",
+  "short_description": "The Expert Advisor plots a Fibonacci based on the standard ZigZag indicator and traded rectracements from all levels. The levels are fixed and cannot be customized by the user.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-18T09:12Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16231",
+  "files": [
+    "/en/code/download/16231/fibonacciretracement.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16231-fibo-retracement-trader",
+  "saved_files": [
+    "fibonacciretracement.mq5"
+  ]
+}

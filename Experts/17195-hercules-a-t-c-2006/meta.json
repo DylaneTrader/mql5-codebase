@@ -1,0 +1,18 @@
+{
+  "id": "17195",
+  "title": "Hercules A.T.C. 2006",
+  "short_description": "The Expert Advisor trades moving average breakouts. It uses the following indicators: two iMAs (Moving Average, MA), iRSI(Relative Strength Index, RSI) and two iEnvelopes (Envelopes).",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:44Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17195",
+  "files": [
+    "/en/code/download/17195/Hercules_A_T_C.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17195-hercules-a-t-c-2006",
+  "saved_files": [
+    "Hercules_A_T_C.mq5"
+  ]
+}

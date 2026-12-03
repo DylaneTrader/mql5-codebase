@@ -1,0 +1,24 @@
+{
+  "id": "16981",
+  "title": "Exp_ColorZerolagMomentum_X2",
+  "short_description": "The Exp_ColorZerolagMomentum_X2 trend trading system based on the signals from two ColorZerolagMomentum indicators.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-26T09:08Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16981",
+  "files": [
+    "/en/code/download/16981/Exp_ColorZerolagMomentum_X2.mq5",
+    "/en/code/download/16981/TradeAlgorithms.mqh",
+    "/en/code/download/16981/ColorZerolagMomentum.mq5",
+    "/en/code/download/16981/ColorZerolagMomentum_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16981-exp-colorzerolagmomentum-x2",
+  "saved_files": [
+    "Exp_ColorZerolagMomentum_X2.mq5",
+    "TradeAlgorithms.mqh",
+    "ColorZerolagMomentum.mq5",
+    "ColorZerolagMomentum_HTF.mq5"
+  ]
+}

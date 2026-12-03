@@ -1,0 +1,18 @@
+{
+  "id": "17038",
+  "title": "TREND_alexcud v_2",
+  "short_description": "The EA uses 15 IMA indicators and two iAC indicators.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:17Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17038",
+  "files": [
+    "/en/code/download/17038/TREND_alexcud_v_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17038-trend-alexcud-v-2",
+  "saved_files": [
+    "TREND_alexcud_v_2.mq5"
+  ]
+}

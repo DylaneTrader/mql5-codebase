@@ -1,0 +1,22 @@
+{
+  "id": "16615",
+  "title": "Exp_Trigger_Line",
+  "short_description": "The Exp_Trigger_Line Expert Advisor based on signals of the Trigger_Line indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T16:39Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16615",
+  "files": [
+    "/en/code/download/16615/Exp_Trigger_Line.mq5",
+    "/en/code/download/16615/TradeAlgorithms.mqh",
+    "/en/code/download/16615/Trigger_Line.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16615-exp-trigger-line",
+  "saved_files": [
+    "Exp_Trigger_Line.mq5",
+    "TradeAlgorithms.mqh",
+    "Trigger_Line.mq5"
+  ]
+}

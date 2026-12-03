@@ -1,0 +1,18 @@
+{
+  "id": "17417",
+  "title": "Time sync FORTS",
+  "short_description": "The Expert Advisor synchronizes the local computer time in the interval from 9:50 to 9:59 (before the beginning of the morning session) with the MetaTrader 5 FORTS server time.",
+  "author": "prostotrader",
+  "author_url": "https://www.mql5.com/en/users/prostotrader",
+  "published": "2017-03-02T11:41Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17417",
+  "files": [
+    "/en/code/download/17417/Time_sync_forts.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17417-time-sync-forts",
+  "saved_files": [
+    "Time_sync_forts.mq5"
+  ]
+}

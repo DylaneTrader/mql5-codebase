@@ -1,0 +1,18 @@
+{
+  "id": "17080",
+  "title": "MACD signal",
+  "short_description": "The Expert Advisor uses signals from the indicators: ATR, MACD.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:25Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17080",
+  "files": [
+    "/en/code/download/17080/MACD_signal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17080-macd-signal",
+  "saved_files": [
+    "MACD_signal.mq5"
+  ]
+}

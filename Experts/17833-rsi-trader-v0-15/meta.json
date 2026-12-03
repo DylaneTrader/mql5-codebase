@@ -1,0 +1,18 @@
+{
+  "id": "17833",
+  "title": "RSI trader v0.15",
+  "short_description": "Averaging of values (RSI) using MovingAverages.mqh. Two MA indicators.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:31Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17833",
+  "files": [
+    "/en/code/download/17833/RSI_trader_v0_15.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17833-rsi-trader-v0-15",
+  "saved_files": [
+    "RSI_trader_v0_15.mq5"
+  ]
+}

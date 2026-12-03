@@ -1,0 +1,18 @@
+{
+  "id": "16983",
+  "title": "Stoch",
+  "short_description": "Trades using the pending Sell Limit and Buy Limit orders. Removes all orders and closes positions at 23:59.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:09Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16983",
+  "files": [
+    "/en/code/download/16983/Stoch.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16983-stoch",
+  "saved_files": [
+    "Stoch.mq5"
+  ]
+}

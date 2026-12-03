@@ -1,0 +1,18 @@
+{
+  "id": "18663",
+  "title": "RabbitM2",
+  "short_description": "The EA uses the following indicators: CCI, fast and slow MA, Larry Williams' WPR.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-08-10T12:53Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18663",
+  "files": [
+    "/en/code/download/18663/RabbitM2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18663-rabbitm2",
+  "saved_files": [
+    "RabbitM2.mq5"
+  ]
+}

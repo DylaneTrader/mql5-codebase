@@ -1,0 +1,18 @@
+{
+  "id": "18704",
+  "title": "EURUSD breakout",
+  "short_description": "The EA trades during two trading sessions, starting at the specified session beginning time. Stop Loss. Take Profit.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-08-10T12:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18704",
+  "files": [
+    "/en/code/download/18704/EURUSD_breakout.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18704-eurusd-breakout",
+  "saved_files": [
+    "EURUSD_breakout.mq5"
+  ]
+}

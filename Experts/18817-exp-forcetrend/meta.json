@@ -1,0 +1,22 @@
+{
+  "id": "18817",
+  "title": "Exp_ForceTrend",
+  "short_description": "A trading system based on the ForceTrend indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-11-03T11:55Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18817",
+  "files": [
+    "/en/code/download/18817/Exp_ForceTrend.mq5",
+    "/en/code/download/18817/TradeAlgorithms.mqh",
+    "/en/code/download/18817/ForceTrend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18817-exp-forcetrend",
+  "saved_files": [
+    "Exp_ForceTrend.mq5",
+    "TradeAlgorithms.mqh",
+    "ForceTrend.mq5"
+  ]
+}

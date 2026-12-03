@@ -1,0 +1,18 @@
+{
+  "id": "16396",
+  "title": "TralingLine",
+  "short_description": "Virtual Stop Loss or Trailing Stop.",
+  "author": "Alexey Viktorov",
+  "author_url": "https://www.mql5.com/en/users/alexeyvik",
+  "published": "2017-01-18T09:29Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16396",
+  "files": [
+    "/en/code/download/16396/TralingLine.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16396-tralingline",
+  "saved_files": [
+    "TralingLine.mq5"
+  ]
+}

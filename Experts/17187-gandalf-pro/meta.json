@@ -1,0 +1,18 @@
+{
+  "id": "17187",
+  "title": "Gandalf_PRO",
+  "short_description": "The creation of the Expert Advisor stems from the topic \"Neural networks - where to start studying them\".",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:42Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17187",
+  "files": [
+    "/en/code/download/17187/Gandalf_PRO.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17187-gandalf-pro",
+  "saved_files": [
+    "Gandalf_PRO.mq5"
+  ]
+}

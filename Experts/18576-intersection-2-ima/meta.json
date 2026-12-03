@@ -1,0 +1,18 @@
+{
+  "id": "18576",
+  "title": "Intersection 2 iMA",
+  "short_description": "A simple system based on the crossover of two MAs.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-08-10T12:46Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18576",
+  "files": [
+    "/en/code/download/18576/Intersection_2_iMA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18576-intersection-2-ima",
+  "saved_files": [
+    "Intersection_2_iMA.mq5"
+  ]
+}

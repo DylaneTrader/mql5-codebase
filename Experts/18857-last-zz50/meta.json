@@ -1,0 +1,18 @@
+{
+  "id": "18857",
+  "title": "Last ZZ50",
+  "short_description": "The strategy is based on the ZigZag indicator and pending orders.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-11-03T12:22Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18857",
+  "files": [
+    "/en/code/download/18857/Last_ZZ50.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18857-last-zz50",
+  "saved_files": [
+    "Last_ZZ50.mq5"
+  ]
+}

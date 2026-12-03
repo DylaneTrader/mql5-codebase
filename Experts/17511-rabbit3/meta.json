@@ -1,0 +1,18 @@
+{
+  "id": "17511",
+  "title": "Rabbit3",
+  "short_description": "The strategy uses two indicators Moving Average, MA with different periods, Commodity Channel Index, CCI and Williams Percent Range, %R.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T12:15Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17511",
+  "files": [
+    "/en/code/download/17511/Rabbit3.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17511-rabbit3",
+  "saved_files": [
+    "Rabbit3.mq5"
+  ]
+}

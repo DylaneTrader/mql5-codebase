@@ -1,0 +1,24 @@
+{
+  "id": "17529",
+  "title": "Exp_WeightOscillator_Direct",
+  "short_description": "The trading system is based on direction changes of the wighted oscillator WeightOscillator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-03-02T12:22Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17529",
+  "files": [
+    "/en/code/download/17529/Exp_WeightOscillator_Direct.mq5",
+    "/en/code/download/17529/TradeAlgorithms.mqh",
+    "/en/code/download/17529/WeightOscillator.mq5",
+    "/en/code/download/17529/WeightOscillator_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17529-exp-weightoscillator-direct",
+  "saved_files": [
+    "Exp_WeightOscillator_Direct.mq5",
+    "TradeAlgorithms.mqh",
+    "WeightOscillator.mq5",
+    "WeightOscillator_HTF.mq5"
+  ]
+}

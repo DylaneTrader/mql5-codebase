@@ -1,0 +1,18 @@
+{
+  "id": "17162",
+  "title": "WOC.0.1.2",
+  "short_description": "The Expert Advisor searches for movements without rollbacks (analysis of ticks).",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:34Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17162",
+  "files": [
+    "/en/code/download/17162/WOC_0_1_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17162-woc-0-1-2",
+  "saved_files": [
+    "WOC_0_1_2.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "18783",
+  "title": "Exp_AFStar",
+  "short_description": "A trading system based on the AFStar indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-11-03T11:47Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18783",
+  "files": [
+    "/en/code/download/18783/Exp_AFStar.mq5",
+    "/en/code/download/18783/TradeAlgorithms.mqh",
+    "/en/code/download/18783/AFStar.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18783-exp-afstar",
+  "saved_files": [
+    "Exp_AFStar.mq5",
+    "TradeAlgorithms.mqh",
+    "AFStar.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "18671",
+  "title": "Expert_RSI_Stochastic_MA",
+  "short_description": "The Expert Advisor uses three indicators: MA(150), RSI(3) with levels 80 and 20, Stochastic(6, 3, 3) with levels 70 and 30.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-08-10T12:54Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18671",
+  "files": [
+    "/en/code/download/18671/Expert_RSI_Stochastic_MA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18671-expert-rsi-stochastic-ma",
+  "saved_files": [
+    "Expert_RSI_Stochastic_MA.mq5"
+  ]
+}

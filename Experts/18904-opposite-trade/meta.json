@@ -1,0 +1,18 @@
+{
+  "id": "18904",
+  "title": "Opposite trade",
+  "short_description": "Opening a position opposite to the closed one. Trades are processed in the OnTradeTransaction function.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-11-03T12:25Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18904",
+  "files": [
+    "/en/code/download/18904/Opposite_trade.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18904-opposite-trade",
+  "saved_files": [
+    "Opposite_trade.mq5"
+  ]
+}

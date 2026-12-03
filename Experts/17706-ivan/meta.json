@@ -1,0 +1,18 @@
+{
+  "id": "17706",
+  "title": "Ivan",
+  "short_description": "Lot calculation based on the risk value as a percentage of free margin.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-03-22T16:20Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17706",
+  "files": [
+    "/en/code/download/17706/Ivan.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17706-ivan",
+  "saved_files": [
+    "Ivan.mq5"
+  ]
+}

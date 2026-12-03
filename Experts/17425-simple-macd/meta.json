@@ -1,0 +1,18 @@
+{
+  "id": "17425",
+  "title": "Simple MACD",
+  "short_description": "Trading on a new bar only. The rules are simple: if MAIN_LINE MACD (1) > MAIN_LINE MACD (2) -> Buy, if MAIN_LINE MACD (1) < MAIN_LINE MACD (2) -> Sell\". When a signal opposite to open positions is received, close all positions.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-03-02T11:49Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17425",
+  "files": [
+    "/en/code/download/17425/Simple_MACD.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17425-simple-macd",
+  "saved_files": [
+    "Simple_MACD.mq5"
+  ]
+}

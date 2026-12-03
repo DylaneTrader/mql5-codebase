@@ -1,0 +1,18 @@
+{
+  "id": "18841",
+  "title": "Nevalyashka",
+  "short_description": "We open a new position opposite to the previous one. Inputs only contain Stop loss, Take Profit and the minimum lot.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:21Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18841",
+  "files": [
+    "/en/code/download/18841/Nevalyashka.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18841-nevalyashka",
+  "saved_files": [
+    "Nevalyashka.mq5"
+  ]
+}

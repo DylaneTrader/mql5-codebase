@@ -1,0 +1,18 @@
+{
+  "id": "17766",
+  "title": "MultiHedg_1",
+  "short_description": "A multi-currency Expert Advisor that opens a market position at the user defined time.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:26Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17766",
+  "files": [
+    "/en/code/download/17766/MultiHedg_1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17766-multihedg-1",
+  "saved_files": [
+    "MultiHedg_1.mq5"
+  ]
+}

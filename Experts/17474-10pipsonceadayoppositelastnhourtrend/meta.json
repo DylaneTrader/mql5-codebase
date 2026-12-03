@@ -1,0 +1,18 @@
+{
+  "id": "17474",
+  "title": "10pipsOnceADayOppositeLastNHourTrend",
+  "short_description": "10 pips per day opposite to the \"yesterday's trend\".",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T12:11Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17474",
+  "files": [
+    "/en/code/download/17474/10pipsOnceADayOppositeLastNHourTrend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17474-10pipsonceadayoppositelastnhourtrend",
+  "saved_files": [
+    "10pipsOnceADayOppositeLastNHourTrend.mq5"
+  ]
+}

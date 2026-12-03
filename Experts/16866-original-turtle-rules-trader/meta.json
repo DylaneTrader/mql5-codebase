@@ -1,0 +1,18 @@
+{
+  "id": "16866",
+  "title": "Original Turtle Rules Trader",
+  "short_description": "Original Turtle Rule Trader Expert Advisor implements a trading system described in the book \"The Original Turtle Trading Rules\". The EA code implements the visual display of the three Donchian channels, money management, opening and adding trades and moving stop levels.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T17:03Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16866",
+  "files": [
+    "/en/code/download/16866/TurtleTrader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16866-original-turtle-rules-trader",
+  "saved_files": [
+    "TurtleTrader.mq5"
+  ]
+}

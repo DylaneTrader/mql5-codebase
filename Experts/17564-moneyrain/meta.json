@@ -1,0 +1,18 @@
+{
+  "id": "17564",
+  "title": "MoneyRain",
+  "short_description": "The Expert Advisor increases the lot size after each of profitable deal, if it was preceded by losing trades. Martingale.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T15:57Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17564",
+  "files": [
+    "/en/code/download/17564/MoneyRain.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17564-moneyrain",
+  "saved_files": [
+    "MoneyRain.mq5"
+  ]
+}

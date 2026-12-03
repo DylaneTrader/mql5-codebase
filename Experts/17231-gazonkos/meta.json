@@ -1,0 +1,18 @@
+{
+  "id": "17231",
+  "title": "gazonkos",
+  "short_description": "The Expert Advisor searches for the momentum: iClose(t2)-iClose(t1).",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T09:50Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17231",
+  "files": [
+    "/en/code/download/17231/gazonkos.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17231-gazonkos",
+  "saved_files": [
+    "gazonkos.mq5"
+  ]
+}

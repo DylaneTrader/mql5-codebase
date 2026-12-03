@@ -1,0 +1,18 @@
+{
+  "id": "18645",
+  "title": "Nevalyashka_BreakdownLevel",
+  "short_description": "Trading strategy: the breakout of a High/Low in the selected time interval.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-08-10T12:51Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18645",
+  "files": [
+    "/en/code/download/18645/Nevalyashka_BreakdownLevel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18645-nevalyashka-breakdownlevel",
+  "saved_files": [
+    "Nevalyashka_BreakdownLevel.mq5"
+  ]
+}

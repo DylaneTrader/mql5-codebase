@@ -1,0 +1,18 @@
+{
+  "id": "17030",
+  "title": "ADX System",
+  "short_description": "The Expert Advisor is based on the signals of the iADX (Average Directional Movement Index) indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:17Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17030",
+  "files": [
+    "/en/code/download/17030/ADX_System.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17030-adx-system",
+  "saved_files": [
+    "ADX_System.mq5"
+  ]
+}

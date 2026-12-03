@@ -1,0 +1,20 @@
+{
+  "id": "16856",
+  "title": "Exp_MFI",
+  "short_description": "The simplest Expert Advisor based on MFI.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T17:02Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16856",
+  "files": [
+    "/en/code/download/16856/Exp_MFI.mq5",
+    "/en/code/download/16856/TradeAlgorithms.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16856-exp-mfi",
+  "saved_files": [
+    "Exp_MFI.mq5",
+    "TradeAlgorithms.mqh"
+  ]
+}

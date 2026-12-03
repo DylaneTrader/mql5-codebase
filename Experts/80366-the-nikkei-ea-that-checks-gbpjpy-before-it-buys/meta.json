@@ -1,0 +1,18 @@
+{
+  "id": "80366",
+  "title": "The Nikkei EA That Checks GBPJPY Before It Buys",
+  "short_description": "JPN225 Yen Check is a free, fully open EA for the Nikkei 225 on M30. It buys when the Nikkei is holding near the top of its recent range, but only if it hasn't run too far ahead of GBPJPY. Everything is closed by 17:00 server time. Four conditions, long only, one trade at a time, a stop loss on every trade.",
+  "author": "Tomasz Wojciech Forszpaniak",
+  "author_url": "https://www.mql5.com/en/users/tomekforszpania",
+  "published": "2026-12-01T20:56Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80366",
+  "files": [
+    "/en/code/download/80366/JPN225_YenCheck.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80366-the-nikkei-ea-that-checks-gbpjpy-before-it-buys",
+  "saved_files": [
+    "JPN225_YenCheck.mq5"
+  ]
+}

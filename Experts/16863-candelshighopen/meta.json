@@ -1,0 +1,18 @@
+{
+  "id": "16863",
+  "title": "CandelsHighOpen",
+  "short_description": "CandelsHighOpen Expert Advisor is based on the Candels High Open indicator trading signals module. The EA features trading market and pending orders, as well as trailing stop based on Parabolic SAR.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-01-19T17:03Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16863",
+  "files": [
+    "/en/code/download/16863/CandelsHighOpen.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16863-candelshighopen",
+  "saved_files": [
+    "CandelsHighOpen.mq5"
+  ]
+}

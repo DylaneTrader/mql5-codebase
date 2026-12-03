@@ -1,0 +1,24 @@
+{
+  "id": "16649",
+  "title": "Exp_XMACandles",
+  "short_description": "The Exp_XMACandles Expert Advisor is based on signals of the XMACandles indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T16:41Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16649",
+  "files": [
+    "/en/code/download/16649/Exp_XMACandles.mq5",
+    "/en/code/download/16649/SmoothAlgorithms.mqh",
+    "/en/code/download/16649/TradeAlgorithms.mqh",
+    "/en/code/download/16649/XMACandles.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16649-exp-xmacandles",
+  "saved_files": [
+    "Exp_XMACandles.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XMACandles.mq5"
+  ]
+}

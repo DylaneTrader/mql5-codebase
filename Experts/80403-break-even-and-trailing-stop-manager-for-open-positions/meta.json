@@ -1,0 +1,19 @@
+{
+  "id": "80403",
+  "title": "Break-Even and Trailing Stop Manager for Open Positions",
+  "short_description": "Utility Expert Advisor that moves the stop loss of open positions to break-even and then trails it by a fixed pip distance or an ATR multiple. It never opens trades.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-12-02T23:35Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80403",
+  "files": [
+    "/en/code/download/80403/BreakEvenTrailingManager.mq5",
+    "/en/code/download/80403/cb5_BreakEvenTrailingManager.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80403-break-even-and-trailing-stop-manager-for-open-positions",
+  "saved_files": [
+    "BreakEvenTrailingManager.mq5"
+  ]
+}

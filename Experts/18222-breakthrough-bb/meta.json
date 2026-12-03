@@ -1,0 +1,18 @@
+{
+  "id": "18222",
+  "title": "Breakthrough_BB",
+  "short_description": "Advisor on the signals of the indicators Bollinger Bands and Moving Average.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-04-27T17:27Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18222",
+  "files": [
+    "/en/code/download/18222/Breakthrough_BB.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18222-breakthrough-bb",
+  "saved_files": [
+    "Breakthrough_BB.mq5"
+  ]
+}

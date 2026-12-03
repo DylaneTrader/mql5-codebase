@@ -1,0 +1,18 @@
+{
+  "id": "17741",
+  "title": "EMA",
+  "short_description": "Intersection of two Moving Averages. Take Profit and Stop Loss levels are virtual.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:22Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17741",
+  "files": [
+    "/en/code/download/17741/EMA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17741-ema",
+  "saved_files": [
+    "EMA.mq5"
+  ]
+}

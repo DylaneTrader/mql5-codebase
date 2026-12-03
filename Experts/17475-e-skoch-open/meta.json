@@ -1,0 +1,18 @@
+{
+  "id": "17475",
+  "title": "E-Skoch-Open",
+  "short_description": "Opens a SELL position on each bar, if Close of the 1st bar > Close of the 3rd bar. Opens a BUY position on each bar, if Close of the 3rd bar > Close of the 1st bar.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T12:11Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17475",
+  "files": [
+    "/en/code/download/17475/E-Skoch-Open.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17475-e-skoch-open",
+  "saved_files": [
+    "E-Skoch-Open.mq5"
+  ]
+}

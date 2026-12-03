@@ -1,0 +1,18 @@
+{
+  "id": "18023",
+  "title": "N Сandles",
+  "short_description": "The EA searches for N identical candlesticks in a row. If the found candlesticks are bullish, it buys. I they are bearish, the EA sells.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-05-29T14:08Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18023",
+  "files": [
+    "/en/code/download/18023/N_Candles.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18023-n-andles",
+  "saved_files": [
+    "N_Candles.mq5"
+  ]
+}

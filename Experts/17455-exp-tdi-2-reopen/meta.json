@@ -1,0 +1,24 @@
+{
+  "id": "17455",
+  "title": "Exp_TDI-2_ReOpen",
+  "short_description": "The Exp_TDI-2_ReOpen trading system based on the intersection of TDI-2 indicator lines, with adding to trend-following positions.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-03-02T12:02Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17455",
+  "files": [
+    "/en/code/download/17455/Exp_TDI-2_ReOpen.mq5",
+    "/en/code/download/17455/SmoothAlgorithms.mqh",
+    "/en/code/download/17455/TradeAlgorithms.mqh",
+    "/en/code/download/17455/TDI-2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17455-exp-tdi-2-reopen",
+  "saved_files": [
+    "Exp_TDI-2_ReOpen.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "TDI-2.mq5"
+  ]
+}

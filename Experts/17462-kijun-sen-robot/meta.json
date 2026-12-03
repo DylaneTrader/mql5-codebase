@@ -1,0 +1,18 @@
+{
+  "id": "17462",
+  "title": "Kijun Sen Robot",
+  "short_description": "The Expert Advisor uses the following indicators: Ichimoku, MA, SAR. Optimized for currency pairs: GBPUSD and EURUSD with the M30 timeframe. The full description is available in the code.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T12:03Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17462",
+  "files": [
+    "/en/code/download/17462/Kijun_Sen_Robot.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17462-kijun-sen-robot",
+  "saved_files": [
+    "Kijun_Sen_Robot.mq5"
+  ]
+}

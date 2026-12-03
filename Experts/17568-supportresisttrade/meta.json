@@ -1,0 +1,18 @@
+{
+  "id": "17568",
+  "title": "SupportResistTrade",
+  "short_description": "Support\\resistance levels, trend direction bullish\\bearish.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:00Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17568",
+  "files": [
+    "/en/code/download/17568/SupportResistTrade.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17568-supportresisttrade",
+  "saved_files": [
+    "SupportResistTrade.mq5"
+  ]
+}

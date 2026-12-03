@@ -1,0 +1,18 @@
+{
+  "id": "18066",
+  "title": "Morse code",
+  "short_description": "Trading based on preset candlestick combinations (patterns) Candlesticks are marked as \"1\" (bullish) and \"0\" (bearish). TakeProfit, StopLoss",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-05-29T14:14Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18066",
+  "files": [
+    "/en/code/download/18066/Morse_code.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18066-morse-code",
+  "saved_files": [
+    "Morse_code.mq5"
+  ]
+}

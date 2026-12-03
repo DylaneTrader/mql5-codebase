@@ -1,0 +1,18 @@
+{
+  "id": "17423",
+  "title": "TDSGlobal",
+  "short_description": "The Expert Advisor uses the MACD, OsMA and WPR indicators. The Expert Advisor is configured to trade on the D1 timeframe with USDCHF, GBPUSD, USDJPY and EURUSD",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T11:48Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17423",
+  "files": [
+    "/en/code/download/17423/TDSGlobal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17423-tdsglobal",
+  "saved_files": [
+    "TDSGlobal.mq5"
+  ]
+}

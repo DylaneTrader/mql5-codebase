@@ -1,0 +1,18 @@
+{
+  "id": "17147",
+  "title": "Straddle&Trail",
+  "short_description": "Straddle&Trail - Expert Advisor for MetaTrader 5.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:33Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17147",
+  "files": [
+    "/en/code/download/17147/StraddleqTrail.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17147-straddle-trail",
+  "saved_files": [
+    "StraddleqTrail.mq5"
+  ]
+}

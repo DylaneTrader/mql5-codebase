@@ -1,0 +1,18 @@
+{
+  "id": "18893",
+  "title": "up3x1 Investor",
+  "short_description": "Candlestick size analysis. The idea of the trading system: candlestick parameters matter after news releases.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-11-03T12:24Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18893",
+  "files": [
+    "/en/code/download/18893/up3x1_Investor.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18893-up3x1-investor",
+  "saved_files": [
+    "up3x1_Investor.mq5"
+  ]
+}

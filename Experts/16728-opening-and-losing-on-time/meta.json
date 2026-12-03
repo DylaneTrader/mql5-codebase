@@ -1,0 +1,18 @@
+{
+  "id": "16728",
+  "title": "Opening and Сlosing on time",
+  "short_description": "Open and close at a certain time. A trade having a specified volume is opened at a specified symbol. Select position type: Buy or Sell.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-01-19T16:54Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16728",
+  "files": [
+    "/en/code/download/16728/Opening_and_ilosing_on_time.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16728-opening-and-losing-on-time",
+  "saved_files": [
+    "Opening_and_ilosing_on_time.mq5"
+  ]
+}

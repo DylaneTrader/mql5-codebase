@@ -1,0 +1,18 @@
+{
+  "id": "16762",
+  "title": "MTC Сombo",
+  "short_description": "The Expert Advisor is based on a standard trend strategy and the two-layer neural network that is trained to enter the market against a trend.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T16:56Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16762",
+  "files": [
+    "/en/code/download/16762/MTC__ombo_v2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16762-mtc-ombo",
+  "saved_files": [
+    "MTC__ombo_v2.mq5"
+  ]
+}

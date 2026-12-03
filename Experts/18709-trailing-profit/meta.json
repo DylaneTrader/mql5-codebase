@@ -1,0 +1,18 @@
+{
+  "id": "18709",
+  "title": "Trailing_Profit",
+  "short_description": "Closing all open positions with the specified profit percent.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-08-10T12:56Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18709",
+  "files": [
+    "/en/code/download/18709/Trailing_Profit.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18709-trailing-profit",
+  "saved_files": [
+    "Trailing_Profit.mq5"
+  ]
+}

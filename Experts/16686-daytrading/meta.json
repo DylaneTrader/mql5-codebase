@@ -1,0 +1,18 @@
+{
+  "id": "16686",
+  "title": "DayTrading",
+  "short_description": "The extensive use of standard library classes and the uniform code for data acquisition from iMACD, iStochastic, iSAR and iMomentum indicators.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-19T16:49Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16686",
+  "files": [
+    "/en/code/download/16686/DayTrading.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16686-daytrading",
+  "saved_files": [
+    "DayTrading.mq5"
+  ]
+}

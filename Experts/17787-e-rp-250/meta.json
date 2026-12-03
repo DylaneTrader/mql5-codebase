@@ -1,0 +1,18 @@
+{
+  "id": "17787",
+  "title": "e_RP_250",
+  "short_description": "An Expert Advisor based on the \"RPoint\" indicator. The chart layout in X-points reversal. A high-quality ZigZag based on HiLo.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T16:27Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17787",
+  "files": [
+    "/en/code/download/17787/e_RP_250.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17787-e-rp-250",
+  "saved_files": [
+    "e_RP_250.mq5"
+  ]
+}

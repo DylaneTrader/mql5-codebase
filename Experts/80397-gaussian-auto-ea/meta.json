@@ -1,0 +1,18 @@
+{
+  "id": "80397",
+  "title": "Gaussian Auto EA",
+  "short_description": "Trend-following breakout EA using a Gaussian-filtered channel, ATR bands, risk-based lot sizing, and an R-multiple trailing stop.",
+  "author": "Laith",
+  "author_url": "https://www.mql5.com/en/users/laithali2",
+  "published": "2026-12-02T21:01Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80397",
+  "files": [
+    "/en/code/download/80397/Gaussian_Auto_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80397-gaussian-auto-ea",
+  "saved_files": [
+    "Gaussian_Auto_EA.mq5"
+  ]
+}

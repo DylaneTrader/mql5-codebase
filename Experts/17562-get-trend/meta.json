@@ -1,0 +1,18 @@
+{
+  "id": "17562",
+  "title": "Get trend",
+  "short_description": "Short-term trends. Two iMA indicators, one iStochastic.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-22T15:54Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17562",
+  "files": [
+    "/en/code/download/17562/Get_trend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17562-get-trend",
+  "saved_files": [
+    "Get_trend.mq5"
+  ]
+}

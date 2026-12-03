@@ -1,0 +1,24 @@
+{
+  "id": "17844",
+  "title": "Exp_SSL",
+  "short_description": "A trading system using the SSL indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-03-22T16:34Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17844",
+  "files": [
+    "/en/code/download/17844/Exp_SSL.mq5",
+    "/en/code/download/17844/SmoothAlgorithms.mqh",
+    "/en/code/download/17844/TradeAlgorithms.mqh",
+    "/en/code/download/17844/SSL.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17844-exp-ssl",
+  "saved_files": [
+    "Exp_SSL.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "SSL.mq5"
+  ]
+}

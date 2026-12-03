@@ -1,0 +1,18 @@
+{
+  "id": "17069",
+  "title": "Ilan1.4",
+  "short_description": "Ilan1.4 - Expert Advisor for MetaTrader 5.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-01-26T09:23Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17069",
+  "files": [
+    "/en/code/download/17069/Ilan1_4.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17069-ilan1-4",
+  "saved_files": [
+    "Ilan1_4.mq5"
+  ]
+}

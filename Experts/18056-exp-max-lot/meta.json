@@ -1,0 +1,18 @@
+{
+  "id": "18056",
+  "title": "EXP_MAX_LOT",
+  "short_description": "The Expert Advisor calculates the maximum lot size that can be used to open a position using the entire free margin available on the deposit.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-05-29T14:11Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18056",
+  "files": [
+    "/en/code/download/18056/EXP_MAX_LOT.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18056-exp-max-lot",
+  "saved_files": [
+    "EXP_MAX_LOT.mq5"
+  ]
+}

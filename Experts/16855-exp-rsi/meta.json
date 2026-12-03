@@ -1,0 +1,20 @@
+{
+  "id": "16855",
+  "title": "Exp_RSI",
+  "short_description": "The simplest Expert Advisor based on RSI.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T17:01Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16855",
+  "files": [
+    "/en/code/download/16855/Exp_RSI.mq5",
+    "/en/code/download/16855/TradeAlgorithms.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16855-exp-rsi",
+  "saved_files": [
+    "Exp_RSI.mq5",
+    "TradeAlgorithms.mqh"
+  ]
+}

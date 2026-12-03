@@ -1,0 +1,24 @@
+{
+  "id": "16044",
+  "title": "Exp_PFE_Extr",
+  "short_description": "The Exp_PFE_Extr breakout trading system based on the signals of the PFE oscillator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-10-10T15:41Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16044",
+  "files": [
+    "/en/code/download/16044/Exp_PFE_Extr.mq5",
+    "/en/code/download/16044/SmoothAlgorithms.mqh",
+    "/en/code/download/16044/TradeAlgorithms.mqh",
+    "/en/code/download/16044/PFE.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16044-exp-pfe-extr",
+  "saved_files": [
+    "Exp_PFE_Extr.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "PFE.mq5"
+  ]
+}

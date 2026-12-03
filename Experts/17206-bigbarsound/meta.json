@@ -1,0 +1,18 @@
+{
+  "id": "17206",
+  "title": "BigBarSound",
+  "short_description": "The Expert Advisor plays sound alerts when candlestick size exceeds a certain value.",
+  "author": "Alexey Volchanskiy",
+  "author_url": "https://www.mql5.com/en/users/vdev",
+  "published": "2017-03-02T09:49Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17206",
+  "files": [
+    "/en/code/download/17206/BigBarSound.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17206-bigbarsound",
+  "saved_files": [
+    "BigBarSound.mq5"
+  ]
+}

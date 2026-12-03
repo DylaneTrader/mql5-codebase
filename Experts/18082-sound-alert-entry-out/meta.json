@@ -1,0 +1,18 @@
+{
+  "id": "18082",
+  "title": "Sound Alert Entry Out",
+  "short_description": "Plays a sound when position is closed.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2017-05-29T14:17Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18082",
+  "files": [
+    "/en/code/download/18082/Sound_Alert_Entry_Out.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18082-sound-alert-entry-out",
+  "saved_files": [
+    "Sound_Alert_Entry_Out.mq5"
+  ]
+}

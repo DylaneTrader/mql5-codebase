@@ -1,0 +1,22 @@
+{
+  "id": "18785",
+  "title": "Exp_ColorFisher_m11",
+  "short_description": "A trading system based on the ColorFisher_m11 indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-11-03T11:48Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/18785",
+  "files": [
+    "/en/code/download/18785/Exp_ColorFisher_m11.mq5",
+    "/en/code/download/18785/TradeAlgorithms.mqh",
+    "/en/code/download/18785/ColorFisher_m11.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/18785-exp-colorfisher-m11",
+  "saved_files": [
+    "Exp_ColorFisher_m11.mq5",
+    "TradeAlgorithms.mqh",
+    "ColorFisher_m11.mq5"
+  ]
+}

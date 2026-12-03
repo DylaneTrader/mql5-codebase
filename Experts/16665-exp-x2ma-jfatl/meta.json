@@ -1,0 +1,30 @@
+{
+  "id": "16665",
+  "title": "Exp_X2MA_JFatl",
+  "short_description": "Exp_X2MA_JFatl trend-following trading system is based on ColorX2MA and ColorJFatl indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T16:42Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16665",
+  "files": [
+    "/en/code/download/16665/exp_x2ma_jfatl.mq5",
+    "/en/code/download/16665/SmoothAlgorithms.mqh",
+    "/en/code/download/16665/TradeAlgorithms.mqh",
+    "/en/code/download/16665/ColorJFatl.mq5",
+    "/en/code/download/16665/ColorJFatl_HTF.mq5",
+    "/en/code/download/16665/ColorX2MA.mq5",
+    "/en/code/download/16665/ColorX2MA_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16665-exp-x2ma-jfatl",
+  "saved_files": [
+    "exp_x2ma_jfatl.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorJFatl.mq5",
+    "ColorJFatl_HTF.mq5",
+    "ColorX2MA.mq5",
+    "ColorX2MA_HTF.mq5"
+  ]
+}

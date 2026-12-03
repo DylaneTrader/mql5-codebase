@@ -1,0 +1,30 @@
+{
+  "id": "16681",
+  "title": "Exp_X2MA_Digit_DM_361",
+  "short_description": "Exp_X2MA_Digit_DM_361 trend-following trading system is based on ColorX2MA_Digit and ColorDM_361 indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T16:45Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16681",
+  "files": [
+    "/en/code/download/16681/exp_x2ma_digit_dm_361.mq5",
+    "/en/code/download/16681/SmoothAlgorithms.mqh",
+    "/en/code/download/16681/TradeAlgorithms.mqh",
+    "/en/code/download/16681/ColorDM_361.mq5",
+    "/en/code/download/16681/ColorDM_361_HTF.mq5",
+    "/en/code/download/16681/ColorX2MA_Digit.mq5",
+    "/en/code/download/16681/ColorX2MA_Digit_HTF.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16681-exp-x2ma-digit-dm-361",
+  "saved_files": [
+    "exp_x2ma_digit_dm_361.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorDM_361.mq5",
+    "ColorDM_361_HTF.mq5",
+    "ColorX2MA_Digit.mq5",
+    "ColorX2MA_Digit_HTF.mq5"
+  ]
+}

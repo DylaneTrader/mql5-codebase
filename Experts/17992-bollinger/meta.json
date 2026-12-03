@@ -1,0 +1,18 @@
+{
+  "id": "17992",
+  "title": "Bollinger",
+  "short_description": "The Expert Advisor trades inside a channel, reversing positions at the channel borders.",
+  "author": "Sergey Pavlov",
+  "author_url": "https://www.mql5.com/en/users/dc2008",
+  "published": "2017-05-29T13:58Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/17992",
+  "files": [
+    "/en/code/download/17992/bollinger.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17992-bollinger",
+  "saved_files": [
+    "bollinger.mq5"
+  ]
+}

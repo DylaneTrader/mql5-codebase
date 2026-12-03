@@ -1,0 +1,24 @@
+{
+  "id": "16786",
+  "title": "Exp_CenterOfGravityCandle",
+  "short_description": "The Exp_CenterOfGravityCandles Expert Advisor is based on signals of the CenterOfGravityCandles indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2017-01-19T16:57Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16786",
+  "files": [
+    "/en/code/download/16786/exp_centerofgravitycandle.mq5",
+    "/en/code/download/16786/SmoothAlgorithms.mqh",
+    "/en/code/download/16786/TradeAlgorithms.mqh",
+    "/en/code/download/16786/CenterOfGravityCandle.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16786-exp-centerofgravitycandle",
+  "saved_files": [
+    "exp_centerofgravitycandle.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "CenterOfGravityCandle.mq5"
+  ]
+}

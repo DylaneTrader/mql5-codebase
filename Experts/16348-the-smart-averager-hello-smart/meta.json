@@ -1,0 +1,18 @@
+{
+  "id": "16348",
+  "title": "The smart averager - Hello Smart",
+  "short_description": "The Expert Advisor averages losing positions based on a particular algorithm.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2017-01-18T09:23Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16348",
+  "files": [
+    "/en/code/download/16348/HelloSmart.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16348-the-smart-averager-hello-smart",
+  "saved_files": [
+    "HelloSmart.mq5"
+  ]
+}

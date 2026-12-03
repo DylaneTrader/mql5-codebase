@@ -1,0 +1,18 @@
+{
+  "id": "17386",
+  "title": "Trend_Catcher",
+  "short_description": "The Expert Advisor identifies trend based on three moving averages (with periods of 200, 50, 25 or other custom periods), and opens trades using the Parabolic SAR indicator. The EA uses martingale techniques, lot is calculated as percent of deposit depending on stop loss.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T11:30Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17386",
+  "files": [
+    "/en/code/download/17386/Trend_Catcher.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17386-trend-catcher",
+  "saved_files": [
+    "Trend_Catcher.mq5"
+  ]
+}

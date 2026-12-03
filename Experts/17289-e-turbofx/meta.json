@@ -1,0 +1,18 @@
+{
+  "id": "17289",
+  "title": "e-TurboFx",
+  "short_description": "Analysis of bars, if they contain N consecutive bars of the same type.",
+  "author": null,
+  "author_url": null,
+  "published": "2017-03-02T10:01Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/17289",
+  "files": [
+    "/en/code/download/17289/e-TurboFx.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/17289-e-turbofx",
+  "saved_files": [
+    "e-TurboFx.mq5"
+  ]
+}
