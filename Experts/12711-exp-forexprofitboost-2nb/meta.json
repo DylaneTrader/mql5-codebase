@@ -1,0 +1,22 @@
+{
+  "id": "12711",
+  "title": "Exp_ForexProfitBoost_2nb",
+  "short_description": "A trading system using the ForexProfitBoost_2nb indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-04-10T14:47Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/12711",
+  "files": [
+    "/en/code/download/12711/exp_forexprofitboost_2nb.mq5",
+    "/en/code/download/12711/TradeAlgorithms.mqh",
+    "/en/code/download/12711/forexprofitboost_2nb.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/12711-exp-forexprofitboost-2nb",
+  "saved_files": [
+    "exp_forexprofitboost_2nb.mq5",
+    "TradeAlgorithms.mqh",
+    "forexprofitboost_2nb.mq5"
+  ]
+}

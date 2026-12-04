@@ -1,0 +1,19 @@
+{
+  "id": "1598",
+  "title": "Narrowest Range Signal Expert",
+  "short_description": "The Expert Advisor on the breakthrough of the range defined by the signals of the Narrowest Range Signal indicator. Handling stop orders",
+  "author": "Serhii Ivanenko",
+  "author_url": "https://www.mql5.com/en/users/rone",
+  "published": "2013-03-22T05:31Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1598",
+  "files": [
+    "/en/code/download/1598/narrowestrangesignal_ea.mq5",
+    "/en/code/download/1598/narrowestrangesignalea_statements.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1598-narrowest-range-signal-expert",
+  "saved_files": [
+    "narrowestrangesignal_ea.mq5"
+  ]
+}

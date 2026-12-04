@@ -1,0 +1,22 @@
+{
+  "id": "2277",
+  "title": "Exp_VolatilityPivot",
+  "short_description": "A trading system that uses the VolatilityPivot NRTR indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2014-05-13T10:18Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/2277",
+  "files": [
+    "/en/code/download/2277/exp_volatilitypivot.mq5",
+    "/en/code/download/2277/tradealgorithms.mqh",
+    "/en/code/download/2277/volatilitypivot.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/2277-exp-volatilitypivot",
+  "saved_files": [
+    "exp_volatilitypivot.mq5",
+    "tradealgorithms.mqh",
+    "volatilitypivot.mq5"
+  ]
+}

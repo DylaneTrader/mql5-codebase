@@ -1,0 +1,16 @@
+{
+  "id": "1771",
+  "title": "Simple Hedge Panel",
+  "short_description": "A panel for opening and closing positions on several financial symbols in one click.",
+  "author": "Serhii Ivanenko",
+  "author_url": "https://www.mql5.com/en/users/rone",
+  "published": "2013-08-02T19:22Z",
+  "updated": "2016-11-22T07:32Z",
+  "url": "https://www.mql5.com/en/code/1771",
+  "files": [
+    "/en/code/download/1771/simplehedgepanel.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1771-simple-hedge-panel",
+  "saved_files": []
+}

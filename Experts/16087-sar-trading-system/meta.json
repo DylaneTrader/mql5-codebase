@@ -1,0 +1,18 @@
+{
+  "id": "16087",
+  "title": "SAR Trading System",
+  "short_description": "The SAR Trading System illustrates the operation of the Stop and Reversal (SAR), developed by Welles Wilder. The Expert Advisor check for presence of an open position and starts moving the stop loss with parabolic acceleration.",
+  "author": null,
+  "author_url": null,
+  "published": "2016-09-19T12:37Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16087",
+  "files": [
+    "/en/code/download/16087/sartrailingsystem.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16087-sar-trading-system",
+  "saved_files": [
+    "sartrailingsystem.mq5"
+  ]
+}

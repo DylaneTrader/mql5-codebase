@@ -1,0 +1,22 @@
+{
+  "id": "15852",
+  "title": "Exp_Volume_Weighted_MA_StDev",
+  "short_description": "Trading system based on Volume_Weighted_MA_StDev indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-07-20T14:46Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15852",
+  "files": [
+    "/en/code/download/15852/Exp_Volume_Weighted_MA_StDev.mq5",
+    "/en/code/download/15852/TradeAlgorithms.mqh",
+    "/en/code/download/15852/Volume_Weighted_MA_StDev.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15852-exp-volume-weighted-ma-stdev",
+  "saved_files": [
+    "Exp_Volume_Weighted_MA_StDev.mq5",
+    "TradeAlgorithms.mqh",
+    "Volume_Weighted_MA_StDev.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "15618",
+  "title": "Exp_Q2MA",
+  "short_description": "Exp_Q2MA is based on the change of color of the Q2MA indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T13:00Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15618",
+  "files": [
+    "/en/code/download/15618/Exp_Q2MA.mq5",
+    "/en/code/download/15618/SmoothAlgorithms.mqh",
+    "/en/code/download/15618/TradeAlgorithms.mqh",
+    "/en/code/download/15618/Q2MA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15618-exp-q2ma",
+  "saved_files": [
+    "Exp_Q2MA.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "Q2MA.mq5"
+  ]
+}

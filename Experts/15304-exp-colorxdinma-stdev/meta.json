@@ -1,0 +1,24 @@
+{
+  "id": "15304",
+  "title": "Exp_ColorXdinMA_StDev",
+  "short_description": "Trading system based on ColorXdinMA_StDev indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T12:39Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15304",
+  "files": [
+    "/en/code/download/15304/Exp_ColorXdinMA_StDev.mq5",
+    "/en/code/download/15304/SmoothAlgorithms.mqh",
+    "/en/code/download/15304/TradeAlgorithms.mqh",
+    "/en/code/download/15304/ColorXdinMA_StDev.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15304-exp-colorxdinma-stdev",
+  "saved_files": [
+    "Exp_ColorXdinMA_StDev.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorXdinMA_StDev.mq5"
+  ]
+}

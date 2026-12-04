@@ -1,0 +1,22 @@
+{
+  "id": "11372",
+  "title": "Exp_ExchangePrice",
+  "short_description": "The Exp_ExchangePrice EA is based on the signals of the ExchangePrice trend indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-01-21T13:12Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11372",
+  "files": [
+    "/en/code/download/11372/Exp_ExchangePrice.mq5",
+    "/en/code/download/11372/TradeAlgorithms.mqh",
+    "/en/code/download/11372/ExchangePrice.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11372-exp-exchangeprice",
+  "saved_files": [
+    "Exp_ExchangePrice.mq5",
+    "TradeAlgorithms.mqh",
+    "ExchangePrice.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2154",
+  "title": "MACD Sample",
+  "short_description": "The MACD Sample Expert Advisor trades at the crossover of the main and the signal line of the MACD. This Expert Advisor is an example of object-oriented approach in EA development.",
+  "author": null,
+  "author_url": null,
+  "published": "2014-06-02T11:22Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/2154",
+  "files": [
+    "/en/code/download/2154/macd_sample.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/2154-macd-sample",
+  "saved_files": [
+    "macd_sample.mq5"
+  ]
+}

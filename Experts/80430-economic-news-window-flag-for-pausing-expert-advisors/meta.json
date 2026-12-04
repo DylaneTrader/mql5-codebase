@@ -1,0 +1,19 @@
+{
+  "id": "80430",
+  "title": "Economic News Window Flag for Pausing Expert Advisors",
+  "short_description": "Utility Expert Advisor that reads the built-in economic calendar and sets a terminal global variable to 1 around important events, so other Expert Advisors can skip new entries during the news.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-12-03T08:17Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80430",
+  "files": [
+    "/en/code/download/80430/NewsWindowPauseFlag.mq5",
+    "/en/code/download/80430/cb6_NewsWindowPauseFlag.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80430-economic-news-window-flag-for-pausing-expert-advisors",
+  "saved_files": [
+    "NewsWindowPauseFlag.mq5"
+  ]
+}

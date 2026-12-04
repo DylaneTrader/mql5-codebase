@@ -1,0 +1,26 @@
+{
+  "id": "1676",
+  "title": "Exp_MUV_NorDIFF_Cloud",
+  "short_description": "Trading system using the XMUV and MUV_NorDIFF_Cloud indicators.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-05-15T10:54Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1676",
+  "files": [
+    "/en/code/download/1676/exp_muv_nordiff_cloud.mq5",
+    "/en/code/download/1676/smoothalgorithms.mqh",
+    "/en/code/download/1676/tradealgorithms.mqh",
+    "/en/code/download/1676/muv_nordiff_cloud.mq5",
+    "/en/code/download/1676/xmuv.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1676-exp-muv-nordiff-cloud",
+  "saved_files": [
+    "exp_muv_nordiff_cloud.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "muv_nordiff_cloud.mq5",
+    "xmuv.mq5"
+  ]
+}

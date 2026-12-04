@@ -1,0 +1,24 @@
+{
+  "id": "15331",
+  "title": "Exp_ColorJ2JMAStDev",
+  "short_description": "Trading system based on ColorJ2JMAStDev indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T12:41Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15331",
+  "files": [
+    "/en/code/download/15331/Exp_ColorJ2JMAStDev.mq5",
+    "/en/code/download/15331/SmoothAlgorithms.mqh",
+    "/en/code/download/15331/TradeAlgorithms.mqh",
+    "/en/code/download/15331/ColorJ2JMAStDev.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15331-exp-colorj2jmastdev",
+  "saved_files": [
+    "Exp_ColorJ2JMAStDev.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorJ2JMAStDev.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "15801",
+  "title": "Exp_iDeMarkerSign",
+  "short_description": "Trading system based on iDeMarkerSign indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-07-20T14:40Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15801",
+  "files": [
+    "/en/code/download/15801/Exp_iDeMarkerSign.mq5",
+    "/en/code/download/15801/TradeAlgorithms.mqh",
+    "/en/code/download/15801/iDeMarkerSign.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15801-exp-idemarkersign",
+  "saved_files": [
+    "Exp_iDeMarkerSign.mq5",
+    "TradeAlgorithms.mqh",
+    "iDeMarkerSign.mq5"
+  ]
+}

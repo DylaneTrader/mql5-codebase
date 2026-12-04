@@ -1,0 +1,22 @@
+{
+  "id": "13221",
+  "title": "Exp_ColorZerolagTriXOSMA",
+  "short_description": "The Exp_ColorZerolagTriXOSMA Expert Advisor is based on the ColorZerolagTriXOSMA histogram change of direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-07-03T12:11Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13221",
+  "files": [
+    "/en/code/download/13221/exp_colorzerolagtrixosma.mq5",
+    "/en/code/download/13221/tradealgorithms.mqh",
+    "/en/code/download/13221/colorzerolagtrixosma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13221-exp-colorzerolagtrixosma",
+  "saved_files": [
+    "exp_colorzerolagtrixosma.mq5",
+    "tradealgorithms.mqh",
+    "colorzerolagtrixosma.mq5"
+  ]
+}

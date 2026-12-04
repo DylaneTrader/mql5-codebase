@@ -1,0 +1,18 @@
+{
+  "id": "1620",
+  "title": "Demo_FileWriteArray",
+  "short_description": "The script demonstrates the example of using the FileWriteArray() function",
+  "author": "Automated-Trading",
+  "author_url": "https://www.mql5.com/en/users/automated-trading",
+  "published": "2013-04-09T13:14Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1620",
+  "files": [
+    "/en/code/download/1620/demo_filewritearray.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1620-demo-filewritearray",
+  "saved_files": [
+    "demo_filewritearray.mq5"
+  ]
+}

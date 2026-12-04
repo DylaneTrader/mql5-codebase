@@ -1,0 +1,18 @@
+{
+  "id": "11350",
+  "title": "Channel Trailing",
+  "short_description": "The EA for trailing along a price channel.",
+  "author": "Andrey Litvichenko",
+  "author_url": "https://www.mql5.com/en/users/ern.chegevarra",
+  "published": "2014-05-21T09:52Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11350",
+  "files": [
+    "/en/code/download/11350/chtrailing.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11350-channel-trailing",
+  "saved_files": [
+    "chtrailing.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2171",
+  "title": "Exp_BW-wiseMan-1",
+  "short_description": "A trading system using the BW-wiseMan-1 semaphore signal indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2014-03-25T15:35Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/2171",
+  "files": [
+    "/en/code/download/2171/exp_bw-wiseman-1.mq5",
+    "/en/code/download/2171/tradealgorithms.mqh",
+    "/en/code/download/2171/bw-wiseman-1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/2171-exp-bw-wiseman-1",
+  "saved_files": [
+    "exp_bw-wiseman-1.mq5",
+    "tradealgorithms.mqh",
+    "bw-wiseman-1.mq5"
+  ]
+}

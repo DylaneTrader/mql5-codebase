@@ -1,0 +1,24 @@
+{
+  "id": "13533",
+  "title": "Exp_CoppockHist",
+  "short_description": "The Exp_CoppockHist Expert Advisor is based on the reversal of the CoppockHist oscillator direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-08-17T11:51Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13533",
+  "files": [
+    "/en/code/download/13533/exp_coppockhist.mq5",
+    "/en/code/download/13533/smoothalgorithms.mqh",
+    "/en/code/download/13533/tradealgorithms.mqh",
+    "/en/code/download/13533/coppockhist.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13533-exp-coppockhist",
+  "saved_files": [
+    "exp_coppockhist.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "coppockhist.mq5"
+  ]
+}

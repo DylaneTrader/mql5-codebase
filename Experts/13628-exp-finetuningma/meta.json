@@ -1,0 +1,22 @@
+{
+  "id": "13628",
+  "title": "Exp_FineTuningMA",
+  "short_description": "The Exp_FineTuningMA Expert Advisor is based on the reversal of the FineTuningMA moving average direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-08-17T14:45Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13628",
+  "files": [
+    "/en/code/download/13628/exp_finetuningma.mq5",
+    "/en/code/download/13628/tradealgorithms.mqh",
+    "/en/code/download/13628/finetuningma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13628-exp-finetuningma",
+  "saved_files": [
+    "exp_finetuningma.mq5",
+    "tradealgorithms.mqh",
+    "finetuningma.mq5"
+  ]
+}

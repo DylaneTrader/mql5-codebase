@@ -1,0 +1,19 @@
+{
+  "id": "80444",
+  "title": "Prop Firm Guard",
+  "short_description": "Closes every position before your prop-firm daily or maximum loss limit is reached and keeps the account flat afterwards. Works next to any EA or manual trading. It never opens trades.",
+  "author": "Hayk Babayan",
+  "author_url": "https://www.mql5.com/en/users/hayk13",
+  "published": "2026-12-03T13:45Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80444",
+  "files": [
+    "/en/code/download/80444/PropFirmGuard.mq5",
+    "/en/code/download/80444/prop_firm_guard_diagram.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80444-prop-firm-guard",
+  "saved_files": [
+    "PropFirmGuard.mq5"
+  ]
+}

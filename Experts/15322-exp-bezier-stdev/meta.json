@@ -1,0 +1,22 @@
+{
+  "id": "15322",
+  "title": "Exp_Bezier_StDev",
+  "short_description": "Trading system based on Bezier_StDev indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T12:40Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15322",
+  "files": [
+    "/en/code/download/15322/exp_bezier_stdev.mq5",
+    "/en/code/download/15322/TradeAlgorithms.mqh",
+    "/en/code/download/15322/Bezier_StDev.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15322-exp-bezier-stdev",
+  "saved_files": [
+    "exp_bezier_stdev.mq5",
+    "TradeAlgorithms.mqh",
+    "Bezier_StDev.mq5"
+  ]
+}

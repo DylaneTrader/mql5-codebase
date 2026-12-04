@@ -1,0 +1,26 @@
+{
+  "id": "14434",
+  "title": "Exp_ColorBullsGap",
+  "short_description": "The Exp_ColorBullsGap Expert Advisor based on signals of the ColorBullsGap indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-02-08T16:37Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/14434",
+  "files": [
+    "/en/code/download/14434/exp_colorbullsgap.mq5",
+    "/en/code/download/14434/smoothalgorithms.mqh",
+    "/en/code/download/14434/tradealgorithms.mqh",
+    "/en/code/download/14434/colorbulls.mq5",
+    "/en/code/download/14434/colorbullsgap.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/14434-exp-colorbullsgap",
+  "saved_files": [
+    "exp_colorbullsgap.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "colorbulls.mq5",
+    "colorbullsgap.mq5"
+  ]
+}

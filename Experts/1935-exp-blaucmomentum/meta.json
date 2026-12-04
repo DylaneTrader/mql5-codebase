@@ -1,0 +1,24 @@
+{
+  "id": "1935",
+  "title": "Exp_BlauCMomentum",
+  "short_description": "A trading system that uses the Candle Momentum indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-12-18T10:50Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1935",
+  "files": [
+    "/en/code/download/1935/exp_blaucmomentum.mq5",
+    "/en/code/download/1935/smoothalgorithms.mqh",
+    "/en/code/download/1935/tradealgorithms.mqh",
+    "/en/code/download/1935/blaucmomentum.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1935-exp-blaucmomentum",
+  "saved_files": [
+    "exp_blaucmomentum.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "blaucmomentum.mq5"
+  ]
+}

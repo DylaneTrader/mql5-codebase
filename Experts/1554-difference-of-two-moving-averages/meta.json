@@ -1,0 +1,20 @@
+{
+  "id": "1554",
+  "title": "Difference of Two Moving Averages",
+  "short_description": "An Expert Advisor based on the difference of two moving averages.",
+  "author": "Kevan Wells",
+  "author_url": "https://www.mql5.com/en/users/winston",
+  "published": "2013-02-28T09:47Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1554",
+  "files": [
+    "/en/code/download/1554/madelta_ea.mq5",
+    "/en/code/download/1554/madelta_inc.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1554-difference-of-two-moving-averages",
+  "saved_files": [
+    "madelta_ea.mq5",
+    "madelta_inc.mq5"
+  ]
+}

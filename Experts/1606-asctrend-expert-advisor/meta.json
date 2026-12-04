@@ -1,0 +1,18 @@
+{
+  "id": "1606",
+  "title": "AscTrend Expert Advisor",
+  "short_description": "Trading strategy based on ASCTrend indicator as main signal, filtered by NRTR indicator and/or by TrendStrength indicator.",
+  "author": "Alain Verleyen",
+  "author_url": "https://www.mql5.com/en/users/angevoyageur",
+  "published": "2013-05-21T07:05Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1606",
+  "files": [
+    "/en/code/download/1606/asctrendnd.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1606-asctrend-expert-advisor",
+  "saved_files": [
+    "asctrendnd.mq5"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "13854",
+  "title": "Exp_ColorZerolagJJRSX",
+  "short_description": "The Exp_ColorZerolagJJRSX Expert Advisor enters the market when the ColorZerolagJJRSX indicator cloud changes its color.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-11-02T15:21Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13854",
+  "files": [
+    "/en/code/download/13854/exp_colorzerolagjjrsx.mq5",
+    "/en/code/download/13854/smoothalgorithms.mqh",
+    "/en/code/download/13854/tradealgorithms.mqh",
+    "/en/code/download/13854/colorzerolagjjrsx.mq5",
+    "/en/code/download/13854/jjrsx.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13854-exp-colorzerolagjjrsx",
+  "saved_files": [
+    "exp_colorzerolagjjrsx.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "colorzerolagjjrsx.mq5",
+    "jjrsx.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2183",
+  "title": "Exp_Slow-Stoch",
+  "short_description": "A trading system that uses the smoothed Slow-Stoch stochastic.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2014-03-27T10:18Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/2183",
+  "files": [
+    "/en/code/download/2183/exp_slow-stoch.mq5",
+    "/en/code/download/2183/smoothalgorithms.mqh",
+    "/en/code/download/2183/tradealgorithms.mqh",
+    "/en/code/download/2183/slow-stoch.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/2183-exp-slow-stoch",
+  "saved_files": [
+    "exp_slow-stoch.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "slow-stoch.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "13736",
+  "title": "Exp_i-KlPrice",
+  "short_description": "The Exp_i-KlPrice Expert Advisor is based on the i-KlPrice histogram breaking through the overbought and oversold levels.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-10-12T16:54Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13736",
+  "files": [
+    "/en/code/download/13736/exp_i-klprice.mq5",
+    "/en/code/download/13736/smoothalgorithms.mqh",
+    "/en/code/download/13736/tradealgorithms.mqh",
+    "/en/code/download/13736/i-klprice.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13736-exp-i-klprice",
+  "saved_files": [
+    "exp_i-klprice.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "i-klprice.mq5"
+  ]
+}

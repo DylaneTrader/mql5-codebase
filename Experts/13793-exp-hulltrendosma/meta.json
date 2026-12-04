@@ -1,0 +1,24 @@
+{
+  "id": "13793",
+  "title": "Exp_HullTrendOSMA",
+  "short_description": "The Exp_HullTrendOSMA Expert Advisor is based on the reversal of the HullTrendOSMA histogram direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-10-13T10:13Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13793",
+  "files": [
+    "/en/code/download/13793/exp_hulltrendosma.mq5",
+    "/en/code/download/13793/smoothalgorithms.mqh",
+    "/en/code/download/13793/tradealgorithms.mqh",
+    "/en/code/download/13793/hulltrendosma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13793-exp-hulltrendosma",
+  "saved_files": [
+    "exp_hulltrendosma.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "hulltrendosma.mq5"
+  ]
+}

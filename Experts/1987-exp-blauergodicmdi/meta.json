@@ -1,0 +1,24 @@
+{
+  "id": "1987",
+  "title": "Exp_BlauErgodicMDI",
+  "short_description": "This trading system uses the BlauErgodicMDI oscillator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2014-01-27T14:38Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1987",
+  "files": [
+    "/en/code/download/1987/exp_blauergodicmdi.mq5",
+    "/en/code/download/1987/smoothalgorithms.mqh",
+    "/en/code/download/1987/tradealgorithms.mqh",
+    "/en/code/download/1987/blauergodicmdi.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1987-exp-blauergodicmdi",
+  "saved_files": [
+    "exp_blauergodicmdi.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "blauergodicmdi.mq5"
+  ]
+}

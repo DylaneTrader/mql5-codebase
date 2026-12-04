@@ -1,0 +1,20 @@
+{
+  "id": "1539",
+  "title": "Exp_ToCloseProfit",
+  "short_description": "The Expert Advisor to perform global Take Profit for all open positions.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-02-27T13:19Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1539",
+  "files": [
+    "/en/code/download/1539/exp_tocloseprofit.mq5",
+    "/en/code/download/1539/tradealgorithms.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1539-exp-tocloseprofit",
+  "saved_files": [
+    "exp_tocloseprofit.mq5",
+    "tradealgorithms.mqh"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2314",
+  "title": "Exp_HighsLowsSignal",
+  "short_description": "A trading system using the HighsLowsSignal semaphore arrow indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2014-05-19T12:02Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/2314",
+  "files": [
+    "/en/code/download/2314/exp_highslowssignal.mq5",
+    "/en/code/download/2314/tradealgorithms.mqh",
+    "/en/code/download/2314/highslowssignal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/2314-exp-highslowssignal",
+  "saved_files": [
+    "exp_highslowssignal.mq5",
+    "tradealgorithms.mqh",
+    "highslowssignal.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "1654",
+  "title": "Exp_F2a_AO",
+  "short_description": "Trading system using the F2a_AO semaphore, signal indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-05-06T07:03Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1654",
+  "files": [
+    "/en/code/download/1654/exp_f2a_ao.mq5",
+    "/en/code/download/1654/smoothalgorithms.mqh",
+    "/en/code/download/1654/tradealgorithms.mqh",
+    "/en/code/download/1654/f2a_ao.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1654-exp-f2a-ao",
+  "saved_files": [
+    "exp_f2a_ao.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "f2a_ao.mq5"
+  ]
+}

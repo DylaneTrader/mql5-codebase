@@ -1,0 +1,22 @@
+{
+  "id": "12830",
+  "title": "Exp_ADXCrossing",
+  "short_description": "Trading system using the ADXCrossing indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-05-20T14:23Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/12830",
+  "files": [
+    "/en/code/download/12830/exp_adxcrossing.mq5",
+    "/en/code/download/12830/TradeAlgorithms.mqh",
+    "/en/code/download/12830/adxcrossing.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/12830-exp-adxcrossing",
+  "saved_files": [
+    "exp_adxcrossing.mq5",
+    "TradeAlgorithms.mqh",
+    "adxcrossing.mq5"
+  ]
+}

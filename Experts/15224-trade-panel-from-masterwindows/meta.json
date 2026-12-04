@@ -1,0 +1,18 @@
+{
+  "id": "15224",
+  "title": "Trade panel from MasterWindows",
+  "short_description": "An example of using the MasterWindows library for creating a trade panel.",
+  "author": "Sergey Pavlov",
+  "author_url": "https://www.mql5.com/en/users/dc2008",
+  "published": "2016-04-14T10:03Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15224",
+  "files": [
+    "/en/code/download/15224/panel_for_trade.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15224-trade-panel-from-masterwindows",
+  "saved_files": [
+    "panel_for_trade.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "14965",
+  "title": "Exp_MAOscillatorHist",
+  "short_description": "A trading system based on the signals of the MAOscillatorHist indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-04-14T07:52Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/14965",
+  "files": [
+    "/en/code/download/14965/exp_maoscillatorhist.mq5",
+    "/en/code/download/14965/smoothalgorithms.mqh",
+    "/en/code/download/14965/tradealgorithms.mqh",
+    "/en/code/download/14965/maoscillatorhist.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/14965-exp-maoscillatorhist",
+  "saved_files": [
+    "exp_maoscillatorhist.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "maoscillatorhist.mq5"
+  ]
+}

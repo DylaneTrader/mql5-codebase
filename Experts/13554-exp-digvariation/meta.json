@@ -1,0 +1,24 @@
+{
+  "id": "13554",
+  "title": "Exp_DigVariation",
+  "short_description": "The Exp_DigVariation Expert Advisor is based on the reversal of the DigVariation non-normalized oscillator direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-08-17T12:32Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13554",
+  "files": [
+    "/en/code/download/13554/exp_digvariation.mq5",
+    "/en/code/download/13554/smoothalgorithms.mqh",
+    "/en/code/download/13554/tradealgorithms.mqh",
+    "/en/code/download/13554/digvariation.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13554-exp-digvariation",
+  "saved_files": [
+    "exp_digvariation.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "digvariation.mq5"
+  ]
+}

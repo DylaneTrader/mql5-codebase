@@ -1,0 +1,18 @@
+{
+  "id": "15241",
+  "title": "Panel-joke or a game system",
+  "short_description": "An example of using the MasterWindows library for creating a game trade panel.",
+  "author": "Sergey Pavlov",
+  "author_url": "https://www.mql5.com/en/users/dc2008",
+  "published": "2016-04-14T10:27Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15241",
+  "files": [
+    "/en/code/download/15241/panel-joke.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15241-panel-joke-or-a-game-system",
+  "saved_files": [
+    "panel-joke.mq5"
+  ]
+}

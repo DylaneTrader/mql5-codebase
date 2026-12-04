@@ -1,0 +1,18 @@
+{
+  "id": "2200",
+  "title": "Simple EA",
+  "short_description": "The simplest robot that buys and sells!",
+  "author": "Viktor Mossekhin",
+  "author_url": "https://www.mql5.com/en/users/vicmos",
+  "published": "2014-04-15T14:12Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/2200",
+  "files": [
+    "/en/code/download/2200/simple.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/2200-simple-ea",
+  "saved_files": [
+    "simple.mq5"
+  ]
+}

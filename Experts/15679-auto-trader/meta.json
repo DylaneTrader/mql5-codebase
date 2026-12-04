@@ -1,0 +1,18 @@
+{
+  "id": "15679",
+  "title": "Auto Trader",
+  "short_description": "The Expert Advisor enables and disables the \"AutoTrading\" button at a certain time and closes all opened positions on the account once the specified period of time expires.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2016-07-20T14:27Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15679",
+  "files": [
+    "/en/code/download/15679/AutoTraderRus.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15679-auto-trader",
+  "saved_files": [
+    "AutoTraderRus.mq5"
+  ]
+}

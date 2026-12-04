@@ -1,0 +1,24 @@
+{
+  "id": "11345",
+  "title": "Exp_MaByMa",
+  "short_description": "The Exp_MaByMa EA is based on the signals of the MaByMa trend indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-01-21T13:09Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11345",
+  "files": [
+    "/en/code/download/11345/Exp_MaByMa.mq5",
+    "/en/code/download/11345/smoothalgorithms.mqh",
+    "/en/code/download/11345/TradeAlgorithms.mqh",
+    "/en/code/download/11345/MaByMa.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11345-exp-mabyma",
+  "saved_files": [
+    "Exp_MaByMa.mq5",
+    "smoothalgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "MaByMa.mq5"
+  ]
+}

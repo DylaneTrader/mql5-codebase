@@ -1,0 +1,24 @@
+{
+  "id": "15780",
+  "title": "Exp_Chaikin_Volatility_Stochastic",
+  "short_description": "The Exp_Chaikin_Volatility_Stochastic Expert Advisor is based on the Chaikin_Volatility_Stochastic indicator color change.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-07-20T14:35Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15780",
+  "files": [
+    "/en/code/download/15780/Exp_Chaikin_Volatility_Stochastic.mq5",
+    "/en/code/download/15780/SmoothAlgorithms.mqh",
+    "/en/code/download/15780/TradeAlgorithms.mqh",
+    "/en/code/download/15780/Chaikin_Volatility_Stochastic.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15780-exp-chaikin-volatility-stochastic",
+  "saved_files": [
+    "Exp_Chaikin_Volatility_Stochastic.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "Chaikin_Volatility_Stochastic.mq5"
+  ]
+}

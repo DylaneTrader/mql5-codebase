@@ -1,0 +1,22 @@
+{
+  "id": "1641",
+  "title": "Exp_FigurelliSeries",
+  "short_description": "Trading system using the FigurelliSeries trend indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-04-16T06:51Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1641",
+  "files": [
+    "/en/code/download/1641/exp_figurelliseries.mq5",
+    "/en/code/download/1641/tradealgorithms.mqh",
+    "/en/code/download/1641/figurelliseries.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1641-exp-figurelliseries",
+  "saved_files": [
+    "exp_figurelliseries.mq5",
+    "tradealgorithms.mqh",
+    "figurelliseries.mq5"
+  ]
+}

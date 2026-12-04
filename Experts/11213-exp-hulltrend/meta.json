@@ -1,0 +1,24 @@
+{
+  "id": "11213",
+  "title": "Exp_HullTrend",
+  "short_description": "The Exp_HullTrend Expert Advisor is based on the signals of the trend indicator HullTrend.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2014-07-08T11:39Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11213",
+  "files": [
+    "/en/code/download/11213/exp_hulltrend.mq5",
+    "/en/code/download/11213/smoothalgorithms.mqh",
+    "/en/code/download/11213/tradealgorithms.mqh",
+    "/en/code/download/11213/hulltrend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11213-exp-hulltrend",
+  "saved_files": [
+    "exp_hulltrend.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "hulltrend.mq5"
+  ]
+}

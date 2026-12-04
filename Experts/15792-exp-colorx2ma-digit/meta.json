@@ -1,0 +1,24 @@
+{
+  "id": "15792",
+  "title": "Exp_ColorX2MA_Digit",
+  "short_description": "The Exp_ColorX2MA_Digit Expert Advisor is based on the ColorX2MA_Digit indicator color change.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-07-20T14:39Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15792",
+  "files": [
+    "/en/code/download/15792/Exp_ColorX2MA_Digit.mq5",
+    "/en/code/download/15792/SmoothAlgorithms.mqh",
+    "/en/code/download/15792/TradeAlgorithms.mqh",
+    "/en/code/download/15792/ColorX2MA_Digit.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15792-exp-colorx2ma-digit",
+  "saved_files": [
+    "Exp_ColorX2MA_Digit.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorX2MA_Digit.mq5"
+  ]
+}

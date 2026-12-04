@@ -1,0 +1,18 @@
+{
+  "id": "11777",
+  "title": "Pairs Trading",
+  "short_description": "The robot opens two positions, profits of which overlap each other, and waits for a profit.",
+  "author": "Alexander Pavlov",
+  "author_url": "https://www.mql5.com/en/users/1987pavlov",
+  "published": "2015-01-21T13:19Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11777",
+  "files": [
+    "/en/code/download/11777/Double_trading.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11777-pairs-trading",
+  "saved_files": [
+    "Double_trading.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "1862",
+  "title": "MultiCurrEA",
+  "short_description": "An example of how to create a multicurrency Expert Advisor that trades using the Bollinger Bands indicator.",
+  "author": "Maxim Khrolenko",
+  "author_url": "https://www.mql5.com/en/users/paladin800",
+  "published": "2013-10-30T11:23Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1862",
+  "files": [
+    "/en/code/download/1862/multicurrea.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1862-multicurrea",
+  "saved_files": [
+    "multicurrea.mq5"
+  ]
+}

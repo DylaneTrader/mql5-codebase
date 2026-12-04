@@ -1,0 +1,22 @@
+{
+  "id": "6981",
+  "title": "Exp_TrendMagic",
+  "short_description": "Trading system using the TrendMagic indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2014-06-11T10:55Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/6981",
+  "files": [
+    "/en/code/download/6981/exp_trendmagic.mq5",
+    "/en/code/download/6981/tradealgorithms.mqh",
+    "/en/code/download/6981/trendmagic.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/6981-exp-trendmagic",
+  "saved_files": [
+    "exp_trendmagic.mq5",
+    "tradealgorithms.mqh",
+    "trendmagic.mq5"
+  ]
+}

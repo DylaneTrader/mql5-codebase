@@ -1,0 +1,22 @@
+{
+  "id": "13787",
+  "title": "Exp_iAnchMom",
+  "short_description": "The Exp_iAnchMom Expert Advisor is based on the reversal of the iAnchMom histogram direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-10-13T10:10Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13787",
+  "files": [
+    "/en/code/download/13787/exp_ianchmom.mq5",
+    "/en/code/download/13787/tradealgorithms.mqh",
+    "/en/code/download/13787/ianchmom.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13787-exp-ianchmom",
+  "saved_files": [
+    "exp_ianchmom.mq5",
+    "tradealgorithms.mqh",
+    "ianchmom.mq5"
+  ]
+}

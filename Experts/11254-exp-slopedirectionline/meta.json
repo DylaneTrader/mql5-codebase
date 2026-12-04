@@ -1,0 +1,24 @@
+{
+  "id": "11254",
+  "title": "Exp_SlopeDirectionLine",
+  "short_description": "The Exp_SlopeDirectionLine EA is based on the signals of the SlopeDirectionLine trend indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-01-21T13:04Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11254",
+  "files": [
+    "/en/code/download/11254/exp_slopedirectionline.mq5",
+    "/en/code/download/11254/smoothalgorithms.mqh",
+    "/en/code/download/11254/tradealgorithms.mqh",
+    "/en/code/download/11254/slopedirectionline.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11254-exp-slopedirectionline",
+  "saved_files": [
+    "exp_slopedirectionline.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "slopedirectionline.mq5"
+  ]
+}

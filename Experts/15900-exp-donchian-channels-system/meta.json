@@ -1,0 +1,22 @@
+{
+  "id": "15900",
+  "title": "Exp_Donchian_Channels_System",
+  "short_description": "Trading system based on Donchian_Channels_System indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-10-10T14:43Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15900",
+  "files": [
+    "/en/code/download/15900/Exp_Donchian_Channels_System.mq5",
+    "/en/code/download/15900/TradeAlgorithms.mqh",
+    "/en/code/download/15900/Donchian_Channels_System.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15900-exp-donchian-channels-system",
+  "saved_files": [
+    "Exp_Donchian_Channels_System.mq5",
+    "TradeAlgorithms.mqh",
+    "Donchian_Channels_System.mq5"
+  ]
+}

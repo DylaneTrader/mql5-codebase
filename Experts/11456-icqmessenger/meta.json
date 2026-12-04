@@ -1,0 +1,17 @@
+{
+  "id": "11456",
+  "title": "IcqMessenger",
+  "short_description": "System of receiving information concerning opened positions' current state, account, etc., as well as automatic notification about operations via ICQ.",
+  "author": "mao",
+  "author_url": "https://www.mql5.com/en/users/mustaddon1",
+  "published": "2015-01-21T13:19Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11456",
+  "files": [
+    "/en/code/download/11456/exp_statusbot.mq4",
+    "/en/code/download/11456/mustwatcher_v1_16.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11456-icqmessenger",
+  "saved_files": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "13214",
+  "title": "Exp_ColorZerolagTriX",
+  "short_description": "The Exp_ColorZerolagTriX Expert Advisor enters the market when the ColorZerolagTriX indicator cloud changes its color.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-07-03T11:52Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13214",
+  "files": [
+    "/en/code/download/13214/exp_colorzerolagtrix.mq5",
+    "/en/code/download/13214/tradealgorithms.mqh",
+    "/en/code/download/13214/colorzerolagtrix.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13214-exp-colorzerolagtrix",
+  "saved_files": [
+    "exp_colorzerolagtrix.mq5",
+    "tradealgorithms.mqh",
+    "colorzerolagtrix.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "15262",
+  "title": "Exp_Elliott_Wave_Oscillator",
+  "short_description": "Trading system based on Elliott_Wave_Oscillator indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T12:33Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15262",
+  "files": [
+    "/en/code/download/15262/Exp_Elliott_Wave_Oscillator.mq5",
+    "/en/code/download/15262/SmoothAlgorithms.mqh",
+    "/en/code/download/15262/TradeAlgorithms.mqh",
+    "/en/code/download/15262/Elliott_Wave_Oscillator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15262-exp-elliott-wave-oscillator",
+  "saved_files": [
+    "Exp_Elliott_Wave_Oscillator.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "Elliott_Wave_Oscillator.mq5"
+  ]
+}

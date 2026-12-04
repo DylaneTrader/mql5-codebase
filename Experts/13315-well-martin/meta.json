@@ -1,0 +1,18 @@
+{
+  "id": "13315",
+  "title": "Well Martin",
+  "short_description": "Well Martin EA is based on two indicators: Bollinger Bands and ADX.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2015-07-28T11:36Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13315",
+  "files": [
+    "/en/code/download/13315/wellmartin.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13315-well-martin",
+  "saved_files": [
+    "wellmartin.mq5"
+  ]
+}

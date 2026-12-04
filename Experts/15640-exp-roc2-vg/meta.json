@@ -1,0 +1,22 @@
+{
+  "id": "15640",
+  "title": "Exp_ROC2_VG",
+  "short_description": "Exp_Directed_Movement is based on the change of color of ROC2_VG indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T13:06Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15640",
+  "files": [
+    "/en/code/download/15640/Exp_ROC2_VG.mq5",
+    "/en/code/download/15640/TradeAlgorithms.mqh",
+    "/en/code/download/15640/ROC2_VG.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15640-exp-roc2-vg",
+  "saved_files": [
+    "Exp_ROC2_VG.mq5",
+    "TradeAlgorithms.mqh",
+    "ROC2_VG.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "15334",
+  "title": "Exp_ColorJFatl_StDev",
+  "short_description": "Trading system based on ColorJFatl_StDev indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T12:44Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15334",
+  "files": [
+    "/en/code/download/15334/Exp_ColorJFatl_StDev.mq5",
+    "/en/code/download/15334/SmoothAlgorithms.mqh",
+    "/en/code/download/15334/TradeAlgorithms.mqh",
+    "/en/code/download/15334/ColorJFatl_StDev.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15334-exp-colorjfatl-stdev",
+  "saved_files": [
+    "Exp_ColorJFatl_StDev.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "ColorJFatl_StDev.mq5"
+  ]
+}

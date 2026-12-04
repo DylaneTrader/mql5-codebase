@@ -1,0 +1,22 @@
+{
+  "id": "13997",
+  "title": "Exp_Laguerre_ADX",
+  "short_description": "The Exp_Laguerre_ADX Expert Advisor is based on the Laguerre_ADX indicator color change.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-11-03T08:14Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13997",
+  "files": [
+    "/en/code/download/13997/Exp_Laguerre_ADX.mq5",
+    "/en/code/download/13997/TradeAlgorithms.mqh",
+    "/en/code/download/13997/Laguerre_ADX.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13997-exp-laguerre-adx",
+  "saved_files": [
+    "Exp_Laguerre_ADX.mq5",
+    "TradeAlgorithms.mqh",
+    "Laguerre_ADX.mq5"
+  ]
+}

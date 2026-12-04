@@ -1,0 +1,22 @@
+{
+  "id": "1637",
+  "title": "Profit Loss Calculator",
+  "short_description": "Calculator-panel to calculate profit/loss. Data is calculated either when moving lines, or changing the parameters in input fields of the entry price, lot, profit or loss in pips or in deposit currency",
+  "author": "Serhii Ivanenko",
+  "author_url": "https://www.mql5.com/en/users/rone",
+  "published": "2013-04-15T08:41Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1637",
+  "files": [
+    "/en/code/download/1637/doublespinedit.mqh",
+    "/en/code/download/1637/profitlosscalculator.mq5",
+    "/en/code/download/1637/profitlosscalculator.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1637-profit-loss-calculator",
+  "saved_files": [
+    "doublespinedit.mqh",
+    "profitlosscalculator.mq5",
+    "profitlosscalculator.mqh"
+  ]
+}

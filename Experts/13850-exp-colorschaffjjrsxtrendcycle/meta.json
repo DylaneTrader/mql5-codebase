@@ -1,0 +1,26 @@
+{
+  "id": "13850",
+  "title": "Exp_ColorSchaffJJRSXTrendCycle",
+  "short_description": "The Exp_ColorSchaffJJRSXTrendCycle Expert Advisor is based on the ColorSchaffJJRSXTrendCycle oscillator change of position relative to the overbought and oversold levels.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-11-02T15:14Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13850",
+  "files": [
+    "/en/code/download/13850/exp_colorschaffjjrsxtrendcycle.mq5",
+    "/en/code/download/13850/smoothalgorithms.mqh",
+    "/en/code/download/13850/tradealgorithms.mqh",
+    "/en/code/download/13850/colorschaffjjrsxtrendcycle.mq5",
+    "/en/code/download/13850/jjrsx.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13850-exp-colorschaffjjrsxtrendcycle",
+  "saved_files": [
+    "exp_colorschaffjjrsxtrendcycle.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "colorschaffjjrsxtrendcycle.mq5",
+    "jjrsx.mq5"
+  ]
+}

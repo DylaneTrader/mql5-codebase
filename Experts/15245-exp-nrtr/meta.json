@@ -1,0 +1,22 @@
+{
+  "id": "15245",
+  "title": "Exp_NRTR",
+  "short_description": "Trading system based on NRTR indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T12:29Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15245",
+  "files": [
+    "/en/code/download/15245/Exp_NRTR.mq5",
+    "/en/code/download/15245/TradeAlgorithms.mqh",
+    "/en/code/download/15245/NRTR.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15245-exp-nrtr",
+  "saved_files": [
+    "Exp_NRTR.mq5",
+    "TradeAlgorithms.mqh",
+    "NRTR.mq5"
+  ]
+}

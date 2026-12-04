@@ -1,0 +1,24 @@
+{
+  "id": "13353",
+  "title": "Exp_ColorZerolagX10MA",
+  "short_description": "The Exp_ColorZerolagX10MA Expert Advisor is based on the ColorZerolagX10MA moving average change of direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-07-30T11:59Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13353",
+  "files": [
+    "/en/code/download/13353/exp_colorzerolagx10ma.mq5",
+    "/en/code/download/13353/smoothalgorithms.mqh",
+    "/en/code/download/13353/tradealgorithms.mqh",
+    "/en/code/download/13353/ColorZerolagX10MA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13353-exp-colorzerolagx10ma",
+  "saved_files": [
+    "exp_colorzerolagx10ma.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "ColorZerolagX10MA.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "15899",
+  "title": "Exp_Volume_Weighted_MACandle",
+  "short_description": "Trading system based on Volume_Weighted_MACandle indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-10-10T14:43Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15899",
+  "files": [
+    "/en/code/download/15899/Exp_Volume_Weighted_MACandle.mq5",
+    "/en/code/download/15899/TradeAlgorithms.mqh",
+    "/en/code/download/15899/Volume_Weighted_MA.mq5",
+    "/en/code/download/15899/Volume_Weighted_MACandle.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15899-exp-volume-weighted-macandle",
+  "saved_files": [
+    "Exp_Volume_Weighted_MACandle.mq5",
+    "TradeAlgorithms.mqh",
+    "Volume_Weighted_MA.mq5",
+    "Volume_Weighted_MACandle.mq5"
+  ]
+}

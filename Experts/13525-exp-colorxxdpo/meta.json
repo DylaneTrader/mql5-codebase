@@ -1,0 +1,24 @@
+{
+  "id": "13525",
+  "title": "Exp_ColorXXDPO",
+  "short_description": "The Exp_ColorXXDPO Expert Advisor is based on the ColorXXDPO oscillator change of direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-08-14T17:00Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13525",
+  "files": [
+    "/en/code/download/13525/exp_colorxxdpo.mq5",
+    "/en/code/download/13525/smoothalgorithms.mqh",
+    "/en/code/download/13525/tradealgorithms.mqh",
+    "/en/code/download/13525/colorxxdpo.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13525-exp-colorxxdpo",
+  "saved_files": [
+    "exp_colorxxdpo.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "colorxxdpo.mq5"
+  ]
+}

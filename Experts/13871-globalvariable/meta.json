@@ -1,0 +1,18 @@
+{
+  "id": "13871",
+  "title": "GlobalVariable",
+  "short_description": "This advisor demonstrates an example of global variables usage. The task of the advisor: store the calculation result in a global variable and get the global variable value on new initialization.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2015-11-02T15:29Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13871",
+  "files": [
+    "/en/code/download/13871/globalvariable.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13871-globalvariable",
+  "saved_files": [
+    "globalvariable.mq5"
+  ]
+}

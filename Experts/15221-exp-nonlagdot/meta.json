@@ -1,0 +1,22 @@
+{
+  "id": "15221",
+  "title": "Exp_NonLagDot",
+  "short_description": "A trading system based on the signals of the NonLagDot indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-04-14T10:01Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15221",
+  "files": [
+    "/en/code/download/15221/exp_nonlagdot.mq5",
+    "/en/code/download/15221/TradeAlgorithms.mqh",
+    "/en/code/download/15221/NonLagDot.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15221-exp-nonlagdot",
+  "saved_files": [
+    "exp_nonlagdot.mq5",
+    "TradeAlgorithms.mqh",
+    "NonLagDot.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "15771",
+  "title": "Exp_iWPRSign",
+  "short_description": "Trading system based on iWPRSign indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-07-20T14:34Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15771",
+  "files": [
+    "/en/code/download/15771/Exp_iWPRSign.mq5",
+    "/en/code/download/15771/TradeAlgorithms.mqh",
+    "/en/code/download/15771/iWPRSign.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15771-exp-iwprsign",
+  "saved_files": [
+    "Exp_iWPRSign.mq5",
+    "TradeAlgorithms.mqh",
+    "iWPRSign.mq5"
+  ]
+}

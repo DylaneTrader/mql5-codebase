@@ -1,0 +1,22 @@
+{
+  "id": "16215",
+  "title": "Exp_i-SpectrAnalysis_Chaikin",
+  "short_description": "The Exp_i-SpectrAnalysis_Chaikin Expert Advisor is based on change of direction of the i-SpectrAnalysis_Chaikin indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-09-19T12:54Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16215",
+  "files": [
+    "/en/code/download/16215/Exp_i-SpectrAnalysis_Chaikin.mq5",
+    "/en/code/download/16215/dt_FFT.mqh",
+    "/en/code/download/16215/i-SpectrAnalysis_Chaikin.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16215-exp-i-spectranalysis-chaikin",
+  "saved_files": [
+    "Exp_i-SpectrAnalysis_Chaikin.mq5",
+    "dt_FFT.mqh",
+    "i-SpectrAnalysis_Chaikin.mq5"
+  ]
+}

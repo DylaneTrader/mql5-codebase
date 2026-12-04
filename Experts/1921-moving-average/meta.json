@@ -1,0 +1,18 @@
+{
+  "id": "1921",
+  "title": "Moving Average",
+  "short_description": "The Moving Average Expert Advisor trades when the price crosses the MA.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2013-12-24T08:03Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1921",
+  "files": [
+    "/en/code/download/1921/moving_average.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1921-moving-average",
+  "saved_files": [
+    "moving_average.mq5"
+  ]
+}

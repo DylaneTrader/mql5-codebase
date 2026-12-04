@@ -1,0 +1,24 @@
+{
+  "id": "11256",
+  "title": "Exp_TSI_DeMarker",
+  "short_description": "The Exp_TSI_DeMarker EA is based on the signals of the TSI_DeMarker trend indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-01-21T13:06Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11256",
+  "files": [
+    "/en/code/download/11256/exp_tsi_demarker.mq5",
+    "/en/code/download/11256/smoothalgorithms.mqh",
+    "/en/code/download/11256/tradealgorithms.mqh",
+    "/en/code/download/11256/tsi_demarker.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11256-exp-tsi-demarker",
+  "saved_files": [
+    "exp_tsi_demarker.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "tsi_demarker.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "13357",
+  "title": "Exp_ColorJMomentum",
+  "short_description": "The Exp_ColorJMomentum Expert Advisor is based on the ColorJMomentum oscillator change of direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-07-30T12:50Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13357",
+  "files": [
+    "/en/code/download/13357/exp_colorjmomentum.mq5",
+    "/en/code/download/13357/smoothalgorithms.mqh",
+    "/en/code/download/13357/tradealgorithms.mqh",
+    "/en/code/download/13357/colorjmomentum.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13357-exp-colorjmomentum",
+  "saved_files": [
+    "exp_colorjmomentum.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "colorjmomentum.mq5"
+  ]
+}

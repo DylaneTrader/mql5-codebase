@@ -1,0 +1,22 @@
+{
+  "id": "11429",
+  "title": "Exp_SimpleBars",
+  "short_description": "The Exp_SimpleBars Expert Advisor is based on the signals of the trend indicator SimpleBars.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2014-08-06T15:37Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11429",
+  "files": [
+    "/en/code/download/11429/exp_simplebars.mq5",
+    "/en/code/download/11429/tradealgorithms.mqh",
+    "/en/code/download/11429/SimpleBars.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11429-exp-simplebars",
+  "saved_files": [
+    "exp_simplebars.mq5",
+    "tradealgorithms.mqh",
+    "SimpleBars.mq5"
+  ]
+}

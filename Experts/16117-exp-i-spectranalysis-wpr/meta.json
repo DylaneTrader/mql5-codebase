@@ -1,0 +1,24 @@
+{
+  "id": "16117",
+  "title": "Exp_i-SpectrAnalysis_WPR",
+  "short_description": "The Exp_i-SpectrAnalysis_WPR Expert Advisor is based on change of direction of the i-SpectrAnalysis_WPR indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-09-19T12:42Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16117",
+  "files": [
+    "/en/code/download/16117/Exp_i-SpectrAnalysis_WPR.mq5",
+    "/en/code/download/16117/dt_FFT.mqh",
+    "/en/code/download/16117/TradeAlgorithms.mqh",
+    "/en/code/download/16117/i-SpectrAnalysis_WPR.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16117-exp-i-spectranalysis-wpr",
+  "saved_files": [
+    "Exp_i-SpectrAnalysis_WPR.mq5",
+    "dt_FFT.mqh",
+    "TradeAlgorithms.mqh",
+    "i-SpectrAnalysis_WPR.mq5"
+  ]
+}

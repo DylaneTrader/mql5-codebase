@@ -1,0 +1,18 @@
+{
+  "id": "13233",
+  "title": "HFT Spreader for FORTS",
+  "short_description": "Expert Advisor which trades inside the spread in the order book.",
+  "author": "Serhiy Dotsenko",
+  "author_url": "https://www.mql5.com/en/users/thejobber",
+  "published": "2015-07-24T15:48Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13233",
+  "files": [
+    "/en/code/download/13233/hftspreader4forts.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13233-hft-spreader-for-forts",
+  "saved_files": [
+    "hftspreader4forts.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "14307",
+  "title": "Sentiment",
+  "short_description": "Robot that trades the open sentiment of the market.",
+  "author": "Alexander Pavlov",
+  "author_url": "https://www.mql5.com/en/users/1987pavlov",
+  "published": "2016-01-20T09:56Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/14307",
+  "files": [
+    "/en/code/download/14307/sentiment_ea.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/14307-sentiment",
+  "saved_files": [
+    "sentiment_ea.mq5"
+  ]
+}

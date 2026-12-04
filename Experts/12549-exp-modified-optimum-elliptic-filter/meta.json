@@ -1,0 +1,22 @@
+{
+  "id": "12549",
+  "title": "Exp_Modified_Optimum_Elliptic_Filter",
+  "short_description": "A trading system using the Modified_Optimum_Elliptic_Filter indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-04-10T15:07Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/12549",
+  "files": [
+    "/en/code/download/12549/Exp_Modified_Optimum_Elliptic_Filter.mq5",
+    "/en/code/download/12549/TradeAlgorithms.mqh",
+    "/en/code/download/12549/Modified_Optimum_Elliptic_Filter.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/12549-exp-modified-optimum-elliptic-filter",
+  "saved_files": [
+    "Exp_Modified_Optimum_Elliptic_Filter.mq5",
+    "TradeAlgorithms.mqh",
+    "Modified_Optimum_Elliptic_Filter.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "13526",
+  "title": "Exp_ColorXdinMA",
+  "short_description": "The Exp_ColorXdinMA Expert Advisor is based on the ColorXdinMA moving average change of direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-08-14T17:10Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13526",
+  "files": [
+    "/en/code/download/13526/exp_colorxdinma.mq5",
+    "/en/code/download/13526/smoothalgorithms.mqh",
+    "/en/code/download/13526/tradealgorithms.mqh",
+    "/en/code/download/13526/colorxdinma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13526-exp-colorxdinma",
+  "saved_files": [
+    "exp_colorxdinma.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "colorxdinma.mq5"
+  ]
+}

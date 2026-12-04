@@ -1,0 +1,20 @@
+{
+  "id": "13678",
+  "title": "Negative Spread",
+  "short_description": "The Expert Advisor looks for a negative spread and trades using it.",
+  "author": "Alexander Pavlov",
+  "author_url": "https://www.mql5.com/en/users/1987pavlov",
+  "published": "2015-10-12T15:34Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13678",
+  "files": [
+    "/en/code/download/13678/negative_spread.mq5",
+    "/en/code/download/13678/negative_spread_forts.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13678-negative-spread",
+  "saved_files": [
+    "negative_spread.mq5",
+    "negative_spread_forts.mq5"
+  ]
+}

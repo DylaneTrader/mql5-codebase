@@ -1,0 +1,24 @@
+{
+  "id": "13720",
+  "title": "Exp_DecEMA",
+  "short_description": "The Exp_DecEMA Expert Advisor is based on the reversal of the DecEMA moving average direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-10-12T16:49Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13720",
+  "files": [
+    "/en/code/download/13720/exp_decema.mq5",
+    "/en/code/download/13720/smoothalgorithms.mqh",
+    "/en/code/download/13720/tradealgorithms.mqh",
+    "/en/code/download/13720/decema.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13720-exp-decema",
+  "saved_files": [
+    "exp_decema.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "decema.mq5"
+  ]
+}

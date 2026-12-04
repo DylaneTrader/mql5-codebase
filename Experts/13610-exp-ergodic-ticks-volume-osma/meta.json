@@ -1,0 +1,24 @@
+{
+  "id": "13610",
+  "title": "Exp_Ergodic_Ticks_Volume_OSMA",
+  "short_description": "The Exp_Ergodic_Ticks_Volume_OSMA Expert Advisor is based on the reversal of the Ergodic_Ticks_Volume_OSMA histogram direction.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-08-17T14:01Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13610",
+  "files": [
+    "/en/code/download/13610/exp_ergodic_ticks_volume_osma.mq5",
+    "/en/code/download/13610/smoothalgorithms.mqh",
+    "/en/code/download/13610/tradealgorithms.mqh",
+    "/en/code/download/13610/ergodic_ticks_volume_osma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13610-exp-ergodic-ticks-volume-osma",
+  "saved_files": [
+    "exp_ergodic_ticks_volume_osma.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "ergodic_ticks_volume_osma.mq5"
+  ]
+}

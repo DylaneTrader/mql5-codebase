@@ -1,0 +1,24 @@
+{
+  "id": "12942",
+  "title": "MD5 Cloud Decryptor",
+  "short_description": "This example shows the use of the mechanism of custom data frame transmission from agents during a brute force search aimed at finding MD5 hashes. The speed characteristics of the computing network and the progress are shown in real time. The program also demonstrates the principle of virtualization of nonlinear and non-numeric input parameters into a numeric counter.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/renat",
+  "published": "2015-05-05T17:05Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/12942",
+  "files": [
+    "/en/code/download/12942/md5_cloud_decryptor.mq5",
+    "/en/code/download/12942/md5_scanner.mqh",
+    "/en/code/download/12942/md5_speed_chart.mqh",
+    "/en/code/download/12942/md5_visualizer.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/12942-md5-cloud-decryptor",
+  "saved_files": [
+    "md5_cloud_decryptor.mq5",
+    "md5_scanner.mqh",
+    "md5_speed_chart.mqh",
+    "md5_visualizer.mqh"
+  ]
+}

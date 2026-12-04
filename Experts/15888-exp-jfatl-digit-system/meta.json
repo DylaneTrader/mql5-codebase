@@ -1,0 +1,24 @@
+{
+  "id": "15888",
+  "title": "Exp_JFatl_Digit_System",
+  "short_description": "Trading system based on JFatl_Digit_System indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-10-10T14:37Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15888",
+  "files": [
+    "/en/code/download/15888/Exp_JFatl_Digit_System.mq5",
+    "/en/code/download/15888/SmoothAlgorithms.mqh",
+    "/en/code/download/15888/TradeAlgorithms.mqh",
+    "/en/code/download/15888/JFatl_Digit_System.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15888-exp-jfatl-digit-system",
+  "saved_files": [
+    "Exp_JFatl_Digit_System.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "JFatl_Digit_System.mq5"
+  ]
+}

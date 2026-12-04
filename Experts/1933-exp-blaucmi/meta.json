@@ -1,0 +1,24 @@
+{
+  "id": "1933",
+  "title": "Exp_BlauCMI",
+  "short_description": "A trading system that uses the Candle Momentum Index.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-12-18T10:47Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1933",
+  "files": [
+    "/en/code/download/1933/exp_blaucmi.mq5",
+    "/en/code/download/1933/smoothalgorithms.mqh",
+    "/en/code/download/1933/tradealgorithms.mqh",
+    "/en/code/download/1933/blaucmi.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1933-exp-blaucmi",
+  "saved_files": [
+    "exp_blaucmi.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "blaucmi.mq5"
+  ]
+}

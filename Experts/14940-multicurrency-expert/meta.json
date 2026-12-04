@@ -1,0 +1,18 @@
+{
+  "id": "14940",
+  "title": "Multicurrency Expert",
+  "short_description": "A multi-currency (10 currency pairs) Expert Advisor that does not use indicators.",
+  "author": "Sergey Pavlov",
+  "author_url": "https://www.mql5.com/en/users/dc2008",
+  "published": "2016-04-13T15:59Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/14940",
+  "files": [
+    "/en/code/download/14940/exp_multic.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/14940-multicurrency-expert",
+  "saved_files": [
+    "exp_multic.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "1805",
+  "title": "IREA",
+  "short_description": "IREA is an automated trade algorithm based on the idea of that an unusual impact in price changes will be adjusted by an inverse movement.",
+  "author": "Erdem",
+  "author_url": "https://www.mql5.com/en/users/erdogenes",
+  "published": "2013-10-11T11:31Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1805",
+  "files": [
+    "/en/code/download/1805/irea.mq5",
+    "/en/code/download/1805/inversereaction.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1805-irea",
+  "saved_files": [
+    "irea.mq5",
+    "inversereaction.mq5"
+  ]
+}

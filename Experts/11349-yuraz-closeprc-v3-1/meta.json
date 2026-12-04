@@ -1,0 +1,18 @@
+{
+  "id": "11349",
+  "title": "YURAZ_CLOSEPRC_V3_1",
+  "short_description": "One-click closing of all positions, or closing of all positions after getting the stated profit as a percentage of the deposit.",
+  "author": "Yuriy Zaytsev",
+  "author_url": "https://www.mql5.com/en/users/yuraz",
+  "published": "2015-01-21T12:57Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11349",
+  "files": [
+    "/en/code/download/11349/YURAZ_CLOSEPRC_V3_1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11349-yuraz-closeprc-v3-1",
+  "saved_files": [
+    "YURAZ_CLOSEPRC_V3_1.mq5"
+  ]
+}

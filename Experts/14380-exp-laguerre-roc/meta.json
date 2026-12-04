@@ -1,0 +1,22 @@
+{
+  "id": "14380",
+  "title": "Exp_Laguerre_ROC",
+  "short_description": "Trading system based on the signals of the Laguerre_ROC indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-01-20T10:15Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/14380",
+  "files": [
+    "/en/code/download/14380/exp_laguerre_roc.mq5",
+    "/en/code/download/14380/tradealgorithms.mqh",
+    "/en/code/download/14380/laguerre_roc.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/14380-exp-laguerre-roc",
+  "saved_files": [
+    "exp_laguerre_roc.mq5",
+    "tradealgorithms.mqh",
+    "laguerre_roc.mq5"
+  ]
+}

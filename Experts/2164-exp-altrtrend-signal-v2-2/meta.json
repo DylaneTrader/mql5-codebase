@@ -1,0 +1,24 @@
+{
+  "id": "2164",
+  "title": "Exp_AltrTrend_Signal_v2_2",
+  "short_description": "A trading system using the AltrTrend_Signal_v2_2 semaphore signal indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2014-03-25T15:20Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/2164",
+  "files": [
+    "/en/code/download/2164/exp_altrtrend_signal_v2_2.mq5",
+    "/en/code/download/2164/smoothalgorithms.mqh",
+    "/en/code/download/2164/tradealgorithms.mqh",
+    "/en/code/download/2164/altrtrend_signal_v2_2.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/2164-exp-altrtrend-signal-v2-2",
+  "saved_files": [
+    "exp_altrtrend_signal_v2_2.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "altrtrend_signal_v2_2.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "15327",
+  "title": "Exp_BinaryWave_StDev",
+  "short_description": "Trading system based on BinaryWave_StDev indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T12:40Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15327",
+  "files": [
+    "/en/code/download/15327/exp_binarywave_stdev.mq5",
+    "/en/code/download/15327/SmoothAlgorithms.mqh",
+    "/en/code/download/15327/TradeAlgorithms.mqh",
+    "/en/code/download/15327/BinaryWave_StDev.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15327-exp-binarywave-stdev",
+  "saved_files": [
+    "exp_binarywave_stdev.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "BinaryWave_StDev.mq5"
+  ]
+}

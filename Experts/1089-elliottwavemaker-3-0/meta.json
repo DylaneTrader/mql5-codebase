@@ -1,0 +1,16 @@
+{
+  "id": "1089",
+  "title": "ElliottWaveMaker 3.0",
+  "short_description": "ElliottWaveMaker 3.0 is Tool for Semi-Automatic Analysis of Elliott Waves and Andrew's Pitchforks, a logical extension of version 2.0 known as AutoElliottWaveMaker. In version 3.0 minor errors are corrected, the ability to draw Andrew's Pitchforks and a few additional functions are added.",
+  "author": null,
+  "author_url": null,
+  "published": "2013-03-01T13:38Z",
+  "updated": "2016-11-22T07:32Z",
+  "url": "https://www.mql5.com/en/code/1089",
+  "files": [
+    "/en/code/download/1089/ewm.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1089-elliottwavemaker-3-0",
+  "saved_files": []
+}

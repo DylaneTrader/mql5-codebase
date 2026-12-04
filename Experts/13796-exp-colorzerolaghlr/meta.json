@@ -1,0 +1,24 @@
+{
+  "id": "13796",
+  "title": "Exp_ColorZerolagHLR",
+  "short_description": "The Exp_ColorZerolagHLR Expert Advisor enters the market when the ColorZerolagHLR indicator cloud changes its color.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-10-13T10:16Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13796",
+  "files": [
+    "/en/code/download/13796/exp_colorzerolaghlr.mq5",
+    "/en/code/download/13796/tradealgorithms.mqh",
+    "/en/code/download/13796/colorzerolaghlr.mq5",
+    "/en/code/download/13796/hlr.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13796-exp-colorzerolaghlr",
+  "saved_files": [
+    "exp_colorzerolaghlr.mq5",
+    "tradealgorithms.mqh",
+    "colorzerolaghlr.mq5",
+    "hlr.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "15947",
+  "title": "Exp_ADXDMI",
+  "short_description": "The Exp_ADXDMI trading system based on the signals of the ADXDMI oscillator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-10-10T14:56Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15947",
+  "files": [
+    "/en/code/download/15947/Exp_ADXDMI.mq5",
+    "/en/code/download/15947/TradeAlgorithms.mqh",
+    "/en/code/download/15947/ADXDMI.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15947-exp-adxdmi",
+  "saved_files": [
+    "Exp_ADXDMI.mq5",
+    "TradeAlgorithms.mqh",
+    "ADXDMI.mq5"
+  ]
+}

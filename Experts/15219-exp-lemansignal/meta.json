@@ -1,0 +1,22 @@
+{
+  "id": "15219",
+  "title": "Exp_LeManSignal",
+  "short_description": "A trading system based on the signals of the LeManSignal indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-04-14T10:00Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15219",
+  "files": [
+    "/en/code/download/15219/exp_lemansignal.mq5",
+    "/en/code/download/15219/TradeAlgorithms.mqh",
+    "/en/code/download/15219/LeManSignal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15219-exp-lemansignal",
+  "saved_files": [
+    "exp_lemansignal.mq5",
+    "TradeAlgorithms.mqh",
+    "LeManSignal.mq5"
+  ]
+}

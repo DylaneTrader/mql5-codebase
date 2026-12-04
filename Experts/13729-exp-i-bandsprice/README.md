@@ -1,0 +1,30 @@
+# Exp_i-BandsPrice
+
+- **Catégorie** : Experts
+- **Auteur** : [Nikolay Kositsin](https://www.mql5.com/en/users/godzilla)
+- **Publié** : 2015-10-12T16:53Z
+- **Mis à jour** : 2026-09-15T12:54Z
+- **Source** : https://www.mql5.com/en/code/13729
+- **Fichiers** : `exp_i-bandsprice.mq5`, `smoothalgorithms.mqh`, `tradealgorithms.mqh`, `i-bandsprice.mq5`
+
+> The Exp_i-BandsPrice Expert Advisor is based on the i-BandsPrice histogram breaking through the overbought and oversold levels.
+
+## Description
+
+The Exp\_i-BandsPrice Expert Advisor is based on the [i-BandsPrice](/en/code/1350) histogram breaking through the overbought and oversold levels. The signal is formed when a bar is closing if there is breakthrough of one of the levels.
+
+This Expert Advisor requires the compiled indicator file i-BandsPrice.ex5 in order to run. Place it in <terminal\_data\_folder>\MQL5\Indicators.
+
+Note that the TradeAlgorithms.mqh library file allows using Expert Advisors with brokers who offer **nonzero spread** and the option of setting Stop Loss and Take Profit **together with position opening**. You can download more variants of the library at the following link: [Trade Algorithms](/en/code/1578).
+
+Default Expert Advisor's input parameters have been used during the tests shown below. Stop Loss and Take Profit have not been used during the tests.
+
+![Fig.1. Trade examples on the chart](https://c.mql5.com/18/273/1TesterGraph__1.png "Fig.1. Trade examples on the chart")
+
+Fig.1. Trade examples on the chart
+
+Testing results for 2014 at GBPJPY H1:
+
+![Fig.2. Testing results chart](https://c.mql5.com/18/273/eTesterGraphReport__3.png "Fig.2. Testing results chart")
+
+Fig.2. Testing results chart

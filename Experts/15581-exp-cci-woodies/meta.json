@@ -1,0 +1,22 @@
+{
+  "id": "15581",
+  "title": "Exp_CCI_Woodies",
+  "short_description": "Exp_Directed_Movement Expert Advisor is based on the change of color of the CCI_Woodies indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T12:58Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15581",
+  "files": [
+    "/en/code/download/15581/Exp_CCI_Woodies.mq5",
+    "/en/code/download/15581/TradeAlgorithms.mqh",
+    "/en/code/download/15581/CCI_Woodies.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15581-exp-cci-woodies",
+  "saved_files": [
+    "Exp_CCI_Woodies.mq5",
+    "TradeAlgorithms.mqh",
+    "CCI_Woodies.mq5"
+  ]
+}

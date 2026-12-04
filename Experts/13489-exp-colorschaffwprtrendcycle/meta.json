@@ -1,0 +1,22 @@
+{
+  "id": "13489",
+  "title": "Exp_ColorSchaffWPRTrendCycle",
+  "short_description": "The Exp_ColorSchaffWPRTrendCycle Expert Advisor is based on the ColorSchaffWPRTrendCycle oscillator change of position relative to the overbought and oversold levels.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-08-14T15:47Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13489",
+  "files": [
+    "/en/code/download/13489/exp_colorschaffwprtrendcycle.mq5",
+    "/en/code/download/13489/tradealgorithms.mqh",
+    "/en/code/download/13489/colorschaffwprtrendcycle.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13489-exp-colorschaffwprtrendcycle",
+  "saved_files": [
+    "exp_colorschaffwprtrendcycle.mq5",
+    "tradealgorithms.mqh",
+    "colorschaffwprtrendcycle.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "15887",
+  "title": "Exp_Fisher_org_v1_Sign",
+  "short_description": "Trading system based on Fisher_org_v1_Sign indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-10-10T14:36Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15887",
+  "files": [
+    "/en/code/download/15887/Exp_Fisher_org_v1_Sign.mq5",
+    "/en/code/download/15887/TradeAlgorithms.mqh",
+    "/en/code/download/15887/Fisher_org_v1_Sign.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15887-exp-fisher-org-v1-sign",
+  "saved_files": [
+    "Exp_Fisher_org_v1_Sign.mq5",
+    "TradeAlgorithms.mqh",
+    "Fisher_org_v1_Sign.mq5"
+  ]
+}

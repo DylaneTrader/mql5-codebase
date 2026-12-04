@@ -1,0 +1,22 @@
+{
+  "id": "13895",
+  "title": "Exp_KalmanFilter",
+  "short_description": "The Exp_KalmanFilter Expert Advisor is based on the KalmanFilter indicator color change.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-11-02T15:53Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13895",
+  "files": [
+    "/en/code/download/13895/exp_kalmanfilter.mq5",
+    "/en/code/download/13895/tradealgorithms.mqh",
+    "/en/code/download/13895/kalmanfilter.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13895-exp-kalmanfilter",
+  "saved_files": [
+    "exp_kalmanfilter.mq5",
+    "tradealgorithms.mqh",
+    "kalmanfilter.mq5"
+  ]
+}

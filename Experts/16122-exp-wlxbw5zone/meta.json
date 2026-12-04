@@ -1,0 +1,22 @@
+{
+  "id": "16122",
+  "title": "Exp_wlxBW5Zone",
+  "short_description": "Trading system based on wlxBW5Zone indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-09-19T12:43Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/16122",
+  "files": [
+    "/en/code/download/16122/Exp_wlxBW5Zone.mq5",
+    "/en/code/download/16122/TradeAlgorithms.mqh",
+    "/en/code/download/16122/wlxBW5Zone.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/16122-exp-wlxbw5zone",
+  "saved_files": [
+    "Exp_wlxBW5Zone.mq5",
+    "TradeAlgorithms.mqh",
+    "wlxBW5Zone.mq5"
+  ]
+}

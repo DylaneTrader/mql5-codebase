@@ -1,0 +1,22 @@
+{
+  "id": "13971",
+  "title": "Exp_LaguerreFilter",
+  "short_description": "The Exp_LaguerreFilter Expert Advisor with the entry at the intersection of the fast and the slow lines of the LaguerreFilter indcator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-11-03T07:56Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13971",
+  "files": [
+    "/en/code/download/13971/exp_laguerrefilter.mq5",
+    "/en/code/download/13971/tradealgorithms.mqh",
+    "/en/code/download/13971/laguerrefilter.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13971-exp-laguerrefilter",
+  "saved_files": [
+    "exp_laguerrefilter.mq5",
+    "tradealgorithms.mqh",
+    "laguerrefilter.mq5"
+  ]
+}

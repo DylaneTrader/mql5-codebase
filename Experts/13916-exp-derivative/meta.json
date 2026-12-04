@@ -1,0 +1,22 @@
+{
+  "id": "13916",
+  "title": "Exp_derivative",
+  "short_description": "The Exp_derivative Expert Advisor is based on the breakthrough of the zero level by the Derivative indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-11-02T16:06Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13916",
+  "files": [
+    "/en/code/download/13916/Exp_derivative.mq5",
+    "/en/code/download/13916/tradealgorithms.mqh",
+    "/en/code/download/13916/derivative.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13916-exp-derivative",
+  "saved_files": [
+    "Exp_derivative.mq5",
+    "tradealgorithms.mqh",
+    "derivative.mq5"
+  ]
+}

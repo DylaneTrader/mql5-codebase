@@ -1,0 +1,22 @@
+{
+  "id": "15907",
+  "title": "Exp_DarvasBoxes_System",
+  "short_description": "Trading system based on DarvasBoxes_System indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-10-10T14:49Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15907",
+  "files": [
+    "/en/code/download/15907/Exp_DarvasBoxes_System.mq5",
+    "/en/code/download/15907/TradeAlgorithms.mqh",
+    "/en/code/download/15907/DarvasBoxes_System.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15907-exp-darvasboxes-system",
+  "saved_files": [
+    "Exp_DarvasBoxes_System.mq5",
+    "TradeAlgorithms.mqh",
+    "DarvasBoxes_System.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "1640",
+  "title": "Exp_CandleTrend",
+  "short_description": "The simplest non-indicator based trading system that defines the moments of entry by presence of single directed candlesticks",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-04-16T06:51Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1640",
+  "files": [
+    "/en/code/download/1640/exp_candletrend.mq5",
+    "/en/code/download/1640/tradealgorithms.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1640-exp-candletrend",
+  "saved_files": [
+    "exp_candletrend.mq5",
+    "tradealgorithms.mqh"
+  ]
+}

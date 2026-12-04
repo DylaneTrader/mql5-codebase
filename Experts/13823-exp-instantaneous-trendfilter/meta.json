@@ -1,0 +1,22 @@
+{
+  "id": "13823",
+  "title": "Exp_Instantaneous_TrendFilter",
+  "short_description": "The Exp_Instantaneous_TrendFilter Expert Advisor enters the market when the Instantaneous_TrendFilter indicator cloud changes its color.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-10-13T10:23Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/13823",
+  "files": [
+    "/en/code/download/13823/exp_instantaneous_trendfilter.mq5",
+    "/en/code/download/13823/tradealgorithms.mqh",
+    "/en/code/download/13823/instantaneous_trendfilter.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/13823-exp-instantaneous-trendfilter",
+  "saved_files": [
+    "exp_instantaneous_trendfilter.mq5",
+    "tradealgorithms.mqh",
+    "instantaneous_trendfilter.mq5"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "14095",
+  "title": "Exp_MA_Rounding_Candle",
+  "short_description": "The Exp_MA_Rounding_Candle Expert Advisor is based on the MA_Rounding_Candle indicator candlestick color change.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-11-04T07:40Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/14095",
+  "files": [
+    "/en/code/download/14095/exp_ma_rounding_candle.mq5",
+    "/en/code/download/14095/smoothalgorithms.mqh",
+    "/en/code/download/14095/tradealgorithms.mqh",
+    "/en/code/download/14095/ma_rounding.mq5",
+    "/en/code/download/14095/ma_rounding_candle.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/14095-exp-ma-rounding-candle",
+  "saved_files": [
+    "exp_ma_rounding_candle.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "ma_rounding.mq5",
+    "ma_rounding_candle.mq5"
+  ]
+}

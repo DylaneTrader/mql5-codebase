@@ -1,0 +1,22 @@
+{
+  "id": "15228",
+  "title": "Exp_SilverTrend",
+  "short_description": "A trading system based on the signals of the SilverTrend_Signal indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-04-14T10:05Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15228",
+  "files": [
+    "/en/code/download/15228/exp_silvertrend.mq5",
+    "/en/code/download/15228/TradeAlgorithms.mqh",
+    "/en/code/download/15228/SilverTrend_Signal.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15228-exp-silvertrend",
+  "saved_files": [
+    "exp_silvertrend.mq5",
+    "TradeAlgorithms.mqh",
+    "SilverTrend_Signal.mq5"
+  ]
+}

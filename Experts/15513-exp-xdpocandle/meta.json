@@ -1,0 +1,26 @@
+{
+  "id": "15513",
+  "title": "Exp_XDPOCandle",
+  "short_description": "Trading system based on XDPOCandle indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T12:50Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15513",
+  "files": [
+    "/en/code/download/15513/Exp_XDPOCandle.mq5",
+    "/en/code/download/15513/SmoothAlgorithms.mqh",
+    "/en/code/download/15513/TradeAlgorithms.mqh",
+    "/en/code/download/15513/XDPO.mq5",
+    "/en/code/download/15513/XDPOCandle.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15513-exp-xdpocandle",
+  "saved_files": [
+    "Exp_XDPOCandle.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "XDPO.mq5",
+    "XDPOCandle.mq5"
+  ]
+}

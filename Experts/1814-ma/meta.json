@@ -1,0 +1,18 @@
+{
+  "id": "1814",
+  "title": "MA",
+  "short_description": "A very simple EA based on the crossover of two Moving Average.",
+  "author": "Igor Chugay",
+  "author_url": "https://www.mql5.com/en/users/chuk",
+  "published": "2015-01-21T12:42Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1814",
+  "files": [
+    "/en/code/download/1814/ma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1814-ma",
+  "saved_files": [
+    "ma.mq5"
+  ]
+}

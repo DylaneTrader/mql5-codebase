@@ -1,0 +1,22 @@
+{
+  "id": "14346",
+  "title": "Exp_i-GAP",
+  "short_description": "Trading system based on the signals of the i-GAP indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-01-20T10:03Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/14346",
+  "files": [
+    "/en/code/download/14346/exp_i-gap.mq5",
+    "/en/code/download/14346/tradealgorithms.mqh",
+    "/en/code/download/14346/i-gap.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/14346-exp-i-gap",
+  "saved_files": [
+    "exp_i-gap.mq5",
+    "tradealgorithms.mqh",
+    "i-gap.mq5"
+  ]
+}

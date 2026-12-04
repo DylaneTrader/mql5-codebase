@@ -1,0 +1,22 @@
+{
+  "id": "11410",
+  "title": "QuotesDemo",
+  "short_description": "Example of getting world index quotes from Google Finance.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2014-05-27T15:37Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11410",
+  "files": [
+    "/en/code/download/11410/quotesdemo.mq5",
+    "/en/code/download/11410/quotesdialog.mqh",
+    "/en/code/download/11410/tableparser.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11410-quotesdemo",
+  "saved_files": [
+    "quotesdemo.mq5",
+    "quotesdialog.mqh",
+    "tableparser.mqh"
+  ]
+}

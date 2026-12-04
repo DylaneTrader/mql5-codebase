@@ -1,0 +1,24 @@
+{
+  "id": "1645",
+  "title": "Exp_QQECloud",
+  "short_description": "Trading system using the Exp_QQECloud trend indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-04-18T07:33Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1645",
+  "files": [
+    "/en/code/download/1645/exp_qqecloud.mq5",
+    "/en/code/download/1645/smoothalgorithms.mqh",
+    "/en/code/download/1645/tradealgorithms.mqh",
+    "/en/code/download/1645/qqecloud.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1645-exp-qqecloud",
+  "saved_files": [
+    "exp_qqecloud.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "qqecloud.mq5"
+  ]
+}

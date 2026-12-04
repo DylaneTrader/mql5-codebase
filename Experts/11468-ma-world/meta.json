@@ -1,0 +1,22 @@
+{
+  "id": "11468",
+  "title": "MA World",
+  "short_description": "This Expert can run on all Symbols and Time Frames and uses the crossover of two Linear Moving Averages as Signal and an Exponential Moving Average as Trailing Stop.",
+  "author": "Ronnie Mansolillo",
+  "author_url": "https://www.mql5.com/en/users/rosiman",
+  "published": "2014-07-30T14:23Z",
+  "updated": "2026-09-15T12:54Z",
+  "url": "https://www.mql5.com/en/code/11468",
+  "files": [
+    "/en/code/download/11468/ma_l_world.mq5",
+    "/en/code/download/11468/signalma_simple_crossover.mqh",
+    "/en/code/download/11468/trailingma.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/11468-ma-world",
+  "saved_files": [
+    "ma_l_world.mq5",
+    "signalma_simple_crossover.mqh",
+    "trailingma.mqh"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "15657",
+  "title": "Exp_TSICloud",
+  "short_description": "Exp_TSICloud Expert Advisor is based on the change of color of TSICloud indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T13:07Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15657",
+  "files": [
+    "/en/code/download/15657/Exp_TSICloud.mq5",
+    "/en/code/download/15657/SmoothAlgorithms.mqh",
+    "/en/code/download/15657/TradeAlgorithms.mqh",
+    "/en/code/download/15657/TSICloud.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15657-exp-tsicloud",
+  "saved_files": [
+    "Exp_TSICloud.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "TSICloud.mq5"
+  ]
+}

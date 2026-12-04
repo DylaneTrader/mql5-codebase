@@ -1,0 +1,19 @@
+{
+  "id": "1772",
+  "title": "Renko Line Break vs RSI EA",
+  "short_description": "An Expert Advisor based on two indicators - Renko Line Break and RSI. It trades stop orders.",
+  "author": "Serhii Ivanenko",
+  "author_url": "https://www.mql5.com/en/users/rone",
+  "published": "2013-08-05T22:16Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1772",
+  "files": [
+    "/en/code/download/1772/renkolinebreakvsrsi_ea.mq5",
+    "/en/code/download/1772/renkolinebreakvsrsi_ea_report.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1772-renko-line-break-vs-rsi-ea",
+  "saved_files": [
+    "renkolinebreakvsrsi_ea.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "1896",
+  "title": "Long Short only EA based on CExpert",
+  "short_description": "This CExpert subclass allows to open only long/short orders, showing its usage with an MACD example.",
+  "author": "Jose",
+  "author_url": "https://www.mql5.com/en/users/jlwarrior",
+  "published": "2014-07-31T11:40Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1896",
+  "files": [
+    "/en/code/download/1896/LongShortExpertMACD.mq5",
+    "/en/code/download/1896/LongShortExpertModified.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1896-long-short-only-ea-based-on-cexpert",
+  "saved_files": [
+    "LongShortExpertMACD.mq5",
+    "LongShortExpertModified.mqh"
+  ]
+}

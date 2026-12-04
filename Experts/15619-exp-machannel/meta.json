@@ -1,0 +1,24 @@
+{
+  "id": "15619",
+  "title": "Exp_MaChannel",
+  "short_description": "Trading system based on MaChannel indicator signals.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-06-30T13:02Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/15619",
+  "files": [
+    "/en/code/download/15619/Exp_MaChannel.mq5",
+    "/en/code/download/15619/SmoothAlgorithms.mqh",
+    "/en/code/download/15619/TradeAlgorithms.mqh",
+    "/en/code/download/15619/MaChannel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/15619-exp-machannel",
+  "saved_files": [
+    "Exp_MaChannel.mq5",
+    "SmoothAlgorithms.mqh",
+    "TradeAlgorithms.mqh",
+    "MaChannel.mq5"
+  ]
+}

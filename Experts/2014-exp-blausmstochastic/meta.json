@@ -1,0 +1,24 @@
+{
+  "id": "2014",
+  "title": "Exp_BlauSMStochastic",
+  "short_description": "This trading system uses the BlauSMStochastic oscillator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-01-21T12:54Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/2014",
+  "files": [
+    "/en/code/download/2014/exp_blausmstochastic.mq5",
+    "/en/code/download/2014/smoothalgorithms.mqh",
+    "/en/code/download/2014/tradealgorithms.mqh",
+    "/en/code/download/2014/blausmstochastic.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/2014-exp-blausmstochastic",
+  "saved_files": [
+    "exp_blausmstochastic.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "blausmstochastic.mq5"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2438",
+  "title": "Exp_JBrainTrend1Stop",
+  "short_description": "The Exp_JBrainTrend1Stop EA is based on the signals of the NRTR indicator JBrainTrend1Stop.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2015-01-21T13:28Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/2438",
+  "files": [
+    "/en/code/download/2438/exp_jbraintrend1stop.mq5",
+    "/en/code/download/2438/smoothalgorithms.mqh",
+    "/en/code/download/2438/tradealgorithms.mqh",
+    "/en/code/download/2438/jbraintrend1stop.mq5",
+    "/en/code/download/2438/jma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/2438-exp-jbraintrend1stop",
+  "saved_files": [
+    "exp_jbraintrend1stop.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "jbraintrend1stop.mq5",
+    "jma.mq5"
+  ]
+}

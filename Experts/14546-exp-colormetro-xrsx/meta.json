@@ -1,0 +1,26 @@
+{
+  "id": "14546",
+  "title": "Exp_ColorMETRO_XRSX",
+  "short_description": "Trading system using the ColorMETRO_XRSX indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2016-02-09T08:58Z",
+  "updated": "2026-09-15T12:55Z",
+  "url": "https://www.mql5.com/en/code/14546",
+  "files": [
+    "/en/code/download/14546/exp_colormetro_xrsx.mq5",
+    "/en/code/download/14546/smoothalgorithms.mqh",
+    "/en/code/download/14546/tradealgorithms.mqh",
+    "/en/code/download/14546/colormetro_xrsx.mq5",
+    "/en/code/download/14546/xrsx.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/14546-exp-colormetro-xrsx",
+  "saved_files": [
+    "exp_colormetro_xrsx.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "colormetro_xrsx.mq5",
+    "xrsx.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "80434",
+  "title": "Missing Stop Loss and Take Profit Setter",
+  "short_description": "Utility Expert Advisor that finds open positions without a stop loss or take profit and adds them at a fixed distance in pips from the open price. It never opens or closes trades.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-12-03T09:21Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80434",
+  "files": [
+    "/en/code/download/80434/MissingStopLossSetter.mq5",
+    "/en/code/download/80434/cb6_MissingStopLossSetter.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80434-missing-stop-loss-and-take-profit-setter",
+  "saved_files": [
+    "MissingStopLossSetter.mq5"
+  ]
+}
