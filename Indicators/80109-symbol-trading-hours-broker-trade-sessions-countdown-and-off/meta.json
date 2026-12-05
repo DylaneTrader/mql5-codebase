@@ -1,0 +1,19 @@
+{
+  "id": "80109",
+  "title": "Symbol Trading Hours: broker trade sessions, countdown and off-session bars",
+  "short_description": "An indicator that reads the broker's weekly trade-session schedule for the chart symbol and shows whether trading is open, when the next close or open happens and a live countdown to it. It also marks bars that lie completely outside the trade sessions.",
+  "author": "Felix Kufner",
+  "author_url": "https://www.mql5.com/en/users/carag5746",
+  "published": "2026-11-26T21:31Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80109",
+  "files": [
+    "/en/code/download/80109/SymbolTradingHours.mq5",
+    "/en/code/download/80109/screenshot.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80109-symbol-trading-hours-broker-trade-sessions-countdown-and-off",
+  "saved_files": [
+    "SymbolTradingHours.mq5"
+  ]
+}

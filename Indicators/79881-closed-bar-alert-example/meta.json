@@ -1,0 +1,18 @@
+{
+  "id": "79881",
+  "title": "Closed-bar alert example",
+  "short_description": "An MQL5 indicator example that checks the latest closed candle and suppresses duplicate alerts.",
+  "author": "Lucian Scripcariu",
+  "author_url": "https://www.mql5.com/en/users/lucexact9",
+  "published": "2026-11-22T00:41Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79881",
+  "files": [
+    "/en/code/download/79881/ClosedBarAlertExample.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79881-closed-bar-alert-example",
+  "saved_files": [
+    "ClosedBarAlertExample.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79278",
+  "title": "Intraday Volatility Profile",
+  "short_description": "Typical range of each time of day (median of the previous N days) versus the actual range of the bar. Shows when the market really moves. No look-ahead, no repainting. M1 to H1.",
+  "author": "Dario Cadeddu",
+  "author_url": "https://www.mql5.com/en/users/dario.cadeddu",
+  "published": "2026-11-19T22:59Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79278",
+  "files": [
+    "/en/code/download/79278/IntradayVolatilityProfile.mq5",
+    "/en/code/download/79278/IntradayVolatilityProfile_EURUSD_M15.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79278-intraday-volatility-profile",
+  "saved_files": [
+    "IntradayVolatilityProfile.mq5"
+  ]
+}

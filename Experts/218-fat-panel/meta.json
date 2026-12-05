@@ -1,0 +1,16 @@
+{
+  "id": "218",
+  "title": "FAT PANEL",
+  "short_description": "The Panel Designed for \"Best Graphic Panel in MQL5\" Contest. This graphic panel allows to automate manual trading. It has many functions, including the visual construction of trading strategies.",
+  "author": "Igor Volodin",
+  "author_url": "https://www.mql5.com/en/users/vigor",
+  "published": "2010-12-23T17:24Z",
+  "updated": "2016-11-22T07:32Z",
+  "url": "https://www.mql5.com/en/code/218",
+  "files": [
+    "/en/code/download/218/fatpanel-0o21_en.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/218-fat-panel",
+  "saved_files": []
+}

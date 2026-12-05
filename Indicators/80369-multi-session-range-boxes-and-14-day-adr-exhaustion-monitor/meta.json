@@ -1,0 +1,19 @@
+{
+  "id": "80369",
+  "title": "Multi-Session Range Boxes and 14-Day ADR Exhaustion Monitor",
+  "short_description": "Zero-DLL intraday session box indicator (Asia, London, New York) with 14-day Average Daily Range exhaustion tracking and dynamic ADR Upper/Lower target lines.",
+  "author": "Meng Chang Chen",
+  "author_url": "https://www.mql5.com/en/users/cmc233",
+  "published": "2026-12-02T02:26Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80369",
+  "files": [
+    "/en/code/download/80369/ApexDesk_Session_ADR_Monitor.mq5",
+    "/en/code/download/80369/cb_session_adr_live.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80369-multi-session-range-boxes-and-14-day-adr-exhaustion-monitor",
+  "saved_files": [
+    "ApexDesk_Session_ADR_Monitor.mq5"
+  ]
+}

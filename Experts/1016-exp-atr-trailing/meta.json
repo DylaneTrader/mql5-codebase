@@ -1,0 +1,20 @@
+{
+  "id": "1016",
+  "title": "Exp_ATR_Trailing",
+  "short_description": "The Expert Advisor moves Stop Loss of the open position along the border of the channel built using ATR_Trailing.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-10-10T13:00Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1016",
+  "files": [
+    "/en/code/download/1016/exp_atr_trailing.mq5",
+    "/en/code/download/1016/atr_trailing.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1016-exp-atr-trailing",
+  "saved_files": [
+    "exp_atr_trailing.mq5",
+    "atr_trailing.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "1448",
+  "title": "Exp_SuperWoodiesCCI",
+  "short_description": "The trading system drawn on the basis of the signals of the SuperWoodiesCCI indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-01-23T15:54Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1448",
+  "files": [
+    "/en/code/download/1448/exp_superwoodiescci.mq5",
+    "/en/code/download/1448/tradealgorithms.mqh",
+    "/en/code/download/1448/superwoodiescci.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1448-exp-superwoodiescci",
+  "saved_files": [
+    "exp_superwoodiescci.mq5",
+    "tradealgorithms.mqh",
+    "superwoodiescci.mq5"
+  ]
+}

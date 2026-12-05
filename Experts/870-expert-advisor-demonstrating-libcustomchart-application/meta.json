@@ -1,0 +1,20 @@
+{
+  "id": "870",
+  "title": "Expert Advisor Demonstrating LibCustomChart Application",
+  "short_description": "The Expert Advisor shows the use of the free LibCustomChart library for the automatic connection of the Expert Advisors and indicators to iCustomChart custom charts created on the basis of custom history files.",
+  "author": "Konstantin Gruzdev",
+  "author_url": "https://www.mql5.com/en/users/lizar",
+  "published": "2012-04-23T12:20Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/870",
+  "files": [
+    "/en/code/download/870/example1_libcustomchart.mq5",
+    "/en/code/download/870/libcustomchart.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/870-expert-advisor-demonstrating-libcustomchart-application",
+  "saved_files": [
+    "example1_libcustomchart.mq5",
+    "libcustomchart.mqh"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "209",
+  "title": "Multicurrency OnTickMarketWatch tick event handler",
+  "short_description": "The OnTick event handler is designed to proceed the ticks for a certain symbol. This is the version of Multicurrency tick event handler.",
+  "author": "Konstantin Gruzdev",
+  "author_url": "https://www.mql5.com/en/users/lizar",
+  "published": "2010-11-01T10:45Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/209",
+  "files": [
+    "/en/code/download/209/exontickmarketwatch.mq5",
+    "/en/code/download/209/scontickmarketwatch.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/209-multicurrency-ontickmarketwatch-tick-event-handler",
+  "saved_files": [
+    "exontickmarketwatch.mq5",
+    "scontickmarketwatch.mq5"
+  ]
+}

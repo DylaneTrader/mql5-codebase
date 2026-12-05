@@ -1,0 +1,19 @@
+{
+  "id": "80201",
+  "title": "Squeeze Duration Statistics: How Long a Low-Volatility Squeeze Lasts and How Far the Range Expands After It",
+  "short_description": "Measures low-volatility squeezes on your own symbol and timeframe. A squeeze is a run of bars in which the range of the last bars is small compared with the ATR. The indicator draws the length of every squeeze, marks the bar that ended it, and a panel shows how long squeezes last, how far the range expanded in the bars after the release, how that compares with any other bar, and which side of the squeeze box the first close went to. It is a statistics tool and gives no trade signals.",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-28T21:22Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80201",
+  "files": [
+    "/en/code/download/80201/fig1_squeeze_duration_stats.png",
+    "/en/code/download/80201/SqueezeDurationStats.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80201-squeeze-duration-statistics-how-long-a-low-volatility-squeez",
+  "saved_files": [
+    "SqueezeDurationStats.mq5"
+  ]
+}

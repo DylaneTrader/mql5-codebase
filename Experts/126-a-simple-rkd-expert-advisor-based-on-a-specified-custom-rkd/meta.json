@@ -1,0 +1,20 @@
+{
+  "id": "126",
+  "title": "A simple RKD Expert Advisor  based on a specified custom RKD indicator",
+  "short_description": "This is a simple Expert Advisor, that uses a specified custom RKD indicator.",
+  "author": "Ge Senlin",
+  "author_url": "https://www.mql5.com/en/users/yyy999",
+  "published": "2010-06-23T10:54Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/126",
+  "files": [
+    "/en/code/download/126/autorkd_ea.mq5",
+    "/en/code/download/126/rkd.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/126-a-simple-rkd-expert-advisor-based-on-a-specified-custom-rkd",
+  "saved_files": [
+    "autorkd_ea.mq5",
+    "rkd.mq5"
+  ]
+}

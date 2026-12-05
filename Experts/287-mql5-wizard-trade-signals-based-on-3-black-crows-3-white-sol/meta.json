@@ -1,0 +1,22 @@
+{
+  "id": "287",
+  "title": "MQL5 Wizard - Trade Signals Based on 3 Black Crows/3 White Soldiers + MFI",
+  "short_description": "Trade signals based on \"3 Black Crows/3 White Soldiers\" candlestick pattern, confirmed by Market Facilitation Index (MFI) indicator is considered. The code of the Expert Advisor based on this strategy can be generated automatically using the MQL5 Wizard.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-02-18T12:46Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/287",
+  "files": [
+    "/en/code/download/287/expert_abc_ws_mfi.mq5",
+    "/en/code/download/287/acandlepatterns.mqh",
+    "/en/code/download/287/acbc_ws_mfi.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/287-mql5-wizard-trade-signals-based-on-3-black-crows-3-white-sol",
+  "saved_files": [
+    "expert_abc_ws_mfi.mq5",
+    "acandlepatterns.mqh",
+    "acbc_ws_mfi.mqh"
+  ]
+}

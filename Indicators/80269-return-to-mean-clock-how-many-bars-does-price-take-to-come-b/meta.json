@@ -1,0 +1,19 @@
+{
+  "id": "80269",
+  "title": "Return-to-Mean Clock: How Many Bars Does Price Take to Come Back to the Moving Average",
+  "short_description": "Measures how long price takes to come back to its moving average. The histogram shows the distance of the close from an EMA in ATR. Every time that distance first reaches a stretch level (1, 2 and 3 ATR by default), the indicator follows the stretch until the close is back at the average, runs further, or the wait is over. A panel shows, for each level, how often price came back, how often it ran further first, and the median and 80th-percentile number of bars the return took. One line can be pasted into a comment to compare symbols. It is a statistics tool and gives no trade signals.",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-30T04:57Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80269",
+  "files": [
+    "/en/code/download/80269/fig1_return_to_mean_clock.png",
+    "/en/code/download/80269/ReturnToMeanClock.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80269-return-to-mean-clock-how-many-bars-does-price-take-to-come-b",
+  "saved_files": [
+    "ReturnToMeanClock.mq5"
+  ]
+}

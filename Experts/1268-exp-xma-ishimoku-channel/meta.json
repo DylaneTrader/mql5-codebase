@@ -1,0 +1,24 @@
+{
+  "id": "1268",
+  "title": "Exp_XMA_Ishimoku_Channel",
+  "short_description": "The breakthrough system using the XMA_Ishimoku_Channel indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-20T07:25Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1268",
+  "files": [
+    "/en/code/download/1268/exp_xma_ichimoku_channel.mq5",
+    "/en/code/download/1268/smoothalgorithms.mqh",
+    "/en/code/download/1268/tradealgorithms.mqh",
+    "/en/code/download/1268/xma_ichimoku_channel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1268-exp-xma-ishimoku-channel",
+  "saved_files": [
+    "exp_xma_ichimoku_channel.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "xma_ichimoku_channel.mq5"
+  ]
+}

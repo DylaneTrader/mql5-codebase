@@ -1,0 +1,18 @@
+{
+  "id": "79998",
+  "title": "EzoO Prev Levels - previous day high/low/open/close, previous week high/low and today's open",
+  "short_description": "Previous day high/low/open/close, previous week high/low and today's open, drawn as a segment for each of the last N days with price labels.",
+  "author": "Vinay Saini",
+  "author_url": "https://www.mql5.com/en/users/ezoobots",
+  "published": "2026-11-24T12:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79998",
+  "files": [
+    "/en/code/download/79998/EzoO_Prev_Levels.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79998-ezoo-prev-levels-previous-day-high-low-open-close-previous-w",
+  "saved_files": [
+    "EzoO_Prev_Levels.mq5"
+  ]
+}

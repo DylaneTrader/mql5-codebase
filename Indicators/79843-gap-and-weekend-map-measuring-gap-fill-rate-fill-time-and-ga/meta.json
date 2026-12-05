@@ -1,0 +1,19 @@
+{
+  "id": "79843",
+  "title": "Gap and Weekend Map: Measuring Gap Fill Rate, Fill Time and Gap Size Relative to ATR",
+  "short_description": "Marks every opening gap on the chart, measures its size in ATR units and follows it until price trades back to the fill level (previous close by default). A panel reports the fill rate, the median and 90th-percentile number of bars to fill, and the same figures for weekend gaps and for three gap-size buckets. Gaps that are still undecided are reported separately and never counted as filled.",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-20T23:35Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79843",
+  "files": [
+    "/en/code/download/79843/fig1_gap_weekend_map.png",
+    "/en/code/download/79843/GapWeekendMap.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79843-gap-and-weekend-map-measuring-gap-fill-rate-fill-time-and-ga",
+  "saved_files": [
+    "GapWeekendMap.mq5"
+  ]
+}

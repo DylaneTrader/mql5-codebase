@@ -1,0 +1,18 @@
+{
+  "id": "80305",
+  "title": "Round Number Levels Session Grid",
+  "short_description": "Round number levels for Gold (XAUUSD) and any symbol on MT5. Draws major and minor round levels around price plus Asia, London and New York session open lines, with an optional alert when a candle closes across a major level. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-11-30T18:15Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80305",
+  "files": [
+    "/en/code/download/80305/Round_Number_Levels_Session_Grid_v1_00.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80305-round-number-levels-session-grid",
+  "saved_files": [
+    "Round_Number_Levels_Session_Grid_v1_00.mq5"
+  ]
+}

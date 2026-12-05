@@ -1,0 +1,18 @@
+{
+  "id": "162",
+  "title": "TicksFile",
+  "short_description": "This Expert Advisor allows you to save infomation about the ticks, actual or simulated in Strategy Tester.",
+  "author": "Mikhail Dovbakh",
+  "author_url": "https://www.mql5.com/en/users/avatara",
+  "published": "2010-08-11T10:14Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/162",
+  "files": [
+    "/en/code/download/162/ticksfile.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/162-ticksfile",
+  "saved_files": [
+    "ticksfile.mq5"
+  ]
+}

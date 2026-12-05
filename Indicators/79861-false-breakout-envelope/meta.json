@@ -1,0 +1,18 @@
+{
+  "id": "79861",
+  "title": "False Breakout Envelope",
+  "short_description": "False breaks at an ATR envelope, drawn as trades: price pushes through a band, closes back inside, and a box runs from the entry to the moving midline, with the stop as a thick line. Each label prints the win rate of earlier signals in the same RSI zone, and a corner card charts it for every zone.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-11-21T13:13Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79861",
+  "files": [
+    "/en/code/download/79861/FalseBreakoutEnvelopeIndicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79861-false-breakout-envelope",
+  "saved_files": [
+    "FalseBreakoutEnvelopeIndicator.mq5"
+  ]
+}

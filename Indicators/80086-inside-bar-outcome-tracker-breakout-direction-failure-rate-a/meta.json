@@ -1,0 +1,19 @@
+{
+  "id": "80086",
+  "title": "Inside-Bar Outcome Tracker: Breakout Direction, Failure Rate and Time to Resolve",
+  "short_description": "Finds every inside-bar pattern in the history of your chart and follows it to the end: which side of the mother bar broke first, whether the breakout held or failed within a few bars, and how many inside bars came before it. The histogram marks each breakout, boxes show the patterns on the chart, and a panel gives the statistics for your own symbol and timeframe, split by the number of inside bars and by the size of the mother bar, plus one line that can be pasted into a comment to compare symbols.",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-26T08:03Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80086",
+  "files": [
+    "/en/code/download/80086/fig1_inside_bar_outcome_tracker.png",
+    "/en/code/download/80086/InsideBarOutcomeTracker.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80086-inside-bar-outcome-tracker-breakout-direction-failure-rate-a",
+  "saved_files": [
+    "InsideBarOutcomeTracker.mq5"
+  ]
+}

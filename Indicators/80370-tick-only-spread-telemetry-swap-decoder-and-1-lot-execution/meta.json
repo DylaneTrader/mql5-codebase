@@ -1,0 +1,19 @@
+{
+  "id": "80370",
+  "title": "Tick-Only Spread Telemetry, Swap Decoder and 1-Lot Execution Cost Audit",
+  "short_description": "Zero-DLL on-chart execution monitor tracking genuine tick-only Min/Avg/Max spread, Spread-to-ATR ratio, decoded broker swap modes, 3x rollover day, and 1.0-lot all-in cost.",
+  "author": "Meng Chang Chen",
+  "author_url": "https://www.mql5.com/en/users/cmc233",
+  "published": "2026-12-02T02:31Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80370",
+  "files": [
+    "/en/code/download/80370/ApexDesk_Spread_Swap_Audit.mq5",
+    "/en/code/download/80370/cb_spread_audit_live.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80370-tick-only-spread-telemetry-swap-decoder-and-1-lot-execution",
+  "saved_files": [
+    "ApexDesk_Spread_Swap_Audit.mq5"
+  ]
+}

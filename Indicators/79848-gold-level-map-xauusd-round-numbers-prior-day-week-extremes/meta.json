@@ -1,0 +1,19 @@
+{
+  "id": "79848",
+  "title": "Gold Level Map (XAUUSD): Round Numbers, Prior Day/Week Extremes and ADR",
+  "short_description": "A clean on-chart map of psychological 00/50 figures, prior day and week extremes, and the average daily range, with honest bounce/break statistics. Display only it does not trade.",
+  "author": "Pavel Polikarpov",
+  "author_url": "https://www.mql5.com/en/users/krechet233",
+  "published": "2026-11-21T07:25Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79848",
+  "files": [
+    "/en/code/download/79848/GoldLevelMap.mq5",
+    "/en/code/download/79848/gold_level_map_chart.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79848-gold-level-map-xauusd-round-numbers-prior-day-week-extremes",
+  "saved_files": [
+    "GoldLevelMap.mq5"
+  ]
+}

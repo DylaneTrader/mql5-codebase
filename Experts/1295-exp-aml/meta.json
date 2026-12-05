@@ -1,0 +1,22 @@
+{
+  "id": "1295",
+  "title": "Exp_AML",
+  "short_description": "Trading system using the AML trend Moving Average",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-21T12:35Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1295",
+  "files": [
+    "/en/code/download/1295/exp_aml.mq5",
+    "/en/code/download/1295/tradealgorithms.mqh",
+    "/en/code/download/1295/coloraml.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1295-exp-aml",
+  "saved_files": [
+    "exp_aml.mq5",
+    "tradealgorithms.mqh",
+    "coloraml.mq5"
+  ]
+}

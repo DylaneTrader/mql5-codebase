@@ -1,0 +1,20 @@
+{
+  "id": "264",
+  "title": "MQL5 Wizard - Trade Signals Based on Crossover of Two EMA with intraday time filter",
+  "short_description": "Trade signals based on price crossover of two exponentially smoothed moving averages with intraday filter is considered. The code of the Expert Advisor based on this strategy can be generated automatically using the MQL5 Wizard.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-01-13T14:32Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/264",
+  "files": [
+    "/en/code/download/264/expert_2ema_itf.mq5",
+    "/en/code/download/264/signal2ema-itf.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/264-mql5-wizard-trade-signals-based-on-crossover-of-two-ema-with",
+  "saved_files": [
+    "expert_2ema_itf.mq5",
+    "signal2ema-itf.mqh"
+  ]
+}

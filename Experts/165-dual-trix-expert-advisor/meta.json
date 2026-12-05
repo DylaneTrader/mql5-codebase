@@ -1,0 +1,22 @@
+{
+  "id": "165",
+  "title": "Dual Trix Expert Advisor",
+  "short_description": "It uses martingale, the number of doublings is limited.",
+  "author": "Grigoriy Chaunin",
+  "author_url": "https://www.mql5.com/en/users/foxrex",
+  "published": "2010-08-12T10:12Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/165",
+  "files": [
+    "/en/code/download/165/martingail.mqh",
+    "/en/code/download/165/ontesterfunctions.mqh",
+    "/en/code/download/165/tootrix.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/165-dual-trix-expert-advisor",
+  "saved_files": [
+    "martingail.mqh",
+    "ontesterfunctions.mqh",
+    "tootrix.mq5"
+  ]
+}

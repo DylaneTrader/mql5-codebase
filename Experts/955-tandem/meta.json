@@ -1,0 +1,23 @@
+{
+  "id": "955",
+  "title": "Tandem",
+  "short_description": "Pair trading. Hedging. Market-neutral strategies.",
+  "author": "Evgeniy Trofimov",
+  "author_url": "https://www.mql5.com/en/users/evgetrofi",
+  "published": "2012-09-19T15:00Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/955",
+  "files": [
+    "/en/code/download/955/mymql_v2k1.mqh",
+    "/en/code/download/955/printlog.mqh",
+    "/en/code/download/955/strategii_parnogo_treydinga.zip",
+    "/en/code/download/955/tandem.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/955-tandem",
+  "saved_files": [
+    "mymql_v2k1.mqh",
+    "printlog.mqh",
+    "tandem.mq5"
+  ]
+}

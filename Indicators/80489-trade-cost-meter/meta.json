@@ -1,0 +1,19 @@
+{
+  "id": "80489",
+  "title": "Trade Cost Meter",
+  "short_description": "Shows the real cost of a trade on the current symbol (spread, commission, swap) and which share of your risk (R) it takes on every timeframe from M1 to D1.",
+  "author": "Andrii Lysenko",
+  "author_url": "https://www.mql5.com/en/users/lap1108",
+  "published": "2026-12-04T10:09Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80489",
+  "files": [
+    "/en/code/download/80489/TradeCostMeter.mq5",
+    "/en/code/download/80489/trade_cost_meter_gold.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80489-trade-cost-meter",
+  "saved_files": [
+    "TradeCostMeter.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "79999",
+  "title": "EzoO News Countdown - countdown to the next economic news from the built-in MT5 calendar",
+  "short_description": "Countdown to the next important economic news from the built-in MetaTrader 5 calendar, with a vertical line and a before/after zone for every event.",
+  "author": "Vinay Saini",
+  "author_url": "https://www.mql5.com/en/users/ezoobots",
+  "published": "2026-11-24T12:39Z",
+  "updated": "2026-11-24T14:32Z",
+  "url": "https://www.mql5.com/en/code/79999",
+  "files": [
+    "/en/code/download/79999/EzoO_News_Countdown.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79999-ezoo-news-countdown-countdown-to-the-next-economic-news-from",
+  "saved_files": [
+    "EzoO_News_Countdown.mq5"
+  ]
+}

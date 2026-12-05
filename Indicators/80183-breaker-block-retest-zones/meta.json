@@ -1,0 +1,18 @@
+{
+  "id": "80183",
+  "title": "Breaker Block Retest Zones",
+  "short_description": "Breaker block indicator for Gold (XAUUSD) and any symbol on MT5. Finds order blocks on closed bars, keeps them hidden and draws only the ones price closed through, with waiting, retested and failed states and alerts on the flip and on the first retest. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-11-28T14:17Z",
+  "updated": "2026-11-29T22:13Z",
+  "url": "https://www.mql5.com/en/code/80183",
+  "files": [
+    "/en/code/download/80183/Breaker_Block_Retest_Zones_v1_00.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80183-breaker-block-retest-zones",
+  "saved_files": [
+    "Breaker_Block_Retest_Zones_v1_00.mq5"
+  ]
+}

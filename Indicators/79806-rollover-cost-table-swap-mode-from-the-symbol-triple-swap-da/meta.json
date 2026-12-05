@@ -1,0 +1,18 @@
+{
+  "id": "79806",
+  "title": "Rollover Cost Table - swap mode from the symbol, triple-swap day from the broker",
+  "short_description": "An MQL5 indicator that draws a table on the chart with one row per open position and shows what one more night of holding it costs, in the deposit currency where the symbol's swap mode allows it. The swap mode and the two rates come from the symbol's own specification, and so does the triple-swap weekday; no rate is typed into the code. Where the symbol charges in points, a horizon column turns that night into the number of normal nights needed to repay one round turn, and a figure the terminal cannot supply is a dash with a reason, never a zero.",
+  "author": "Jevon Naldo Yoshield",
+  "author_url": "https://www.mql5.com/en/users/chimaster",
+  "published": "2026-11-19T20:33Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79806",
+  "files": [
+    "/en/code/download/79806/Carry_Rollover_Cost.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79806-rollover-cost-table-swap-mode-from-the-symbol-triple-swap-da",
+  "saved_files": [
+    "Carry_Rollover_Cost.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "80184",
+  "title": "Envelopes Channel with 3-Color Trend Candles",
+  "short_description": "Конверты скользящих с раскраской свечей для mt5",
+  "author": "Roman Yablonskiy",
+  "author_url": "https://www.mql5.com/en/users/romanolegov",
+  "published": "2026-11-28T15:17Z",
+  "updated": "2026-11-28T15:21Z",
+  "url": "https://www.mql5.com/en/code/80184",
+  "files": [
+    "/en/code/download/80184/EnvelopesColorCandles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80184-envelopes-channel-with-3-color-trend-candles",
+  "saved_files": [
+    "EnvelopesColorCandles.mq5"
+  ]
+}

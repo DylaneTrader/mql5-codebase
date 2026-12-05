@@ -1,0 +1,18 @@
+{
+  "id": "80188",
+  "title": "Trading Conditions Monitor - Gold, Forex and Synthetics",
+  "short_description": "Is it a good moment to trade? One panel combines spread, session, rollover, volatility, daily range and high-impact news into a clear GOOD / CAUTION / AVOID status. Works on all symbols, tuned for gold (XAUUSD).",
+  "author": "Blessing Samuel Olasunkanmi",
+  "author_url": "https://www.mql5.com/en/users/samuelolasunkan",
+  "published": "2026-11-28T17:36Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80188",
+  "files": [
+    "/en/code/download/80188/GoldConditionsMonitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80188-trading-conditions-monitor-gold-forex-and-synthetics",
+  "saved_files": [
+    "GoldConditionsMonitor.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "1408",
+  "title": "Exp_CandleStop_Trailing",
+  "short_description": "The Expert Advisor moves Stop Loss of the open position along the border of the channel built using CandleStop indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-01-18T13:00Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1408",
+  "files": [
+    "/en/code/download/1408/exp_candlestop_trailing.mq5",
+    "/en/code/download/1408/candlestop.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1408-exp-candlestop-trailing",
+  "saved_files": [
+    "exp_candlestop_trailing.mq5",
+    "candlestop.mq5"
+  ]
+}

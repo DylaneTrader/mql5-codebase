@@ -1,0 +1,25 @@
+{
+  "id": "80503",
+  "title": "Risk Calculator - lot size by risk percent and ATR stop",
+  "short_description": "On-chart panel that sizes your trade: lot size from your risk % and a stop in points or ATR, with spread, broker-minimum, minimum-lot and margin checks. Calculation only - it never trades.",
+  "author": "Chia-yi Wu",
+  "author_url": "https://www.mql5.com/en/users/sage_langjue",
+  "published": "2026-12-04T15:32Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80503",
+  "files": [
+    "/en/code/download/80503/RiskCalculator.mq5",
+    "/en/code/download/80503/screenshot-chart.png",
+    "/en/code/download/80503/screenshot-blocked.png",
+    "/en/code/download/80503/screenshot-panel-cn.png",
+    "/en/code/download/80503/RiskCalculatorSelfTest.mq5",
+    "/en/code/download/80503/RiskGuard.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80503-risk-calculator-lot-size-by-risk-percent-and-atr-stop",
+  "saved_files": [
+    "RiskCalculator.mq5",
+    "RiskCalculatorSelfTest.mq5",
+    "RiskGuard.mqh"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "1108",
+  "title": "SelfLearningExperts",
+  "short_description": "Selflearning Expert Advisor",
+  "author": "Dmitry Fedoseev",
+  "author_url": "https://www.mql5.com/en/users/integer",
+  "published": "2012-11-30T11:13Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1108",
+  "files": [
+    "/en/code/download/1108/selflearningexperts.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1108-selflearningexperts",
+  "saved_files": [
+    "selflearningexperts.mq5"
+  ]
+}

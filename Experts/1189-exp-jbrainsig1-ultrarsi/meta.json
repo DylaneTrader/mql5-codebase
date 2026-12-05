@@ -1,0 +1,28 @@
+{
+  "id": "1189",
+  "title": "Exp_JBrainSig1_UltraRSI",
+  "short_description": "The Exp_JBrainSig1_UltraRSI Expert Advisor uses the values of JBrainTrend1Sig and UltraRSI indicators to analyze the market state.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-12T12:18Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1189",
+  "files": [
+    "/en/code/download/1189/exp_jbrainsig1_ultrarsi.mq5",
+    "/en/code/download/1189/smoothalgorithms.mqh",
+    "/en/code/download/1189/tradealgorithms.mqh",
+    "/en/code/download/1189/jbraintrend1sig.mq5",
+    "/en/code/download/1189/jma.mq5",
+    "/en/code/download/1189/ultrarsi.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1189-exp-jbrainsig1-ultrarsi",
+  "saved_files": [
+    "exp_jbrainsig1_ultrarsi.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "jbraintrend1sig.mq5",
+    "jma.mq5",
+    "ultrarsi.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "80125",
+  "title": "Session Sweep Tracker: Does the Asian High and Low Hold, Get Swept or Break at the London Open?",
+  "short_description": "Measures what happens to the Asian high and low when the next session opens. Every day the Asian range is frozen, and during a watch window that follows, each side is classified as swept (a wick beyond the level that closes back inside), a failed break (closed beyond, then back inside) or a held break. The chart shows the Asian range with its midpoint, a line shows where the close is inside the range, and a panel gives the shares for each side, which side moves first, how long it takes, and one line that can be pasted into a comment to compare symbols. It gives statistics, not signals.",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-27T21:30Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80125",
+  "files": [
+    "/en/code/download/80125/fig1_session_sweep_tracker.png",
+    "/en/code/download/80125/SessionSweepTracker.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80125-session-sweep-tracker-does-the-asian-high-and-low-hold-get-s",
+  "saved_files": [
+    "SessionSweepTracker.mq5"
+  ]
+}

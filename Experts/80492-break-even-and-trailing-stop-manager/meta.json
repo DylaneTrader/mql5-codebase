@@ -1,0 +1,18 @@
+{
+  "id": "80492",
+  "title": "Break-even and Trailing Stop Manager",
+  "short_description": "Moves the stop loss to break-even (with locked profit) and trails it by a fixed distance or an ATR multiple. Never opens or closes trades, the stop loss only moves forward.",
+  "author": "Gunay Guleryuz",
+  "author_url": "https://www.mql5.com/en/users/gunay389",
+  "published": "2026-12-04T10:54Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80492",
+  "files": [
+    "/en/code/download/80492/BreakevenTrailingManager.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80492-break-even-and-trailing-stop-manager",
+  "saved_files": [
+    "BreakevenTrailingManager.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "289",
+  "title": "Demo_Create_OBJ_BITMAP_LABEL_EA",
+  "short_description": "The example of button, created using the object of OBJ_BITMAP_LABEL type.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-02-11T10:37Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/289",
+  "files": [
+    "/en/code/download/289/demo_create_obj_bitmap_label_ea.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/289-demo-create-obj-bitmap-label-ea",
+  "saved_files": [
+    "demo_create_obj_bitmap_label_ea.mq5"
+  ]
+}

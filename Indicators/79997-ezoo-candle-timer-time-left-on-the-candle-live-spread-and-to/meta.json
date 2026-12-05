@@ -1,0 +1,18 @@
+{
+  "id": "79997",
+  "title": "EzoO Candle Timer - time left on the candle, live spread and today's range",
+  "short_description": "Shows the time left on the current candle, the live spread and today's range next to the price or in a chart corner. Works on every timeframe.",
+  "author": "Vinay Saini",
+  "author_url": "https://www.mql5.com/en/users/ezoobots",
+  "published": "2026-11-24T12:39Z",
+  "updated": "2026-11-24T14:32Z",
+  "url": "https://www.mql5.com/en/code/79997",
+  "files": [
+    "/en/code/download/79997/EzoO_Candle_Timer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79997-ezoo-candle-timer-time-left-on-the-candle-live-spread-and-to",
+  "saved_files": [
+    "EzoO_Candle_Timer.mq5"
+  ]
+}

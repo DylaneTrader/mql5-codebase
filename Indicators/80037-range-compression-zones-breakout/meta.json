@@ -1,0 +1,18 @@
+{
+  "id": "80037",
+  "title": "Range Compression Zones Breakout",
+  "short_description": "Range Compression Zones Breakout draws range compression zones and marks breakouts that pass a higher-timeframe high/low filter and a volume filter. Inspired by the range compression idea in Domenico D'Errico's Accumulation/Distribution study (TASC, August 2018). Independent implementation, not a literal port of the published study.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-11-25T09:23Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80037",
+  "files": [
+    "/en/code/download/80037/RangeCompressionZonesBreakout.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80037-range-compression-zones-breakout",
+  "saved_files": [
+    "RangeCompressionZonesBreakout.mq5"
+  ]
+}

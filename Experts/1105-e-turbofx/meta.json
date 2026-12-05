@@ -1,0 +1,18 @@
+{
+  "id": "1105",
+  "title": "e-TurboFx",
+  "short_description": "The Expert Advisor tries \"to catch\" rollbacks after a strong movement. Candlestick analyses is used",
+  "author": "Dmitry Fedoseev",
+  "author_url": "https://www.mql5.com/en/users/integer",
+  "published": "2012-11-30T11:15Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1105",
+  "files": [
+    "/en/code/download/1105/e-turbofx.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1105-e-turbofx",
+  "saved_files": [
+    "e-turbofx.mq5"
+  ]
+}

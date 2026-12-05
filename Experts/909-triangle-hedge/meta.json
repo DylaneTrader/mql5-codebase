@@ -1,0 +1,22 @@
+{
+  "id": "909",
+  "title": "Triangle Hedge",
+  "short_description": "Opens a virtual hedge position in MetaTrader 5.",
+  "author": "Atsushi Yamanaka",
+  "author_url": "https://www.mql5.com/en/users/alohafx",
+  "published": "2012-07-30T10:23Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/909",
+  "files": [
+    "/en/code/download/909/spineditdouble.mqh",
+    "/en/code/download/909/symbolsynthesizerdialog.mqh",
+    "/en/code/download/909/symbolsynthesizer.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/909-triangle-hedge",
+  "saved_files": [
+    "spineditdouble.mqh",
+    "symbolsynthesizerdialog.mqh",
+    "symbolsynthesizer.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79907",
+  "title": "Market Watch Mini Scanner: RSI Overbought/Oversold Across Symbols",
+  "short_description": "A compact on-chart scanner that shows the RSI of the Market Watch symbols (or of a custom list) in a sorted, color-coded dashboard, marks overbought and oversold symbols, and can send alerts when a symbol enters one of these zones.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-22T18:57Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79907",
+  "files": [
+    "/en/code/download/79907/RSI_MiniScanner.mq5",
+    "/en/code/download/79907/RSI_MiniScanner_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79907-market-watch-mini-scanner-rsi-overbought-oversold-across-sym",
+  "saved_files": [
+    "RSI_MiniScanner.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "1433",
+  "title": "KositBablo10",
+  "short_description": "The Expert Advisor with which Alexander Prishchenko (Crucian) participated in Automated Trading Championship 2012",
+  "author": "Aleksandr Prishenko",
+  "author_url": "https://www.mql5.com/en/users/crucian",
+  "published": "2013-01-21T15:45Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1433",
+  "files": [
+    "/en/code/download/1433/kositbablo10-1.mq5",
+    "/en/code/download/1433/kositbablo_10.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1433-kositbablo10",
+  "saved_files": [
+    "kositbablo10-1.mq5",
+    "kositbablo_10.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "919",
+  "title": "Jolly Roger EA Version",
+  "short_description": "Inspired by Pirat's Expert Advisor submitted to the Automated Trading Championship 2011.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2012-07-19T14:33Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/919",
+  "files": [
+    "/en/code/download/919/champion.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/919-jolly-roger-ea-version",
+  "saved_files": [
+    "champion.mq5"
+  ]
+}

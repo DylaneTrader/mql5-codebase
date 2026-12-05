@@ -1,0 +1,18 @@
+{
+  "id": "1397",
+  "title": "Breakout Bars Trend EA",
+  "short_description": "The Expert Advisor based on the Breakout Bars Trend v2 indicator. In dependence of settings the entry is performed as in the trend reversal, so after missing the set number of false signals.",
+  "author": "Serhii Ivanenko",
+  "author_url": "https://www.mql5.com/en/users/rone",
+  "published": "2013-01-14T11:59Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1397",
+  "files": [
+    "/en/code/download/1397/breakoutbarstrend_ea.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1397-breakout-bars-trend-ea",
+  "saved_files": [
+    "breakoutbarstrend_ea.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "1279",
+  "title": "Exp_AsimmetricStochNR",
+  "short_description": "Trading system using the AsimmetricStochNR indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-01-30T10:16Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1279",
+  "files": [
+    "/en/code/download/1279/exp_asimmetricstochnr.mq5",
+    "/en/code/download/1279/smoothalgorithms.mqh",
+    "/en/code/download/1279/tradealgorithms.mqh",
+    "/en/code/download/1279/asimmetricstochnr.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1279-exp-asimmetricstochnr",
+  "saved_files": [
+    "exp_asimmetricstochnr.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "asimmetricstochnr.mq5"
+  ]
+}

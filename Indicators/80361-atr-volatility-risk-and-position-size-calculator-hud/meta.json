@@ -1,0 +1,19 @@
+{
+  "id": "80361",
+  "title": "ATR Volatility Risk and Position Size Calculator HUD",
+  "short_description": "Zero-DLL on-chart HUD that calculates ATR-based Stop-Loss/Take-Profit distances and broker-normalized lot sizes across 3 configurable risk tiers.",
+  "author": "Meng Chang Chen",
+  "author_url": "https://www.mql5.com/en/users/cmc233",
+  "published": "2026-12-01T17:54Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80361",
+  "files": [
+    "/en/code/download/80361/ApexDesk_ATR_Risk_Lot_Sizer.mq5",
+    "/en/code/download/80361/codebase_atr_sizer_live.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80361-atr-volatility-risk-and-position-size-calculator-hud",
+  "saved_files": [
+    "ApexDesk_ATR_Risk_Lot_Sizer.mq5"
+  ]
+}

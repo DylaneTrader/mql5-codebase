@@ -1,0 +1,22 @@
+{
+  "id": "1424",
+  "title": "Exp_TrendEnvelopes",
+  "short_description": "The Expert Advisor drawn on the basis of the TrendEnvelopes semaphore, signal indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-01-18T13:00Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1424",
+  "files": [
+    "/en/code/download/1424/exp_trendenvelopes.mq5",
+    "/en/code/download/1424/tradealgorithms.mqh",
+    "/en/code/download/1424/trendenvelopes.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1424-exp-trendenvelopes",
+  "saved_files": [
+    "exp_trendenvelopes.mq5",
+    "tradealgorithms.mqh",
+    "trendenvelopes.mq5"
+  ]
+}

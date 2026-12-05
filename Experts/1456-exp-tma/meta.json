@@ -1,0 +1,22 @@
+{
+  "id": "1456",
+  "title": "Exp_TMA",
+  "short_description": "The breakthrough trading system based on the signals of the TMA indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-01-23T15:54Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1456",
+  "files": [
+    "/en/code/download/1456/exp_tma.mq5",
+    "/en/code/download/1456/tradealgorithms.mqh",
+    "/en/code/download/1456/tma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1456-exp-tma",
+  "saved_files": [
+    "exp_tma.mq5",
+    "tradealgorithms.mqh",
+    "tma.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "80432",
+  "title": "Spread Spike Histogram with Moving Average",
+  "short_description": "Separate window indicator that draws the spread of every bar as a histogram with its moving average and colors the bars where the spread is far above normal or above a fixed ceiling.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-12-03T09:07Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80432",
+  "files": [
+    "/en/code/download/80432/SpreadSpikeHistogram.mq5",
+    "/en/code/download/80432/cb6_SpreadSpikeHistogram.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80432-spread-spike-histogram-with-moving-average",
+  "saved_files": [
+    "SpreadSpikeHistogram.mq5"
+  ]
+}

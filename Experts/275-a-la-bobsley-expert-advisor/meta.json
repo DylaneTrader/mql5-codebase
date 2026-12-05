@@ -1,0 +1,18 @@
+{
+  "id": "275",
+  "title": "A la \"Bobsley\" Expert Advisor",
+  "short_description": "The Expert Advisor uses the Moving Average and Stochastic indicators.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2011-01-27T14:01Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/275",
+  "files": [
+    "/en/code/download/275/bobnaley.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/275-a-la-bobsley-expert-advisor",
+  "saved_files": [
+    "bobnaley.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "138",
+  "title": "An Expert Advisor, based on the \"Puria method\" Forex Strategy",
+  "short_description": "An Expert Advisor, based on the \"Puria method\" Forex Strategy.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2010-07-19T11:36Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/138",
+  "files": [
+    "/en/code/download/138/puria.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/138-an-expert-advisor-based-on-the-puria-method-forex-strategy",
+  "saved_files": [
+    "puria.mq5"
+  ]
+}

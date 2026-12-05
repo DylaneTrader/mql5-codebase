@@ -1,0 +1,22 @@
+{
+  "id": "1070",
+  "title": "Exp_BBands_Stop",
+  "short_description": "The trading system based on the signals obtained from the BBands_Stop_v1 signal indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-11-22T11:08Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1070",
+  "files": [
+    "/en/code/download/1070/exp_bbands_stop.mq5",
+    "/en/code/download/1070/tradealgorithms.mqh",
+    "/en/code/download/1070/bbands_stop_v1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1070-exp-bbands-stop",
+  "saved_files": [
+    "exp_bbands_stop.mq5",
+    "tradealgorithms.mqh",
+    "bbands_stop_v1.mq5"
+  ]
+}

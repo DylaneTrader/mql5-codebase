@@ -1,0 +1,18 @@
+{
+  "id": "123",
+  "title": "Simple Expert Advisor based on the Simple Moving Average and ADX",
+  "short_description": "This simple Expert Advisor uses Simple Moving Average and ADX indicators.",
+  "author": "Samuel Olowoyo",
+  "author_url": "https://www.mql5.com/en/users/olowsam",
+  "published": "2010-09-27T13:50Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/123",
+  "files": [
+    "/en/code/download/123/simple_ma-adx_ea_en.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/123-simple-expert-advisor-based-on-the-simple-moving-average-and",
+  "saved_files": [
+    "simple_ma-adx_ea_en.mq5"
+  ]
+}

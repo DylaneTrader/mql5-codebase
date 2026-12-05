@@ -1,0 +1,20 @@
+{
+  "id": "250",
+  "title": "MQL5 Wizard - Trade Signals Based on Three Moving Averages",
+  "short_description": "Trade signals based on three moving averages is considered. The code of the Expert Advisor based on this strategy can be generated automatically using the MQL5 Wizard.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-01-10T10:41Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/250",
+  "files": [
+    "/en/code/download/250/signal3ema.mqh",
+    "/en/code/download/250/threeema.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/250-mql5-wizard-trade-signals-based-on-three-moving-averages",
+  "saved_files": [
+    "signal3ema.mqh",
+    "threeema.mq5"
+  ]
+}

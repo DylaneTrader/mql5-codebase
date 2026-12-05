@@ -1,0 +1,18 @@
+{
+  "id": "160",
+  "title": "Pipser",
+  "short_description": "One-click trading.",
+  "author": "Grigoriy Chaunin",
+  "author_url": "https://www.mql5.com/en/users/foxrex",
+  "published": "2010-08-10T09:57Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/160",
+  "files": [
+    "/en/code/download/160/pipser.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/160-pipser",
+  "saved_files": [
+    "pipser.mq5"
+  ]
+}

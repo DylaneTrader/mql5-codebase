@@ -1,0 +1,18 @@
+{
+  "id": "79618",
+  "title": "Currency Strength Meter",
+  "short_description": "Shows the relative strength of USD, EUR, GBP, JPY, CHF, CAD, AUD and NZD, plus an optional gold (XAU) line, built from the 28 major pairs, with a strongest-to-weakest ranking panel.",
+  "author": "Winston Teddy Meyn",
+  "author_url": "https://www.mql5.com/en/users/teddymeyn",
+  "published": "2026-11-23T05:06Z",
+  "updated": "2026-11-23T15:10Z",
+  "url": "https://www.mql5.com/en/code/79618",
+  "files": [
+    "/en/code/download/79618/Currency_Strength_Meter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79618-currency-strength-meter",
+  "saved_files": [
+    "Currency_Strength_Meter.mq5"
+  ]
+}

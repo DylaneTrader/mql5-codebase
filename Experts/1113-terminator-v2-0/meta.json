@@ -1,0 +1,18 @@
+{
+  "id": "1113",
+  "title": "Terminator_v2.0",
+  "short_description": "Intitial position is opened according to signals of the indicator.(there are six variants). If position becomes unprofitable, its volume is increased",
+  "author": "Dmitry Fedoseev",
+  "author_url": "https://www.mql5.com/en/users/integer",
+  "published": "2012-12-05T10:47Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1113",
+  "files": [
+    "/en/code/download/1113/terminator_v2z0.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1113-terminator-v2-0",
+  "saved_files": [
+    "terminator_v2z0.mq5"
+  ]
+}

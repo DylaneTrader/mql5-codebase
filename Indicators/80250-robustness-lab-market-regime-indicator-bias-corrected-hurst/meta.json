@@ -1,0 +1,20 @@
+{
+  "id": "80250",
+  "title": "Robustness Lab: Market regime indicator (bias-corrected Hurst, efficiency ratio, volatility)",
+  "short_description": "Classifies the market as trend, mean-reversion or noise using three public measures: the Hurst exponent by rescaled range with small-sample bias correction, Kaufman's efficiency ratio and the percentile of the current ATR. A colour strip shows the regime bar by bar, and a panel shows the regime on M15, H1, H4 and D1 at the same time. Part of the free Robustness Lab set.",
+  "author": "Panagiotis Paterakis",
+  "author_url": "https://www.mql5.com/en/users/paterakis_dev",
+  "published": "2026-11-29T21:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80250",
+  "files": [
+    "/en/code/download/80250/RL_Regime.mq5",
+    "/en/code/download/80250/RL_Common.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80250-robustness-lab-market-regime-indicator-bias-corrected-hurst",
+  "saved_files": [
+    "RL_Regime.mq5",
+    "RL_Common.mqh"
+  ]
+}

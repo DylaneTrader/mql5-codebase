@@ -1,0 +1,18 @@
+{
+  "id": "80491",
+  "title": "Equity Guard",
+  "short_description": "Closes all positions, deletes pending orders and blocks new trades when the daily loss, drawdown-from-peak or daily profit target is reached. Works with manual trading and any other EA. State survives terminal restart.",
+  "author": "Gunay Guleryuz",
+  "author_url": "https://www.mql5.com/en/users/gunay389",
+  "published": "2026-12-04T10:57Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80491",
+  "files": [
+    "/en/code/download/80491/EquityGuard.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80491-equity-guard",
+  "saved_files": [
+    "EquityGuard.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "80000",
+  "title": "EzoO MTF Trend Dashboard - trend of M5 to D1 in one table with EMA and RSI",
+  "short_description": "Multi-timeframe trend table (M5, M15, M30, H1, H4, D1): price vs fast EMA vs slow EMA, RSI for each timeframe and an overall bias.",
+  "author": "Vinay Saini",
+  "author_url": "https://www.mql5.com/en/users/ezoobots",
+  "published": "2026-11-24T12:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80000",
+  "files": [
+    "/en/code/download/80000/EzoO_MTF_Trend_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80000-ezoo-mtf-trend-dashboard-trend-of-m5-to-d1-in-one-table-with",
+  "saved_files": [
+    "EzoO_MTF_Trend_Dashboard.mq5"
+  ]
+}

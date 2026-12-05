@@ -1,0 +1,18 @@
+{
+  "id": "1431",
+  "title": "MACDWaterlineCrossExpectator, the effectiveness of a MACD system",
+  "short_description": "This is the classical trading system which consists in buying when MACD crosses above the waterline line and selling when crosses below it. This EA works along with a monetary management system which has a positive mathematical expectation.",
+  "author": null,
+  "author_url": null,
+  "published": "2013-01-08T15:17Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1431",
+  "files": [
+    "/en/code/download/1431/macdwaterlinecrossexpectator.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1431-macdwaterlinecrossexpectator-the-effectiveness-of-a-macd-sys",
+  "saved_files": [
+    "macdwaterlinecrossexpectator.mq5"
+  ]
+}

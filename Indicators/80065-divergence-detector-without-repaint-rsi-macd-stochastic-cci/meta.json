@@ -1,0 +1,18 @@
+{
+  "id": "80065",
+  "title": "Divergence Detector without repaint: RSI, MACD, Stochastic, CCI, Momentum",
+  "short_description": "Regular and hidden divergences between price and RSI, MACD, Stochastic, CCI or Momentum. Swings confirmed on closed bars, signal on the confirmation bar, lines on oscillator and price. No repaint, buffers for EAs.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-11-25T19:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80065",
+  "files": [
+    "/en/code/download/80065/DivergenceNoRepaint.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80065-divergence-detector-without-repaint-rsi-macd-stochastic-cci",
+  "saved_files": [
+    "DivergenceNoRepaint.mq5"
+  ]
+}

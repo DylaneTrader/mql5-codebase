@@ -1,0 +1,18 @@
+{
+  "id": "80164",
+  "title": "Risk and Lot Size Calculator",
+  "short_description": "Drag Entry, Stop Loss and Take Profit lines on the chart and instantly see the correct lot size for your risk, reward-to-risk, money at risk, potential profit and margin.",
+  "author": "Blessing Samuel Olasunkanmi",
+  "author_url": "https://www.mql5.com/en/users/samuelolasunkan",
+  "published": "2026-11-28T03:14Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80164",
+  "files": [
+    "/en/code/download/80164/RiskLotCalculator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80164-risk-and-lot-size-calculator",
+  "saved_files": [
+    "RiskLotCalculator.mq5"
+  ]
+}

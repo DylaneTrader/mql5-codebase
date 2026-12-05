@@ -1,0 +1,18 @@
+{
+  "id": "1079",
+  "title": "up3x1_Krohabor_D",
+  "short_description": "Expert Advisor based on three moving averages and exit using Stop Loss or Take Profit. It sets up an entry with the trend.",
+  "author": "Dmitry Fedoseev",
+  "author_url": "https://www.mql5.com/en/users/integer",
+  "published": "2012-11-16T13:09Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1079",
+  "files": [
+    "/en/code/download/1079/up3x1_krohabor_d.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1079-up3x1-krohabor-d",
+  "saved_files": [
+    "up3x1_krohabor_d.mq5"
+  ]
+}

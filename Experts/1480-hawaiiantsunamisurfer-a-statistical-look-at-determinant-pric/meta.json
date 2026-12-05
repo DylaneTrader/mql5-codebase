@@ -1,0 +1,18 @@
+{
+  "id": "1480",
+  "title": "HawaiianTsunamiSurfer, a statistical look at determinant price explosions",
+  "short_description": "This system, based on Momentum indicator, assumes that very strong price movements are determinant. It consists in riding the appearing tsunamis, for instance, an important US Nonfarm Payrolls release. HawaiianTsunamiSurfer works well on AUDUSD, USDJPY and EURUSD.",
+  "author": null,
+  "author_url": null,
+  "published": "2013-01-24T05:27Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1480",
+  "files": [
+    "/en/code/download/1480/hawaiiantsunamisurfer.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1480-hawaiiantsunamisurfer-a-statistical-look-at-determinant-pric",
+  "saved_files": [
+    "hawaiiantsunamisurfer.mq5"
+  ]
+}

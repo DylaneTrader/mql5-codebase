@@ -1,0 +1,24 @@
+{
+  "id": "1524",
+  "title": "Exp_JMASlope",
+  "short_description": "The trading system is drawn on the basis of the signals of the JMASlope indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-02-18T13:28Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1524",
+  "files": [
+    "/en/code/download/1524/exp_jmaslope.mq5",
+    "/en/code/download/1524/smoothalgorithms.mqh",
+    "/en/code/download/1524/tradealgorithms.mqh",
+    "/en/code/download/1524/jmaslope.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1524-exp-jmaslope",
+  "saved_files": [
+    "exp_jmaslope.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "jmaslope.mq5"
+  ]
+}

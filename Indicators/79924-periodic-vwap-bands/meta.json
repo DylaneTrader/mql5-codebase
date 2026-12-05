@@ -1,0 +1,18 @@
+{
+  "id": "79924",
+  "title": "Periodic VWAP Bands",
+  "short_description": "Volume-weighted average price that resets every day, week or month, with two pairs of standard-deviation bands, the previous period's final VWAP and a panel showing how far price is from VWAP in price, points and sigma units.",
+  "author": "Winston Teddy Meyn",
+  "author_url": "https://www.mql5.com/en/users/teddymeyn",
+  "published": "2026-11-23T05:05Z",
+  "updated": "2026-11-23T15:10Z",
+  "url": "https://www.mql5.com/en/code/79924",
+  "files": [
+    "/en/code/download/79924/Periodic_VWAP_Bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79924-periodic-vwap-bands",
+  "saved_files": [
+    "Periodic_VWAP_Bands.mq5"
+  ]
+}

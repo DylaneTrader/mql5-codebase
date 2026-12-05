@@ -1,0 +1,22 @@
+{
+  "id": "452",
+  "title": "Resonance Hunter",
+  "short_description": "Multi-currency Expert Advisor that analyze resonance events at related financial assets.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2011-11-25T12:05Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/452",
+  "files": [
+    "/en/code/download/452/exp_resonancehunter.mq5",
+    "/en/code/download/452/multistochastic.mq5",
+    "/en/code/download/452/multistochastic_exp.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/452-resonance-hunter",
+  "saved_files": [
+    "exp_resonancehunter.mq5",
+    "multistochastic.mq5",
+    "multistochastic_exp.mq5"
+  ]
+}

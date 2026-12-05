@@ -1,0 +1,19 @@
+{
+  "id": "80116",
+  "title": "Range Expansion Clock: When the Day's Range Actually Gets Made.",
+  "short_description": "A per-hour profile of when the day's range actually gets built, plus a live readout of whether today is running ahead of or behind its usual pace",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-26T23:36Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80116",
+  "files": [
+    "/en/code/download/80116/fig1_range_expansion_clock.png",
+    "/en/code/download/80116/RangeExpansionClock.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80116-range-expansion-clock-when-the-day-s-range-actually-gets-mad",
+  "saved_files": [
+    "RangeExpansionClock.mq5"
+  ]
+}

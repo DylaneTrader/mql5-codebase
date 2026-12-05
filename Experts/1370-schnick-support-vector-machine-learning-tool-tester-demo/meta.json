@@ -1,0 +1,18 @@
+{
+  "id": "1370",
+  "title": "Schnick [Support Vector Machine Learning Tool Tester - DEMO]",
+  "short_description": "This script attempts to demonstrate the power of using support vector machines in solving classification style problems. This version of the code has been written specifically to be used in conjunction with the demo version of the Support Vector Machine Learning Tool available for free from the MQL5 Market.",
+  "author": "Josh Readhead",
+  "author_url": "https://www.mql5.com/en/users/cubix",
+  "published": "2012-12-13T15:58Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1370",
+  "files": [
+    "/en/code/download/1370/schnick_demo.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1370-schnick-support-vector-machine-learning-tool-tester-demo",
+  "saved_files": [
+    "schnick_demo.mq5"
+  ]
+}

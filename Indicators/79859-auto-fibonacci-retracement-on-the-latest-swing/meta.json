@@ -1,0 +1,19 @@
+{
+  "id": "79859",
+  "title": "Auto Fibonacci Retracement on the Latest Swing",
+  "short_description": "Detects swing highs and lows automatically and draws Fibonacci retracement levels on the latest completed swing leg. The levels move to the new leg as soon as a new swing is confirmed; the levels, their colors and the swing sensitivity are configurable.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-21T12:46Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79859",
+  "files": [
+    "/en/code/download/79859/AutoFibonacci.mq5",
+    "/en/code/download/79859/AutoFibonacci_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79859-auto-fibonacci-retracement-on-the-latest-swing",
+  "saved_files": [
+    "AutoFibonacci.mq5"
+  ]
+}

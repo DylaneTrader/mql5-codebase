@@ -1,0 +1,18 @@
+{
+  "id": "80508",
+  "title": "Prop Firm Risk Headroom Monitor",
+  "short_description": "Account-wide MT5 prop firm risk monitor that tracks daily and maximum loss headroom, current stop-loss exposure, projected equity and remaining risk capacity.",
+  "author": "Luke John Smith",
+  "author_url": "https://www.mql5.com/en/users/market-",
+  "published": "2026-12-04T15:58Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80508",
+  "files": [
+    "/en/code/download/80508/MQLXpert_Prop_Firm_Risk_Headroom_Monitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80508-prop-firm-risk-headroom-monitor",
+  "saved_files": [
+    "MQLXpert_Prop_Firm_Risk_Headroom_Monitor.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "80026",
+  "title": "Giano ATR Regime",
+  "short_description": "Classifies volatility on closed bars using ATR(14), with three color-coded regimes and optional alerts.",
+  "author": "Alessandro Lupi",
+  "author_url": "https://www.mql5.com/en/users/alessandro.lupi",
+  "published": "2026-11-24T23:34Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80026",
+  "files": [
+    "/en/code/download/80026/GianoATRRegime.mq5",
+    "/en/code/download/80026/download.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80026-giano-atr-regime",
+  "saved_files": [
+    "GianoATRRegime.mq5"
+  ]
+}

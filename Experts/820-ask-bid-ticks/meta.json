@@ -1,0 +1,18 @@
+{
+  "id": "820",
+  "title": "Ask Bid Ticks",
+  "short_description": "Ask Bid Ticks is a high-precision, real-time tick data solution for microstructure analysis (a tick data collector). It works with local computer time.",
+  "author": "Erdem",
+  "author_url": "https://www.mql5.com/en/users/erdogenes",
+  "published": "2012-10-12T08:32Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/820",
+  "files": [
+    "/en/code/download/820/askbidticks.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/820-ask-bid-ticks",
+  "saved_files": [
+    "askbidticks.mq5"
+  ]
+}

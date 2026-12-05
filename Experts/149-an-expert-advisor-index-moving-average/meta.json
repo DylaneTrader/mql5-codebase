@@ -1,0 +1,20 @@
+{
+  "id": "149",
+  "title": "An Expert Advisor - Index Moving Average",
+  "short_description": "This Expert Advisor uses the Index Moving Average indicator.",
+  "author": "Vladimir Mikhailov",
+  "author_url": "https://www.mql5.com/en/users/mvv444",
+  "published": "2010-07-30T18:16Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/149",
+  "files": [
+    "/en/code/download/149/ima_expert.mq5",
+    "/en/code/download/149/ima.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/149-an-expert-advisor-index-moving-average",
+  "saved_files": [
+    "ima_expert.mq5",
+    "ima.mq5"
+  ]
+}

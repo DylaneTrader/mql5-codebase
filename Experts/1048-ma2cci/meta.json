@@ -1,0 +1,18 @@
+{
+  "id": "1048",
+  "title": "MA2CCI",
+  "short_description": "Expert Advisor that operates based on two МАs and CCI",
+  "author": "Dmitry Fedoseev",
+  "author_url": "https://www.mql5.com/en/users/integer",
+  "published": "2012-11-01T12:11Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1048",
+  "files": [
+    "/en/code/download/1048/ma2cci.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1048-ma2cci",
+  "saved_files": [
+    "ma2cci.mq5"
+  ]
+}

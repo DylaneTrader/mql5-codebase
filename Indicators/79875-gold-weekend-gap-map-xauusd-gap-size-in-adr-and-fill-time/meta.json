@@ -1,0 +1,19 @@
+{
+  "id": "79875",
+  "title": "Gold Weekend Gap Map (XAUUSD): gap size in ADR and fill time",
+  "short_description": "Marks every weekend gap on the chart, measures it in price and in ADR, shows whether and how fast it was filled, and keeps fill statistics for recent weeks. Display only, it does not trade.",
+  "author": "Pavel Polikarpov",
+  "author_url": "https://www.mql5.com/en/users/krechet233",
+  "published": "2026-11-21T21:54Z",
+  "updated": "2026-11-26T16:56Z",
+  "url": "https://www.mql5.com/en/code/79875",
+  "files": [
+    "/en/code/download/79875/GoldWeekendGapMap.mq5",
+    "/en/code/download/79875/gold_weekend_gap_map_750x500.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79875-gold-weekend-gap-map-xauusd-gap-size-in-adr-and-fill-time",
+  "saved_files": [
+    "GoldWeekendGapMap.mq5"
+  ]
+}

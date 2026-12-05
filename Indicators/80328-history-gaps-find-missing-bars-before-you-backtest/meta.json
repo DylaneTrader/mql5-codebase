@@ -1,0 +1,18 @@
+{
+  "id": "80328",
+  "title": "History Gaps: find missing bars before you backtest",
+  "short_description": "Checks the chart's history against the symbol's trading sessions and separates real holes from holiday short sessions and days without bars. Marks the holes on the chart, shows coverage and the largest hole, warns when the history stops short of now, and can write a CSV report.",
+  "author": "Bayram Erhan Partal",
+  "author_url": "https://www.mql5.com/en/users/eropar",
+  "published": "2026-12-01T09:14Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80328",
+  "files": [
+    "/en/code/download/80328/HistoryGaps.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80328-history-gaps-find-missing-bars-before-you-backtest",
+  "saved_files": [
+    "HistoryGaps.mq5"
+  ]
+}

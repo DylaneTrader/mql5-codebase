@@ -1,0 +1,26 @@
+{
+  "id": "68",
+  "title": "TradePad_Sample",
+  "short_description": "This is a simple example of user interface of information system with possibility to trade by pressing a button.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2010-02-02T10:31Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/68",
+  "files": [
+    "/en/code/download/68/classchart.mqh",
+    "/en/code/download/68/classcontrolbutton.mqh",
+    "/en/code/download/68/classsymbolbutton.mqh",
+    "/en/code/download/68/classtradepad.mqh",
+    "/en/code/download/68/tradepad_sample.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/68-tradepad-sample",
+  "saved_files": [
+    "classchart.mqh",
+    "classcontrolbutton.mqh",
+    "classsymbolbutton.mqh",
+    "classtradepad.mqh",
+    "tradepad_sample.mq5"
+  ]
+}

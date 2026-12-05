@@ -1,0 +1,18 @@
+{
+  "id": "103",
+  "title": "Simple MA Expert Advisor",
+  "short_description": "Something for those who wants to try out new Strategy Tester and don't have any EA.",
+  "author": "Karlis Balcers",
+  "author_url": "https://www.mql5.com/en/users/tsaktuo",
+  "published": "2010-04-27T10:28Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/103",
+  "files": [
+    "/en/code/download/103/k_esimplema.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/103-simple-ma-expert-advisor",
+  "saved_files": [
+    "k_esimplema.mq5"
+  ]
+}

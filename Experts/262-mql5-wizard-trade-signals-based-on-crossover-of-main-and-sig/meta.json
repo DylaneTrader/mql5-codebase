@@ -1,0 +1,20 @@
+{
+  "id": "262",
+  "title": "MQL5 Wizard - Trade Signals Based on Crossover of Main and Signal lines of MACD indicator",
+  "short_description": "Trade signals based on crossover of main and signal lines of MACD indicator (CSignalMACD from MQL5 Standard Library) is considered. The code of the Expert Advisor based on this strategy can be generated automatically using the MQL5 Wizard.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-01-14T12:55Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/262",
+  "files": [
+    "/en/code/download/262/signalmacd.mqh",
+    "/en/code/download/262/testmacd.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/262-mql5-wizard-trade-signals-based-on-crossover-of-main-and-sig",
+  "saved_files": [
+    "signalmacd.mqh",
+    "testmacd.mq5"
+  ]
+}

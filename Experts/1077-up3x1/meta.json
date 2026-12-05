@@ -1,0 +1,18 @@
+{
+  "id": "1077",
+  "title": "up3x1",
+  "short_description": "The Expert Advisor based on three moving averages and exit using Stop Loss or Take Profit. It sets up a market entry upon the conclusion of a trend on the trend reversal.",
+  "author": "Dmitry Fedoseev",
+  "author_url": "https://www.mql5.com/en/users/integer",
+  "published": "2012-11-20T12:19Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1077",
+  "files": [
+    "/en/code/download/1077/up3x1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1077-up3x1",
+  "saved_files": [
+    "up3x1.mq5"
+  ]
+}

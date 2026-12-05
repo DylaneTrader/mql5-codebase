@@ -1,0 +1,19 @@
+{
+  "id": "78763",
+  "title": "WATL for MT5",
+  "short_description": "The indicator identifies price waves, marks their peaks and troughs with arrows at three levels, and automatically plots resistance and support lines based on them.",
+  "author": "Evgeniy Zhdan",
+  "author_url": "https://www.mql5.com/en/users/trendhunter",
+  "published": "2026-11-23T10:37Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78763",
+  "files": [
+    "/en/code/download/78763/WATL.mq5",
+    "/en/code/download/78763/XAUUSDH1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78763-watl-for-mt5",
+  "saved_files": [
+    "WATL.mq5"
+  ]
+}

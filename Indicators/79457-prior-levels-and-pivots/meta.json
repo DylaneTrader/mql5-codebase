@@ -1,0 +1,21 @@
+{
+  "id": "79457",
+  "title": "Prior Levels and Pivots",
+  "short_description": "Draws the previous day, week or month high, low and close, the current period open and Classic, Fibonacci, Camarilla or Woodie pivots for each period, with a panel showing the nearest level above and below price.",
+  "author": "Winston Teddy Meyn",
+  "author_url": "https://www.mql5.com/en/users/teddymeyn",
+  "published": "2026-11-23T05:06Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79457",
+  "files": [
+    "/en/code/download/79457/Prior_Levels_Pivots.mq5",
+    "/en/code/download/79457/PLP_XAUUSD_M15.png",
+    "/en/code/download/79457/PLP_EURUSD_H1.png",
+    "/en/code/download/79457/PLP_GBPJPY_M30.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79457-prior-levels-and-pivots",
+  "saved_files": [
+    "Prior_Levels_Pivots.mq5"
+  ]
+}

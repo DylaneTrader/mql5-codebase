@@ -1,0 +1,30 @@
+{
+  "id": "1469",
+  "title": "Exp_ADX_Cross_Hull_Style",
+  "short_description": "The Expert Advisor is realized on the ADX_Cross_Hull_Style and UltraXMA indicators.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-01-25T15:25Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1469",
+  "files": [
+    "/en/code/download/1469/exp_adx_cross_hull_style.mq5",
+    "/en/code/download/1469/exp_adx_cross_hull_style_.mq5",
+    "/en/code/download/1469/smoothalgorithms.mqh",
+    "/en/code/download/1469/tradealgorithms.mqh",
+    "/en/code/download/1469/adx_cross_hull_style.mq5",
+    "/en/code/download/1469/adx_smoothed.mq5",
+    "/en/code/download/1469/ultraxma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1469-exp-adx-cross-hull-style",
+  "saved_files": [
+    "exp_adx_cross_hull_style.mq5",
+    "exp_adx_cross_hull_style_.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "adx_cross_hull_style.mq5",
+    "adx_smoothed.mq5",
+    "ultraxma.mq5"
+  ]
+}

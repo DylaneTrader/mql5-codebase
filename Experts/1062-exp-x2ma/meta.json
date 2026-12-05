@@ -1,0 +1,24 @@
+{
+  "id": "1062",
+  "title": "Exp_X2MA",
+  "short_description": "The Expert Advisor Exp_X2MA is drawn on the basis of X2MA universal Moving Average change.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-03T16:24Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1062",
+  "files": [
+    "/en/code/download/1062/exp_x2ma.mq5",
+    "/en/code/download/1062/smoothalgorithms.mqh",
+    "/en/code/download/1062/tradealgorithms.mqh",
+    "/en/code/download/1062/x2ma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1062-exp-x2ma",
+  "saved_files": [
+    "exp_x2ma.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "x2ma.mq5"
+  ]
+}

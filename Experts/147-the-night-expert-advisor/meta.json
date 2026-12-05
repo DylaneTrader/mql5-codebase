@@ -1,0 +1,18 @@
+{
+  "id": "147",
+  "title": "The \"Night\" Expert Advisor",
+  "short_description": "An Expert Advisor for trading during the night.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2010-07-26T13:27Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/147",
+  "files": [
+    "/en/code/download/147/night.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/147-the-night-expert-advisor",
+  "saved_files": [
+    "night.mq5"
+  ]
+}

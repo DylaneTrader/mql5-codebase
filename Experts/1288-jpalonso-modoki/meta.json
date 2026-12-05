@@ -1,0 +1,20 @@
+{
+  "id": "1288",
+  "title": "JPAlonso-modoki",
+  "short_description": "Analyzed copy of ATC2012 current champion JPAlonso's EA.",
+  "author": "Atsushi Yamanaka",
+  "author_url": "https://www.mql5.com/en/users/alohafx",
+  "published": "2012-11-26T09:00Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1288",
+  "files": [
+    "/en/code/download/1288/jpalonso-modoki.mq5",
+    "/en/code/download/1288/signalenvelopes-jpalonso.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1288-jpalonso-modoki",
+  "saved_files": [
+    "jpalonso-modoki.mq5",
+    "signalenvelopes-jpalonso.mqh"
+  ]
+}

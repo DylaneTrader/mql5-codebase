@@ -1,0 +1,28 @@
+{
+  "id": "328",
+  "title": "Creating fractals in MQL5 using the Iterated Function Systems (IFS)",
+  "short_description": "The cIntBMP library provides the creation of graphic BMP images. We will consider the example of its use in creation of self-similar fractal sets using the Iterated Function System (IFS).",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-04-14T18:35Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/328",
+  "files": [
+    "/en/code/download/328/ifs_fern.mq5",
+    "/en/code/download/328/ifs_fern_color.mq5",
+    "/en/code/download/328/ifs_fractals.mq5",
+    "/en/code/download/328/ifs_sierpinski_carpet.mq5",
+    "/en/code/download/328/ifs_sierpinski_gasket.mq5",
+    "/en/code/download/328/cintbmp.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/328-creating-fractals-in-mql5-using-the-iterated-function-system",
+  "saved_files": [
+    "ifs_fern.mq5",
+    "ifs_fern_color.mq5",
+    "ifs_fractals.mq5",
+    "ifs_sierpinski_carpet.mq5",
+    "ifs_sierpinski_gasket.mq5",
+    "cintbmp.mqh"
+  ]
+}

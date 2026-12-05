@@ -1,0 +1,22 @@
+{
+  "id": "301",
+  "title": "MQL5 Wizard - Trade Signals Based on Morning/Evening Stars + Stochastic",
+  "short_description": "Trade signals based on \"Morning Star/Evening Star\" candlestick pattern, confirmed by Stochastic indicator is considered. The code of the Expert Advisor based on this strategy can be generated automatically using the MQL5 Wizard.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-03-25T16:11Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/301",
+  "files": [
+    "/en/code/download/301/expert_ams_es_stoch.mq5",
+    "/en/code/download/301/acandlepatterns.mqh",
+    "/en/code/download/301/acms_es_stoch.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/301-mql5-wizard-trade-signals-based-on-morning-evening-stars-sto",
+  "saved_files": [
+    "expert_ams_es_stoch.mq5",
+    "acandlepatterns.mqh",
+    "acms_es_stoch.mqh"
+  ]
+}

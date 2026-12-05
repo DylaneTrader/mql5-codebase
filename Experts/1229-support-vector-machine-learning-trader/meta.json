@@ -1,0 +1,18 @@
+{
+  "id": "1229",
+  "title": "Support Vector Machine Learning Trader",
+  "short_description": "This Expert Advisor uses support vector machine learning to analyze historical price data and signal future trades.",
+  "author": "Josh Readhead",
+  "author_url": "https://www.mql5.com/en/users/cubix",
+  "published": "2012-11-22T09:53Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1229",
+  "files": [
+    "/en/code/download/1229/svmtrader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1229-support-vector-machine-learning-trader",
+  "saved_files": [
+    "svmtrader.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "611",
+  "title": "cs2011",
+  "short_description": "Automated Trading Championship 2011 version.",
+  "author": "Igor Korepin",
+  "author_url": "https://www.mql5.com/en/users/xupypr",
+  "published": "2011-10-31T17:53Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/611",
+  "files": [
+    "/en/code/download/611/cs2011.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/611-cs2011",
+  "saved_files": [
+    "cs2011.mq5"
+  ]
+}

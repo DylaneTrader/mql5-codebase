@@ -1,0 +1,18 @@
+{
+  "id": "276",
+  "title": "Synchronized Charts",
+  "short_description": "This Expert Advisor performs the synchronization of charts.",
+  "author": null,
+  "author_url": null,
+  "published": "2011-01-25T10:34Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/276",
+  "files": [
+    "/en/code/download/276/synccharts.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/276-synchronized-charts",
+  "saved_files": [
+    "synccharts.mq5"
+  ]
+}

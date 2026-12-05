@@ -1,0 +1,19 @@
+{
+  "id": "223",
+  "title": "Exp5-VirtualTradePad for mt5 v 4 (Contest version)",
+  "short_description": "This Expert Advisor will simplify the manual trading. It supports the One-Click trading.",
+  "author": "Vladislav Andruschenko",
+  "author_url": "https://www.mql5.com/en/users/vladon",
+  "published": "2010-12-17T11:29Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/223",
+  "files": [
+    "/en/code/download/223/exp5_-_virtualtradepad_v4_0.mq5",
+    "/en/code/download/223/mql5.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/223-exp5-virtualtradepad-for-mt5-v-4-contest-version",
+  "saved_files": [
+    "exp5_-_virtualtradepad_v4_0.mq5"
+  ]
+}

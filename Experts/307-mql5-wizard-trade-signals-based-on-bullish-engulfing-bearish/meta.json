@@ -1,0 +1,22 @@
+{
+  "id": "307",
+  "title": "MQL5 Wizard - Trade Signals Based on Bullish Engulfing/Bearish Engulfing + MFI",
+  "short_description": "Trade signals based on \"Bullish Engulfing/Bearish Engulfing\" candlestick pattern, confirmed by Market Facilitation Index (MFI) indicator is considered. The code of the Expert Advisor based on this strategy can be generated automatically using the MQL5 Wizard.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-03-10T10:55Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/307",
+  "files": [
+    "/en/code/download/307/expert_abe_be_mfi.mq5",
+    "/en/code/download/307/acandlepatterns.mqh",
+    "/en/code/download/307/acbe_be_mfi.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/307-mql5-wizard-trade-signals-based-on-bullish-engulfing-bearish",
+  "saved_files": [
+    "expert_abe_be_mfi.mq5",
+    "acandlepatterns.mqh",
+    "acbe_be_mfi.mqh"
+  ]
+}

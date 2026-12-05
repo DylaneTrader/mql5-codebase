@@ -1,0 +1,19 @@
+{
+  "id": "79949",
+  "title": "EzoO Smart Fibo - two-click Fibonacci with candle snap and coloured levels",
+  "short_description": "Two-click Fibonacci tool: press F or the FIBO button, click the swing start and end. Points snap to the candle high/low, every level has its own colour and price label.",
+  "author": "Vinay Saini",
+  "author_url": "https://www.mql5.com/en/users/ezoobots",
+  "published": "2026-11-23T17:16Z",
+  "updated": "2026-11-24T08:04Z",
+  "url": "https://www.mql5.com/en/code/79949",
+  "files": [
+    "/en/code/download/79949/EzoO_Smart_Fibo.mq5",
+    "/en/code/download/79949/smart_fibo.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79949-ezoo-smart-fibo-two-click-fibonacci-with-candle-snap-and-col",
+  "saved_files": [
+    "EzoO_Smart_Fibo.mq5"
+  ]
+}

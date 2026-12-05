@@ -1,0 +1,20 @@
+{
+  "id": "1068",
+  "title": "Exp_3Parabolic",
+  "short_description": "The trading system based on the three Parabolics with three different Time Frames",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-03T09:51Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1068",
+  "files": [
+    "/en/code/download/1068/exp_3parabolic.mq5",
+    "/en/code/download/1068/tradealgorithms.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1068-exp-3parabolic",
+  "saved_files": [
+    "exp_3parabolic.mq5",
+    "tradealgorithms.mqh"
+  ]
+}

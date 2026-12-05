@@ -1,0 +1,18 @@
+{
+  "id": "80012",
+  "title": "Five Point Retest",
+  "short_description": "Five-point retest structures found on closed bars and turned into plans: a retest band, a target at point 3 and a fail level. Each plan runs until the target is touched or a close goes past the fail level, then fades, and a panel shows how many bullish and bearish structures reached the target on the chart you are looking at.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-11-28T15:24Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80012",
+  "files": [
+    "/en/code/download/80012/FivePointRetestIndicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80012-five-point-retest",
+  "saved_files": [
+    "FivePointRetestIndicator.mq5"
+  ]
+}

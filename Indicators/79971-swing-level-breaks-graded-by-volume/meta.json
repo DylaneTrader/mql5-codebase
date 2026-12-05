@@ -1,0 +1,18 @@
+{
+  "id": "79971",
+  "title": "Swing Level Breaks Graded by Volume",
+  "short_description": "Draws support and resistance from confirmed swing points and keeps each level live, with its price on the chart, until a close breaks it. Every break is graded on the spot: an arrow when volume surges, a diamond when the candle shows a rejection wick, a hollow circle when price slipped through without either.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-11-24T01:02Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79971",
+  "files": [
+    "/en/code/download/79971/SwingLevelBreaks.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79971-swing-level-breaks-graded-by-volume",
+  "saved_files": [
+    "SwingLevelBreaks.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "197",
+  "title": "ytg_ADX_V1",
+  "short_description": "It uses the values of ADX indicator for trading.",
+  "author": "Iurii Tokman",
+  "author_url": "https://www.mql5.com/en/users/satop",
+  "published": "2010-09-28T16:24Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/197",
+  "files": [
+    "/en/code/download/197/ytg_adx_v1_en.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/197-ytg-adx-v1",
+  "saved_files": [
+    "ytg_adx_v1_en.mq5"
+  ]
+}

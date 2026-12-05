@@ -1,0 +1,20 @@
+{
+  "id": "261",
+  "title": "MQL5 Wizard - Trade Signals Based on Crossover of Two Exponentially Smoothed Moving Averages",
+  "short_description": "Trade signals based on price crossover of two exponentially smoothed moving averages is considered. The code of the Expert Advisor based on this strategy can be generated automatically using the MQL5 Wizard.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-01-11T20:30Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/261",
+  "files": [
+    "/en/code/download/261/crossover_2ema.mq5",
+    "/en/code/download/261/signalcrossema.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/261-mql5-wizard-trade-signals-based-on-crossover-of-two-exponent",
+  "saved_files": [
+    "crossover_2ema.mq5",
+    "signalcrossema.mqh"
+  ]
+}

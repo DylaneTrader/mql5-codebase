@@ -1,0 +1,19 @@
+{
+  "id": "80204",
+  "title": "Breakout Follow-Through Statistics: Real Break or Fakeout After a New N-Bar High or Low?",
+  "short_description": "Every new N-bar high or low gets tagged, timed, and scored real breakout or fakeout so the scorecard tells you what this symbol has actually done at its own extremes, not what you assume it does.",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-28T21:49Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80204",
+  "files": [
+    "/en/code/download/80204/fig1_breakout_follow_through_stats.png",
+    "/en/code/download/80204/BreakoutFollowThroughStats.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80204-breakout-follow-through-statistics-real-break-or-fakeout-aft",
+  "saved_files": [
+    "BreakoutFollowThroughStats.mq5"
+  ]
+}

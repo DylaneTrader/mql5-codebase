@@ -1,0 +1,20 @@
+{
+  "id": "80205",
+  "title": "PropFirm Consistency and Drawdown Monitor",
+  "short_description": "Read-only PropFirm daily drawdown, trailing total drawdown, and single-day consistency cap HUD monitor with four closed-bar iCustom buffers.",
+  "author": "Nazim Yurtcan",
+  "author_url": "https://www.mql5.com/en/users/nzmyrtcn",
+  "published": "2026-11-28T22:30Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80205",
+  "files": [
+    "/en/code/download/80205/PropFirm_Consistency_Drawdown_Monitor.mq5",
+    "/en/code/download/80205/propfirm_consistency_and_drawdown_core.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80205-propfirm-consistency-and-drawdown-monitor",
+  "saved_files": [
+    "PropFirm_Consistency_Drawdown_Monitor.mq5",
+    "propfirm_consistency_and_drawdown_core.mqh"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79961",
+  "title": "Indicator Doctor: Find Out Why Your MT5 Indicator Shows Nothing on the Chart",
+  "short_description": "finds out why an indicator shows nothing on the chart. It reads the buffers of every other indicator on the chart and gives each one a verdict: not calculated, all values empty, values only in the newest bars, all values zero, no values in the visible bars, or values outside the visible scale. A panel lists the problems first, gives one line of advice and prints a report line that can be pasted into a comment.",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-23T20:01Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79961",
+  "files": [
+    "/en/code/download/79961/fig1_indicator_doctor.png",
+    "/en/code/download/79961/IndicatorDoctor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79961-indicator-doctor-find-out-why-your-mt5-indicator-shows-nothi",
+  "saved_files": [
+    "IndicatorDoctor.mq5"
+  ]
+}

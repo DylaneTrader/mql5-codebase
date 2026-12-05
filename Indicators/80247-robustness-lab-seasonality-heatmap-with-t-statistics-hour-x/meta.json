@@ -1,0 +1,20 @@
+{
+  "id": "80247",
+  "title": "Robustness Lab: Seasonality heatmap with t-statistics (hour x weekday)",
+  "short_description": "Shows how a symbol has behaved in every hour of every weekday, as a heatmap on the chart. Colour the cells by t-statistic, mean return, hit rate or average range. Cells that pass a significance threshold get a gold frame, and the panel tells you how many cells would pass that threshold by chance alone, so a single lucky hour is not mistaken for an edge. Hover any cell for its full numbers. Part of the free Robustness Lab set.",
+  "author": "Panagiotis Paterakis",
+  "author_url": "https://www.mql5.com/en/users/paterakis_dev",
+  "published": "2026-11-29T21:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80247",
+  "files": [
+    "/en/code/download/80247/RL_Seasonality.mq5",
+    "/en/code/download/80247/RL_Common.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80247-robustness-lab-seasonality-heatmap-with-t-statistics-hour-x",
+  "saved_files": [
+    "RL_Seasonality.mq5",
+    "RL_Common.mqh"
+  ]
+}

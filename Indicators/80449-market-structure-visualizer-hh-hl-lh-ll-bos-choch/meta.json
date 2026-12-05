@@ -1,0 +1,18 @@
+{
+  "id": "80449",
+  "title": "Market Structure Visualizer - HH HL LH LL BOS CHoCH",
+  "short_description": "Free non-repainting MT5 market structure indicator that identifies confirmed HH, HL, LH and LL swings, plots BOS and CHoCH structure breaks, and includes close/wick confirmation, dashboard bias and optional alerts.",
+  "author": "Luke John Smith",
+  "author_url": "https://www.mql5.com/en/users/market-",
+  "published": "2026-12-03T15:14Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80449",
+  "files": [
+    "/en/code/download/80449/MQLXpert_MarketStructureVisualizer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80449-market-structure-visualizer-hh-hl-lh-ll-bos-choch",
+  "saved_files": [
+    "MQLXpert_MarketStructureVisualizer.mq5"
+  ]
+}

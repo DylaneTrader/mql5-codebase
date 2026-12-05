@@ -1,0 +1,18 @@
+{
+  "id": "80015",
+  "title": "VolumeProfile_POC_Zones",
+  "short_description": "Dynamic Volume Profile indicator for MetaTrader 5 displaying horizontal volume distribution, Point of Control (POC), and Value Area (VAH/VAL) zones. Includes a layout switcher to anchor the histogram on either the right or left side of the lookback range.",
+  "author": "Andriy Sydoruk",
+  "author_url": "https://www.mql5.com/en/users/andreys",
+  "published": "2026-11-24T17:17Z",
+  "updated": "2026-11-24T17:28Z",
+  "url": "https://www.mql5.com/en/code/80015",
+  "files": [
+    "/en/code/download/80015/VolumeProfile_POC_Zones.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80015-volumeprofile-poc-zones",
+  "saved_files": [
+    "VolumeProfile_POC_Zones.mq5"
+  ]
+}

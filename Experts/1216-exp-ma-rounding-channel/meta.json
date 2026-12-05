@@ -1,0 +1,24 @@
+{
+  "id": "1216",
+  "title": "Exp_MA_Rounding_Channel",
+  "short_description": "The breakthrough trading system using the MA_Rounding_Channel indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-13T10:55Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1216",
+  "files": [
+    "/en/code/download/1216/exp_ma_rounding_channel.mq5",
+    "/en/code/download/1216/smoothalgorithms.mqh",
+    "/en/code/download/1216/tradealgorithms.mqh",
+    "/en/code/download/1216/ma_rounding_channel.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1216-exp-ma-rounding-channel",
+  "saved_files": [
+    "exp_ma_rounding_channel.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "ma_rounding_channel.mq5"
+  ]
+}

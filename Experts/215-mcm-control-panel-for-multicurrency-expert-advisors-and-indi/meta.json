@@ -1,0 +1,16 @@
+{
+  "id": "215",
+  "title": "\"MCM Control Panel\" for Multicurrency Expert Advisors and Indicators",
+  "short_description": "The MCM Control Panel provides the solution for multicurrency trading in MetaTrader 5.",
+  "author": "Konstantin Gruzdev",
+  "author_url": "https://www.mql5.com/en/users/lizar",
+  "published": "2010-12-23T17:24Z",
+  "updated": "2016-11-22T07:32Z",
+  "url": "https://www.mql5.com/en/code/215",
+  "files": [
+    "/en/code/download/215/mcm_control_panel.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/215-mcm-control-panel-for-multicurrency-expert-advisors-and-indi",
+  "saved_files": []
+}

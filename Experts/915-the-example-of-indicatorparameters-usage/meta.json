@@ -1,0 +1,18 @@
+{
+  "id": "915",
+  "title": "The Example of IndicatorParameters() usage",
+  "short_description": "This Expert Advisor illustrates the usage of the IndicatorParameters() function to get the information about the number of input parameters, their type and values.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2012-07-02T17:23Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/915",
+  "files": [
+    "/en/code/download/915/indicatorparameters_demo.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/915-the-example-of-indicatorparameters-usage",
+  "saved_files": [
+    "indicatorparameters_demo.mq5"
+  ]
+}

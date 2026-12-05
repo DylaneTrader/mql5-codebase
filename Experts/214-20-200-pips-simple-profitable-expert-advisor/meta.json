@@ -1,0 +1,18 @@
+{
+  "id": "214",
+  "title": "20/200 pips - Simple profitable Expert Advisor",
+  "short_description": "It has simple code and trading rules. It's doesn't use any martingale MM strategies.",
+  "author": "Павел Смирнов",
+  "author_url": "https://www.mql5.com/en/users/autoforex",
+  "published": "2010-11-05T17:40Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/214",
+  "files": [
+    "/en/code/download/214/20_200_pips_mql5_v1.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/214-20-200-pips-simple-profitable-expert-advisor",
+  "saved_files": [
+    "20_200_pips_mql5_v1.mq5"
+  ]
+}

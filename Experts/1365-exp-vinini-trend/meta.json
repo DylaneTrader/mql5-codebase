@@ -1,0 +1,24 @@
+{
+  "id": "1365",
+  "title": "Exp_VininI_Trend",
+  "short_description": "The Exp_VininI_Trend trading system is based on change of the trend direction displayed by the VininI_Trend indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-01-07T15:45Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1365",
+  "files": [
+    "/en/code/download/1365/exp_vinini_trend.mq5",
+    "/en/code/download/1365/smoothalgorithms.mqh",
+    "/en/code/download/1365/tradealgorithms.mqh",
+    "/en/code/download/1365/vinini_trend.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1365-exp-vinini-trend",
+  "saved_files": [
+    "exp_vinini_trend.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "vinini_trend.mq5"
+  ]
+}

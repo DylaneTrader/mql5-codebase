@@ -1,0 +1,18 @@
+{
+  "id": "293",
+  "title": "Demo_resource_EA",
+  "short_description": "The example of use of the resources. It creates a button, using the object of OBJ_BITMAP_LABEL type.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-02-15T13:06Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/293",
+  "files": [
+    "/en/code/download/293/demo_resource_ea.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/293-demo-resource-ea",
+  "saved_files": [
+    "demo_resource_ea.mq5"
+  ]
+}

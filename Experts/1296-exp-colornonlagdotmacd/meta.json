@@ -1,0 +1,24 @@
+{
+  "id": "1296",
+  "title": "Exp_ColorNonLagDotMACD",
+  "short_description": "The Exp_ColorNonLagDotMACD Expert Advisor drawn on the basis of the signals taken from the ColorNonLagDotMACD histogram",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-21T12:35Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1296",
+  "files": [
+    "/en/code/download/1296/exp_colornonlagdotmacd.mq5",
+    "/en/code/download/1296/tradealgorithms.mqh",
+    "/en/code/download/1296/colornonlagdotmacd.mq5",
+    "/en/code/download/1296/nonlagdot.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1296-exp-colornonlagdotmacd",
+  "saved_files": [
+    "exp_colornonlagdotmacd.mq5",
+    "tradealgorithms.mqh",
+    "colornonlagdotmacd.mq5",
+    "nonlagdot.mq5"
+  ]
+}

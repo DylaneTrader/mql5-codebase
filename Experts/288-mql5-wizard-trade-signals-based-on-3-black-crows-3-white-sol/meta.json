@@ -1,0 +1,22 @@
+{
+  "id": "288",
+  "title": "MQL5 Wizard - Trade Signals Based on 3 Black Crows/3 White Soldiers + RSI",
+  "short_description": "Trade signals based on \"3 Black Crows/3 White Soldiers\" candlestick pattern, confirmed by Relative Strength Index (RSI) indicator is considered. The code of the Expert Advisor based on this strategy can be generated automatically using the MQL5 Wizard.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-02-18T13:08Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/288",
+  "files": [
+    "/en/code/download/288/expert_abc_ws_rsi.mq5",
+    "/en/code/download/288/acandlepatterns.mqh",
+    "/en/code/download/288/acbc_ws_rsi.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/288-mql5-wizard-trade-signals-based-on-3-black-crows-3-white-sol",
+  "saved_files": [
+    "expert_abc_ws_rsi.mq5",
+    "acandlepatterns.mqh",
+    "acbc_ws_rsi.mqh"
+  ]
+}

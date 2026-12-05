@@ -1,0 +1,19 @@
+{
+  "id": "79962",
+  "title": "Why Your Indicator Gives Different Values on Another Broker",
+  "short_description": "Checks the bar history of the chart for six defects that make an indicator give different values on another broker: missing bars, impossible values, filler bars, repeated bars, bars without ticks and price spikes. Every defective bar is marked in the indicator window, and a panel gives a health score for the symbol and timeframe, the largest holes, the defect counts and one line that can be pasted into a comment to compare brokers.",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-23T20:25Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79962",
+  "files": [
+    "/en/code/download/79962/fig1_history_health_check.png",
+    "/en/code/download/79962/HistoryHealthCheck.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79962-why-your-indicator-gives-different-values-on-another-broker",
+  "saved_files": [
+    "HistoryHealthCheck.mq5"
+  ]
+}

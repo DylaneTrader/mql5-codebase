@@ -1,0 +1,24 @@
+{
+  "id": "1384",
+  "title": "Exp_ColorXADX",
+  "short_description": "The trading system based on change of the trend direction and force of the trend displayed by the ColorXADX indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-01-14T11:59Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1384",
+  "files": [
+    "/en/code/download/1384/exp_colorxadx.mq5",
+    "/en/code/download/1384/smoothalgorithms.mqh",
+    "/en/code/download/1384/tradealgorithms.mqh",
+    "/en/code/download/1384/colorxadx.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1384-exp-colorxadx",
+  "saved_files": [
+    "exp_colorxadx.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "colorxadx.mq5"
+  ]
+}

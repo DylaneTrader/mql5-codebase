@@ -1,0 +1,18 @@
+{
+  "id": "244",
+  "title": "Grr-al",
+  "short_description": "The Expert Advisor is profitable only if the \"Open prices\" only or \"1 minute OHLC\" modes used in Strategy Tester.",
+  "author": "Igor Volodin",
+  "author_url": "https://www.mql5.com/en/users/vigor",
+  "published": "2011-01-05T11:10Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/244",
+  "files": [
+    "/en/code/download/244/grr-al.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/244-grr-al",
+  "saved_files": [
+    "grr-al.mq5"
+  ]
+}

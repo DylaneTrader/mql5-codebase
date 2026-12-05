@@ -1,0 +1,18 @@
+{
+  "id": "159",
+  "title": "A Really Random Robot",
+  "short_description": "This robot uses a random number generator to simulate simply tossing a coin to decide on the direction of each trade. It provides an example of a minimal expert advisor programmed in an object-oriented style. It also provides a basis for quantifying the value added by alternative methods of entry.",
+  "author": null,
+  "author_url": null,
+  "published": "2010-08-10T09:58Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/159",
+  "files": [
+    "/en/code/download/159/gurooex01.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/159-a-really-random-robot",
+  "saved_files": [
+    "gurooex01.mq5"
+  ]
+}

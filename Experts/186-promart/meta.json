@@ -1,0 +1,22 @@
+{
+  "id": "186",
+  "title": "ProMart",
+  "short_description": "The Improved version of MаrtGreg Expert Advisor.",
+  "author": "Grigoriy Chaunin",
+  "author_url": "https://www.mql5.com/en/users/foxrex",
+  "published": "2010-09-21T11:20Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/186",
+  "files": [
+    "/en/code/download/186/martingail.mqh",
+    "/en/code/download/186/ontesterfunctions.mqh",
+    "/en/code/download/186/promart.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/186-promart",
+  "saved_files": [
+    "martingail.mqh",
+    "ontesterfunctions.mqh",
+    "promart.mq5"
+  ]
+}

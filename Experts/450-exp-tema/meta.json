@@ -1,0 +1,18 @@
+{
+  "id": "450",
+  "title": "Exp_TEMA",
+  "short_description": "Multi-currency trend following expert system using the Triple Exponential Moving Average technical indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2011-09-29T15:19Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/450",
+  "files": [
+    "/en/code/download/450/exp_tema.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/450-exp-tema",
+  "saved_files": [
+    "exp_tema.mq5"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "280",
+  "title": "Multicurrency OnTick (string symbol) event handler",
+  "short_description": "This is the simplified implementation of multicurrency mode in MetaTrader 5. It isn't necessary to consider the details how does it work. It has minimum settings and simple structure. It can be used in Strategy Tester.",
+  "author": "Konstantin Gruzdev",
+  "author_url": "https://www.mql5.com/en/users/lizar",
+  "published": "2011-02-01T18:03Z",
+  "updated": "2016-11-22T07:32Z",
+  "url": "https://www.mql5.com/en/code/280",
+  "files": [
+    "/en/code/download/280/onmultitick.zip"
+  ],
+  "category": "Experts",
+  "folder": "Experts/280-multicurrency-ontick-string-symbol-event-handler",
+  "saved_files": []
+}

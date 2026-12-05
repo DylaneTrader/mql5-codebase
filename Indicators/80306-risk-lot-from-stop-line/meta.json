@@ -1,0 +1,19 @@
+{
+  "id": "80306",
+  "title": "Risk Lot From Stop Line",
+  "short_description": "Drag a stop line on the chart and see the volume for a given risk, the real risk after rounding, and a warning when even the minimum volume risks too much.",
+  "author": "Andrii Lysenko",
+  "author_url": "https://www.mql5.com/en/users/lap1108",
+  "published": "2026-11-30T19:16Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80306",
+  "files": [
+    "/en/code/download/80306/RiskLotFromStopLine.mq5",
+    "/en/code/download/80306/risk_lot_gold_h1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80306-risk-lot-from-stop-line",
+  "saved_files": [
+    "RiskLotFromStopLine.mq5"
+  ]
+}

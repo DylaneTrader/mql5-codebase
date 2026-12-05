@@ -1,0 +1,19 @@
+{
+  "id": "80085",
+  "title": "Gold MACD Divergence Map",
+  "short_description": "MACD regular and hidden divergences on closed bars with an honest first-touch statistics panel. Not a trading signal.",
+  "author": "Pavel Polikarpov",
+  "author_url": "https://www.mql5.com/en/users/krechet233",
+  "published": "2026-11-26T14:35Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80085",
+  "files": [
+    "/en/code/download/80085/screenshot_750x500.png",
+    "/en/code/download/80085/GoldMACDDivergenceMap.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80085-gold-macd-divergence-map",
+  "saved_files": [
+    "GoldMACDDivergenceMap.mq5"
+  ]
+}

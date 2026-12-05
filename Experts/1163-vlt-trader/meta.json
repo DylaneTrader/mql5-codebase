@@ -1,0 +1,20 @@
+{
+  "id": "1163",
+  "title": "VLT_TRADER",
+  "short_description": "When market activity decreases, then the Expert Advisor places two pending stop orders",
+  "author": "Dmitry Fedoseev",
+  "author_url": "https://www.mql5.com/en/users/integer",
+  "published": "2012-12-11T15:09Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1163",
+  "files": [
+    "/en/code/download/1163/ivlt.mq5",
+    "/en/code/download/1163/vlt_trader.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1163-vlt-trader",
+  "saved_files": [
+    "ivlt.mq5",
+    "vlt_trader.mq5"
+  ]
+}

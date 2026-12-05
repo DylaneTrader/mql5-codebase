@@ -1,0 +1,20 @@
+{
+  "id": "79914",
+  "title": "Net Currency Exposure and Hedged Margin Simulator Panel",
+  "short_description": "A real-time CCanvas on-chart utility for MetaTrader 5 that calculates net lot exposure per currency across all open positions and simulates the exact margin, Margin Level (%), and Stop-Out buffer impact of a new Buy or Sell orderautomatically accounting for your broker's hedged margin rules.",
+  "author": "Aakash Sour",
+  "author_url": "https://www.mql5.com/en/users/dkbhai",
+  "published": "2026-11-22T20:36Z",
+  "updated": "2026-11-23T07:55Z",
+  "url": "https://www.mql5.com/en/code/79914",
+  "files": [
+    "/en/code/download/79914/MarginExposureAnalyzer.mqh",
+    "/en/code/download/79914/MarginExposurePanel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79914-net-currency-exposure-and-hedged-margin-simulator-panel",
+  "saved_files": [
+    "MarginExposureAnalyzer.mqh",
+    "MarginExposurePanel.mq5"
+  ]
+}

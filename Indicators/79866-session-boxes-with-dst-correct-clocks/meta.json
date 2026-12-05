@@ -1,0 +1,19 @@
+{
+  "id": "79866",
+  "title": "Session Boxes with DST-correct clocks",
+  "short_description": "Tokyo, London and New York session boxes with high-low range, kept on the right hours through every clock change, plus a live clock panel.",
+  "author": "Bayram Erhan Partal",
+  "author_url": "https://www.mql5.com/en/users/eropar",
+  "published": "2026-11-21T15:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79866",
+  "files": [
+    "/en/code/download/79866/sessionboxes_codebase.png",
+    "/en/code/download/79866/SessionBoxes.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79866-session-boxes-with-dst-correct-clocks",
+  "saved_files": [
+    "SessionBoxes.mq5"
+  ]
+}

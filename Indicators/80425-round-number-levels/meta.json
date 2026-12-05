@@ -1,0 +1,21 @@
+{
+  "id": "80425",
+  "title": "Round Number Levels",
+  "short_description": "Auto-scaled round-number (psychological) levels with major, half and quarter lines, plus a panel showing the nearest levels and their distance in price, points and % of daily ATR.",
+  "author": "Winston Teddy Meyn",
+  "author_url": "https://www.mql5.com/en/users/teddymeyn",
+  "published": "2026-12-03T05:11Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80425",
+  "files": [
+    "/en/code/download/80425/Round_Number_Levels.mq5",
+    "/en/code/download/80425/RNL_XAUUSD_H1.png",
+    "/en/code/download/80425/RNL_EURUSD_M15.png",
+    "/en/code/download/80425/RNL_GBPUSD_H4.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80425-round-number-levels",
+  "saved_files": [
+    "Round_Number_Levels.mq5"
+  ]
+}

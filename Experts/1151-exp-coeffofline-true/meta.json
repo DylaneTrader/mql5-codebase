@@ -1,0 +1,22 @@
+{
+  "id": "1151",
+  "title": "Exp_CoeffofLine_true",
+  "short_description": "The Exp_CoeffofLine_true Expert Advisor based on the CoeffofLine_true indicator. A signal to perform a deal is formed at bar closing, if the histogram breakthroughs its zero level",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-10T09:38Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1151",
+  "files": [
+    "/en/code/download/1151/exp_coeffofline_true.mq5",
+    "/en/code/download/1151/tradealgorithms.mqh",
+    "/en/code/download/1151/colorcoeffofline_true.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1151-exp-coeffofline-true",
+  "saved_files": [
+    "exp_coeffofline_true.mq5",
+    "tradealgorithms.mqh",
+    "colorcoeffofline_true.mq5"
+  ]
+}

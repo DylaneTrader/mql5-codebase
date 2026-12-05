@@ -1,0 +1,19 @@
+{
+  "id": "79851",
+  "title": "XAUUSD Hourly Volatility Clock: typical range by hour vs today",
+  "short_description": "A 24-hour clock of typical H1 ranges for XAUUSD (and any other symbol) versus the range of the current hour. The profile uses closed hours only. Display only it does not trade.",
+  "author": "Pavel Polikarpov",
+  "author_url": "https://www.mql5.com/en/users/krechet233",
+  "published": "2026-11-21T08:20Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79851",
+  "files": [
+    "/en/code/download/79851/XauHourlyVolatilityClock.mq5",
+    "/en/code/download/79851/xau_hourly_volatility_clock.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79851-xauusd-hourly-volatility-clock-typical-range-by-hour-vs-toda",
+  "saved_files": [
+    "XauHourlyVolatilityClock.mq5"
+  ]
+}

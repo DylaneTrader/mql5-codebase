@@ -1,0 +1,20 @@
+{
+  "id": "224",
+  "title": "ChartReinit",
+  "short_description": "Chart reinitialization with recalculation of all chart indicators.",
+  "author": "Vladimir Gomonov",
+  "author_url": "https://www.mql5.com/en/users/metadriver",
+  "published": "2010-11-29T12:07Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/224",
+  "files": [
+    "/en/code/download/224/reinitchart.mq5",
+    "/en/code/download/224/reinitclass.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/224-chartreinit",
+  "saved_files": [
+    "reinitchart.mq5",
+    "reinitclass.mqh"
+  ]
+}

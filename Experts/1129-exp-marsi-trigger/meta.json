@@ -1,0 +1,24 @@
+{
+  "id": "1129",
+  "title": "Exp_MaRsi-Trigger",
+  "short_description": "The trading system based on the signals taken from the MaRsi-Trigger trend indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-10T09:36Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1129",
+  "files": [
+    "/en/code/download/1129/exp_marsi-trigger.mq5",
+    "/en/code/download/1129/tradealgorithms.mqh",
+    "/en/code/download/1129/colormarsi-trigger.mq5",
+    "/en/code/download/1129/marsi-trigger.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1129-exp-marsi-trigger",
+  "saved_files": [
+    "exp_marsi-trigger.mq5",
+    "tradealgorithms.mqh",
+    "colormarsi-trigger.mq5",
+    "marsi-trigger.mq5"
+  ]
+}

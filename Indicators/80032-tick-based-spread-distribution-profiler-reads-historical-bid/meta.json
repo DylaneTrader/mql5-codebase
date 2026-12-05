@@ -1,0 +1,18 @@
+{
+  "id": "80032",
+  "title": "Tick-Based Spread Distribution Profiler reads historical Bid/Ask ticks via CopyTicksRange",
+  "short_description": "Tick-Based Spread Distribution Profiler reads historical Bid/Ask ticks via CopyTicksRange() and plots 24h spread percentiles (P50, P90, P99) in a separate subwindow.",
+  "author": "Margarita Florencia Del Aguila",
+  "author_url": "https://www.mql5.com/en/users/aipid",
+  "published": "2026-11-25T07:06Z",
+  "updated": "2026-11-26T07:08Z",
+  "url": "https://www.mql5.com/en/code/80032",
+  "files": [
+    "/en/code/download/80032/TickSpreadDistributionProfiler.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80032-tick-based-spread-distribution-profiler-reads-historical-bid",
+  "saved_files": [
+    "TickSpreadDistributionProfiler.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "166",
+  "title": "An Expert Advisor, based on Bollinger Bands ®",
+  "short_description": "This Expert Advisor is based on Bollinger Bands. It uses trend-following strategy and Bollinger Bands indicator.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2010-08-12T17:20Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/166",
+  "files": [
+    "/en/code/download/166/bolbands.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/166-an-expert-advisor-based-on-bollinger-bands",
+  "saved_files": [
+    "bolbands.mq5"
+  ]
+}

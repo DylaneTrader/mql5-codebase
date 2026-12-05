@@ -1,0 +1,18 @@
+{
+  "id": "80499",
+  "title": "XAUUSD Hang Seng Split: a free gold EA that reads the Hong Kong market",
+  "short_description": "This is a free, execution only EA for gold on M15. It compares gold with the Hang Seng (HK50). When gold has split far away from it, the EA trades in the direction of that split, but only while gold itself is calm and hasn't already made the move.",
+  "author": "Tomasz Wojciech Forszpaniak",
+  "author_url": "https://www.mql5.com/en/users/tomekforszpania",
+  "published": "2026-12-04T13:57Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80499",
+  "files": [
+    "/en/code/download/80499/XAUUSD_HangSengSplit.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80499-xauusd-hang-seng-split-a-free-gold-ea-that-reads-the-hong-ko",
+  "saved_files": [
+    "XAUUSD_HangSengSplit.mq5"
+  ]
+}

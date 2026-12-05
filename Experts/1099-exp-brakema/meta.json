@@ -1,0 +1,20 @@
+{
+  "id": "1099",
+  "title": "Exp_BrakeMA",
+  "short_description": "The trading system based on the signals taken from the BrakeMA semaphore, signal, trend indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-05T10:47Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1099",
+  "files": [
+    "/en/code/download/1099/exp_brakeexp.mq5",
+    "/en/code/download/1099/brakeexp.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1099-exp-brakema",
+  "saved_files": [
+    "exp_brakeexp.mq5",
+    "brakeexp.mq5"
+  ]
+}

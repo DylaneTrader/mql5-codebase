@@ -1,0 +1,26 @@
+{
+  "id": "1290",
+  "title": "Exp_3XMA_Ishimoku",
+  "short_description": "The breakthrough trading system using the 3XMA_Ishimoku indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2012-12-21T11:45Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1290",
+  "files": [
+    "/en/code/download/1290/exp_3xma_ishimoku.mq5",
+    "/en/code/download/1290/smoothalgorithms.mqh",
+    "/en/code/download/1290/tradealgorithms.mqh",
+    "/en/code/download/1290/3xma_ishimoku.mq5",
+    "/en/code/download/1290/xma_ishimoku.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1290-exp-3xma-ishimoku",
+  "saved_files": [
+    "exp_3xma_ishimoku.mq5",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "3xma_ishimoku.mq5",
+    "xma_ishimoku.mq5"
+  ]
+}

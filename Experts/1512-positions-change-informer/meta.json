@@ -1,0 +1,23 @@
+{
+  "id": "1512",
+  "title": "Positions Change  Informer",
+  "short_description": "The Expert Advisor \"catches\" changes of the positions (opening, reversal, closing, triggering of Stop Loss and Take Profit) and depending on the configurations triggers the sound file, outputs alert or sends e-mail.",
+  "author": "Serhii Ivanenko",
+  "author_url": "https://www.mql5.com/en/users/rone",
+  "published": "2013-02-12T08:18Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1512",
+  "files": [
+    "/en/code/download/1512/languagesenum.mqh",
+    "/en/code/download/1512/positionschangeinformer.mq5",
+    "/en/code/download/1512/positionschangeinformeryru.zip",
+    "/en/code/download/1512/translator.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1512-positions-change-informer",
+  "saved_files": [
+    "languagesenum.mqh",
+    "positionschangeinformer.mq5",
+    "translator.mqh"
+  ]
+}

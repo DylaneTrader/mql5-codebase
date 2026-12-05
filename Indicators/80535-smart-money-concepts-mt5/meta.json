@@ -1,0 +1,21 @@
+{
+  "id": "80535",
+  "title": "Smart Money Concepts MT5",
+  "short_description": "Smart Money Concepts MT5 BOS / CHoCH structure, Order Blocks, Equal Highs/Lows, Fair Value Gaps and Premium/Discount zones. MT5 adaptation of the MAJID Smart Money Concepts indicator, free for non-commercial use under CC BY-NC-SA 4.0.",
+  "author": "Majid Ul Hassan",
+  "author_url": "https://www.mql5.com/en/users/majidulhassa",
+  "published": "2026-12-05T11:26Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80535",
+  "files": [
+    "/en/code/download/80535/Majid_ul_Hassan_SMC.mq5",
+    "/en/code/download/80535/SMC_CodeBase_image_3_-_Swing_Structure_EQH.jpg",
+    "/en/code/download/80535/SMC_CodeBase_image_2_-_FVG_Premium_Discount.jpg",
+    "/en/code/download/80535/SMC_CodeBase_image_1_-_BOS_CHoCH_Order_Block.jpg"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80535-smart-money-concepts-mt5",
+  "saved_files": [
+    "Majid_ul_Hassan_SMC.mq5"
+  ]
+}

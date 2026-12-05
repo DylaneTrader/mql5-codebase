@@ -1,0 +1,19 @@
+{
+  "id": "79865",
+  "title": "Prop Firm News Window Countdown and Spread Monitor",
+  "short_description": "Tracks live MQL5 economic calendar events and real-time Bid-Ask spread in a chart HUD, exposing three iCustom buffers for EA news and spread gating.",
+  "author": "Nazim Yurtcan",
+  "author_url": "https://www.mql5.com/en/users/nzmyrtcn",
+  "published": "2026-11-21T14:25Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79865",
+  "files": [
+    "/en/code/download/79865/PropFirm_News_Spread_Monitor.mq5",
+    "/en/code/download/79865/preview_750px.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79865-prop-firm-news-window-countdown-and-spread-monitor",
+  "saved_files": [
+    "PropFirm_News_Spread_Monitor.mq5"
+  ]
+}

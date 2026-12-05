@@ -1,0 +1,19 @@
+{
+  "id": "80073",
+  "title": "Currency Strength Free MT5 - Eight Currency Scanner",
+  "short_description": "Free MT5 dashboard comparing eight major-currency strengths and ranking up to 28 FX pairs from completed candles. Includes broker-prefix/suffix detection, synchronization checks, chart navigation and eight output buffers. Independent MIT-licensed source; no trading operations.",
+  "author": "Sondang Manik",
+  "author_url": "https://www.mql5.com/en/users/fxliner",
+  "published": "2026-11-25T21:28Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80073",
+  "files": [
+    "/en/code/download/80073/Currency_Strength_Free.mq5",
+    "/en/code/download/80073/CSFree_CodeBase_Dashboard_750x500.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80073-currency-strength-free-mt5-eight-currency-scanner",
+  "saved_files": [
+    "Currency_Strength_Free.mq5"
+  ]
+}

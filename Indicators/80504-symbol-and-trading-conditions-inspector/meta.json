@@ -1,0 +1,18 @@
+{
+  "id": "80504",
+  "title": "Symbol and Trading Conditions Inspector",
+  "short_description": "Displays live symbol specifications, broker trading conditions, account information, spread, trading permissions, session status and margin properties directly on the MT5 chart.",
+  "author": "Luke John Smith",
+  "author_url": "https://www.mql5.com/en/users/market-",
+  "published": "2026-12-04T15:09Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80504",
+  "files": [
+    "/en/code/download/80504/MQLXpert_Symbol_Trading_Conditions_Inspector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80504-symbol-and-trading-conditions-inspector",
+  "saved_files": [
+    "MQLXpert_Symbol_Trading_Conditions_Inspector.mq5"
+  ]
+}

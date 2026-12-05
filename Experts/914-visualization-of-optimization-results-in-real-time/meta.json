@@ -1,0 +1,30 @@
+{
+  "id": "914",
+  "title": "Visualization of Optimization Results in Real Time",
+  "short_description": "Introducing the example of visualization of optimization results in real time (balance curve dynamics and an Expert Advisor statistical parameters).",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2012-06-13T15:46Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/914",
+  "files": [
+    "/en/code/download/914/moving_average_with_frames.mq5",
+    "/en/code/download/914/colorprogressbar.mqh",
+    "/en/code/download/914/framegenerator.mqh",
+    "/en/code/download/914/simpletable.mqh",
+    "/en/code/download/914/specialchart.mqh",
+    "/en/code/download/914/test_cspecialchart.mq5",
+    "/en/code/download/914/test_simpletable.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/914-visualization-of-optimization-results-in-real-time",
+  "saved_files": [
+    "moving_average_with_frames.mq5",
+    "colorprogressbar.mqh",
+    "framegenerator.mqh",
+    "simpletable.mqh",
+    "specialchart.mqh",
+    "test_cspecialchart.mq5",
+    "test_simpletable.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "80046",
+  "title": "Pacific Clock - US Pacific time on the chart (PST/PDT)",
+  "short_description": "Shows US Pacific time on the chart, with the broker's time beside it, and the Pacific time of any candle under the mouse.",
+  "author": "Archie Stuart Clarke",
+  "author_url": "https://www.mql5.com/en/users/actrades83",
+  "published": "2026-11-25T15:33Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80046",
+  "files": [
+    "/en/code/download/80046/PacificClock.mq5",
+    "/en/code/download/80046/PacificClock-on-chart.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80046-pacific-clock-us-pacific-time-on-the-chart-pst-pdt",
+  "saved_files": [
+    "PacificClock.mq5"
+  ]
+}

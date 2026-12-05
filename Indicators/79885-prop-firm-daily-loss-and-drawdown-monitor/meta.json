@@ -1,0 +1,19 @@
+{
+  "id": "79885",
+  "title": "Prop Firm Daily Loss and Drawdown Monitor",
+  "short_description": "Free panel indicator for funded / prop-firm accounts: shows the room left before the daily loss limit and the static maximum drawdown, and alerts when you get close. Monitor only: it never opens, closes or blocks trades.",
+  "author": "Gilberto Cardona Velez",
+  "author_url": "https://www.mql5.com/en/users/futurostrader",
+  "published": "2026-11-22T20:23Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79885",
+  "files": [
+    "/en/code/download/79885/Lab_Prop_Monitor.mq5",
+    "/en/code/download/79885/prop_monitor_mt5.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79885-prop-firm-daily-loss-and-drawdown-monitor",
+  "saved_files": [
+    "Lab_Prop_Monitor.mq5"
+  ]
+}

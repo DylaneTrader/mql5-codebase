@@ -1,0 +1,19 @@
+{
+  "id": "79951",
+  "title": "EzoO Session Boxes - Asian, London and New York high-low boxes with auto GMT offset",
+  "short_description": "Draws Asian, London and New York session boxes (high/low and range in points) for the last N days. Session hours are set in GMT; the broker's GMT offset is detected automatically.",
+  "author": "Vinay Saini",
+  "author_url": "https://www.mql5.com/en/users/ezoobots",
+  "published": "2026-11-23T17:17Z",
+  "updated": "2026-11-24T08:04Z",
+  "url": "https://www.mql5.com/en/code/79951",
+  "files": [
+    "/en/code/download/79951/EzoO_Session_Boxes.mq5",
+    "/en/code/download/79951/session_boxes.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79951-ezoo-session-boxes-asian-london-and-new-york-high-low-boxes",
+  "saved_files": [
+    "EzoO_Session_Boxes.mq5"
+  ]
+}

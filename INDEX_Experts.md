@@ -1,7 +1,11 @@
-# Experts MT5 (1571)
+# Experts MT5 (1787)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
+| 2026-12-04 | [Risk Calculator - lot size by risk percent and ATR stop](Experts/80503-risk-calculator-lot-size-by-risk-percent-and-atr-stop/README.md) | Chia-yi Wu | 3 |
+| 2026-12-04 | [XAUUSD Hang Seng Split: a free gold EA that reads the Hong Kong market](Experts/80499-xauusd-hang-seng-split-a-free-gold-ea-that-reads-the-hong-ko/README.md) | Tomasz Wojciech Forszpaniak | 1 |
+| 2026-12-04 | [Equity Guard](Experts/80491-equity-guard/README.md) | Gunay Guleryuz | 1 |
+| 2026-12-04 | [Break-even and Trailing Stop Manager](Experts/80492-break-even-and-trailing-stop-manager/README.md) | Gunay Guleryuz | 1 |
 | 2026-12-03 | [Prop Firm Guard](Experts/80444-prop-firm-guard/README.md) | Hayk Babayan | 1 |
 | 2026-12-03 | [Missing Stop Loss and Take Profit Setter](Experts/80434-missing-stop-loss-and-take-profit-setter/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-12-03 | [Economic News Window Flag for Pausing Expert Advisors](Experts/80430-economic-news-window-flag-for-pausing-expert-advisors/README.md) | Kenichiro Sakamoto | 1 |
@@ -1278,14 +1282,14 @@
 | 2016-10-10 | [Exp_i-CAi_StDev](Experts/16015-exp-i-cai-stdev/README.md) | Nikolay Kositsin | 4 |
 | 2016-10-10 | [Exp_SMI_Correct](Experts/15996-exp-smi-correct/README.md) | Nikolay Kositsin | 4 |
 | 2016-10-10 | [Exp_i-CAi](Experts/15979-exp-i-cai/README.md) | Nikolay Kositsin | 4 |
-| 2016-10-10 | [Exp_AroonOscillatorSignAlert](Experts/15950-exp-aroonoscillatorsignalert/README.md) | Nikolay Kositsin | 4 |
 | 2016-10-10 | [Exp_ADXDMI](Experts/15947-exp-adxdmi/README.md) | Nikolay Kositsin | 3 |
+| 2016-10-10 | [Exp_AroonOscillatorSignAlert](Experts/15950-exp-aroonoscillatorsignalert/README.md) | Nikolay Kositsin | 4 |
 | 2016-10-10 | [Exp_DarvasBoxes_System](Experts/15907-exp-darvasboxes-system/README.md) | Nikolay Kositsin | 3 |
 | 2016-10-10 | [Exp_PChannel_System](Experts/15906-exp-pchannel-system/README.md) | Nikolay Kositsin | 3 |
-| 2016-10-10 | [Exp_Donchian_Channels_System](Experts/15900-exp-donchian-channels-system/README.md) | Nikolay Kositsin | 3 |
 | 2016-10-10 | [Exp_Volume_Weighted_MACandle](Experts/15899-exp-volume-weighted-macandle/README.md) | Nikolay Kositsin | 4 |
-| 2016-10-10 | [Trade panel with autopilot](Experts/15890-trade-panel-with-autopilot/README.md) | Sergey Pavlov | 4 |
+| 2016-10-10 | [Exp_Donchian_Channels_System](Experts/15900-exp-donchian-channels-system/README.md) | Nikolay Kositsin | 3 |
 | 2016-10-10 | [Exp_Volume_Weighted_MA_Digit_System](Experts/15889-exp-volume-weighted-ma-digit-system/README.md) | Nikolay Kositsin | 3 |
+| 2016-10-10 | [Trade panel with autopilot](Experts/15890-trade-panel-with-autopilot/README.md) | Sergey Pavlov | 4 |
 | 2016-10-10 | [Exp_JFatl_Digit_System](Experts/15888-exp-jfatl-digit-system/README.md) | Nikolay Kositsin | 4 |
 | 2016-10-10 | [Exp_Fisher_org_v1_Sign](Experts/15887-exp-fisher-org-v1-sign/README.md) | Nikolay Kositsin | 3 |
 | 2016-10-10 | [Exp_Fisher_org_v1](Experts/15873-exp-fisher-org-v1/README.md) | Nikolay Kositsin | 3 |
@@ -1304,13 +1308,13 @@
 | 2016-07-20 | [Exp_FRASMAv2](Experts/15817-exp-frasmav2/README.md) | Nikolay Kositsin | 3 |
 | 2016-07-20 | [Exp_iDeMarkerSign](Experts/15801-exp-idemarkersign/README.md) | Nikolay Kositsin | 3 |
 | 2016-07-20 | [Exp_ColorX2MA_Digit](Experts/15792-exp-colorx2ma-digit/README.md) | Nikolay Kositsin | 4 |
-| 2016-07-20 | [Exp_ColorJFatl_Digit](Experts/15790-exp-colorjfatl-digit/README.md) | Nikolay Kositsin | 4 |
 | 2016-07-20 | [Exp_iStochKomposter](Experts/15781-exp-istochkomposter/README.md) | Nikolay Kositsin | 3 |
+| 2016-07-20 | [Exp_ColorJFatl_Digit](Experts/15790-exp-colorjfatl-digit/README.md) | Nikolay Kositsin | 4 |
 | 2016-07-20 | [Exp_Chaikin_Volatility_Stochastic](Experts/15780-exp-chaikin-volatility-stochastic/README.md) | Nikolay Kositsin | 4 |
-| 2016-07-20 | [Exp_iWPRSign](Experts/15771-exp-iwprsign/README.md) | Nikolay Kositsin | 3 |
 | 2016-07-20 | [Exp_iRSISign](Experts/15764-exp-irsisign/README.md) | Nikolay Kositsin | 3 |
-| 2016-07-20 | [Exp_Directed_Movement_Candle](Experts/15761-exp-directed-movement-candle/README.md) | Nikolay Kositsin | 5 |
+| 2016-07-20 | [Exp_iWPRSign](Experts/15771-exp-iwprsign/README.md) | Nikolay Kositsin | 3 |
 | 2016-07-20 | [Exp_ColorRsiMACD](Experts/15753-exp-colorrsimacd/README.md) | Nikolay Kositsin | 4 |
+| 2016-07-20 | [Exp_Directed_Movement_Candle](Experts/15761-exp-directed-movement-candle/README.md) | Nikolay Kositsin | 5 |
 | 2016-07-20 | [Auto Trader](Experts/15679-auto-trader/README.md) | Andrey Kornishkin | 1 |
 | 2016-06-30 | [Exp_TSICloud](Experts/15657-exp-tsicloud/README.md) | Nikolay Kositsin | 4 |
 | 2016-06-30 | [Exp_ROC2_VG](Experts/15640-exp-roc2-vg/README.md) | Nikolay Kositsin | 3 |
@@ -1325,22 +1329,22 @@
 | 2016-06-30 | [Multicurrency trading panel or a game system](Experts/15412-multicurrency-trading-panel-or-a-game-system/README.md) | Sergey Pavlov | 4 |
 | 2016-06-30 | [Exp_AroonHornSign](Experts/15336-exp-aroonhornsign/README.md) | Nikolay Kositsin | 3 |
 | 2016-06-30 | [Exp_ColorJFatl_StDev](Experts/15334-exp-colorjfatl-stdev/README.md) | Nikolay Kositsin | 4 |
-| 2016-06-30 | [Exp_ColorJ2JMAStDev](Experts/15331-exp-colorj2jmastdev/README.md) | Nikolay Kositsin | 4 |
 | 2016-06-30 | [Exp_ColorHMA_StDev](Experts/15328-exp-colorhma-stdev/README.md) | Nikolay Kositsin | 4 |
-| 2016-06-30 | [Exp_BinaryWave_StDev](Experts/15327-exp-binarywave-stdev/README.md) | Nikolay Kositsin | 4 |
+| 2016-06-30 | [Exp_ColorJ2JMAStDev](Experts/15331-exp-colorj2jmastdev/README.md) | Nikolay Kositsin | 4 |
 | 2016-06-30 | [Exp_Bezier_StDev](Experts/15322-exp-bezier-stdev/README.md) | Nikolay Kositsin | 3 |
+| 2016-06-30 | [Exp_BinaryWave_StDev](Experts/15327-exp-binarywave-stdev/README.md) | Nikolay Kositsin | 4 |
 | 2016-06-30 | [Exp_ColorXdinMA_StDev](Experts/15304-exp-colorxdinma-stdev/README.md) | Nikolay Kositsin | 4 |
 | 2016-06-30 | [Exp_XDPO_Histogram](Experts/15294-exp-xdpo-histogram/README.md) | Nikolay Kositsin | 4 |
 | 2016-06-30 | [Exp_Elliott_Wave_Oscillator](Experts/15262-exp-elliott-wave-oscillator/README.md) | Nikolay Kositsin | 4 |
-| 2016-06-30 | [Exp_NRTR_extr](Experts/15248-exp-nrtr-extr/README.md) | Nikolay Kositsin | 3 |
 | 2016-06-30 | [Exp_NRTR](Experts/15245-exp-nrtr/README.md) | Nikolay Kositsin | 3 |
+| 2016-06-30 | [Exp_NRTR_extr](Experts/15248-exp-nrtr-extr/README.md) | Nikolay Kositsin | 3 |
 | 2016-06-30 | [Exp_WPRSIsignal](Experts/15240-exp-wprsisignal/README.md) | Nikolay Kositsin | 3 |
 | 2016-06-30 | [Exp_SuperTrend](Experts/15239-exp-supertrend/README.md) | Nikolay Kositsin | 3 |
 | 2016-06-30 | [Exp_StepMA_NRTR](Experts/15237-exp-stepma-nrtr/README.md) | Nikolay Kositsin | 3 |
 | 2016-04-14 | [Panel-joke or a game system](Experts/15241-panel-joke-or-a-game-system/README.md) | Sergey Pavlov | 1 |
 | 2016-04-14 | [Exp_Stalin](Experts/15234-exp-stalin/README.md) | Nikolay Kositsin | 3 |
-| 2016-04-14 | [Exp_SilverTrend](Experts/15228-exp-silvertrend/README.md) | Nikolay Kositsin | 3 |
 | 2016-04-14 | [Exp_Sidus](Experts/15227-exp-sidus/README.md) | Nikolay Kositsin | 3 |
+| 2016-04-14 | [Exp_SilverTrend](Experts/15228-exp-silvertrend/README.md) | Nikolay Kositsin | 3 |
 | 2016-04-14 | [Trade panel from MasterWindows](Experts/15224-trade-panel-from-masterwindows/README.md) | Sergey Pavlov | 1 |
 | 2016-04-14 | [Exp_PriceChannel_Stop](Experts/15222-exp-pricechannel-stop/README.md) | Nikolay Kositsin | 3 |
 | 2016-04-14 | [Exp_NonLagDot](Experts/15221-exp-nonlagdot/README.md) | Nikolay Kositsin | 3 |
@@ -1349,8 +1353,8 @@
 | 2016-04-14 | [Exp_Heiken_Ashi_Smoothed](Experts/15214-exp-heiken-ashi-smoothed/README.md) | Nikolay Kositsin | 4 |
 | 2016-04-14 | [Exp_Go](Experts/15190-exp-go/README.md) | Nikolay Kositsin | 4 |
 | 2016-04-14 | [Exp_FiboCandles](Experts/15189-exp-fibocandles/README.md) | Nikolay Kositsin | 3 |
-| 2016-04-14 | [Exp_Candles_Smoothed](Experts/15188-exp-candles-smoothed/README.md) | Nikolay Kositsin | 4 |
 | 2016-04-14 | [Exp_BykovTrend](Experts/15187-exp-bykovtrend/README.md) | Nikolay Kositsin | 3 |
+| 2016-04-14 | [Exp_Candles_Smoothed](Experts/15188-exp-candles-smoothed/README.md) | Nikolay Kositsin | 4 |
 | 2016-04-14 | [Exp_ASCtrend](Experts/15186-exp-asctrend/README.md) | Nikolay Kositsin | 3 |
 | 2016-04-14 | [Exp_3LineBreak](Experts/15185-exp-3linebreak/README.md) | Nikolay Kositsin | 3 |
 | 2016-04-14 | [Exp_Laguerre](Experts/15165-exp-laguerre/README.md) | Nikolay Kositsin | 3 |
@@ -1422,8 +1426,8 @@
 | 2015-11-02 | [Exp_ColorSchaffJJRSXTrendCycle](Experts/13850-exp-colorschaffjjrsxtrendcycle/README.md) | Nikolay Kositsin | 5 |
 | 2015-10-29 | [EA_SimpleTPSLpanel](Experts/14084-ea-simpletpslpanel/README.md) | SearchSurf | 1 |
 | 2015-10-13 | [Exp_Instantaneous_TrendFilter](Experts/13823-exp-instantaneous-trendfilter/README.md) | Nikolay Kositsin | 3 |
-| 2015-10-13 | [Exp_i-AMMA](Experts/13798-exp-i-amma/README.md) | Nikolay Kositsin | 3 |
 | 2015-10-13 | [Exp_ColorZerolagHLR](Experts/13796-exp-colorzerolaghlr/README.md) | Nikolay Kositsin | 4 |
+| 2015-10-13 | [Exp_i-AMMA](Experts/13798-exp-i-amma/README.md) | Nikolay Kositsin | 3 |
 | 2015-10-13 | [Exp_HullTrendOSMA](Experts/13793-exp-hulltrendosma/README.md) | Nikolay Kositsin | 4 |
 | 2015-10-13 | [Exp_iAnchMom](Experts/13787-exp-ianchmom/README.md) | Nikolay Kositsin | 3 |
 | 2015-10-13 | [Exp_Ichimoku_Osc](Experts/13788-exp-ichimoku-osc/README.md) | Nikolay Kositsin | 5 |
@@ -1487,16 +1491,16 @@
 | 2015-04-10 | [Exp_Leading](Experts/12560-exp-leading/README.md) | Nikolay Kositsin | 3 |
 | 2015-04-10 | [Exp_ElderImpulseSystem](Experts/12548-exp-elderimpulsesystem/README.md) | Nikolay Kositsin | 3 |
 | 2015-04-10 | [Exp_Ozymandias](Experts/12543-exp-ozymandias/README.md) | Nikolay Kositsin | 3 |
-| 2015-04-08 | [Exp_FisherCyberCycle](Experts/12528-exp-fishercybercycle/README.md) | Nikolay Kositsin | 3 |
 | 2015-04-08 | [Back to the Future](Experts/12442-back-to-the-future/README.md) |  | 1 |
+| 2015-04-08 | [Exp_FisherCyberCycle](Experts/12528-exp-fishercybercycle/README.md) | Nikolay Kositsin | 3 |
 | 2015-03-26 | [Ilan 1.6 Dynamic HT](Experts/12220-ilan-1-6-dynamic-ht/README.md) |  | 7 |
 | 2015-01-21 | [Exp_JBrainTrend1Stop](Experts/2438-exp-jbraintrend1stop/README.md) | Nikolay Kositsin | 5 |
 | 2015-01-21 | [Exp_BlauHLM](Experts/2423-exp-blauhlm/README.md) | Nikolay Kositsin | 4 |
 | 2015-01-21 | [Exp_XPVT](Experts/2419-exp-xpvt/README.md) | Nikolay Kositsin | 4 |
 | 2015-01-21 | [Exp_CronexRSI](Experts/2384-exp-cronexrsi/README.md) | Nikolay Kositsin | 4 |
 | 2015-01-21 | [Exp_CronexMFI](Experts/2383-exp-cronexmfi/README.md) | Nikolay Kositsin | 4 |
-| 2015-01-21 | [Pairs Trading](Experts/11777-pairs-trading/README.md) | Alexander Pavlov | 1 |
 | 2015-01-21 | [IcqMessenger](Experts/11456-icqmessenger/README.md) | mao | 0 |
+| 2015-01-21 | [Pairs Trading](Experts/11777-pairs-trading/README.md) | Alexander Pavlov | 1 |
 | 2015-01-21 | [Exp_ExchangePrice](Experts/11372-exp-exchangeprice/README.md) | Nikolay Kositsin | 3 |
 | 2015-01-21 | [Exp_MaByMa](Experts/11345-exp-mabyma/README.md) | Nikolay Kositsin | 4 |
 | 2015-01-21 | [Exp_TSI_DeMarker](Experts/11256-exp-tsi-demarker/README.md) | Nikolay Kositsin | 4 |
@@ -1564,12 +1568,224 @@
 | 2013-04-18 | [Exp_Color3rdGenXMA](Experts/1648-exp-color3rdgenxma/README.md) | Nikolay Kositsin | 4 |
 | 2013-04-18 | [Exp_QQECloud](Experts/1645-exp-qqecloud/README.md) | Nikolay Kositsin | 4 |
 | 2013-04-16 | [Bollinger Band Width calculation with Neural Network using](Experts/1649-bollinger-band-width-calculation-with-neural-network-using/README.md) | surubabs Suresh Kakkattil | 1 |
-| 2013-04-16 | [Exp_FigurelliSeries](Experts/1641-exp-figurelliseries/README.md) | Nikolay Kositsin | 3 |
 | 2013-04-16 | [Exp_CandleTrend](Experts/1640-exp-candletrend/README.md) | Nikolay Kositsin | 2 |
+| 2013-04-16 | [Exp_FigurelliSeries](Experts/1641-exp-figurelliseries/README.md) | Nikolay Kositsin | 3 |
 | 2013-04-15 | [Profit Loss Calculator](Experts/1637-profit-loss-calculator/README.md) | Serhii Ivanenko | 3 |
 | 2013-04-09 | [Demo_FileWriteArray](Experts/1620-demo-filewritearray/README.md) | Automated-Trading | 1 |
-| 2013-03-22 | [Narrowest Range Signal Expert](Experts/1598-narrowest-range-signal-expert/README.md) | Serhii Ivanenko | 1 |
 | 2013-03-22 | [Exp_TrendContinuation](Experts/1596-exp-trendcontinuation/README.md) | Nikolay Kositsin | 4 |
+| 2013-03-22 | [Narrowest Range Signal Expert](Experts/1598-narrowest-range-signal-expert/README.md) | Serhii Ivanenko | 1 |
 | 2013-03-01 | [ElliottWaveMaker 3.0](Experts/1089-elliottwavemaker-3-0/README.md) |  | 0 |
 | 2013-02-28 | [Difference of Two Moving Averages](Experts/1554-difference-of-two-moving-averages/README.md) | Kevan Wells | 2 |
 | 2013-02-27 | [Exp_ToCloseProfit](Experts/1539-exp-tocloseprofit/README.md) | Nikolay Kositsin | 2 |
+| 2013-02-27 | [Exp_ToCloseLoss](Experts/1543-exp-tocloseloss/README.md) | Nikolay Kositsin | 2 |
+| 2013-02-18 | [Exp_JMASlope](Experts/1524-exp-jmaslope/README.md) | Nikolay Kositsin | 4 |
+| 2013-02-12 | [Positions Change  Informer](Experts/1512-positions-change-informer/README.md) | Serhii Ivanenko | 3 |
+| 2013-01-30 | [Exp_AsimmetricStochNR](Experts/1279-exp-asimmetricstochnr/README.md) | Nikolay Kositsin | 4 |
+| 2013-01-28 | [Exp_ColorCoppock](Experts/1483-exp-colorcoppock/README.md) | Nikolay Kositsin | 4 |
+| 2013-01-25 | [Exp_ADX_Cross_Hull_Style](Experts/1469-exp-adx-cross-hull-style/README.md) | Nikolay Kositsin | 7 |
+| 2013-01-24 | [HawaiianTsunamiSurfer, a statistical look at determinant price explosions](Experts/1480-hawaiiantsunamisurfer-a-statistical-look-at-determinant-pric/README.md) |  | 1 |
+| 2013-01-23 | [Exp_MBKAsctrend3](Experts/1459-exp-mbkasctrend3/README.md) | Nikolay Kositsin | 3 |
+| 2013-01-23 | [Exp_TMA](Experts/1456-exp-tma/README.md) | Nikolay Kositsin | 3 |
+| 2013-01-23 | [Exp_SuperWoodiesCCI](Experts/1448-exp-superwoodiescci/README.md) | Nikolay Kositsin | 3 |
+| 2013-01-21 | [Exp_Beginner](Experts/1443-exp-beginner/README.md) | Nikolay Kositsin | 3 |
+| 2013-01-21 | [KositBablo10](Experts/1433-kositbablo10/README.md) | Aleksandr Prishenko | 2 |
+| 2013-01-18 | [Exp_ColorSchaffTrendCycle](Experts/1426-exp-colorschafftrendcycle/README.md) | Nikolay Kositsin | 4 |
+| 2013-01-18 | [Exp_TrendEnvelopes](Experts/1424-exp-trendenvelopes/README.md) | Nikolay Kositsin | 3 |
+| 2013-01-18 | [Exp_StepSto_v1](Experts/1414-exp-stepsto-v1/README.md) | Nikolay Kositsin | 3 |
+| 2013-01-18 | [Exp_CandleStop_Trailing](Experts/1408-exp-candlestop-trailing/README.md) | Nikolay Kositsin | 2 |
+| 2013-01-16 | [Exp_RD-TrendTrigger](Experts/1409-exp-rd-trendtrigger/README.md) | Nikolay Kositsin | 4 |
+| 2013-01-14 | [Exp_MultiTrend_Signal_KVN](Experts/1392-exp-multitrend-signal-kvn/README.md) | Nikolay Kositsin | 3 |
+| 2013-01-14 | [Exp_ColorXADX](Experts/1384-exp-colorxadx/README.md) | Nikolay Kositsin | 4 |
+| 2013-01-14 | [Breakout Bars Trend EA](Experts/1397-breakout-bars-trend-ea/README.md) | Serhii Ivanenko | 1 |
+| 2013-01-08 | [MACDWaterlineCrossExpectator, the effectiveness of a MACD system](Experts/1431-macdwaterlinecrossexpectator-the-effectiveness-of-a-macd-sys/README.md) |  | 1 |
+| 2013-01-08 | [Exp_EF_distance](Experts/1389-exp-ef-distance/README.md) | Nikolay Kositsin | 6 |
+| 2013-01-07 | [Exp_VininI_Trend_LRMA](Experts/1366-exp-vinini-trend-lrma/README.md) | Nikolay Kositsin | 7 |
+| 2013-01-07 | [Exp_VininI_Trend](Experts/1365-exp-vinini-trend/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-28 | [Exp_CorrectedAverage](Experts/1363-exp-correctedaverage/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-27 | [Exp_ColorTrend_CF](Experts/1355-exp-colortrend-cf/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-27 | [Exp_ColorLeManTrend](Experts/1354-exp-colorlemantrend/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-27 | [Exp_ColorMomentum_AMA](Experts/1348-exp-colormomentum-ama/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-26 | [Exp_ColorStochNR](Experts/1338-exp-colorstochnr/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-26 | [Exp_OsHMA](Experts/1335-exp-oshma/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-25 | [Exp_MovingAverage_FN](Experts/1317-exp-movingaverage-fn/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-24 | [Exp_ColorJVariation](Experts/1315-exp-colorjvariation/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-24 | [Exp_ColorStepXCCX](Experts/1312-exp-colorstepxccx/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-21 | [Exp_XRVI](Experts/1305-exp-xrvi/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-21 | [Exp_ColorMETRO](Experts/1297-exp-colormetro/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-21 | [Exp_ColorNonLagDotMACD](Experts/1296-exp-colornonlagdotmacd/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-21 | [Exp_AML](Experts/1295-exp-aml/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-21 | [Exp_ADX_Smoothed](Experts/1294-exp-adx-smoothed/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-21 | [Exp_3XMA_Ishimoku](Experts/1290-exp-3xma-ishimoku/README.md) | Nikolay Kositsin | 5 |
+| 2012-12-21 | [StopLevelCounter](Experts/1287-stoplevelcounter/README.md) | Nikolay Kositsin | 2 |
+| 2012-12-21 | [Exp_XMA_Range_Bands](Experts/1278-exp-xma-range-bands/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-20 | [Exp_XMA_Ishimoku_Channel](Experts/1268-exp-xma-ishimoku-channel/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-19 | [Exp_DSSBressert](Experts/1255-exp-dssbressert/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-19 | [Exp_UltraFatl](Experts/1256-exp-ultrafatl/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-19 | [Exp_AnchoredMomentum](Experts/1245-exp-anchoredmomentum/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-19 | [Exp_GG-RSI-CCI](Experts/1253-exp-gg-rsi-cci/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-14 | [Exp_UltraWPR](Experts/1238-exp-ultrawpr/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-14 | [Exp_Extremum](Experts/1235-exp-extremum/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-14 | [Exp_VortexIndicator](Experts/1234-exp-vortexindicator/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-14 | [Exp_LinearRegSlopeV2](Experts/1232-exp-linearregslopev2/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-13 | [Schnick [Support Vector Machine Learning Tool Tester - DEMO]](Experts/1370-schnick-support-vector-machine-learning-tool-tester-demo/README.md) | Josh Readhead | 1 |
+| 2012-12-13 | [Exp_MACD_Xtr](Experts/1225-exp-macd-xtr/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-13 | [Exp_TrendValue](Experts/1223-exp-trendvalue/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-13 | [Exp_MA_Rounding_Channel](Experts/1216-exp-ma-rounding-channel/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-12 | [Exp_ZPF](Experts/1215-exp-zpf/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-12 | [Exp_Kolier_SuperTrend](Experts/1209-exp-kolier-supertrend/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-12 | [Exp_RMACD](Experts/1207-exp-rmacd/README.md) | Nikolay Kositsin | 5 |
+| 2012-12-12 | [EA_MALR](Experts/1198-ea-malr/README.md) | Alexander Puzikov | 2 |
+| 2012-12-12 | [Exp_MAMA](Experts/1203-exp-mama/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-12 | [Exp_ColorX2MA-Parabolic](Experts/1204-exp-colorx2ma-parabolic/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-12 | [Exp_AdaptiveRenko](Experts/1188-exp-adaptiverenko/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-12 | [Exp_JBrainSig1_UltraRSI](Experts/1189-exp-jbrainsig1-ultrarsi/README.md) | Nikolay Kositsin | 6 |
+| 2012-12-12 | [Exp_Oracle](Experts/1179-exp-oracle/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-12 | [Exp_Candles_XSmoothed](Experts/1190-exp-candles-xsmoothed/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-12 | [Exp_2pbIdealXOSMA](Experts/1167-exp-2pbidealxosma/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-12 | [Exp_2MoHLC](Experts/1159-exp-2mohlc/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-11 | [Exp_2pbIdealMA](Experts/1158-exp-2pbidealma/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-11 | [VLT_TRADER](Experts/1163-vlt-trader/README.md) | Dmitry Fedoseev | 2 |
+| 2012-12-11 | [Smatf](Experts/1162-smatf/README.md) | Dmitry Fedoseev | 1 |
+| 2012-12-11 | [Kloss](Experts/1161-kloss/README.md) | Dmitry Fedoseev | 1 |
+| 2012-12-11 | [20_200 expert_v4.2_AntS](Experts/1160-20-200-expert-v4-2-ants/README.md) | Dmitry Fedoseev | 1 |
+| 2012-12-11 | [Exp_ColorBBCandles](Experts/1152-exp-colorbbcandles/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-10 | [Exp_CoeffofLine_true](Experts/1151-exp-coeffofline-true/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-10 | [Exp_CenterOfGravity](Experts/1140-exp-centerofgravity/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-10 | [Averager on BUY and SELL simultaneously](Experts/1156-averager-on-buy-and-sell-simultaneously/README.md) | Ivan Ivanov | 1 |
+| 2012-12-10 | [Exp_MaRsi-Trigger](Experts/1129-exp-marsi-trigger/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-10 | [Exp_CMO](Experts/1141-exp-cmo/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-10 | [T3MA(MTC)](Experts/1150-t3ma-mtc/README.md) | Dmitry Fedoseev | 2 |
+| 2012-12-07 | [Eugene](Experts/1136-eugene/README.md) | Dmitry Fedoseev | 1 |
+| 2012-12-07 | [Combo_Right](Experts/1135-combo-right/README.md) | Dmitry Fedoseev | 1 |
+| 2012-12-06 | [Exp_BuySell](Experts/1109-exp-buysell/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-06 | [Exp_BullsBearsEyes](Experts/1103-exp-bullsbearseyes/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-06 | [Exp_BullsBears](Experts/1102-exp-bullsbears/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-05 | [Exp_BrakeParb](Experts/1101-exp-brakeparb/README.md) | Nikolay Kositsin | 2 |
+| 2012-12-05 | [Exp_BrakeExp](Experts/1100-exp-brakeexp/README.md) | Nikolay Kositsin | 2 |
+| 2012-12-05 | [Exp_BrakeMA](Experts/1099-exp-brakema/README.md) | Nikolay Kositsin | 2 |
+| 2012-12-05 | [Exp_Arrows_Curves](Experts/1097-exp-arrows-curves/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-05 | [Exp_XMACD](Experts/1096-exp-xmacd/README.md) | Nikolay Kositsin | 5 |
+| 2012-12-05 | [Exp_BinaryWave](Experts/1095-exp-binarywave/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-05 | [Terminator_v2.0](Experts/1113-terminator-v2-0/README.md) | Dmitry Fedoseev | 1 |
+| 2012-12-03 | [Exp_X2MA](Experts/1062-exp-x2ma/README.md) | Nikolay Kositsin | 4 |
+| 2012-12-03 | [Lucky](Experts/1107-lucky/README.md) | Dmitry Fedoseev | 1 |
+| 2012-12-03 | [GO](Experts/1106-go/README.md) | Dmitry Fedoseev | 1 |
+| 2012-12-03 | [Exp_AdaptiveCyberCycle](Experts/1063-exp-adaptivecybercycle/README.md) | Nikolay Kositsin | 6 |
+| 2012-12-03 | [Exp_AroonSignal](Experts/1066-exp-aroonsignal/README.md) | Nikolay Kositsin | 3 |
+| 2012-12-03 | [Exp_3Parabolic](Experts/1068-exp-3parabolic/README.md) | Nikolay Kositsin | 2 |
+| 2012-12-03 | [Exp_AMkA](Experts/1064-exp-amka/README.md) | Nikolay Kositsin | 3 |
+| 2012-11-30 | [e-TurboFx](Experts/1105-e-turbofx/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-30 | [Artificial Intelligence](Experts/1104-artificial-intelligence/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-30 | [SelfLearningExperts](Experts/1108-selflearningexperts/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-26 | [JPAlonso-modoki](Experts/1288-jpalonso-modoki/README.md) | Atsushi Yamanaka | 2 |
+| 2012-11-22 | [DDE - Server](Experts/1246-dde-server/README.md) |  | 1 |
+| 2012-11-22 | [Exp_BBands_Stop](Experts/1070-exp-bbands-stop/README.md) | Nikolay Kositsin | 3 |
+| 2012-11-22 | [Support Vector Machine Learning Trader](Experts/1229-support-vector-machine-learning-trader/README.md) | Josh Readhead | 1 |
+| 2012-11-22 | [Exp_BBSqueeze](Experts/1071-exp-bbsqueeze/README.md) | Nikolay Kositsin | 4 |
+| 2012-11-21 | [Exp_Bezier](Experts/1073-exp-bezier/README.md) | Nikolay Kositsin | 3 |
+| 2012-11-21 | [starter](Experts/1087-starter/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-21 | [SHE_kanskigor](Experts/1086-she-kanskigor/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-21 | [Divergence Trader](Experts/1085-divergence-trader/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-20 | [up3x1](Experts/1077-up3x1/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-20 | [Universal_Investor](Experts/1076-universal-investor/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-19 | [TrendCapture](Experts/1075-trendcapture/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-19 | [Exp_3rdGenerationXMA](Experts/1069-exp-3rdgenerationxma/README.md) | Nikolay Kositsin | 4 |
+| 2012-11-16 | [up3x1_Krohabor_D](Experts/1079-up3x1-krohabor-d/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-14 | [gpfTCPivotStop](Experts/1053-gpftcpivotstop/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-02 | [gpfTCPivotLimit](Experts/1054-gpftcpivotlimit/README.md) | Dmitry Fedoseev | 1 |
+| 2012-11-01 | [Fast Trading Panel](Experts/1044-fast-trading-panel/README.md) | Ruslan Khasanov | 0 |
+| 2012-11-01 | [MA2CCI](Experts/1048-ma2cci/README.md) | Dmitry Fedoseev | 1 |
+| 2012-10-31 | [TradeChannel](Experts/1049-tradechannel/README.md) | Dmitry Fedoseev | 1 |
+| 2012-10-30 | [EA_AML](Experts/1031-ea-aml/README.md) | Alexander Puzikov | 2 |
+| 2012-10-12 | [Ask Bid Ticks](Experts/820-ask-bid-ticks/README.md) | Erdem | 1 |
+| 2012-10-10 | [Exp_ATR_Trailing](Experts/1016-exp-atr-trailing/README.md) | Nikolay Kositsin | 2 |
+| 2012-09-21 | [EA_CCIT3](Experts/992-ea-ccit3/README.md) | Alexander Puzikov | 3 |
+| 2012-09-19 | [Tandem](Experts/955-tandem/README.md) | Evgeniy Trofimov | 3 |
+| 2012-07-30 | [Triangle Hedge](Experts/909-triangle-hedge/README.md) | Atsushi Yamanaka | 3 |
+| 2012-07-19 | [Jolly Roger EA Version](Experts/919-jolly-roger-ea-version/README.md) | Andrey Kornishkin | 1 |
+| 2012-07-02 | [The Example of IndicatorParameters() usage](Experts/915-the-example-of-indicatorparameters-usage/README.md) | MetaQuotes | 1 |
+| 2012-06-13 | [Visualization of Optimization Results in Real Time](Experts/914-visualization-of-optimization-results-in-real-time/README.md) | MetaQuotes | 7 |
+| 2012-06-12 | [EA_MARSI](Experts/913-ea-marsi/README.md) | Alexander Puzikov | 2 |
+| 2012-04-23 | [Expert Advisor Demonstrating LibCustomChart Application](Experts/870-expert-advisor-demonstrating-libcustomchart-application/README.md) | Konstantin Gruzdev | 2 |
+| 2012-01-13 | [Quotes Monitoring  (memory-mapped file)](Experts/817-quotes-monitoring-memory-mapped-file/README.md) | --- | 1 |
+| 2011-12-02 | [EQUILIBRIUM-2011](Experts/726-equilibrium-2011/README.md) | Ivan Ivanov | 2 |
+| 2011-11-25 | [Resonance Hunter](Experts/452-resonance-hunter/README.md) | Nikolay Kositsin | 3 |
+| 2011-10-31 | [cs2011](Experts/611-cs2011/README.md) | Igor Korepin | 1 |
+| 2011-09-29 | [Exp_TEMA](Experts/450-exp-tema/README.md) | Nikolay Kositsin | 1 |
+| 2011-06-14 | [EA_OBJPROP_CHART_ID](Experts/359-ea-objprop-chart-id/README.md) | MetaQuotes | 2 |
+| 2011-04-14 | [Creating fractals in MQL5 using the Iterated Function Systems (IFS)](Experts/328-creating-fractals-in-mql5-using-the-iterated-function-system/README.md) | MetaQuotes | 6 |
+| 2011-04-06 | [RouletteGame](Experts/271-roulettegame/README.md) | Stanislav Aksenov | 0 |
+| 2011-03-28 | [MQL5 Wizard - Trade Signals Based on Morning/Evening Stars + RSI](Experts/324-mql5-wizard-trade-signals-based-on-morning-evening-stars-rsi/README.md) | MetaQuotes | 3 |
+| 2011-03-28 | [MQL5 Wizard - Trade Signals Based on Morning/Evening Stars + MFI](Experts/323-mql5-wizard-trade-signals-based-on-morning-evening-stars-mfi/README.md) | MetaQuotes | 3 |
+| 2011-03-28 | [MQL5 Wizard - Trade Signals Based on Morning/Evening Stars + CCI](Experts/322-mql5-wizard-trade-signals-based-on-morning-evening-stars-cci/README.md) | MetaQuotes | 3 |
+| 2011-03-25 | [MQL5 Wizard - Trade Signals Based on Morning/Evening Stars + Stochastic](Experts/301-mql5-wizard-trade-signals-based-on-morning-evening-stars-sto/README.md) | MetaQuotes | 3 |
+| 2011-03-24 | [MQL5 Wizard - Trade Signals Based on Bullish/Bearish Meeting Lines + RSI](Experts/321-mql5-wizard-trade-signals-based-on-bullish-bearish-meeting-l/README.md) | MetaQuotes | 3 |
+| 2011-03-24 | [MQL5 Wizard - Trade Signals Based on Bullish/Bearish Meeting Lines + MFI](Experts/320-mql5-wizard-trade-signals-based-on-bullish-bearish-meeting-l/README.md) | MetaQuotes | 3 |
+| 2011-03-23 | [MQL5 Wizard - Trade Signals Based on Bullish/Bearish Meeting Lines + CCI](Experts/319-mql5-wizard-trade-signals-based-on-bullish-bearish-meeting-l/README.md) | MetaQuotes | 3 |
+| 2011-03-23 | [MQL5 Wizard - Trade Signals Based on Bullish/Bearish Meeting Lines + Stochastic](Experts/318-mql5-wizard-trade-signals-based-on-bullish-bearish-meeting-l/README.md) | MetaQuotes | 3 |
+| 2011-03-21 | [MQL5 Wizard - Trade Signals Based on Hammer/Hanging Man + RSI](Experts/317-mql5-wizard-trade-signals-based-on-hammer-hanging-man-rsi/README.md) | MetaQuotes | 3 |
+| 2011-03-21 | [MQL5 Wizard - Trade Signals Based on Hammer/Hanging Man + MFI](Experts/316-mql5-wizard-trade-signals-based-on-hammer-hanging-man-mfi/README.md) | MetaQuotes | 3 |
+| 2011-03-21 | [MQL5 Wizard - Trade Signals Based on Hammer/Hanging Man  CCI](Experts/315-mql5-wizard-trade-signals-based-on-hammer-hanging-man-cci/README.md) | MetaQuotes | 3 |
+| 2011-03-21 | [MQL5 Wizard - Trade Signals Based on Hammer/Hanging Man + Stochastic](Experts/314-mql5-wizard-trade-signals-based-on-hammer-hanging-man-stocha/README.md) | MetaQuotes | 3 |
+| 2011-03-17 | [MQL5 Wizard - Trade Signals Based on Bullish Harami/Bearish Harami + RSI](Experts/313-mql5-wizard-trade-signals-based-on-bullish-harami-bearish-ha/README.md) | MetaQuotes | 3 |
+| 2011-03-17 | [MQL5 Wizard - Trade Signals Based on Bullish Harami /Bearish Harami + MFI](Experts/312-mql5-wizard-trade-signals-based-on-bullish-harami-bearish-ha/README.md) | MetaQuotes | 3 |
+| 2011-03-16 | [MQL5 Wizard - Trade Signals Based on Bullish Harami/Bearish Harami + CCI](Experts/311-mql5-wizard-trade-signals-based-on-bullish-harami-bearish-ha/README.md) | MetaQuotes | 3 |
+| 2011-03-16 | [MQL5 Wizard - Trade Signals Based on Bullish Harami/Bearish Harami + Stochastic](Experts/310-mql5-wizard-trade-signals-based-on-bullish-harami-bearish-ha/README.md) | MetaQuotes | 3 |
+| 2011-03-10 | [MQL5 Wizard - Trade Signals Based on Bullish Engulfing/Bearish Engulfing + RSI](Experts/308-mql5-wizard-trade-signals-based-on-bullish-engulfing-bearish/README.md) | MetaQuotes | 3 |
+| 2011-03-10 | [MQL5 Wizard - Trade Signals Based on Bullish Engulfing/Bearish Engulfing + MFI](Experts/307-mql5-wizard-trade-signals-based-on-bullish-engulfing-bearish/README.md) | MetaQuotes | 3 |
+| 2011-03-10 | [MQL5 Wizard - Trade Signals Based on Bullish Engulfing/Bearish Engulfing + CCI](Experts/306-mql5-wizard-trade-signals-based-on-bullish-engulfing-bearish/README.md) | MetaQuotes | 3 |
+| 2011-03-10 | [MQL5 Wizard - Trade Signals Based on Bullish Engulfing/Bearish Engulfing + Stochastic](Experts/305-mql5-wizard-trade-signals-based-on-bullish-engulfing-bearish/README.md) | MetaQuotes | 3 |
+| 2011-02-25 | [MQL5 Wizard - Trade Signals Based on Dark Cloud Cover/Piercing Line + RSI](Experts/300-mql5-wizard-trade-signals-based-on-dark-cloud-cover-piercing/README.md) | MetaQuotes | 3 |
+| 2011-02-25 | [MQL5 Wizard - Trade Signals Based on Dark Cloud Cover/Piercing Line + MFI](Experts/299-mql5-wizard-trade-signals-based-on-dark-cloud-cover-piercing/README.md) | MetaQuotes | 3 |
+| 2011-02-24 | [MQL5 Wizard - Trade Signals Based on Dark Cloud Cover/Piercing Line + CCI](Experts/298-mql5-wizard-trade-signals-based-on-dark-cloud-cover-piercing/README.md) | MetaQuotes | 3 |
+| 2011-02-24 | [MQL5 Wizard - Trade Signals Based on Dark Cloud Cover/Piercing Line + Stochastic](Experts/297-mql5-wizard-trade-signals-based-on-dark-cloud-cover-piercing/README.md) | MetaQuotes | 3 |
+| 2011-02-18 | [MQL5 Wizard - Trade Signals Based on 3 Black Crows/3 White Soldiers + RSI](Experts/288-mql5-wizard-trade-signals-based-on-3-black-crows-3-white-sol/README.md) | MetaQuotes | 3 |
+| 2011-02-18 | [MQL5 Wizard - Trade Signals Based on 3 Black Crows/3 White Soldiers + MFI](Experts/287-mql5-wizard-trade-signals-based-on-3-black-crows-3-white-sol/README.md) | MetaQuotes | 3 |
+| 2011-02-18 | [MQL5 Wizard - Trade Signals Based on 3 Black Crows/3 White Soldiers + CCI](Experts/286-mql5-wizard-trade-signals-based-on-3-black-crows-3-white-sol/README.md) | MetaQuotes | 3 |
+| 2011-02-16 | [MQL5 Wizard - Trade Signals Based on 3 Black Crows/3 White Soldiers + Stochastic](Experts/283-mql5-wizard-trade-signals-based-on-3-black-crows-3-white-sol/README.md) | MetaQuotes | 3 |
+| 2011-02-15 | [Demo_resource_EA](Experts/293-demo-resource-ea/README.md) | MetaQuotes | 1 |
+| 2011-02-11 | [Demo_Create_OBJ_BITMAP_LABEL_EA](Experts/289-demo-create-obj-bitmap-label-ea/README.md) | MetaQuotes | 1 |
+| 2011-02-02 | [eKeyboardTrader](Experts/281-ekeyboardtrader/README.md) | Dmitry Fedoseev | 1 |
+| 2011-02-01 | [Multicurrency OnTick (string symbol) event handler](Experts/280-multicurrency-ontick-string-symbol-event-handler/README.md) | Konstantin Gruzdev | 0 |
+| 2011-01-27 | [A la "Bobsley" Expert Advisor](Experts/275-a-la-bobsley-expert-advisor/README.md) | Andrey Kornishkin | 1 |
+| 2011-01-25 | [Synchronized Charts](Experts/276-synchronized-charts/README.md) |  | 1 |
+| 2011-01-20 | [MQL5 Wizard - Trade Signals Based on Reversal Candlestick Patterns](Experts/268-mql5-wizard-trade-signals-based-on-reversal-candlestick-patt/README.md) | MetaQuotes | 2 |
+| 2011-01-14 | [MQL5 Wizard - Trade Signals Based on Crossover of Lines of  the Alligator Indicator](Experts/267-mql5-wizard-trade-signals-based-on-crossover-of-lines-of-the/README.md) | MetaQuotes | 2 |
+| 2011-01-14 | [MQL5 Wizard - Trade Signals Based on Crossover of Main and Signal lines of MACD indicator](Experts/262-mql5-wizard-trade-signals-based-on-crossover-of-main-and-sig/README.md) | MetaQuotes | 2 |
+| 2011-01-13 | [MQL5 Wizard - Trade Signals Based on Crossover of Two EMA with intraday time filter](Experts/264-mql5-wizard-trade-signals-based-on-crossover-of-two-ema-with/README.md) | MetaQuotes | 2 |
+| 2011-01-11 | [MQL5 Wizard - Trade Signals Based on Crossover of Two Exponentially Smoothed Moving Averages](Experts/261-mql5-wizard-trade-signals-based-on-crossover-of-two-exponent/README.md) | MetaQuotes | 2 |
+| 2011-01-10 | [MQL5 Wizard - Trade Signals Based on Price Crossover with Moving Average, confirmed by ADX](Experts/258-mql5-wizard-trade-signals-based-on-price-crossover-with-movi/README.md) | MetaQuotes | 2 |
+| 2011-01-10 | [MQL5 Wizard - Trade Signals Based on Three Moving Averages](Experts/250-mql5-wizard-trade-signals-based-on-three-moving-averages/README.md) | MetaQuotes | 2 |
+| 2011-01-07 | [MQL5 Wizard - Trade Signals Based on Price Crossover with Moving Average Indicator](Experts/248-mql5-wizard-trade-signals-based-on-price-crossover-with-movi/README.md) | MetaQuotes | 2 |
+| 2011-01-05 | [Grr-al](Experts/244-grr-al/README.md) | Igor Volodin | 1 |
+| 2010-12-23 | [FAT PANEL](Experts/218-fat-panel/README.md) | Igor Volodin | 0 |
+| 2010-12-23 | ["MCM Control Panel" for Multicurrency Expert Advisors and Indicators](Experts/215-mcm-control-panel-for-multicurrency-expert-advisors-and-indi/README.md) | Konstantin Gruzdev | 0 |
+| 2010-12-17 | [eInTradePanel](Experts/220-eintradepanel/README.md) | Dmitry Fedoseev | 2 |
+| 2010-12-17 | [Control Panel for the Contest](Experts/222-control-panel-for-the-contest/README.md) | Dmitriy Skub | 0 |
+| 2010-12-17 | [TradeXpert](Experts/221-tradexpert/README.md) | TheXpert | 0 |
+| 2010-12-17 | [Exp5-VirtualTradePad for mt5 v 4 (Contest version)](Experts/223-exp5-virtualtradepad-for-mt5-v-4-contest-version/README.md) | Vladislav Andruschenko | 1 |
+| 2010-12-16 | [Graphic Panel Contest](Experts/231-graphic-panel-contest/README.md) | investeo | 0 |
+| 2010-11-29 | [ChartReinit](Experts/224-chartreinit/README.md) | Vladimir Gomonov | 2 |
+| 2010-11-05 | [20/200 pips - Simple profitable Expert Advisor](Experts/214-20-200-pips-simple-profitable-expert-advisor/README.md) | Павел Смирнов | 1 |
+| 2010-11-01 | [Multicurrency OnTickMarketWatch tick event handler](Experts/209-multicurrency-ontickmarketwatch-tick-event-handler/README.md) | Konstantin Gruzdev | 2 |
+| 2010-10-15 | [2MA_RSI](Experts/202-2ma-rsi/README.md) | Grigoriy Chaunin | 3 |
+| 2010-10-14 | [An Expert Advisor template](Experts/200-an-expert-advisor-template/README.md) |  | 1 |
+| 2010-09-28 | [ytg_ADX_V1](Experts/197-ytg-adx-v1/README.md) | Iurii Tokman | 1 |
+| 2010-09-27 | [Simple Expert Advisor based on the Simple Moving Average and ADX](Experts/123-simple-expert-advisor-based-on-the-simple-moving-average-and/README.md) | Samuel Olowoyo | 1 |
+| 2010-09-24 | [Perceptron With 5 indicators](Experts/193-perceptron-with-5-indicators/README.md) | Rafael Maia de Amorim | 1 |
+| 2010-09-21 | [ProMart](Experts/186-promart/README.md) | Grigoriy Chaunin | 3 |
+| 2010-08-12 | [An Expert Advisor, based on Bollinger Bands ®](Experts/166-an-expert-advisor-based-on-bollinger-bands/README.md) | Andrey Kornishkin | 1 |
+| 2010-08-12 | [Dual Trix Expert Advisor](Experts/165-dual-trix-expert-advisor/README.md) | Grigoriy Chaunin | 3 |
+| 2010-08-11 | [TicksFile](Experts/162-ticksfile/README.md) | Mikhail Dovbakh | 1 |
+| 2010-08-10 | [A Really Random Robot](Experts/159-a-really-random-robot/README.md) |  | 1 |
+| 2010-08-10 | [Pipser](Experts/160-pipser/README.md) | Grigoriy Chaunin | 1 |
+| 2010-08-09 | [Multik](Experts/158-multik/README.md) | Andrey Kornishkin | 1 |
+| 2010-08-05 | [MartGreg](Experts/155-martgreg/README.md) | Grigoriy Chaunin | 3 |
+| 2010-07-30 | [An Expert Advisor - Index Moving Average](Experts/149-an-expert-advisor-index-moving-average/README.md) | Vladimir Mikhailov | 2 |
+| 2010-07-26 | [The "Night" Expert Advisor](Experts/147-the-night-expert-advisor/README.md) | Andrey Kornishkin | 1 |
+| 2010-07-19 | [An Expert Advisor, based on the "Puria method" Forex Strategy](Experts/138-an-expert-advisor-based-on-the-puria-method-forex-strategy/README.md) | Andrey Kornishkin | 1 |
+| 2010-06-23 | [A simple RKD Expert Advisor  based on a specified custom RKD indicator](Experts/126-a-simple-rkd-expert-advisor-based-on-a-specified-custom-rkd/README.md) | Ge Senlin | 2 |
+| 2010-05-31 | [Heiken Ashi based EA](Experts/114-heiken-ashi-based-ea/README.md) | klbeei | 1 |
+| 2010-04-27 | [Simple MA Expert Advisor](Experts/103-simple-ma-expert-advisor/README.md) | Karlis Balcers | 1 |
+| 2010-02-05 | [LoongClock](Experts/78-loongclock/README.md) | Loong | 2 |
+| 2010-02-02 | [TradePad_Sample](Experts/68-tradepad-sample/README.md) | MetaQuotes | 5 |

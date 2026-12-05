@@ -1,0 +1,30 @@
+{
+  "id": "1366",
+  "title": "Exp_VininI_Trend_LRMA",
+  "short_description": "The Exp_VininI_Trend_LRMA trading system is based on changes of the trend direction displayed by the VininI_Trend_LRMA indicator.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2013-01-07T15:45Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/1366",
+  "files": [
+    "/en/code/download/1366/exp_vinini_trend_lrma.mq5",
+    "/en/code/download/1366/exp_vinini_trend_lrma_.mq5",
+    "/en/code/download/1366/indicatorsalgorithms.mqh",
+    "/en/code/download/1366/smoothalgorithms.mqh",
+    "/en/code/download/1366/tradealgorithms.mqh",
+    "/en/code/download/1366/changeofvolatility.mq5",
+    "/en/code/download/1366/vinini_trend_lrma.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/1366-exp-vinini-trend-lrma",
+  "saved_files": [
+    "exp_vinini_trend_lrma.mq5",
+    "exp_vinini_trend_lrma_.mq5",
+    "indicatorsalgorithms.mqh",
+    "smoothalgorithms.mqh",
+    "tradealgorithms.mqh",
+    "changeofvolatility.mq5",
+    "vinini_trend_lrma.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79936",
+  "title": "LERM - Liquidity and Efficiency Regime Matrix",
+  "short_description": "Classifies each bar into trend, exhaustion, compression or noise regimes using Fractal Efficiency, ATR compression and a time-of-day adjusted volume Z-Score.",
+  "author": "Dario Cadeddu",
+  "author_url": "https://www.mql5.com/en/users/dario.cadeddu",
+  "published": "2026-11-23T11:08Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79936",
+  "files": [
+    "/en/code/download/79936/LERM_Regime_Matrix.mq5",
+    "/en/code/download/79936/LERM_EURUSD_H1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79936-lerm-liquidity-and-efficiency-regime-matrix",
+  "saved_files": [
+    "LERM_Regime_Matrix.mq5"
+  ]
+}

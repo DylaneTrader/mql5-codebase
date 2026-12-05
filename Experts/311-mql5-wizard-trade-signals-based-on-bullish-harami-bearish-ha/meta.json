@@ -1,0 +1,22 @@
+{
+  "id": "311",
+  "title": "MQL5 Wizard - Trade Signals Based on Bullish Harami/Bearish Harami + CCI",
+  "short_description": "Trade signals based on \"Bullish Harami/Bearish Harami\" candlestick pattern, confirmed by Commodity Channel Index (CCI) indicator is considered. The code of the Expert Advisor based on this strategy can be generated automatically using the MQL5 Wizard.",
+  "author": "MetaQuotes",
+  "author_url": "https://www.mql5.com/en/users/metaquotes",
+  "published": "2011-03-16T17:40Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/311",
+  "files": [
+    "/en/code/download/311/expert_abh_bh_cci.mq5",
+    "/en/code/download/311/acandlepatterns.mqh",
+    "/en/code/download/311/acbh_bh_cci.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/311-mql5-wizard-trade-signals-based-on-bullish-harami-bearish-ha",
+  "saved_files": [
+    "expert_abh_bh_cci.mq5",
+    "acandlepatterns.mqh",
+    "acbh_bh_cci.mqh"
+  ]
+}

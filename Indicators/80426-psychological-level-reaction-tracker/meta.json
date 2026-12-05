@@ -1,0 +1,19 @@
+{
+  "id": "80426",
+  "title": "Psychological Level Reaction Tracker",
+  "short_description": "Free MQL5 indicator that plots 00, 25, 50 and 75 psychological price levels and tracks historical touches, rejections, breakouts and sweeps with dashboard statistics and alerts.",
+  "author": "Luke John Smith",
+  "author_url": "https://www.mql5.com/en/users/market-",
+  "published": "2026-12-03T06:02Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80426",
+  "files": [
+    "/en/code/download/80426/README.txt",
+    "/en/code/download/80426/PsychologicalLevelReactionTracker.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80426-psychological-level-reaction-tracker",
+  "saved_files": [
+    "PsychologicalLevelReactionTracker.mq5"
+  ]
+}

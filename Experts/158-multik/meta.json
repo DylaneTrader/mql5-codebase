@@ -1,0 +1,18 @@
+{
+  "id": "158",
+  "title": "Multik",
+  "short_description": "The Multicurrency Expert Advisor.",
+  "author": "Andrey Kornishkin",
+  "author_url": "https://www.mql5.com/en/users/am2",
+  "published": "2010-08-09T11:24Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/158",
+  "files": [
+    "/en/code/download/158/multik.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/158-multik",
+  "saved_files": [
+    "multik.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "193",
+  "title": "Perceptron With 5 indicators",
+  "short_description": "Using Perceptron, Automatic Learning",
+  "author": "Rafael Maia de Amorim",
+  "author_url": "https://www.mql5.com/en/users/jmhendrix1983",
+  "published": "2010-09-24T17:50Z",
+  "updated": "2026-09-15T12:52Z",
+  "url": "https://www.mql5.com/en/code/193",
+  "files": [
+    "/en/code/download/193/perceptron.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/193-perceptron-with-5-indicators",
+  "saved_files": [
+    "perceptron.mq5"
+  ]
+}
