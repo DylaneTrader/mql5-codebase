@@ -1,0 +1,19 @@
+{
+  "id": "79576",
+  "title": "Premium and Discount Zones Based on the Current Swing Range",
+  "short_description": "Splits the current swing range (last swing high to last swing low) into a Premium zone above 50% and a Discount zone below 50%, with an equilibrium line and a live label that shows where the price is inside the range.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-15T14:26Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79576",
+  "files": [
+    "/en/code/download/79576/PremiumDiscountZones.mq5",
+    "/en/code/download/79576/PremiumDiscountZones_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79576-premium-and-discount-zones-based-on-the-current-swing-range",
+  "saved_files": [
+    "PremiumDiscountZones.mq5"
+  ]
+}

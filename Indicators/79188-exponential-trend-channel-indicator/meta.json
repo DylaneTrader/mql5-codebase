@@ -1,0 +1,18 @@
+{
+  "id": "79188",
+  "title": "Exponential Trend Channel Indicator",
+  "short_description": "On a linear MT5 chart, a trend that grows or falls by a steady percentage is a curve, and a straight channel misses it. This indicator draws the real exponential curve, fitted on closed bars to the cleanest of 19 look-back windows, with deviation zones, a projection ahead and a card with the fit, the trend pace and the price position.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-11-05T03:16Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79188",
+  "files": [
+    "/en/code/download/79188/ExponentialTrendChannelIndicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79188-exponential-trend-channel-indicator",
+  "saved_files": [
+    "ExponentialTrendChannelIndicator.mq5"
+  ]
+}

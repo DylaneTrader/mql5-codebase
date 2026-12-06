@@ -1,0 +1,18 @@
+{
+  "id": "76009",
+  "title": "FX Dashboard",
+  "short_description": "This is a FX Dashboard style terminal panel on the MT5 chart, plus lines drawn on the chart (EMA, Bollinger, Donchian).",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-08-11T11:26Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76009",
+  "files": [
+    "/en/code/download/76009/FX_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76009-fx-dashboard",
+  "saved_files": [
+    "FX_Dashboard.mq5"
+  ]
+}

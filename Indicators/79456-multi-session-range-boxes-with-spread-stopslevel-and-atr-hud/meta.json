@@ -1,0 +1,19 @@
+{
+  "id": "79456",
+  "title": "Multi-Session Range Boxes with Spread, StopsLevel and ATR HUD",
+  "short_description": "Draws non-repainting Tokyo/Asia, London, and New York intraday session high/low range boxes, exposes running session High/Low buffers for EAs via iCustom, and displays a live Spread, Broker StopsLevel, and ATR(14) points HUD.",
+  "author": "Li Lu",
+  "author_url": "https://www.mql5.com/en/users/makesomemoney",
+  "published": "2026-11-12T07:59Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79456",
+  "files": [
+    "/en/code/download/79456/Session_Liquidity_Boxes_USDJPY_H1.png",
+    "/en/code/download/79456/Session_Liquidity_Boxes_HUD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79456-multi-session-range-boxes-with-spread-stopslevel-and-atr-hud",
+  "saved_files": [
+    "Session_Liquidity_Boxes_HUD.mq5"
+  ]
+}

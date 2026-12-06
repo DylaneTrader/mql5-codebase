@@ -1,0 +1,19 @@
+{
+  "id": "78744",
+  "title": "Opening Gap Tracker: daily and weekend gaps with fill tracking, alerts and a CSV log",
+  "short_description": "Marks daily and weekend opening gaps on any chart, tracks when each gap is filled, alerts on new gaps, logs one CSV line per gap and exposes the gap to iCustom.",
+  "author": "Lee De Tai",
+  "author_url": "https://www.mql5.com/en/users/leelabs",
+  "published": "2026-10-23T16:07Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78744",
+  "files": [
+    "/en/code/download/78744/GapTracker.mq5",
+    "/en/code/download/78744/GapTracker_AAPL_H1_750.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78744-opening-gap-tracker-daily-and-weekend-gaps-with-fill-trackin",
+  "saved_files": [
+    "GapTracker.mq5"
+  ]
+}

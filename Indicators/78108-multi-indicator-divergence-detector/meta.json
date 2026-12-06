@@ -1,0 +1,18 @@
+{
+  "id": "78108",
+  "title": "Multi-Indicator Divergence Detector",
+  "short_description": "Regular and hidden divergences between price and ten oscillators calculated inside the indicator: MACD, MACD histogram, RSI, Stochastic, CCI, Momentum, OBV, VWMACD, Chaikin Money Flow and MFI. Lines on price, a box naming every oscillator that agrees, and alerts.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-10-06T22:39Z",
+  "updated": "2026-10-09T10:09Z",
+  "url": "https://www.mql5.com/en/code/78108",
+  "files": [
+    "/en/code/download/78108/MultiIndicatorDivergence.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78108-multi-indicator-divergence-detector",
+  "saved_files": [
+    "MultiIndicatorDivergence.mq5"
+  ]
+}

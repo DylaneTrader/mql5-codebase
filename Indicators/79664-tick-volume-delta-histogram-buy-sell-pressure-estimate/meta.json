@@ -1,0 +1,19 @@
+{
+  "id": "79664",
+  "title": "Tick Volume Delta Histogram (Buy/Sell Pressure Estimate)",
+  "short_description": "Estimates buy/sell pressure by splitting the tick volume of every bar into a buy part and a sell part. The difference (delta) is shown as a four-color histogram with an optional EMA line.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-16T16:10Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79664",
+  "files": [
+    "/en/code/download/79664/TickVolumeDelta.mq5",
+    "/en/code/download/79664/TickVolumeDelta_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79664-tick-volume-delta-histogram-buy-sell-pressure-estimate",
+  "saved_files": [
+    "TickVolumeDelta.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "76878",
+  "title": "Order Block Detector",
+  "short_description": "Detects order blocks the last opposing candle before an impulsive move that breaks market structure and draws them as zones that extend live until price returns and mitigates them. Structure breaks and mitigation are both evaluated only on closed bars, so nothing repaints.",
+  "author": "Olamide Daniel Adebayo",
+  "author_url": "https://www.mql5.com/en/users/stridz_z",
+  "published": "2026-09-02T21:19Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76878",
+  "files": [
+    "/en/code/download/76878/OrderBlock_screenshot.png",
+    "/en/code/download/76878/OrderBlockDetector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76878-order-block-detector",
+  "saved_files": [
+    "OrderBlockDetector.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "78194",
+  "title": "VelaMayor MTF - Higher Timeframe Candle Overlay",
+  "short_description": "Overlay higher timeframe candles directly onto your lower timeframe charts with customizable body fills, independent borders, and precise wicks. Effortlessly spot macro bias, session openings, and liquidity ranges without switching screens. Ultra-lightweight engine featuring separated box bounds and rock-solid chart change auto-recovery.",
+  "author": "Juan Luis De Frutos Blanco",
+  "author_url": "https://www.mql5.com/en/users/febrero59",
+  "published": "2026-10-09T06:36Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78194",
+  "files": [
+    "/en/code/download/78194/VelaMayor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78194-velamayor-mtf-higher-timeframe-candle-overlay",
+  "saved_files": [
+    "VelaMayor.mq5"
+  ]
+}

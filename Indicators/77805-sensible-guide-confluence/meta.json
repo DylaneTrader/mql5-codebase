@@ -1,0 +1,19 @@
+{
+  "id": "77805",
+  "title": "Sensible Guide Confluence",
+  "short_description": "H1 indicator that combines support/resistance confluence from H4, D1 and W1 with EMA trend alignment and candlestick confirmation. Shows non-repainting BUY/SELL arrows with ATR-based stop and reward/risk filtering.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-09-29T07:37Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77805",
+  "files": [
+    "/en/code/download/77805/Screenshot_from_2026-09-29_10-16-13.png",
+    "/en/code/download/77805/_Sensible_Guide_Confluence.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77805-sensible-guide-confluence",
+  "saved_files": [
+    "_Sensible_Guide_Confluence.mq5"
+  ]
+}

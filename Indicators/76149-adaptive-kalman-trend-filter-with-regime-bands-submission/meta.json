@@ -1,0 +1,18 @@
+{
+  "id": "76149",
+  "title": "Adaptive Kalman Trend Filter with Regime Bands submission",
+  "short_description": "A single-state Kalman filter that rescales its own process noise by Kaufman's Efficiency Ratio on every bar, tightening into price during trends and smoothing harder through chop, plotted with regime bands that expand and contract on the same read",
+  "author": "Adedayo David Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adedayogbadebo2004",
+  "published": "2026-08-14T22:02Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76149",
+  "files": [
+    "/en/code/download/76149/Adaptive_Kalman_Trend_Filter_Regime_Bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76149-adaptive-kalman-trend-filter-with-regime-bands-submission",
+  "saved_files": [
+    "Adaptive_Kalman_Trend_Filter_Regime_Bands.mq5"
+  ]
+}

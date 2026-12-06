@@ -1,0 +1,20 @@
+{
+  "id": "79482",
+  "title": "Equity Drawdown Monitor",
+  "short_description": "An animated chart panel that shows the equity drawdown of the account in real time, the closed result of the day, week and month, and one line for every Expert Advisor running on the account.",
+  "author": "Gabriele Volpato",
+  "author_url": "https://www.mql5.com/en/users/noryzen64",
+  "published": "2026-11-12T20:10Z",
+  "updated": "2026-11-12T21:26Z",
+  "url": "https://www.mql5.com/en/code/79482",
+  "files": [
+    "/en/code/download/79482/EquityDrawdownMonitor.mq5",
+    "/en/code/download/79482/equity_drawdown_monitor.png",
+    "/en/code/download/79482/equity_drawdown_monitor.gif"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79482-equity-drawdown-monitor",
+  "saved_files": [
+    "EquityDrawdownMonitor.mq5"
+  ]
+}

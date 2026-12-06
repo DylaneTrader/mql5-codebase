@@ -1,0 +1,19 @@
+{
+  "id": "76708",
+  "title": "Broker Info Panel MT5",
+  "short_description": "A lightweight MT5 chart indicator that displays live broker and symbol trading specifications including spread, tick size, tick value, volume limits, stop level and freeze level.",
+  "author": "Waseem Shahrukh",
+  "author_url": "https://www.mql5.com/en/users/shahrukhktk",
+  "published": "2026-08-29T19:28Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76708",
+  "files": [
+    "/en/code/download/76708/BrokerInfoPanel.mq5",
+    "/en/code/download/76708/file_000000009e648211b25159951c1a03a0.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76708-broker-info-panel-mt5",
+  "saved_files": [
+    "BrokerInfoPanel.mq5"
+  ]
+}

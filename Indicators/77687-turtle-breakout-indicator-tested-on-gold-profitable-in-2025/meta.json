@@ -1,0 +1,18 @@
+{
+  "id": "77687",
+  "title": "Turtle Breakout Indicator Tested on Gold: Profitable in 2025 and 2026 (70)",
+  "short_description": "Turtle-style Donchian breakouts on gold, followed with three exits at once: an ATR trailing stop, the Turtle exit channel and a fixed target. Backtested on XAUUSD H1 and H4 in 2025 and 2026, where all twelve combinations were profitable. Non-repainting, with buffers for an Expert Advisor.",
+  "author": "Ali Akbar",
+  "author_url": "https://www.mql5.com/en/users/ranaali878",
+  "published": "2026-09-25T00:05Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77687",
+  "files": [
+    "/en/code/download/77687/BreakoutExitLab.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77687-turtle-breakout-indicator-tested-on-gold-profitable-in-2025",
+  "saved_files": [
+    "BreakoutExitLab.mq5"
+  ]
+}

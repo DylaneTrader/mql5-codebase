@@ -1,0 +1,18 @@
+{
+  "id": "76557",
+  "title": "Spread Monitor for Scalpers",
+  "short_description": "Spread histogram in a sub-window with current/avg/max/min stats, cost per trade, and threshold alerts for scalpers.",
+  "author": "Radoslaw Karol Lubas",
+  "author_url": "https://www.mql5.com/en/users/zanczo",
+  "published": "2026-09-21T21:07Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/76557",
+  "files": [
+    "/en/code/download/76557/SpreadMonitorScalpers.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76557-spread-monitor-for-scalpers",
+  "saved_files": [
+    "SpreadMonitorScalpers.mq5"
+  ]
+}

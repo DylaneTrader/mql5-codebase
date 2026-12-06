@@ -1,0 +1,18 @@
+{
+  "id": "79746",
+  "title": "Tester vs Live Trade Matcher",
+  "short_description": "A free, read-only MetaTrader 5 utility: it reads a Strategy Tester report (MT5 or MT4 .htm) and matches every backtest trade with your account history or with a second report. It shows the match rate, missed and extra trades, slippage, delay, real costs and how much of the backtest edge survives live.",
+  "author": "Thanh Trung Tran",
+  "author_url": "https://www.mql5.com/en/users/pa_babyboy14288",
+  "published": "2026-11-18T09:01Z",
+  "updated": "2026-11-18T10:00Z",
+  "url": "https://www.mql5.com/en/code/79746",
+  "files": [
+    "/en/code/download/79746/TesterVsLive.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79746-tester-vs-live-trade-matcher",
+  "saved_files": [
+    "TesterVsLive.mq5"
+  ]
+}

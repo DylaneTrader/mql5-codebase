@@ -1,0 +1,18 @@
+{
+  "id": "76451",
+  "title": "Swing Detector by Pullback (Smart Money Concepts)",
+  "short_description": "SMC Pullback marks swing highs and lows using the pullback definition instead of the usual 3-candle pattern. A high is confirmed only when price trades back through the low of the candle that made it so every marked point is an actual rejection, and highs and lows always alternate. It evaluates closed bars only and never moves a marker once drawn, so it does not repaint. Two buffers expose the confirmed swing prices to an EA via iCustom.",
+  "author": "Sandro Begashvili",
+  "author_url": "https://www.mql5.com/en/users/sandrobegashvil",
+  "published": "2026-08-22T08:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76451",
+  "files": [
+    "/en/code/download/76451/SMC_Pullback_v1_0.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76451-swing-detector-by-pullback-smart-money-concepts",
+  "saved_files": [
+    "SMC_Pullback_v1_0.mq5"
+  ]
+}

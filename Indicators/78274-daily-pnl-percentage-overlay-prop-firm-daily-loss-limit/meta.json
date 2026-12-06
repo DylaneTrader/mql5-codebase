@@ -1,0 +1,18 @@
+{
+  "id": "78274",
+  "title": "Daily PnL Percentage Overlay - prop firm daily loss limit",
+  "short_description": "Displays today's floating PnL as % of balance plus how much of the daily-loss budget is consumed the number that actually matters for prop firm rules (FTMO, Apex, TopStep). Color code: green under 50% of limit, orange under 80%, red above. Configurable reset hour. Free to use. Inputs: InpLimitPct (daily loss limit %), InpResetHour (day reset, server time), colors, font size. Attach to any chart reads account equity live.",
+  "author": "Sandrine Claudine Laurain",
+  "author_url": "https://www.mql5.com/en/users/sandrinelaurain",
+  "published": "2026-10-11T15:20Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78274",
+  "files": [
+    "/en/code/download/78274/DailyPnLPct.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78274-daily-pnl-percentage-overlay-prop-firm-daily-loss-limit",
+  "saved_files": [
+    "DailyPnLPct.mq5"
+  ]
+}

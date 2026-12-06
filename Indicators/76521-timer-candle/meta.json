@@ -1,0 +1,18 @@
+{
+  "id": "76521",
+  "title": "Timer Candle",
+  "short_description": "simple coundown timer",
+  "author": "Anh Hoang Nguyen",
+  "author_url": "https://www.mql5.com/en/users/hoangnguyen1904",
+  "published": "2026-08-24T08:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76521",
+  "files": [
+    "/en/code/download/76521/time_CD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76521-timer-candle",
+  "saved_files": [
+    "time_CD.mq5"
+  ]
+}

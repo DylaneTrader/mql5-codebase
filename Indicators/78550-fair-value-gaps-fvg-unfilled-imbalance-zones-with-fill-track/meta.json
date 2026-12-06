@@ -1,0 +1,18 @@
+{
+  "id": "78550",
+  "title": "Fair Value Gaps (FVG) - unfilled imbalance zones with fill tracking and alerts",
+  "short_description": "Draws the fair value gaps (three-candle imbalances) that price has not filled yet, follows how much of each gap is filled and ends the box when it is. Closed candles only, no repaint. Alerts and buffers for EAs.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-10-18T19:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78550",
+  "files": [
+    "/en/code/download/78550/FVGZones.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78550-fair-value-gaps-fvg-unfilled-imbalance-zones-with-fill-track",
+  "saved_files": [
+    "FVGZones.mq5"
+  ]
+}

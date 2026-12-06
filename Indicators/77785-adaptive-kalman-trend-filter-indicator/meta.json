@@ -1,0 +1,19 @@
+{
+  "id": "77785",
+  "title": "Adaptive Kalman Trend Filter Indicator",
+  "short_description": "The Adaptive Kalman Trend Filter smooths price fluctuations to highlight the underlying market trend, adapting its responsiveness as market conditions change.",
+  "author": "Syed Jawad Hussain Naqvi",
+  "author_url": "https://www.mql5.com/en/users/alikazim098765",
+  "published": "2026-09-28T12:54Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77785",
+  "files": [
+    "/en/code/download/77785/_Adaptive_Kalman_Trend_Indicator.mq5",
+    "/en/code/download/77785/Screenshot_2026-09-05_185548.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77785-adaptive-kalman-trend-filter-indicator",
+  "saved_files": [
+    "_Adaptive_Kalman_Trend_Indicator.mq5"
+  ]
+}

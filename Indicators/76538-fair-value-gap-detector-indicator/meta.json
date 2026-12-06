@@ -1,0 +1,19 @@
+{
+  "id": "76538",
+  "title": "Fair Value Gap Detector Indicator",
+  "short_description": "Detects 3-candle Fair Value Gaps (price imbalances) and draws them as boxes that extend live until price trades back through the gap. Detection runs only on fully closed bars, so gaps never flicker in and out as the current candle forms.",
+  "author": "Olamide Daniel Adebayo",
+  "author_url": "https://www.mql5.com/en/users/stridz_z",
+  "published": "2026-08-24T21:51Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76538",
+  "files": [
+    "/en/code/download/76538/FairValueGapDetector.mq5",
+    "/en/code/download/76538/FVG_screenshot.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76538-fair-value-gap-detector-indicator",
+  "saved_files": [
+    "FairValueGapDetector.mq5"
+  ]
+}

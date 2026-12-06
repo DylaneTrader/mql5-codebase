@@ -1,0 +1,18 @@
+{
+  "id": "77959",
+  "title": "ATR Candle Strength",
+  "short_description": "Shades the chart background by volatility regime (Compression, Normal, Expansion) based on the percentile rank of the current ATR. Shows the current regime on the chart, alerts on regime changes and exposes buffers for Expert Advisors.",
+  "author": "Osazee Asikhemhen",
+  "author_url": "https://www.mql5.com/en/users/45266274",
+  "published": "2026-10-03T08:07Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77959",
+  "files": [
+    "/en/code/download/77959/CandleStrengthATR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77959-atr-candle-strength",
+  "saved_files": [
+    "CandleStrengthATR.mq5"
+  ]
+}

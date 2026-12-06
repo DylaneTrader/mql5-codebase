@@ -1,0 +1,24 @@
+{
+  "id": "79764",
+  "title": "Building a Confluence Signal Engine in MQL5: Leading Triggers, Confirmation Filters and a Live Dashboard",
+  "short_description": "Free source code included: a DST-aware Market Sessions + PVSRA vector-candle indicator, 5 preset files and a printable confluence cheat sheet.",
+  "author": "Shipra Gupta",
+  "author_url": "https://www.mql5.com/en/users/sgupta30",
+  "published": "2026-11-18T15:24Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79764",
+  "files": [
+    "/en/code/download/79764/ConfluenceForge_Cloud_Breaker.set",
+    "/en/code/download/79764/ConfluenceForge_Kernel_Scalper.set",
+    "/en/code/download/79764/ConfluenceForge_Mean_Revert.set",
+    "/en/code/download/79764/ConfluenceForge_Squeeze_Hunter.set",
+    "/en/code/download/79764/ConfluenceForge_Trend_Rider.set",
+    "/en/code/download/79764/ConfluenceForge_Cheat_Sheet.png",
+    "/en/code/download/79764/ConfluenceForge_Pro.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79764-building-a-confluence-signal-engine-in-mql5-leading-triggers",
+  "saved_files": [
+    "ConfluenceForge_Pro.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "78506",
+  "title": "MTF Trend Context - Vian",
+  "short_description": "A compact MetaTrader 5 indicator that classifies five selected timeframes as Bullish, Bearish, Neutral, or N/A using price and EMA alignment, then summarizes whether the timeframes are aligned or mixed. This is a market-context indicator, not a standalone trading signal",
+  "author": "The Vinh Nguyen",
+  "author_url": "https://www.mql5.com/en/users/meinavia",
+  "published": "2026-10-17T13:35Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78506",
+  "files": [
+    "/en/code/download/78506/MTF_Trend_Context_Vian.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78506-mtf-trend-context-vian",
+  "saved_files": [
+    "MTF_Trend_Context_Vian.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79609",
+  "title": "Account Information Panel with Daily P/L and Equity Drawdown",
+  "short_description": "Shows balance, equity, margin, margin level, floating P/L, today's closed P/L and the drawdown from the equity peak in a small panel on the chart.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-11-16T08:13Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79609",
+  "files": [
+    "/en/code/download/79609/FXEA_Account_Panel.mq5",
+    "/en/code/download/79609/account_panel.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79609-account-information-panel-with-daily-p-l-and-equity-drawdown",
+  "saved_files": [
+    "FXEA_Account_Panel.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79575",
+  "title": "Break of Structure (BOS) and Change of Character (CHoCH) Labels",
+  "short_description": "Detects swing highs and lows and labels every break of market structure: BOS (Break of Structure) when the trend continues and CHoCH (Change of Character) when the trend reverses.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-15T14:18Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79575",
+  "files": [
+    "/en/code/download/79575/BosChochLabels.mq5",
+    "/en/code/download/79575/BosChochLabels_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79575-break-of-structure-bos-and-change-of-character-choch-labels",
+  "saved_files": [
+    "BosChochLabels.mq5"
+  ]
+}

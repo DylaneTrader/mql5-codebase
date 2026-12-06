@@ -1,0 +1,18 @@
+{
+  "id": "79671",
+  "title": "Spread and Tick Velocity Monitor",
+  "short_description": "Lightweight real-time HUD for MetaTrader 5 that monitors live spread (points and pips), session Min/Avg/Max spread, and tick arrival velocity (ticks/sec and ticks/min) with automatic market regime classification.",
+  "author": "Gerardo Lopez Martinez",
+  "author_url": "https://www.mql5.com/en/users/glminversiones",
+  "published": "2026-11-16T18:32Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79671",
+  "files": [
+    "/en/code/download/79671/VQ_Spread_Tick_Velocity_Monitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79671-spread-and-tick-velocity-monitor",
+  "saved_files": [
+    "VQ_Spread_Tick_Velocity_Monitor.mq5"
+  ]
+}

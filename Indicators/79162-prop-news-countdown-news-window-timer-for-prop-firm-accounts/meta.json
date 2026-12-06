@@ -1,0 +1,18 @@
+{
+  "id": "79162",
+  "title": "Prop News Countdown - news window timer for prop firm accounts",
+  "short_description": "Countdown to the next high-impact news from the MT5 economic calendar, with a red NEWS WINDOW warning for prop-firm news rules. Display and alerts only - it never trades.",
+  "author": "Manit Chin",
+  "author_url": "https://www.mql5.com/en/users/manuay.17",
+  "published": "2026-11-04T14:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79162",
+  "files": [
+    "/en/code/download/79162/PropNewsCountdown.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79162-prop-news-countdown-news-window-timer-for-prop-firm-accounts",
+  "saved_files": [
+    "PropNewsCountdown.mq5"
+  ]
+}

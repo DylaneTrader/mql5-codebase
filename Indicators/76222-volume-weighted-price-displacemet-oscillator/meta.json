@@ -1,0 +1,18 @@
+{
+  "id": "76222",
+  "title": "Volume-Weighted Price Displacemet Oscillator",
+  "short_description": "Plots a volume-weighted, volatility-normalized oscillator that flags impulse and exhaustion conditions as price stretches away from its rolling VWAP",
+  "author": "Sanmi Samuel Ojo",
+  "author_url": "https://www.mql5.com/en/users/sanmisam",
+  "published": "2026-08-17T13:20Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76222",
+  "files": [
+    "/en/code/download/76222/VWPDO.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76222-volume-weighted-price-displacemet-oscillator",
+  "saved_files": [
+    "VWPDO.mq5"
+  ]
+}

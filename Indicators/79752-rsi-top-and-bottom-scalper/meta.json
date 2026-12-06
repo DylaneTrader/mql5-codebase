@@ -1,0 +1,18 @@
+{
+  "id": "79752",
+  "title": "RSI Top and Bottom Scalper",
+  "short_description": "RSI Top and Bottom Scalper is an MT5 indicator designed to identify potential reversal entries using RSI top and bottom retests together with price confirmation",
+  "author": "Derrick Njagi Bundi",
+  "author_url": "https://www.mql5.com/en/users/derrick-254",
+  "published": "2026-11-18T10:58Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79752",
+  "files": [
+    "/en/code/download/79752/RSL_TOP_AND_BOTTOM_SCALP_Market_Optimized_v102.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79752-rsi-top-and-bottom-scalper",
+  "saved_files": [
+    "RSL_TOP_AND_BOTTOM_SCALP_Market_Optimized_v102.mq5"
+  ]
+}

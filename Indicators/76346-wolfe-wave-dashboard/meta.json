@@ -1,0 +1,21 @@
+{
+  "id": "76346",
+  "title": "Wolfe Wave Dashboard",
+  "short_description": "Professional MQL5 indicator (separate window) that automatically scans multiple symbols and timeframes, detects the most recent valid Wolfe Wave patterns (bullish/bearish), displays them in an interactive dashboard, and allows one-click chart opening with full pattern drawing.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-08-20T05:53Z",
+  "updated": "2026-10-26T04:09Z",
+  "url": "https://www.mql5.com/en/code/76346",
+  "files": [
+    "/en/code/download/76346/Screenshot_20260819_182937.png",
+    "/en/code/download/76346/Wolfe_Wave_Dashboard_V_1_25.mq5",
+    "/en/code/download/76346/Wolfe_Wave_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76346-wolfe-wave-dashboard",
+  "saved_files": [
+    "Wolfe_Wave_Dashboard_V_1_25.mq5",
+    "Wolfe_Wave_Dashboard.mq5"
+  ]
+}

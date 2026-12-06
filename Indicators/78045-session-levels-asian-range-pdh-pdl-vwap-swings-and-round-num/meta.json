@@ -1,0 +1,19 @@
+{
+  "id": "78045",
+  "title": "Session Levels - Asian range, PDH/PDL, VWAP, swings and round numbers",
+  "short_description": "Session Levels draws the reference levels intraday traders watch most: Asian range, London and New York sessions, previous day and week high/low, daily VWAP, swing points and round numbers. Hover any level to read what it is and why it matters. Optional alerts when price breaks the Asian range or the previous day high/low.",
+  "author": "Marco Casadidio",
+  "author_url": "https://www.mql5.com/en/users/marco.casadidio",
+  "published": "2026-10-06T20:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78045",
+  "files": [
+    "/en/code/download/78045/session_levels_full.png",
+    "/en/code/download/78045/SessionLevels.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78045-session-levels-asian-range-pdh-pdl-vwap-swings-and-round-num",
+  "saved_files": [
+    "SessionLevels.mq5"
+  ]
+}

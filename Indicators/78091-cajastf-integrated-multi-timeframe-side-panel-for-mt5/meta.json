@@ -1,0 +1,18 @@
+{
+  "id": "78091",
+  "title": "CajasTF – Integrated Multi-Timeframe Side Panel for MT5",
+  "short_description": "Real-time multi-timeframe side panel mini-chart with smart color matching, independent price scale, and candle countdown timer.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-10-06T12:34Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78091",
+  "files": [
+    "/en/code/download/78091/CajasTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78091-cajastf-integrated-multi-timeframe-side-panel-for-mt5",
+  "saved_files": [
+    "CajasTF.mq5"
+  ]
+}

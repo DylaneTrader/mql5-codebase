@@ -1,0 +1,18 @@
+{
+  "id": "77686",
+  "title": "CME Gap Tracker for Gold and Bitcoin: Open Gaps, Fill Rate and a Fade-Trade Test",
+  "short_description": "Finds the weekend CME gap on gold and on 24/7 Bitcoin charts, keeps every unfilled gap on the chart until price returns to it, and shows how often gaps filled, how fast, how far price ran first, and what fading them would have made. Non-repainting, with buffers for an Expert Advisor.",
+  "author": "Ali Akbar",
+  "author_url": "https://www.mql5.com/en/users/ranaali878",
+  "published": "2026-09-24T22:02Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77686",
+  "files": [
+    "/en/code/download/77686/CMEGapTracker.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77686-cme-gap-tracker-for-gold-and-bitcoin-open-gaps-fill-rate-and",
+  "saved_files": [
+    "CMEGapTracker.mq5"
+  ]
+}

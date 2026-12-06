@@ -1,0 +1,19 @@
+{
+  "id": "78030",
+  "title": "Extrapolator",
+  "short_description": "Extrapolator fits a sum of sinusoidal harmonics to the recent price history and extends the fitted curve to the right of the last bar as a forecast.The forecast is a mathematical extrapolation of past cyclical behaviour, not a guarantee of future price movement. The last part of the line is redrawn while the current model bar is forming, and the fitted curve changes with each refit.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-10-04T14:00Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78030",
+  "files": [
+    "/en/code/download/78030/Extrapolator.mq5",
+    "/en/code/download/78030/Screenshot_From_2026-10-04_16-32-06.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78030-extrapolator",
+  "saved_files": [
+    "Extrapolator.mq5"
+  ]
+}

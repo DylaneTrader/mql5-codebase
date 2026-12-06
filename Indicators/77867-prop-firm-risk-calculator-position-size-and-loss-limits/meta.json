@@ -1,0 +1,18 @@
+{
+  "id": "77867",
+  "title": "Prop Firm Risk Calculator - Position Size and Loss Limits",
+  "short_description": "Calculates position size and daily / max loss limits for prop firm accounts and shows them in a panel on the chart.",
+  "author": "Amedeo Nustriani",
+  "author_url": "https://www.mql5.com/en/users/ame1983",
+  "published": "2026-10-01T17:18Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77867",
+  "files": [
+    "/en/code/download/77867/PropFirmRiskCalculator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77867-prop-firm-risk-calculator-position-size-and-loss-limits",
+  "saved_files": [
+    "PropFirmRiskCalculator.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "79160",
+  "title": "TradingView Style Chart Drag and Zoom for MT5",
+  "short_description": "Drag the MetaTrader 5 chart freely in any direction and stretch the price and time scales with the mouse, the way TradingView does it. One click on ON/OFF returns the normal chart. A small indicator that draws nothing, never trades and works next to any Expert Advisor.",
+  "author": "Sandro Begashvili",
+  "author_url": "https://www.mql5.com/en/users/sandrobegashvil",
+  "published": "2026-11-04T13:36Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79160",
+  "files": [
+    "/en/code/download/79160/TradingView_Chart_Navigation.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79160-tradingview-style-chart-drag-and-zoom-for-mt5",
+  "saved_files": [
+    "TradingView_Chart_Navigation.mq5"
+  ]
+}

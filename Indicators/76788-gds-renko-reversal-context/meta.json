@@ -1,0 +1,18 @@
+{
+  "id": "76788",
+  "title": "GDS Renko Reversal Context",
+  "short_description": "A simple MT5 indicator that shows the current fixed-size Renko run and the exact price level required to confirm a classic two-brick reversal.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-08-31T16:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76788",
+  "files": [
+    "/en/code/download/76788/GDS_Renko_Reversal_Context.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76788-gds-renko-reversal-context",
+  "saved_files": [
+    "GDS_Renko_Reversal_Context.mq5"
+  ]
+}

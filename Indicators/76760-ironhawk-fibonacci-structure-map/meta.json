@@ -1,0 +1,18 @@
+{
+  "id": "76760",
+  "title": "IronHawk Fibonacci Structure Map",
+  "short_description": "Free MT5 indicator that automatically maps Fibonacci levels across multiple timeframes and highlights confluence zones, market structure, premium/discount areas and key price reactions.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-08-31T00:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76760",
+  "files": [
+    "/en/code/download/76760/IronHawk_Fibonacci_Structure_Map.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76760-ironhawk-fibonacci-structure-map",
+  "saved_files": [
+    "IronHawk_Fibonacci_Structure_Map.mq5"
+  ]
+}

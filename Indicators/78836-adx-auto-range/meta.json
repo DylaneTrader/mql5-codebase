@@ -1,0 +1,18 @@
+{
+  "id": "78836",
+  "title": "ADX Auto Range",
+  "short_description": "Range boxes that are drawn when market trend strength weakens",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2026-10-25T23:00Z",
+  "updated": "2026-10-26T12:17Z",
+  "url": "https://www.mql5.com/en/code/78836",
+  "files": [
+    "/en/code/download/78836/ADX_Auto_Range.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78836-adx-auto-range",
+  "saved_files": [
+    "ADX_Auto_Range.mq5"
+  ]
+}

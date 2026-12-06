@@ -1,0 +1,18 @@
+{
+  "id": "79214",
+  "title": "JAFX Advanced SMC (Smart Money Concepts)",
+  "short_description": "An all-in-one Smart Money Concepts (SMC) indicator that automatically identifies Swing & Internal Market Structure (BOS/CHoCH), Order Blocks, Premium/Discount zones, and Equal Highs/Lows. It features a real-time multi-timeframe bias dashboard to help traders make informed decisions.",
+  "author": "Jony Islam",
+  "author_url": "https://www.mql5.com/en/users/mk10my",
+  "published": "2026-11-06T03:06Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79214",
+  "files": [
+    "/en/code/download/79214/JAFX_Advanced_SMC.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79214-jafx-advanced-smc-smart-money-concepts",
+  "saved_files": [
+    "JAFX_Advanced_SMC.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "77161",
+  "title": "Range compression percentile",
+  "short_description": "Ranks the current period's range-so-far against the full historical distribution of past ranges a true percentile, not just a comparison to the average like ADR% and flags statistical compression or expansion on a compact live panel with a percentile gauge.",
+  "author": "Adesewa Tolulope Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adewumi01",
+  "published": "2026-09-09T17:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77161",
+  "files": [
+    "/en/code/download/77161/RangeCompressionPercentile.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77161-range-compression-percentile",
+  "saved_files": [
+    "RangeCompressionPercentile.mq5"
+  ]
+}

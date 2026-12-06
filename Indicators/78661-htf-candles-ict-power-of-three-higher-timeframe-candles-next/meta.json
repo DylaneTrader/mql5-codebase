@@ -1,0 +1,18 @@
+{
+  "id": "78661",
+  "title": "HTF Candles (ICT Power of Three) - higher timeframe candles next to your chart",
+  "short_description": "Draws the last candles of one or two higher timeframes (auto: M15 -> H4 + D1, H1 -> D1 + W1) next to your chart at real prices, with a countdown, lines to the live candle's open, high and low, alerts and EA buffers.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-10-21T14:02Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78661",
+  "files": [
+    "/en/code/download/78661/HTFCandles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78661-htf-candles-ict-power-of-three-higher-timeframe-candles-next",
+  "saved_files": [
+    "HTFCandles.mq5"
+  ]
+}

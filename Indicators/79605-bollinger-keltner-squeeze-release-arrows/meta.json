@@ -1,0 +1,19 @@
+{
+  "id": "79605",
+  "title": "Bollinger Keltner Squeeze Release Arrows",
+  "short_description": "Shows Bollinger bands and a Keltner channel on the chart, marks bars where the bands are inside the channel and draws an arrow when that squeeze ends.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-11-16T01:54Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79605",
+  "files": [
+    "/en/code/download/79605/FXEA_Volatility_Squeeze.mq5",
+    "/en/code/download/79605/volatility_squeeze.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79605-bollinger-keltner-squeeze-release-arrows",
+  "saved_files": [
+    "FXEA_Volatility_Squeeze.mq5"
+  ]
+}

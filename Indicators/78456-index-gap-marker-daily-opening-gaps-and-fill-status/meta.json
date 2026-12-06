@@ -1,0 +1,19 @@
+{
+  "id": "78456",
+  "title": "Index Gap Marker – daily opening gaps and fill status",
+  "short_description": "Shows the daily opening gaps for stock indices and indicates whether each one has been filled.",
+  "author": "Valerio Sgro'",
+  "author_url": "https://www.mql5.com/en/users/fratomo69",
+  "published": "2026-11-15T13:47Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78456",
+  "files": [
+    "/en/code/download/78456/screenshot_750x500.png",
+    "/en/code/download/78456/IndexGapMarker.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78456-index-gap-marker-daily-opening-gaps-and-fill-status",
+  "saved_files": [
+    "IndexGapMarker.mq5"
+  ]
+}

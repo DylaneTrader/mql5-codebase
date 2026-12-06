@@ -1,0 +1,20 @@
+{
+  "id": "77953",
+  "title": "Session Sweep Boxes",
+  "short_description": "Draws Asian, London and New York session range boxes and marks liquidity sweeps: a closed bar that wicks beyond a completed session's high or low and closes back inside. Non-repainting arrows, extended session levels, alerts and iCustom-ready buffers.",
+  "author": "Osazee Asikhemhen",
+  "author_url": "https://www.mql5.com/en/users/45266274",
+  "published": "2026-10-03T07:26Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77953",
+  "files": [
+    "/en/code/download/77953/SessionSweepBoxes.mq5",
+    "/en/code/download/77953/session_sweep_boxes_eurusd_m30.png",
+    "/en/code/download/77953/Screenshot_2026-10-03_at_08_13_54.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77953-session-sweep-boxes",
+  "saved_files": [
+    "SessionSweepBoxes.mq5"
+  ]
+}

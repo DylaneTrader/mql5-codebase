@@ -1,0 +1,19 @@
+{
+  "id": "76715",
+  "title": "Market Session Separator Indicator",
+  "short_description": "Marks the start/end of up to three trading sessions (Asian, London, New York, or any custom windows) with vertical separators and/or shaded background boxes, repeated daily across a rolling recent window. Purely visual no calculations, no signals, just clean session boundaries.",
+  "author": "Olamide Daniel Adebayo",
+  "author_url": "https://www.mql5.com/en/users/stridz_z",
+  "published": "2026-08-30T00:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76715",
+  "files": [
+    "/en/code/download/76715/MarketSessionSeparator_q1f.mq5",
+    "/en/code/download/76715/SessionSeparator_screenshot.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76715-market-session-separator-indicator",
+  "saved_files": [
+    "MarketSessionSeparator_q1f.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79187",
+  "title": "High precision tick spread monitor with real time Max and Avg curves for MT4 and MT5.",
+  "short_description": "Real-time tick spread monitor that plots Maximum and Average spread curves per bar with points/pips display and local CSV persistence.",
+  "author": "chen guang",
+  "author_url": "https://www.mql5.com/en/users/pckr",
+  "published": "2026-11-05T01:06Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79187",
+  "files": [
+    "/en/code/download/79187/SpreadMonitor.mq5",
+    "/en/code/download/79187/SpreadMonitor.mq4"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79187-high-precision-tick-spread-monitor-with-real-time-max-and-av",
+  "saved_files": [
+    "SpreadMonitor.mq5"
+  ]
+}

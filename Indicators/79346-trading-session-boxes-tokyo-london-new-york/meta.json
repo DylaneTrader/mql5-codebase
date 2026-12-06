@@ -1,0 +1,18 @@
+{
+  "id": "79346",
+  "title": "Trading Session Boxes: Tokyo, London, New York",
+  "short_description": "Draws the Tokyo, London and New York sessions of the last few days as boxes from each session's high to its low, with the high and low printed on the chart. Session hours are set in server time.",
+  "author": "Dragos Mihai Ofrim",
+  "author_url": "https://www.mql5.com/en/users/dragos27",
+  "published": "2026-11-09T12:52Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79346",
+  "files": [
+    "/en/code/download/79346/SessionBoxes.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79346-trading-session-boxes-tokyo-london-new-york",
+  "saved_files": [
+    "SessionBoxes.mq5"
+  ]
+}

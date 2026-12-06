@@ -1,0 +1,18 @@
+{
+  "id": "77231",
+  "title": "AIS Average Rank Speed",
+  "short_description": "The indicator shows the average rank-based price velocity",
+  "author": "Aleksej Poljakov",
+  "author_url": "https://www.mql5.com/en/users/aleksej1966",
+  "published": "2026-10-15T11:40Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77231",
+  "files": [
+    "/en/code/download/77231/AIS_Average_rank_speed.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77231-ais-average-rank-speed",
+  "saved_files": [
+    "AIS_Average_rank_speed.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "78601",
+  "title": "Session Range Breakout: Asia, London and New York high/low levels",
+  "short_description": "Session Range Breakout draws the high and low of up to three intraday sessions (Asia, London and New York by default) and extends each level to the right with optional H/L labels and a range rectangle. Session hours, names and colours are configurable in server time. Optional popup, sound and push alerts fire when a bar closes outside a session range. The levels are fixed once the session closes, so the drawing does not repaint. The indicator draws chart objects only and never opens trades.",
+  "author": "Kin Chon Lao",
+  "author_url": "https://www.mql5.com/en/users/232737818",
+  "published": "2026-10-20T05:37Z",
+  "updated": "2026-10-20T05:52Z",
+  "url": "https://www.mql5.com/en/code/78601",
+  "files": [
+    "/en/code/download/78601/SessionRangeBreakout.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78601-session-range-breakout-asia-london-and-new-york-high-low-lev",
+  "saved_files": [
+    "SessionRangeBreakout.mq5"
+  ]
+}

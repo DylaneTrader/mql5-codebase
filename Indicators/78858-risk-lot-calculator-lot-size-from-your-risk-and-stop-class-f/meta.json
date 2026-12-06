@@ -1,0 +1,20 @@
+{
+  "id": "78858",
+  "title": "Risk Lot Calculator - lot size from your risk and stop (class for EAs + chart panel)",
+  "short_description": "Drag the stop-loss line and read the lot size that risks exactly your money or percent. The CRiskSizer class does the same in an EA: lot rounded down, minimum lot never forced, max lot, volume limit, stop level and margin checked.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-10-26T19:22Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78858",
+  "files": [
+    "/en/code/download/78858/RiskLotPanel.mq5",
+    "/en/code/download/78858/RiskSizer.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78858-risk-lot-calculator-lot-size-from-your-risk-and-stop-class-f",
+  "saved_files": [
+    "RiskLotPanel.mq5",
+    "RiskSizer.mqh"
+  ]
+}

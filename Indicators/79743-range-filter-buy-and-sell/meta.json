@@ -1,0 +1,18 @@
+{
+  "id": "79743",
+  "title": "Range Filter Buy and Sell",
+  "short_description": "A faithful MetaTrader 5 port of the TradingView \"Range Filter Buy and Sell 5min\" (DonovanWall / guikroth / tvenn): range filter line, target bands, Buy/Sell arrows and bar colors, no repainting, alerts (popup, sound, push, e-mail) and a signal statistics panel.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-11-18T09:01Z",
+  "updated": "2026-11-18T10:01Z",
+  "url": "https://www.mql5.com/en/code/79743",
+  "files": [
+    "/en/code/download/79743/TV_RangeFilter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79743-range-filter-buy-and-sell",
+  "saved_files": [
+    "TV_RangeFilter.mq5"
+  ]
+}

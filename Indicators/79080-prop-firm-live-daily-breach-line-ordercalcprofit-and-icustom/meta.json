@@ -1,0 +1,19 @@
+{
+  "id": "79080",
+  "title": "Prop Firm Live Daily Breach Line (OrderCalcProfit and iCustom Ready)",
+  "short_description": "Real-time daily drawdown buffer monitor and exact breach price line indicator for prop firm accounts. Features 00:00 server-time deal history reconstruction (including entry commissions), 00:00 HWM snapshot locking, two-stage OrderCalcProfit cross-rate calibration, and iCustom() data buffers for Expert Advisors.",
+  "author": "Nazim Yurtcan",
+  "author_url": "https://www.mql5.com/en/users/nzmyrtcn",
+  "published": "2026-11-02T10:51Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79080",
+  "files": [
+    "/en/code/download/79080/PropFirm_Live_Breach_Line.mq5",
+    "/en/code/download/79080/PropFirm_Live_Breach_Line_750px.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79080-prop-firm-live-daily-breach-line-ordercalcprofit-and-icustom",
+  "saved_files": [
+    "PropFirm_Live_Breach_Line.mq5"
+  ]
+}

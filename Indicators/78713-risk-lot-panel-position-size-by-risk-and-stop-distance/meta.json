@@ -1,0 +1,19 @@
+{
+  "id": "78713",
+  "title": "Risk Lot Panel - position size by risk and stop distance",
+  "short_description": "On-chart panel that calculates the lot size for a given risk (% of balance, % of equity or fixed money) and stop-loss distance, using the broker's tick size and tick value. Works on forex, metals, indices and crypto.",
+  "author": "Jefry Francisco Rodriguez Campos",
+  "author_url": "https://www.mql5.com/en/users/jefryrodriguez",
+  "published": "2026-11-02T04:08Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78713",
+  "files": [
+    "/en/code/download/78713/RiskLotPanel.png",
+    "/en/code/download/78713/RiskLotPanel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78713-risk-lot-panel-position-size-by-risk-and-stop-distance",
+  "saved_files": [
+    "RiskLotPanel.mq5"
+  ]
+}

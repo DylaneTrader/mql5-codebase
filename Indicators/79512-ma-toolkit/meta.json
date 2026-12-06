@@ -1,0 +1,19 @@
+{
+  "id": "79512",
+  "title": "MA Toolkit",
+  "short_description": "MA Toolkit: a compact moving average indicator written from scratch. Choose SMA, EMA or LWMA for a fast and a slow line, see the fast line colored by its slope, and get optional crossover arrows, alerts and an info panel.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-13T15:43Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79512",
+  "files": [
+    "/en/code/download/79512/MA_Toolkit_Fig1.png",
+    "/en/code/download/79512/MA_Toolkit.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79512-ma-toolkit",
+  "saved_files": [
+    "MA_Toolkit.mq5"
+  ]
+}

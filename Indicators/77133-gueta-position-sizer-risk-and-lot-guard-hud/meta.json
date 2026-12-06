@@ -1,0 +1,18 @@
+{
+  "id": "77133",
+  "title": "Gueta Position Sizer: Risk and Lot Guard HUD",
+  "short_description": "Real-time risk calculator and lot size guard HUD for MT5. Computes exact lot sizing based on account balance, target risk %, and dynamic ATR Stop Loss with minimum lot overshoot warning.",
+  "author": "Mahdi Goodarzi",
+  "author_url": "https://www.mql5.com/en/users/guetaquant",
+  "published": "2026-09-08T15:16Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77133",
+  "files": [
+    "/en/code/download/77133/Gueta_Position_Sizer_MT5-1_0.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77133-gueta-position-sizer-risk-and-lot-guard-hud",
+  "saved_files": [
+    "Gueta_Position_Sizer_MT5-1_0.mq5"
+  ]
+}

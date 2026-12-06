@@ -1,0 +1,18 @@
+{
+  "id": "79732",
+  "title": "Risk Lot Panel — drag the stop line, read the lot size for your risk percentage",
+  "short_description": "On-chart position-size calculator. Drag the stop line (and optional target line) and the panel shows lots for your risk %, money at risk and reward:risk. Uses OrderCalcProfit, so it is correct for gold, indices, crypto, FX and any account currency.",
+  "author": "Shipra Gupta",
+  "author_url": "https://www.mql5.com/en/users/sgupta30",
+  "published": "2026-11-18T05:37Z",
+  "updated": "2026-11-18T06:00Z",
+  "url": "https://www.mql5.com/en/code/79732",
+  "files": [
+    "/en/code/download/79732/RiskLotPanel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79732-risk-lot-panel-drag-the-stop-line-read-the-lot-size-for-your",
+  "saved_files": [
+    "RiskLotPanel.mq5"
+  ]
+}

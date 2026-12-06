@@ -1,0 +1,18 @@
+{
+  "id": "79745",
+  "title": "Adaptive SuperTrend K-Means",
+  "short_description": "A faithful MetaTrader 5 port of the open-source TradingView indicator \"Machine Learning Adaptive SuperTrend\" by AlgoAlpha: K-means clusters recent ATR into high, medium and low volatility, and the SuperTrend band uses the centroid of the current cluster. No repainting, alerts, gradient fill and statistics table.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-11-18T09:01Z",
+  "updated": "2026-11-18T10:00Z",
+  "url": "https://www.mql5.com/en/code/79745",
+  "files": [
+    "/en/code/download/79745/Adaptive_SuperTrend_KMeans.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79745-adaptive-supertrend-k-means",
+  "saved_files": [
+    "Adaptive_SuperTrend_KMeans.mq5"
+  ]
+}

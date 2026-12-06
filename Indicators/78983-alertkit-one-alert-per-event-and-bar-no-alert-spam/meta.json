@@ -1,0 +1,20 @@
+{
+  "id": "78983",
+  "title": "AlertKit, one alert per event and bar, no alert spam",
+  "short_description": "A small include class that stops indicator alerts from firing on every tick. One alert per event and bar, silent about history on start, popup, push, email or sound, and an optional log of every decision. Comes with a working range break indicator as an example",
+  "author": "Mykyta Samoiliuk",
+  "author_url": "https://www.mql5.com/en/users/nikita9995",
+  "published": "2026-10-30T10:45Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78983",
+  "files": [
+    "/en/code/download/78983/RangeBreakAlert.mq5",
+    "/en/code/download/78983/AlertKit.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78983-alertkit-one-alert-per-event-and-bar-no-alert-spam",
+  "saved_files": [
+    "RangeBreakAlert.mq5",
+    "AlertKit.mqh"
+  ]
+}

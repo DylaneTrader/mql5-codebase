@@ -1,0 +1,19 @@
+{
+  "id": "79287",
+  "title": "G7 Institutional SMC Radar and AI Dashboard",
+  "short_description": "A premium, on-chart analytical dashboard that automatically scans for ICT Order Blocks, Fair Value Gaps (FVG), and calculates real-time AI confluence scores for Smart Money traders.",
+  "author": "Sophea Khin",
+  "author_url": "https://www.mql5.com/en/users/khinsophea",
+  "published": "2026-11-08T01:50Z",
+  "updated": "2026-11-20T07:08Z",
+  "url": "https://www.mql5.com/en/code/79287",
+  "files": [
+    "/en/code/download/79287/Screenshot_2026-11-08_080846.png",
+    "/en/code/download/79287/G7_Indicato7.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79287-g7-institutional-smc-radar-and-ai-dashboard",
+  "saved_files": [
+    "G7_Indicato7.mq5"
+  ]
+}

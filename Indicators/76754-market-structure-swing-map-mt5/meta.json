@@ -1,0 +1,19 @@
+{
+  "id": "76754",
+  "title": "Market Structure Swing Map MT5",
+  "short_description": "A clear MT5 market structure indicator that labels confirmed HH, HL, LH and LL swings directly on the chart.",
+  "author": "Waseem Shahrukh",
+  "author_url": "https://www.mql5.com/en/users/shahrukhktk",
+  "published": "2026-09-01T11:19Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76754",
+  "files": [
+    "/en/code/download/76754/Market_Structure_Swing_Map_MT5.mq5",
+    "/en/code/download/76754/Market_Structure_Swing_Map_MT5.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76754-market-structure-swing-map-mt5",
+  "saved_files": [
+    "Market_Structure_Swing_Map_MT5.mq5"
+  ]
+}

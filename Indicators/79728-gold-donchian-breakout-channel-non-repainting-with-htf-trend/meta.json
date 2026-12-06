@@ -1,0 +1,18 @@
+{
+  "id": "79728",
+  "title": "Gold Donchian Breakout Channel (non-repainting, with HTF trend filter)",
+  "short_description": "Donchian channel of the N bars before each bar, midline and confirmed breakout arrows that never repaint. Optional D1 EMA-slope filter shows only breakouts in the higher-timeframe trend. Alerts and push. Any symbol.",
+  "author": "Shipra Gupta",
+  "author_url": "https://www.mql5.com/en/users/sgupta30",
+  "published": "2026-11-18T05:32Z",
+  "updated": "2026-11-18T05:54Z",
+  "url": "https://www.mql5.com/en/code/79728",
+  "files": [
+    "/en/code/download/79728/GoldDonchianChannel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79728-gold-donchian-breakout-channel-non-repainting-with-htf-trend",
+  "saved_files": [
+    "GoldDonchianChannel.mq5"
+  ]
+}

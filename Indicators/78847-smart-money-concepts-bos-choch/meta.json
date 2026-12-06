@@ -1,0 +1,18 @@
+{
+  "id": "78847",
+  "title": "Smart Money Concepts BOS CHoCH",
+  "short_description": "Market structure indicator for Gold (XAUUSD), EURUSD and any symbol: swing highs and lows with HH HL LH LL labels, BOS and CHoCH drawn on closed candles, alerts and 4 buffers for EAs. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-10-26T13:38Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78847",
+  "files": [
+    "/en/code/download/78847/Smart_Money_Concepts_BOS_CHoCH.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78847-smart-money-concepts-bos-choch",
+  "saved_files": [
+    "Smart_Money_Concepts_BOS_CHoCH.mq5"
+  ]
+}

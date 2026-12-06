@@ -1,0 +1,18 @@
+{
+  "id": "76637",
+  "title": "Market Structure Entry Model",
+  "short_description": "Market Structure Shift (CHoCH) Bullish Setup (CHoCH ): Price breaks above the previous confirmed Lower High (LH), signaling a trend reversal from bearish to bullish. Bearish Setup (CHoCH ): Price breaks below the previous confirmed Higher Low (HL), signaling a trend reversal from bullish to bearish.",
+  "author": "Asma Batool",
+  "author_url": "https://www.mql5.com/en/users/asma381",
+  "published": "2026-08-27T17:33Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76637",
+  "files": [
+    "/en/code/download/76637/Human_Level_Structure_Engine.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76637-market-structure-entry-model",
+  "saved_files": [
+    "Human_Level_Structure_Engine.mq5"
+  ]
+}

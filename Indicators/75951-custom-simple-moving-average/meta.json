@@ -1,0 +1,18 @@
+{
+  "id": "75951",
+  "title": "Custom Simple Moving Average",
+  "short_description": "A two-stage adaptive moving average (base average + secondary smoothing) that colors itself by slope and marks price/average crossovers with arrows.",
+  "author": "Adedayo David Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adedayogbadebo2004",
+  "published": "2026-08-15T13:27Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75951",
+  "files": [
+    "/en/code/download/75951/Custom_Simple_Moving_Average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75951-custom-simple-moving-average",
+  "saved_files": [
+    "Custom_Simple_Moving_Average.mq5"
+  ]
+}

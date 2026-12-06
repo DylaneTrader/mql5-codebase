@@ -1,0 +1,18 @@
+{
+  "id": "79109",
+  "title": "Trend Regime Indicator",
+  "short_description": "Trending up, trending down or ranging: a verdict for every bar, and how long it has held. Each stretch of one regime is boxed on the price chart, ADX columns below show how strong it is, and a one-line panel gives the regime, its age and the ADX. Values for Expert Advisors and an alert on closed bars.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-11-02T20:56Z",
+  "updated": "2026-11-05T23:21Z",
+  "url": "https://www.mql5.com/en/code/79109",
+  "files": [
+    "/en/code/download/79109/TrendRegimeIndicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79109-trend-regime-indicator",
+  "saved_files": [
+    "TrendRegimeIndicator.mq5"
+  ]
+}

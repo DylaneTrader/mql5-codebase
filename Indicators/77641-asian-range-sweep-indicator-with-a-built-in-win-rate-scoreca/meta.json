@@ -1,0 +1,18 @@
+{
+  "id": "77641",
+  "title": "Asian Range Sweep Indicator with a Built-In Win Rate Scorecard",
+  "short_description": "Marks the Asian session range, signals when London or New York sweeps one side of it and reverses, and keeps a scorecard of how every past signal ended in R, spread included. Non-repainting, with buffers ready for an Expert Advisor.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-23T21:17Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77641",
+  "files": [
+    "/en/code/download/77641/AsianSweepScorecard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77641-asian-range-sweep-indicator-with-a-built-in-win-rate-scoreca",
+  "saved_files": [
+    "AsianSweepScorecard.mq5"
+  ]
+}

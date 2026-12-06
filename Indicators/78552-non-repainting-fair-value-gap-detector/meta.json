@@ -1,0 +1,18 @@
+{
+  "id": "78552",
+  "title": "Non-Repainting Fair Value Gap Detector",
+  "short_description": "Non-repainting three-bar Fair Value Gap detector for MetaTrader 5. Closed-bar detection, the 50% Consequent Encroachment level, mitigation as an explicit state machine, incremental scanning, and a built-in self-audit that re-checks the stored gap levels against the closed-bar series on attach. Pure native MQL5, no DLLs, no external dependencies.",
+  "author": "Jevon Naldo Yoshield",
+  "author_url": "https://www.mql5.com/en/users/chimaster",
+  "published": "2026-10-20T13:51Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78552",
+  "files": [
+    "/en/code/download/78552/CFVGClosedBarEngine.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78552-non-repainting-fair-value-gap-detector",
+  "saved_files": [
+    "CFVGClosedBarEngine.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "77246",
+  "title": "GDS Renko Brick Statistics",
+  "short_description": "GDS Renko Brick Statistics is a compact educational indicator for MetaTrader 5 that builds classic fixed-size Renko internally from BID ticks and summarizes the behavior of the most recent completed Renko bricks.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-09-11T12:08Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77246",
+  "files": [
+    "/en/code/download/77246/GDS_Renko_Brick_Statistics_v0_10.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77246-gds-renko-brick-statistics",
+  "saved_files": [
+    "GDS_Renko_Brick_Statistics_v0_10.mq5"
+  ]
+}

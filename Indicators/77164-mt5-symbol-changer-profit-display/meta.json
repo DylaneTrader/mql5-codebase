@@ -1,0 +1,19 @@
+{
+  "id": "77164",
+  "title": "MT5 Symbol Changer Profit Display",
+  "short_description": "EMTOrdersUtility is a Real-Time Trade Monitor & Symbol Changer Utility designed for active traders who demand Real-Time visibility into their open positions across multiple financial instruments.",
+  "author": "Urayayi Kwinika",
+  "author_url": "https://www.mql5.com/en/users/ukwinika",
+  "published": "2026-09-09T18:03Z",
+  "updated": "2026-10-07T11:16Z",
+  "url": "https://www.mql5.com/en/code/77164",
+  "files": [
+    "/en/code/download/77164/EMTOrdersUtility_v2_3.mq5",
+    "/en/code/download/77164/EMTOrdersUtility_v2_3.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77164-mt5-symbol-changer-profit-display",
+  "saved_files": [
+    "EMTOrdersUtility_v2_3.mq5"
+  ]
+}

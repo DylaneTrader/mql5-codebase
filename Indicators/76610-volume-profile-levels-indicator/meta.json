@@ -1,0 +1,19 @@
+{
+  "id": "76610",
+  "title": "Volume Profile Levels Indicator",
+  "short_description": "Builds a horizontal volume histogram over a recent lookback window and marks the Point of Control and Value Area using the standard TPO/volume value-area expansion algorithm not just POC ± a fixed offset. Refreshed once per new bar, drawn as a sidebar next to price.",
+  "author": "Olamide Daniel Adebayo",
+  "author_url": "https://www.mql5.com/en/users/stridz_z",
+  "published": "2026-08-26T20:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76610",
+  "files": [
+    "/en/code/download/76610/VolumeProfile_screenshot.png",
+    "/en/code/download/76610/VolumeProfileLevels.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76610-volume-profile-levels-indicator",
+  "saved_files": [
+    "VolumeProfileLevels.mq5"
+  ]
+}

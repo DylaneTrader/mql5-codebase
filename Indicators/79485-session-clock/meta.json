@@ -1,0 +1,20 @@
+{
+  "id": "79485",
+  "title": "Session Clock",
+  "short_description": "An animated 24-hour dial of the Sydney, Tokyo, London and New York sessions with automatic daylight saving time, a countdown to the close of the current candle, and live spread and day range. The panel collapses into a bar and can be dragged on the chart.",
+  "author": "Gabriele Volpato",
+  "author_url": "https://www.mql5.com/en/users/noryzen64",
+  "published": "2026-11-12T22:12Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79485",
+  "files": [
+    "/en/code/download/79485/SessionClock.mq5",
+    "/en/code/download/79485/session_clock.png",
+    "/en/code/download/79485/session_clock.gif"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79485-session-clock",
+  "saved_files": [
+    "SessionClock.mq5"
+  ]
+}

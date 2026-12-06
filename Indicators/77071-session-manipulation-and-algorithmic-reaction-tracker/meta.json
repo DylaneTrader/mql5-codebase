@@ -1,0 +1,18 @@
+{
+  "id": "77071",
+  "title": "Session Manipulation and Algorithmic Reaction Tracker",
+  "short_description": "Closed-bar ICT/SMC session-liquidity scanner for three symbols, with confirmed MSS, FVG retests, risk/reward projections and optional macro context.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-07T22:56Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77071",
+  "files": [
+    "/en/code/download/77071/SMART_Session_Manipulation.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77071-session-manipulation-and-algorithmic-reaction-tracker",
+  "saved_files": [
+    "SMART_Session_Manipulation.mq5"
+  ]
+}

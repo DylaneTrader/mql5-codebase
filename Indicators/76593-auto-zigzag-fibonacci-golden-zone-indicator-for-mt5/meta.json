@@ -1,0 +1,19 @@
+{
+  "id": "76593",
+  "title": "Auto ZigZag Fibonacci Golden Zone Indicator For MT5",
+  "short_description": "The Auto ZigZag Fibonacci Golden Zone indicator automatically detects the latest swing high and low, draws key Fibonacci retracement levels (50%, 61.8%, 78.6%), and highlights the Golden Zone between 61.8% and 78.6% as an optimal pullback entry area. The indicator includes a real-time dashboard, optional buy/sell signals, and full color customization. Works on all symbols and timeframes. Always test on a demo account before live trading.",
+  "author": "Le Uyen Phuong Nguyen",
+  "author_url": "https://www.mql5.com/en/users/tiffanykpg",
+  "published": "2026-08-27T14:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76593",
+  "files": [
+    "/en/code/download/76593/Auto_ZigZag_Fibonacci_Golden_Zone.mq5",
+    "/en/code/download/76593/The_Fibonacci_levels.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76593-auto-zigzag-fibonacci-golden-zone-indicator-for-mt5",
+  "saved_files": [
+    "Auto_ZigZag_Fibonacci_Golden_Zone.mq5"
+  ]
+}

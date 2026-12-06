@@ -1,0 +1,19 @@
+{
+  "id": "79238",
+  "title": "Risk and Stop-Loss Calculator",
+  "short_description": "When I first started scalping, I had a problem: during periods of high volatility, it sometimes took too long to calculate exactly 1%, and Id end up setting an incorrect stop-loss or using a position size that was too low or too high. But with this calculator, I can do it much fasterI just have to drag a line to the stop-loss zone, and it automatically calculates the position size I should use for my 1%. I hope you find it very useful!",
+  "author": "Ismael Santiago Robles Serpa",
+  "author_url": "https://www.mql5.com/en/users/ispatialresourc",
+  "published": "2026-11-06T17:14Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79238",
+  "files": [
+    "/en/code/download/79238/US30M2.png",
+    "/en/code/download/79238/RiskLotCalculator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79238-risk-and-stop-loss-calculator",
+  "saved_files": [
+    "RiskLotCalculator.mq5"
+  ]
+}

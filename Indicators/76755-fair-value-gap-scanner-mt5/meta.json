@@ -1,0 +1,19 @@
+{
+  "id": "76755",
+  "title": "Fair Value Gap Scanner MT5",
+  "short_description": "An MT5 fair value gap scanner that marks bullish and bearish imbalances and tracks when each zone is filled.",
+  "author": "Waseem Shahrukh",
+  "author_url": "https://www.mql5.com/en/users/shahrukhktk",
+  "published": "2026-09-01T13:20Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76755",
+  "files": [
+    "/en/code/download/76755/Fair_Value_Gap_Scanner_MT5.mq5",
+    "/en/code/download/76755/Fair_Value_Gap_Scanner_MT5.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76755-fair-value-gap-scanner-mt5",
+  "saved_files": [
+    "Fair_Value_Gap_Scanner_MT5.mq5"
+  ]
+}

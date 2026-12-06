@@ -1,0 +1,19 @@
+{
+  "id": "79594",
+  "title": "Equivalence Checker: Regression Testing for MQL5 Indicators",
+  "short_description": "A regression-test harness for indicator code. It compares an incremental, tick-by-tick calculation (the way OnCalculate runs live) with an independent from-scratch reference on a fixed dataset, flags every deviation, and prints a regression digest you can compare between versions of your code.",
+  "author": "Victor Oluwasomidotun Akindipe",
+  "author_url": "https://www.mql5.com/en/users/theredeemed16",
+  "published": "2026-11-15T22:00Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79594",
+  "files": [
+    "/en/code/download/79594/fig1_equivalence_checker.png",
+    "/en/code/download/79594/EquivalenceChecker.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79594-equivalence-checker-regression-testing-for-mql5-indicators",
+  "saved_files": [
+    "EquivalenceChecker.mq5"
+  ]
+}

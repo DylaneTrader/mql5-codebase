@@ -1,0 +1,19 @@
+{
+  "id": "76988",
+  "title": "Completed Bar Trend Regime Dashboard MT5",
+  "short_description": "An MT5 dashboard that classifies completed-bar trend regimes using EMA structure, ADX/DI, higher-timeframe confirmation, ATR, breakout position and spread context.",
+  "author": "Guad Bibar",
+  "author_url": "https://www.mql5.com/en/users/jojobar",
+  "published": "2026-09-05T15:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76988",
+  "files": [
+    "/en/code/download/76988/CompletedBarRegimeDashboardMT5.mq5",
+    "/en/code/download/76988/US500_H4_CodeBase_750x500.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76988-completed-bar-trend-regime-dashboard-mt5",
+  "saved_files": [
+    "CompletedBarRegimeDashboardMT5.mq5"
+  ]
+}

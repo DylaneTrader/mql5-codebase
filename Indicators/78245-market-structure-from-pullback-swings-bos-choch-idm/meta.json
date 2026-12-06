@@ -1,0 +1,18 @@
+{
+  "id": "78245",
+  "title": "Market Structure from Pullback Swings — BOS, CHoCH, IDM",
+  "short_description": "Smart Money Concepts market structure on pullback swings: trend, BoS, CHoCH, IDM and liquidity sweeps. A level counts as taken only on a close a wick through it is marked as a sweep (x) and relocates the swing. Self-contained, closed bars only.",
+  "author": "Sandro Begashvili",
+  "author_url": "https://www.mql5.com/en/users/sandrobegashvil",
+  "published": "2026-10-10T12:57Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78245",
+  "files": [
+    "/en/code/download/78245/SMC_MarketStructure.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78245-market-structure-from-pullback-swings-bos-choch-idm",
+  "saved_files": [
+    "SMC_MarketStructure.mq5"
+  ]
+}

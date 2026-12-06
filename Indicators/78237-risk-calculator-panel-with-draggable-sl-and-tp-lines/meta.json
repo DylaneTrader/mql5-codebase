@@ -1,0 +1,19 @@
+{
+  "id": "78237",
+  "title": "Risk Calculator Panel with Draggable SL and TP Lines",
+  "short_description": "Position size calculator for MT5. Drag the SL and TP lines on the chart and the panel shows the lot size for your risk %, the real risk after rounding, the reward and R:R. Never trades.",
+  "author": "Shanawaz Mohammed Nabi Rasool Pinjori",
+  "author_url": "https://www.mql5.com/en/users/shanawazm",
+  "published": "2026-10-11T06:07Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78237",
+  "files": [
+    "/en/code/download/78237/RiskCalculatorPanel.mq5",
+    "/en/code/download/78237/rcp_screenshot.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78237-risk-calculator-panel-with-draggable-sl-and-tp-lines",
+  "saved_files": [
+    "RiskCalculatorPanel.mq5"
+  ]
+}

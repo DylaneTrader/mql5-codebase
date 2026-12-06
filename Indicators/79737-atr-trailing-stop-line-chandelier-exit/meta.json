@@ -1,0 +1,19 @@
+{
+  "id": "79737",
+  "title": "ATR Trailing Stop Line (Chandelier Exit)",
+  "short_description": "ATR Trailing Stop Line (Chandelier Exit): a volatility-based trailing stop that hangs below the highest high in an up-trend and rises above the lowest low in a down-trend, with trend-flip arrows, an on-chart status label and optional alerts.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-18T06:51Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79737",
+  "files": [
+    "/en/code/download/79737/ATR_Trailing_Stop.mq5",
+    "/en/code/download/79737/ATR_Trailing_Stop_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79737-atr-trailing-stop-line-chandelier-exit",
+  "saved_files": [
+    "ATR_Trailing_Stop.mq5"
+  ]
+}

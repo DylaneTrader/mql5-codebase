@@ -1,0 +1,18 @@
+{
+  "id": "79348",
+  "title": "Previous Day and Week High Low Levels",
+  "short_description": "Previous day high and low, previous week high and low and today's open as horizontal lines with small price labels, on any timeframe.",
+  "author": "Dragos Mihai Ofrim",
+  "author_url": "https://www.mql5.com/en/users/dragos27",
+  "published": "2026-11-09T13:08Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79348",
+  "files": [
+    "/en/code/download/79348/PrevLevels.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79348-previous-day-and-week-high-low-levels",
+  "saved_files": [
+    "PrevLevels.mq5"
+  ]
+}

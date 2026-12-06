@@ -1,0 +1,21 @@
+{
+  "id": "79520",
+  "title": "Session Liquidity Sweeps",
+  "short_description": "Marks previous day, Asian and London session highs and lows from chart bars and flags closed-bar, ATR-filtered liquidity sweeps. Non-repainting, with EA-readable buy/sell buffers and an on-chart display panel.",
+  "author": "Alban Haxha",
+  "author_url": "https://www.mql5.com/en/users/albtradesforex",
+  "published": "2026-11-14T08:53Z",
+  "updated": "2026-12-06T01:15Z",
+  "url": "https://www.mql5.com/en/code/79520",
+  "files": [
+    "/en/code/download/79520/AlgoFX_SessionLiquiditySweeps.mq5",
+    "/en/code/download/79520/02_today_bw.png",
+    "/en/code/download/79520/03_last_days_bw.png",
+    "/en/code/download/79520/04_sweep_vs_break.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79520-session-liquidity-sweeps",
+  "saved_files": [
+    "AlgoFX_SessionLiquiditySweeps.mq5"
+  ]
+}

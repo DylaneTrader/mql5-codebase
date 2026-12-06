@@ -1,0 +1,19 @@
+{
+  "id": "78241",
+  "title": "Session High Low - Asian, London and New York Range Boxes",
+  "short_description": "Draws the Asian, London and New York session ranges as colored boxes with their high and low, plus dotted extension lines for breakout trading. Same ranges on every timeframe up to H1.",
+  "author": "Shanawaz Mohammed Nabi Rasool Pinjori",
+  "author_url": "https://www.mql5.com/en/users/shanawazm",
+  "published": "2026-10-11T07:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78241",
+  "files": [
+    "/en/code/download/78241/shl_screenshot.png",
+    "/en/code/download/78241/SessionHighLow.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78241-session-high-low-asian-london-and-new-york-range-boxes",
+  "saved_files": [
+    "SessionHighLow.mq5"
+  ]
+}

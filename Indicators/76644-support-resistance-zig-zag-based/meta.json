@@ -1,0 +1,18 @@
+{
+  "id": "76644",
+  "title": "Support Resistance zig zag based",
+  "short_description": "Support Resistance zig zag based is a Price Action indicator designed to automatically and dynamically map Support, Resistance, and transition areas (Flip Zones) on the chart. It focuses purely on clear price structure mapping and highlighting key bounce areas (SBR & RBS). It also includes an interactive dashboard to monitor real-time market bias.",
+  "author": "Ahmad Arju Sholeh",
+  "author_url": "https://www.mql5.com/en/users/arju0612_",
+  "published": "2026-08-27T23:11Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76644",
+  "files": [
+    "/en/code/download/76644/SNR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76644-support-resistance-zig-zag-based",
+  "saved_files": [
+    "SNR.mq5"
+  ]
+}

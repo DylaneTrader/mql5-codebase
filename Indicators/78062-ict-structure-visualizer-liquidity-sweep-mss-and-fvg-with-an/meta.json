@@ -1,0 +1,20 @@
+{
+  "id": "78062",
+  "title": "ICT Structure Visualizer – liquidity sweep, MSS and FVG with an honest statistics panel",
+  "short_description": "Draws ICT structure on the chart (liquidity pools, sweeps, market structure shift, fair value gaps) from closed bars only, adds a trade plan for every confirmed setup and keeps an honest statistics panel of what those setups did on your symbol. Analysis only it does not trade.",
+  "author": "Cristian Ciunae",
+  "author_url": "https://www.mql5.com/en/users/ciunae",
+  "published": "2026-10-05T14:44Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78062",
+  "files": [
+    "/en/code/download/78062/ICTV_2_panel.png",
+    "/en/code/download/78062/ICTV_1_setup_750.png",
+    "/en/code/download/78062/ICT_StructureVisualizer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78062-ict-structure-visualizer-liquidity-sweep-mss-and-fvg-with-an",
+  "saved_files": [
+    "ICT_StructureVisualizer.mq5"
+  ]
+}

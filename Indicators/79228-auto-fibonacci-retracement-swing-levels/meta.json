@@ -1,0 +1,19 @@
+{
+  "id": "79228",
+  "title": "Auto Fibonacci Retracement Swing Levels",
+  "short_description": "Auto Fibonacci retracement for Gold (XAUUSD), forex and any symbol: draws the levels on the last completed swing leg by itself, with the 61.8 in its own colour, prices on each level and an optional alert. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-11-06T09:59Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79228",
+  "files": [
+    "/en/code/download/79228/Auto_Fibonacci_Retracement_v1_00.mq5",
+    "/en/code/download/79228/xpro_auto_fibonacci_retracement.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79228-auto-fibonacci-retracement-swing-levels",
+  "saved_files": [
+    "Auto_Fibonacci_Retracement_v1_00.mq5"
+  ]
+}

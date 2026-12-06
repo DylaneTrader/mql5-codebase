@@ -1,0 +1,18 @@
+{
+  "id": "78585",
+  "title": "Failed Breakout Detector",
+  "short_description": "Marks breakouts of the recent trading range and the breakouts that fail (price closes back inside within a few bars). Closed bars only, alerts, buffers for iCustom.",
+  "author": "Sergej Michajlik",
+  "author_url": "https://www.mql5.com/en/users/serzamichajlik",
+  "published": "2026-10-19T20:04Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78585",
+  "files": [
+    "/en/code/download/78585/FailedBreakoutDetector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78585-failed-breakout-detector",
+  "saved_files": [
+    "FailedBreakoutDetector.mq5"
+  ]
+}

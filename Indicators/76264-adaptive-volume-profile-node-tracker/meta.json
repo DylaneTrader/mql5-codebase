@@ -1,0 +1,18 @@
+{
+  "id": "76264",
+  "title": "Adaptive Volume Profile Node Tracker",
+  "short_description": "Builds a rolling, volatility-adaptive volume profile over a configurable lookback window and plots the Point of Control (POC), Value Area High/Low, and statistically significant High/Low Volume Nodes (HVN/LVN) directly on the chart.",
+  "author": "Adeolu Kayode Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adeolu01",
+  "published": "2026-08-18T12:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76264",
+  "files": [
+    "/en/code/download/76264/Adaptive_Volume_Profile_Node_Tracker.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76264-adaptive-volume-profile-node-tracker",
+  "saved_files": [
+    "Adaptive_Volume_Profile_Node_Tracker.mq5"
+  ]
+}

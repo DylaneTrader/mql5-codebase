@@ -1,0 +1,18 @@
+{
+  "id": "75993",
+  "title": "Day Trader Dashboard",
+  "short_description": "The Day Trader Dashboard is a Bloomberg-style visual panel for MetaTrader 5 that tracks an intraday price range and flags when price is inside it (fade zone) or has broken out of it. It doesn't place trades it's a decision-support overlay that computes the range High/Low from recent bars, draws those levels directly on the chart, and shows a live status readout (scanning / within range / breakout) in a themed, auto-scaling panel. It supports multiple independent instances on the same chart, several color themes, and cleans up 100% of its objects when removed.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-08-11T05:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75993",
+  "files": [
+    "/en/code/download/75993/Day_Trader_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75993-day-trader-dashboard",
+  "saved_files": [
+    "Day_Trader_Dashboard.mq5"
+  ]
+}

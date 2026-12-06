@@ -1,0 +1,18 @@
+{
+  "id": "79538",
+  "title": "Support/Resistance and Fair Value Gap Zones",
+  "short_description": "Draws support and resistance levels from confirmed swing highs and lows, and the fair value gaps (3-candle gaps) that price has not filled yet. Rule-based, merges nearby levels by ATR, removes a gap as soon as price trades back through it.",
+  "author": "Saad Ferdi",
+  "author_url": "https://www.mql5.com/en/users/saadbig02",
+  "published": "2026-11-15T07:07Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79538",
+  "files": [
+    "/en/code/download/79538/SR_FVG_Zones.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79538-support-resistance-and-fair-value-gap-zones",
+  "saved_files": [
+    "SR_FVG_Zones.mq5"
+  ]
+}

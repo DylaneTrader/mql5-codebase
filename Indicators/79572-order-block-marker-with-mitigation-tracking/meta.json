@@ -1,0 +1,19 @@
+{
+  "id": "79572",
+  "title": "Order Block Marker with Mitigation Tracking",
+  "short_description": "Marks bullish and bearish order blocks (the last opposite candle before a strong impulse) and tracks their state: fresh, mitigated when price returns, and removed when broken.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-15T14:07Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79572",
+  "files": [
+    "/en/code/download/79572/OrderBlockMarker.mq5",
+    "/en/code/download/79572/OrderBlockMarker_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79572-order-block-marker-with-mitigation-tracking",
+  "saved_files": [
+    "OrderBlockMarker.mq5"
+  ]
+}

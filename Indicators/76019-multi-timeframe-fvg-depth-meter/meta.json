@@ -1,0 +1,18 @@
+{
+  "id": "76019",
+  "title": "Multi-Timeframe FVG Depth Meter",
+  "short_description": "Scans multiple timeframes for unfilled Fair Value Gaps, plots them as zones directly on your chart, and tracks local bull/bear imbalance depth with a histogram and live dashboard.",
+  "author": "Akinyemi Emmanuel Akintoye",
+  "author_url": "https://www.mql5.com/en/users/justinsky",
+  "published": "2026-08-13T10:48Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76019",
+  "files": [
+    "/en/code/download/76019/MTF_FVG_Depth_Meter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76019-multi-timeframe-fvg-depth-meter",
+  "saved_files": [
+    "MTF_FVG_Depth_Meter.mq5"
+  ]
+}

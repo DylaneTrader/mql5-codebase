@@ -1,0 +1,18 @@
+{
+  "id": "77247",
+  "title": "GDS Renko Canvas + Donchian",
+  "short_description": "GDS Renko Canvas + Donchian is a compact educational indicator for MetaTrader 5. It renders classic fixed-size Renko bricks on a single CCanvas bitmap layer and overlays a Donchian Channel calculated directly from completed Renko bricks. The horizontal axis represents Renko sequence rather than time. The internal builder uses incoming BID ticks and the classic two-brick reversal rule. The Donchian Channel is causal: for each newly completed brick, the channel is calculated from the previous N completed Renko bricks only. The current brick is excluded from its own channel calculation.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-09-11T12:10Z",
+  "updated": "2026-10-26T15:40Z",
+  "url": "https://www.mql5.com/en/code/77247",
+  "files": [
+    "/en/code/download/77247/GDS_Renko_Canvas_Donchian_v0_10.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77247-gds-renko-canvas-donchian",
+  "saved_files": [
+    "GDS_Renko_Canvas_Donchian_v0_10.mq5"
+  ]
+}

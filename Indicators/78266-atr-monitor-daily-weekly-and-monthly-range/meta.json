@@ -1,0 +1,18 @@
+{
+  "id": "78266",
+  "title": "ATR Monitor — Daily, Weekly and Monthly Range",
+  "short_description": "Displays daily, weekly and monthly ATR, the current highlow range, the range as a percentage of ATR, and price movement from each period's open.",
+  "author": "Nima Foroozanfar",
+  "author_url": "https://www.mql5.com/en/users/trade.aibots",
+  "published": "2026-10-13T07:56Z",
+  "updated": "2026-10-13T09:07Z",
+  "url": "https://www.mql5.com/en/code/78266",
+  "files": [
+    "/en/code/download/78266/AtrMonitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78266-atr-monitor-daily-weekly-and-monthly-range",
+  "saved_files": [
+    "AtrMonitor.mq5"
+  ]
+}

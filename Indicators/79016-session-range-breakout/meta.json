@@ -1,0 +1,18 @@
+{
+  "id": "79016",
+  "title": "Session Range Breakout",
+  "short_description": "Draws the high and low of a chosen time window and alerts on the first break on each side. The levels are also available through iCustom.",
+  "author": "Vira Ohloblia",
+  "author_url": "https://www.mql5.com/en/users/gepabene",
+  "published": "2026-10-31T08:41Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79016",
+  "files": [
+    "/en/code/download/79016/SessionRangeBreakout.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79016-session-range-breakout",
+  "saved_files": [
+    "SessionRangeBreakout.mq5"
+  ]
+}

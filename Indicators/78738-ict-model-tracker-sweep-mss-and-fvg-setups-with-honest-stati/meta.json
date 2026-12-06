@@ -1,0 +1,22 @@
+{
+  "id": "78738",
+  "title": "ICT Model Tracker - Sweep, MSS and FVG Setups with Honest Statistics",
+  "short_description": "Detects the ICT model on closed bars (killzone liquidity sweep, MSS with displacement or inverted FVG, retrace entry with SL and TP) and follows every setup to its result with worst-case statistics. It never trades and never repaints; EA-ready buffers.",
+  "author": "Santiago Alarcon Zavala",
+  "author_url": "https://www.mql5.com/en/users/santiagoalarcon",
+  "published": "2026-10-23T13:04Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78738",
+  "files": [
+    "/en/code/download/78738/ICT_Model_Tracker.mq5",
+    "/en/code/download/78738/ictmt_1.png",
+    "/en/code/download/78738/ictmt_2.png",
+    "/en/code/download/78738/ictmt_3.png",
+    "/en/code/download/78738/ictmt_4.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78738-ict-model-tracker-sweep-mss-and-fvg-setups-with-honest-stati",
+  "saved_files": [
+    "ICT_Model_Tracker.mq5"
+  ]
+}

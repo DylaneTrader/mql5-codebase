@@ -1,0 +1,20 @@
+{
+  "id": "77049",
+  "title": "Trade Excursion: how much of each winner you actually kept (MFE/MAE from your own history)",
+  "short_description": "Your statement tells you what you KEPT. It does not tell you what you HAD. This indicator reads your own closed trades from the account history and draws, for each one, the full range it travelled: the best unrealised profit it ever showed (MFE) and the worst unrealised loss it survived (MAE). The gap between what a trade showed and what it paid is where two common problems hide, and neither is visible in a balance curve: winners closing far below their best point (the exit leaves money behind), and losers whose worst excursion barely passed the stop (the stop sits inside the noise). The number to look at is the CAPTURE RATIO: of the profit a winner showed at its best, how much did you take home? 90% says the exits are well placed; 30% says the market kept offering and the exit kept refusing. Limit, stated up front: excursions come from the bars each trade spanned, on the chart timeframe; the path inside a bar is unknown. Predicts nothing; measures trades that already happened.",
+  "author": "Joao Prata Silva Yglesias",
+  "author_url": "https://www.mql5.com/en/users/jotayglesias",
+  "published": "2026-09-06T22:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77049",
+  "files": [
+    "/en/code/download/77049/TradeExcursion.mq5",
+    "/en/code/download/77049/TradeExcursion.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77049-trade-excursion-how-much-of-each-winner-you-actually-kept-mf",
+  "saved_files": [
+    "TradeExcursion.mq5",
+    "TradeExcursion.mqh"
+  ]
+}

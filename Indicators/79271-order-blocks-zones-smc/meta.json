@@ -1,0 +1,19 @@
+{
+  "id": "79271",
+  "title": "Order Blocks Zones SMC",
+  "short_description": "Order block indicator for MT5 on Gold (XAUUSD), forex and indices: the last opposite candle before a move that breaks a swing becomes a zone, fresh, tested and broken states, closed bars only. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-11-07T14:38Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79271",
+  "files": [
+    "/en/code/download/79271/Order_Blocks_Zones_v1_00.mq5",
+    "/en/code/download/79271/xpro_order_blocks_zones.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79271-order-blocks-zones-smc",
+  "saved_files": [
+    "Order_Blocks_Zones_v1_00.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79219",
+  "title": "Forex Session Boxes London New York Asia",
+  "short_description": "Forex session boxes for Gold (XAUUSD), forex and any symbol: draws the Asian, London and New York sessions with their high and low extended to the right and the range in points, in your broker server time. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-11-06T05:38Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79219",
+  "files": [
+    "/en/code/download/79219/Forex_Session_Boxes_v1_00.mq5",
+    "/en/code/download/79219/xpro_forex_session_boxes.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79219-forex-session-boxes-london-new-york-asia",
+  "saved_files": [
+    "Forex_Session_Boxes_v1_00.mq5"
+  ]
+}

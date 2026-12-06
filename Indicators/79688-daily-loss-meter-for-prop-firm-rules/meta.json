@@ -1,0 +1,21 @@
+{
+  "id": "79688",
+  "title": "Daily Loss Meter for Prop Firm Rules",
+  "short_description": "Shows on the chart how much of today's prop-firm daily loss limit is used. Counts closed P/L (with commission and swap) and floating P/L since the daily reset, and shows the loss so far, the money left and the equity floor. The base can be balance, equity, or the higher of the two at the reset. Colour warnings at 50% and 80%, with alerts. Display only: never trades.",
+  "author": "Abderrazak Abderrahmani",
+  "author_url": "https://www.mql5.com/en/users/zizou007",
+  "published": "2026-11-17T03:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79688",
+  "files": [
+    "/en/code/download/79688/DailyLossMeter.mq5",
+    "/en/code/download/79688/daily-loss-meter-ok-state.png",
+    "/en/code/download/79688/daily-loss-meter-caution-state.png",
+    "/en/code/download/79688/daily-loss-meter-warning-state.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79688-daily-loss-meter-for-prop-firm-rules",
+  "saved_files": [
+    "DailyLossMeter.mq5"
+  ]
+}

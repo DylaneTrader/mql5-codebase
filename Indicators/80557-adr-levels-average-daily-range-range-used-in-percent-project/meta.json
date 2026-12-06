@@ -1,0 +1,20 @@
+{
+  "id": "80557",
+  "title": "ADR Levels: Average Daily Range, range used in percent, projected high and low (no repaint)",
+  "short_description": "Average Daily Range from finished days, ADR high / low projected from today's low and high or from the open, range used in percent, a small panel and alerts at 80 / 100 percent. Day from broker or New York time. No repaint.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-12-05T20:57Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80557",
+  "files": [
+    "/en/code/download/80557/ADRLevels.mq5",
+    "/en/code/download/80557/BrokerTime.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80557-adr-levels-average-daily-range-range-used-in-percent-project",
+  "saved_files": [
+    "ADRLevels.mq5",
+    "BrokerTime.mqh"
+  ]
+}

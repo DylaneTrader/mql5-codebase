@@ -1,0 +1,18 @@
+{
+  "id": "79501",
+  "title": "MTF Order Block Zones Indicator",
+  "short_description": "MTF order blocks from the chart timeframe or a higher one, shaded on the chart and followed bar by bar: fresh until price comes back, tested after that with every return counted, broken once a close goes through. Sizes are measured in average ranges, so the defaults fit any symbol, and a new zone absorbs the ones it overlaps, so zones never stack.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-11-13T11:55Z",
+  "updated": "2026-11-13T12:13Z",
+  "url": "https://www.mql5.com/en/code/79501",
+  "files": [
+    "/en/code/download/79501/OrderBlockZonesIndicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79501-mtf-order-block-zones-indicator",
+  "saved_files": [
+    "OrderBlockZonesIndicator.mq5"
+  ]
+}

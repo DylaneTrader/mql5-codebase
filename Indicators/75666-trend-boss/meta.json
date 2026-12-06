@@ -1,0 +1,26 @@
+{
+  "id": "75666",
+  "title": "Trend BOSS",
+  "short_description": "The Trend BOSS Indicator identifies regimes such as trending, ranging or volatile using a Bag-of-SFA-Symbols (BOSS) classifier. Gate your strategies behind specific regimes or use the indicator to identify various market conditions.",
+  "author": "Muhammad Minhas Qamar",
+  "author_url": "https://www.mql5.com/en/users/ayantrader",
+  "published": "2026-10-04T14:44Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/75666",
+  "files": [
+    "/en/code/download/75666/BOSS.mqh",
+    "/en/code/download/75666/FourierTransform.mqh",
+    "/en/code/download/75666/RegimeLabeler.mqh",
+    "/en/code/download/75666/SFA.mqh",
+    "/en/code/download/75666/BOSSRegime.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75666-trend-boss",
+  "saved_files": [
+    "BOSS.mqh",
+    "FourierTransform.mqh",
+    "RegimeLabeler.mqh",
+    "SFA.mqh",
+    "BOSSRegime.mq5"
+  ]
+}

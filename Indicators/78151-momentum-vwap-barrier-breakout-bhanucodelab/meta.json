@@ -1,0 +1,18 @@
+{
+  "id": "78151",
+  "title": "Momentum Vwap Barrier Breakout / BhanuCodeLab",
+  "short_description": "Momentum VWAP Barrier Breakout is an MT5 indicator that identifies tested support and resistance zones and displays confirmed breakout arrows after the candle closes. It includes optional VWAP, SMA, SMMA, and no-filter modes, with VWAP selected by default. Designed primarily for XAUUSD M5, it can also be tested on M15 and M30 for fewer but potentially cleaner signals. Traders may consider entering at the next candles open, placing the stop beyond the breakout candle or broken zone, and targeting approximately 1.5R to 2R. Use the indicator together with market structure, higher-timeframe direction, news awareness, and proper risk management. Test it thoroughly on historical data and a demo account before using it with real money.",
+  "author": "Bhanu Chandra Raju Indukuri",
+  "author_url": "https://www.mql5.com/en/users/bhanuchandraraju",
+  "published": "2026-10-14T06:30Z",
+  "updated": "2026-11-13T18:16Z",
+  "url": "https://www.mql5.com/en/code/78151",
+  "files": [
+    "/en/code/download/78151/MomentumVwapBarrierBreakoutBhanuCodeLab.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78151-momentum-vwap-barrier-breakout-bhanucodelab",
+  "saved_files": [
+    "MomentumVwapBarrierBreakoutBhanuCodeLab.mq5"
+  ]
+}

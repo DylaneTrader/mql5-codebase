@@ -1,0 +1,18 @@
+{
+  "id": "76100",
+  "title": "Session Sweep Reversal Detector",
+  "short_description": "arks the prior session's high/low and flags liquidity sweeps that reverse back inside the range within a set number of bars.\" category Other, or Trend if you'd rather group it that way.",
+  "author": "Adeolu Kayode Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adeolu01",
+  "published": "2026-08-13T09:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76100",
+  "files": [
+    "/en/code/download/76100/Session_Sweep_Reversal.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76100-session-sweep-reversal-detector",
+  "saved_files": [
+    "Session_Sweep_Reversal.mq5"
+  ]
+}

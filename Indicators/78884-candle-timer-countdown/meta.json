@@ -1,0 +1,18 @@
+{
+  "id": "78884",
+  "title": "Candle Timer Countdown",
+  "short_description": "Candle countdown timer for Gold (XAUUSD), EURUSD and any symbol: time left on the current candle next to price or in a corner, spread, color change and alert before the close. Server time, no ticks needed. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-10-27T14:10Z",
+  "updated": "2026-11-20T08:51Z",
+  "url": "https://www.mql5.com/en/code/78884",
+  "files": [
+    "/en/code/download/78884/Candle_Timer_Countdown.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78884-candle-timer-countdown",
+  "saved_files": [
+    "Candle_Timer_Countdown.mq5"
+  ]
+}

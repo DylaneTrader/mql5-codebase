@@ -1,0 +1,19 @@
+{
+  "id": "79242",
+  "title": "Broker Rollover Spread Logger and EA Guard",
+  "short_description": "Tracks live midnight rollover spread spikes against a self-calibrating daytime baseline and outputs a binary iCustom guard flag (Buffer 0) so EAs can pause entries during liquidity drains.",
+  "author": "Nazim Yurtcan",
+  "author_url": "https://www.mql5.com/en/users/nzmyrtcn",
+  "published": "2026-11-06T20:01Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79242",
+  "files": [
+    "/en/code/download/79242/Broker_Rollover_Spread_Logger.mq5",
+    "/en/code/download/79242/Broker_Rollover_Spread_Logger_750px.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79242-broker-rollover-spread-logger-and-ea-guard",
+  "saved_files": [
+    "Broker_Rollover_Spread_Logger.mq5"
+  ]
+}

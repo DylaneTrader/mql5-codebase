@@ -1,0 +1,19 @@
+{
+  "id": "79602",
+  "title": "Previous Day and Week Levels with Round Numbers",
+  "short_description": "Draws the high and low of the previous day and the previous week plus round-number levels around the current price as horizontal lines.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-11-16T01:53Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79602",
+  "files": [
+    "/en/code/download/79602/FXEA_SR_Lines.mq5",
+    "/en/code/download/79602/sr_lines.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79602-previous-day-and-week-levels-with-round-numbers",
+  "saved_files": [
+    "FXEA_SR_Lines.mq5"
+  ]
+}

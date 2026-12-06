@@ -1,0 +1,18 @@
+{
+  "id": "79546",
+  "title": "Smart Liquidity Hunter — Confirmed Swing Sweeps for MT5",
+  "short_description": "Closed-bar sweeps of confirmed swing levels, with wick, volatility and freshness filters, liquidity lines, a dashboard and optional alerts.",
+  "author": "Sondang Manik",
+  "author_url": "https://www.mql5.com/en/users/fxliner",
+  "published": "2026-11-14T21:08Z",
+  "updated": "2026-11-24T11:24Z",
+  "url": "https://www.mql5.com/en/code/79546",
+  "files": [
+    "/en/code/download/79546/Smart_Liquidity_Hunter_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79546-smart-liquidity-hunter-confirmed-swing-sweeps-for-mt5",
+  "saved_files": [
+    "Smart_Liquidity_Hunter_MT5.mq5"
+  ]
+}

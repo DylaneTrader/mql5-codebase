@@ -1,0 +1,18 @@
+{
+  "id": "78254",
+  "title": "Volatility-Adjusted Momentum Decay Line",
+  "short_description": "A momentum oscillator that relaxes back toward zero at a speed set by the current ATR relative to its own moving average, so decay speed adapts automatically to whether the market is calm or volatile.",
+  "author": "Bosede Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/bosede01",
+  "published": "2026-10-10T18:53Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78254",
+  "files": [
+    "/en/code/download/78254/VolatilityAdjustedMomentumDecay.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78254-volatility-adjusted-momentum-decay-line",
+  "saved_files": [
+    "VolatilityAdjustedMomentumDecay.mq5"
+  ]
+}

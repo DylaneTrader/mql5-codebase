@@ -1,0 +1,18 @@
+{
+  "id": "76791",
+  "title": "GDS Renko Bricks",
+  "short_description": "A simple real-time classic Renko chart for MetaTrader 5. Set the brick size and the indicator builds equal-width Renko bricks directly from tick data. No offline charts, custom symbols or external libraries are required.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-08-31T17:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76791",
+  "files": [
+    "/en/code/download/76791/GDS_Renko_Bricks_v1_05.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76791-gds-renko-bricks",
+  "saved_files": [
+    "GDS_Renko_Bricks_v1_05.mq5"
+  ]
+}

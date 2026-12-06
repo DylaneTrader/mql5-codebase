@@ -1,0 +1,19 @@
+{
+  "id": "79604",
+  "title": "Confirmed Swing Pivots with Trend MA",
+  "short_description": "Marks swing highs and lows that are confirmed by a fixed number of bars on both sides and plots a simple moving average for trend context.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-11-16T01:53Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79604",
+  "files": [
+    "/en/code/download/79604/FXEA_Pivot_Trend.mq5",
+    "/en/code/download/79604/pivot_trend.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79604-confirmed-swing-pivots-with-trend-ma",
+  "saved_files": [
+    "FXEA_Pivot_Trend.mq5"
+  ]
+}

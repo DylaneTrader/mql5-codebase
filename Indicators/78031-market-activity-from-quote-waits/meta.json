@@ -1,0 +1,28 @@
+{
+  "id": "78031",
+  "title": "Market Activity from Quote Waits",
+  "short_description": "Measures market activity from the waits between quotes. An ACD model with the daily rhythm removed gives one ratio per tick: 1 is normal, 2 twice as busy.",
+  "author": "Muhammad Minhas Qamar",
+  "author_url": "https://www.mql5.com/en/users/ayantrader",
+  "published": "2026-10-04T14:44Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78031",
+  "files": [
+    "/en/code/download/78031/AcdDiurnal.mqh",
+    "/en/code/download/78031/AcdEvents.mqh",
+    "/en/code/download/78031/AcdModel.mqh",
+    "/en/code/download/78031/AcdState.mqh",
+    "/en/code/download/78031/AcdTypes.mqh",
+    "/en/code/download/78031/ACD_Activity.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78031-market-activity-from-quote-waits",
+  "saved_files": [
+    "AcdDiurnal.mqh",
+    "AcdEvents.mqh",
+    "AcdModel.mqh",
+    "AcdState.mqh",
+    "AcdTypes.mqh",
+    "ACD_Activity.mq5"
+  ]
+}

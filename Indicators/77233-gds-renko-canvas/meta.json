@@ -1,0 +1,18 @@
+{
+  "id": "77233",
+  "title": "GDS Renko Canvas",
+  "short_description": "GDS Renko Canvas is a compact educational indicator showing how a classic fixed-size Renko chart can be rendered directly in MetaTrader 5 with the standard CCanvas class. The indicator builds Renko bricks from incoming BID ticks and displays only completed bricks. Continuation requires one brick, while a reversal follows the classic two-brick rule. Unlike object-based Renko overlays, the visible chart is drawn on a single Canvas bitmap layer. This keeps the chart object list small and makes redraws on resize straightforward.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-09-11T05:38Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77233",
+  "files": [
+    "/en/code/download/77233/GDS_Renko_Canvas_v0_10.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77233-gds-renko-canvas",
+  "saved_files": [
+    "GDS_Renko_Canvas_v0_10.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "76679",
+  "title": "Adaptive_MACD",
+  "short_description": "Adaptive MACD is a dynamic momentum indicator that adjusts its smoothing based on market conditions. It calculates a Pearson correlation coefficient between price and bar index over a user-defined period, then uses the resulting R² to blend two different MACD coefficient sets. This makes the MACD line more responsive during strong trends and smoother in sideways markets. The indicator plots a color-coded histogram (strong/weak bullish/bearish) and an optional auto-contrast MACD line that adapts to the chart background. Inputs allow customization of the R² period, fast/slow lengths, signal period, and colors. Suitable for trend-following and detecting momentum shifts.",
+  "author": "Shi Yuan Wang",
+  "author_url": "https://www.mql5.com/en/users/andywsy",
+  "published": "2026-08-29T07:11Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76679",
+  "files": [
+    "/en/code/download/76679/Adaptive_MACD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76679-adaptive-macd",
+  "saved_files": [
+    "Adaptive_MACD.mq5"
+  ]
+}

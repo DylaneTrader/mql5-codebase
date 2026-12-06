@@ -1,0 +1,19 @@
+{
+  "id": "79537",
+  "title": "Daily Open Line with Distance in Points",
+  "short_description": "Draws the daily open price as a horizontal line and shows, in points, how far the current price is from today's open. The label changes color depending on whether the price is above or below the open.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-14T15:47Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79537",
+  "files": [
+    "/en/code/download/79537/DailyOpenLine.mq5",
+    "/en/code/download/79537/DailyOpenLine_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79537-daily-open-line-with-distance-in-points",
+  "saved_files": [
+    "DailyOpenLine.mq5"
+  ]
+}

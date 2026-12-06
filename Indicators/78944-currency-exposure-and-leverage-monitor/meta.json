@@ -1,0 +1,18 @@
+{
+  "id": "78944",
+  "title": "Currency Exposure and Leverage Monitor",
+  "short_description": "Splits all open positions into currencies and shows the net exposure per currency in account money, the effective leverage of the account and how much a 1% currency move would change your equity.",
+  "author": "Radoslaw Karol Lubas",
+  "author_url": "https://www.mql5.com/en/users/zanczo",
+  "published": "2026-10-29T21:41Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78944",
+  "files": [
+    "/en/code/download/78944/CurrencyExposureMonitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78944-currency-exposure-and-leverage-monitor",
+  "saved_files": [
+    "CurrencyExposureMonitor.mq5"
+  ]
+}

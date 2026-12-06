@@ -1,0 +1,18 @@
+{
+  "id": "78543",
+  "title": "GDS Renko Liquidity Sweep Lab",
+  "short_description": "GDS Renko Liquidity Sweep Lab is a free educational indicator for studying what happens after price crosses a confirmed Renko swing level.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-10-18T17:41Z",
+  "updated": "2026-10-26T15:14Z",
+  "url": "https://www.mql5.com/en/code/78543",
+  "files": [
+    "/en/code/download/78543/GDS_Renko_Liquidity_Sweep_Lab_v1_01.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78543-gds-renko-liquidity-sweep-lab",
+  "saved_files": [
+    "GDS_Renko_Liquidity_Sweep_Lab_v1_01.mq5"
+  ]
+}

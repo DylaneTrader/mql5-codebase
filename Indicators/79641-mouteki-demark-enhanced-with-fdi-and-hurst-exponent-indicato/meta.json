@@ -1,0 +1,20 @@
+{
+  "id": "79641",
+  "title": "Mouteki DeMark Enhanced with FDI and Hurst Exponent - indicator for MetaTrader 5",
+  "short_description": "Mouteki-DeMark trendline indicator enhanced with FDI and Hurst Exponent analysis, breakout targets, a market dashboard, and signal, invalidation and early-close alerts.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-11-16T14:29Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79641",
+  "files": [
+    "/en/code/download/79641/Mouteki_SS.png",
+    "/en/code/download/79641/Mouteki_Demark_FDI_Hurst_MT5.mq5",
+    "/en/code/download/79641/Mouteki_DeMark_FDI_Hurst_Logic_v1j.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79641-mouteki-demark-enhanced-with-fdi-and-hurst-exponent-indicato",
+  "saved_files": [
+    "Mouteki_Demark_FDI_Hurst_MT5.mq5"
+  ]
+}

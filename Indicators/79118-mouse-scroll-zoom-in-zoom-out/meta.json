@@ -1,0 +1,18 @@
+{
+  "id": "79118",
+  "title": "Mouse Scroll Zoom in Zoom Out",
+  "short_description": "Mouse Scroll Zoom in Zoom Out",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2026-11-03T08:23Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79118",
+  "files": [
+    "/en/code/download/79118/MouseScroller.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79118-mouse-scroll-zoom-in-zoom-out",
+  "saved_files": [
+    "MouseScroller.mq5"
+  ]
+}

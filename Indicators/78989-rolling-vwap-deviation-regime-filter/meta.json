@@ -1,0 +1,18 @@
+{
+  "id": "78989",
+  "title": "Rolling VWAP Deviation Regime Filter",
+  "short_description": "A regime-classification oscillator that measures how far, and how persistently, price deviates from a rolling volume-weighted VWAP in standard-deviation units, separating trending conditions from ranging ones.",
+  "author": "Habeeb Olamide Abdulazeez",
+  "author_url": "https://www.mql5.com/en/users/humblelad",
+  "published": "2026-10-30T11:51Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78989",
+  "files": [
+    "/en/code/download/78989/RollingVWAPDeviationRegimeFilter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78989-rolling-vwap-deviation-regime-filter",
+  "saved_files": [
+    "RollingVWAPDeviationRegimeFilter.mq5"
+  ]
+}

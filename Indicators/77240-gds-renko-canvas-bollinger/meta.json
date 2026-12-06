@@ -1,0 +1,18 @@
+{
+  "id": "77240",
+  "title": "GDS Renko Canvas + Bollinger",
+  "short_description": "A compact educational indicator for MetaTrader 5 that renders classic fixed-size Renko bricks on a single CCanvas bitmap layer and overlays Bollinger Bands calculated directly from completed Renko closes. The horizontal axis represents Renko sequence rather than time. The internal Renko builder uses incoming BID ticks and the classic two-brick reversal rule. Bollinger Bands are calculated only from completed Renko bricks; the forming brick is never used in the band calculation.",
+  "author": "Andrey Goida",
+  "author_url": "https://www.mql5.com/en/users/gavaav",
+  "published": "2026-09-11T08:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77240",
+  "files": [
+    "/en/code/download/77240/GDS_Renko_Canvas_Bollinger_v0_11.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77240-gds-renko-canvas-bollinger",
+  "saved_files": [
+    "GDS_Renko_Canvas_Bollinger_v0_11.mq5"
+  ]
+}

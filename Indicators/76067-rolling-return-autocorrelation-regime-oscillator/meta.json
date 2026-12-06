@@ -1,0 +1,18 @@
+{
+  "id": "76067",
+  "title": "Rolling Return Autocorrelation Regime Oscillator",
+  "short_description": "Tracks lag-N return autocorrelation over a rolling window as a live regime oscillator, distinguishing trending (positive autocorrelation) from mean-reverting (negative autocorrelation) market conditions. Plots a smoothed reading against dynamically-calculated statistical significance bands (±Z/√N), so you can tell a genuine regime shift from window-size noise comparable across any symbol or timeframe since it works on returns, not raw price.",
+  "author": "Adeolu Kayode Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adeolu01",
+  "published": "2026-08-12T16:33Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76067",
+  "files": [
+    "/en/code/download/76067/RollingAutocorrRegimeOscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76067-rolling-return-autocorrelation-regime-oscillator",
+  "saved_files": [
+    "RollingAutocorrRegimeOscillator.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79550",
+  "title": "Currency Strength Ranking Panel",
+  "short_description": "A panel that ranks the eight major currencies (USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF) by their average rate of change against each other.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-11-15T15:38Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79550",
+  "files": [
+    "/en/code/download/79550/currency_strength.png",
+    "/en/code/download/79550/FXEA_Currency_Strength.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79550-currency-strength-ranking-panel",
+  "saved_files": [
+    "FXEA_Currency_Strength.mq5"
+  ]
+}

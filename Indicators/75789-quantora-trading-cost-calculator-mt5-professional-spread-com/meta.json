@@ -1,0 +1,18 @@
+{
+  "id": "75789",
+  "title": "Quantora Trading Cost Calculator MT5 - Professional Spread Commission and Swap Cost Calculator",
+  "short_description": "Professional open-source Trading Cost Calculator for MetaTrader 5. Calculates spread cost, commission, swap and estimated total trading cost using live broker symbol data and adjustable position settings.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-14T12:51Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75789",
+  "files": [
+    "/en/code/download/75789/Quantora_Trading_Cost_Calculator_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75789-quantora-trading-cost-calculator-mt5-professional-spread-com",
+  "saved_files": [
+    "Quantora_Trading_Cost_Calculator_MT5.mq5"
+  ]
+}

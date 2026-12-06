@@ -1,0 +1,18 @@
+{
+  "id": "79079",
+  "title": "Fair Value Gaps",
+  "short_description": "Non-repainting fair value gaps on closed bars, with zone states (active, touched, mitigated) and iCustom buffers for EAs.",
+  "author": "Vira Ohloblia",
+  "author_url": "https://www.mql5.com/en/users/gepabene",
+  "published": "2026-11-02T11:15Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79079",
+  "files": [
+    "/en/code/download/79079/FairValueGaps.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79079-fair-value-gaps",
+  "saved_files": [
+    "FairValueGaps.mq5"
+  ]
+}

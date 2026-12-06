@@ -1,0 +1,21 @@
+{
+  "id": "79782",
+  "title": "Volatility Regime Percentile",
+  "short_description": "Ranks the current ATR against its own recent history and colours each bar as a LOW, NORMAL or HIGH volatility regime, with a panel showing ATR in price and points, ATR vs its median and how long the regime has held.",
+  "author": "Winston Teddy Meyn",
+  "author_url": "https://www.mql5.com/en/users/teddymeyn",
+  "published": "2026-11-19T05:08Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79782",
+  "files": [
+    "/en/code/download/79782/Volatility_Regime_Percentile.mq5",
+    "/en/code/download/79782/VRP_XAUUSD_H1.png",
+    "/en/code/download/79782/VRP_EURUSD_H4.png",
+    "/en/code/download/79782/VRP_USDJPY_M30.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79782-volatility-regime-percentile",
+  "saved_files": [
+    "Volatility_Regime_Percentile.mq5"
+  ]
+}

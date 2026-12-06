@@ -1,0 +1,18 @@
+{
+  "id": "76305",
+  "title": "Dynamic Session Range Sweep Detector with Liquidity Zone Marking",
+  "short_description": "Tracks the Asian, London, and New York session ranges, locks each one at session close, and flags true liquidity sweeps a wick that pierces a locked high or low and closes back inside it with an arrow signal and a shaded reaction zone. Non-repainting, works on any symbol and timeframe.",
+  "author": "Adedayo David Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adedayogbadebo2004",
+  "published": "2026-08-19T10:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76305",
+  "files": [
+    "/en/code/download/76305/Dynamic_Session_Sweep_Detector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76305-dynamic-session-range-sweep-detector-with-liquidity-zone-mar",
+  "saved_files": [
+    "Dynamic_Session_Sweep_Detector.mq5"
+  ]
+}

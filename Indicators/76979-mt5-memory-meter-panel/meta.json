@@ -1,0 +1,18 @@
+{
+  "id": "76979",
+  "title": "MT5 Memory Meter Panel",
+  "short_description": "A lightweight memory meter dashboard that reveals current MT5 memory usage and key resource statistics directly on the chart.",
+  "author": "Chukwubuikem Okeke",
+  "author_url": "https://www.mql5.com/en/users/bikeen",
+  "published": "2026-09-05T11:24Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76979",
+  "files": [
+    "/en/code/download/76979/MT5_Memory_Monitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76979-mt5-memory-meter-panel",
+  "saved_files": [
+    "MT5_Memory_Monitor.mq5"
+  ]
+}

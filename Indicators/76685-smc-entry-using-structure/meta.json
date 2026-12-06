@@ -1,0 +1,18 @@
+{
+  "id": "76685",
+  "title": "SMC Entry Using structure",
+  "short_description": "Market Structure & Smart Trade Tracker (MT5) An advanced all-in-one Smart Money Concepts (SMC) indicator that combines automated market structure mapping, momentum heatmap candles, and institutional trade execution tracking.",
+  "author": "Asma Batool",
+  "author_url": "https://www.mql5.com/en/users/asma381",
+  "published": "2026-08-29T10:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76685",
+  "files": [
+    "/en/code/download/76685/smc_entry.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76685-smc-entry-using-structure",
+  "saved_files": [
+    "smc_entry.mq5"
+  ]
+}

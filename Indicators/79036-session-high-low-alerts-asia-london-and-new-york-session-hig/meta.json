@@ -1,0 +1,19 @@
+{
+  "id": "79036",
+  "title": "Session High Low Alerts - Asia, London and New York session highs and lows with non-repainting break alerts",
+  "short_description": "Draws the high and low of the Asia, London and New York sessions as boxes or lines extended to the end of the day, with configurable session hours and a server time zone adjustment. Optional previous day and previous week high/low. When a CLOSED bar breaks the high or low of a session that has already finished, it can raise a popup alert, a push notification and/or a sound, once per level per day. Alerts are evaluated on closed bars only, so they do not repaint. The 10 levels are exposed in indicator buffers, so an Expert Advisor can read them with iCustom(). It recalculates only new bars, works on any timeframe up to H1, and deletes all its chart objects when removed. Read-only: it never opens, modifies or closes a trade. No DLLs, no web requests.",
+  "author": "Jefry Francisco Rodriguez Campos",
+  "author_url": "https://www.mql5.com/en/users/jefryrodriguez",
+  "published": "2026-10-31T19:51Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79036",
+  "files": [
+    "/en/code/download/79036/SessionHighLow.png",
+    "/en/code/download/79036/SessionHighLow.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79036-session-high-low-alerts-asia-london-and-new-york-session-hig",
+  "saved_files": [
+    "SessionHighLow.mq5"
+  ]
+}

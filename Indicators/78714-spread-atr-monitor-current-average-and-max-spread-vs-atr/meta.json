@@ -1,0 +1,19 @@
+{
+  "id": "78714",
+  "title": "Spread ATR Monitor - current, average and max spread vs ATR",
+  "short_description": "Shows the current spread next to its recent average and maximum and compares it with ATR, so you can see at a glance when trading costs are too high relative to the symbol's normal movement.",
+  "author": "Jefry Francisco Rodriguez Campos",
+  "author_url": "https://www.mql5.com/en/users/jefryrodriguez",
+  "published": "2026-11-02T04:08Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78714",
+  "files": [
+    "/en/code/download/78714/SpreadATRMonitor.png",
+    "/en/code/download/78714/SpreadATRMonitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78714-spread-atr-monitor-current-average-and-max-spread-vs-atr",
+  "saved_files": [
+    "SpreadATRMonitor.mq5"
+  ]
+}

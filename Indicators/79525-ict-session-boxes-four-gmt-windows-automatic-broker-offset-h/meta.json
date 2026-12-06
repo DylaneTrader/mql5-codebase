@@ -1,0 +1,18 @@
+{
+  "id": "79525",
+  "title": "ICT Session Boxes - four GMT windows, automatic broker offset, high and low lines",
+  "short_description": "Session windows are quoted in GMT; the chart runs on the broker's clock. This indicator takes each window in GMT, applies your broker's offset, and draws the box over that window's bars. It adds the high and low lines to every enabled window unless you switch them off, prints the session name and range only on that session's newest box when there is room, and never trades.",
+  "author": "Jevon Naldo Yoshield",
+  "author_url": "https://www.mql5.com/en/users/chimaster",
+  "published": "2026-11-14T11:43Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79525",
+  "files": [
+    "/en/code/download/79525/ICT_Sessions_Killzones.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79525-ict-session-boxes-four-gmt-windows-automatic-broker-offset-h",
+  "saved_files": [
+    "ICT_Sessions_Killzones.mq5"
+  ]
+}

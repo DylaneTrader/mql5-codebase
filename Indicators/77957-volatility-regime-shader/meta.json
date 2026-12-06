@@ -1,0 +1,18 @@
+{
+  "id": "77957",
+  "title": "Volatility Regime Shader",
+  "short_description": "Shades the chart background by volatility regime (Compression, Normal, Expansion) based on the percentile rank of the current ATR. Shows the current regime on the chart, alerts on regime changes and exposes buffers for Expert Advisors.",
+  "author": "Osazee Asikhemhen",
+  "author_url": "https://www.mql5.com/en/users/45266274",
+  "published": "2026-10-03T07:57Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77957",
+  "files": [
+    "/en/code/download/77957/VolatilityRegimeShader.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77957-volatility-regime-shader",
+  "saved_files": [
+    "VolatilityRegimeShader.mq5"
+  ]
+}

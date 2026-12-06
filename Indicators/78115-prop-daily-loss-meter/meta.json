@@ -1,0 +1,18 @@
+{
+  "id": "78115",
+  "title": "Prop Daily Loss Meter",
+  "short_description": "Shows how much of the daily loss limit of a prop firm account is already used, and how much is left. Read-only indicator.",
+  "author": "Amedeo Nustriani",
+  "author_url": "https://www.mql5.com/en/users/ame1983",
+  "published": "2026-10-07T03:44Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78115",
+  "files": [
+    "/en/code/download/78115/PropDailyLossMeter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78115-prop-daily-loss-meter",
+  "saved_files": [
+    "PropDailyLossMeter.mq5"
+  ]
+}

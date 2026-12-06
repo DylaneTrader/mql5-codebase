@@ -1,0 +1,18 @@
+{
+  "id": "78233",
+  "title": "Support and Resistance Channels Ranked by Strength",
+  "short_description": "Support and resistance channels built from price pivots and ranked by strength: each pivot inside a channel and each bar that touched it adds to its score. The strongest channels run across the whole chart, colored by where price is, with break arrows, pivot marks, two averages and alerts.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-10-10T11:09Z",
+  "updated": "2026-10-10T11:15Z",
+  "url": "https://www.mql5.com/en/code/78233",
+  "files": [
+    "/en/code/download/78233/SRChannelZones.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78233-support-and-resistance-channels-ranked-by-strength",
+  "saved_files": [
+    "SRChannelZones.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "79373",
+  "title": "Ziga-Zaga Lite — рыночная структура по фракталам H1",
+  "short_description": "Структура M5 как при ручной разметке: развороты берутся по фракталам H1, точки ставятся на настоящие экстремумы свечей M5. Волна не проходит мимо экстремума, последняя точка идёт за ценой, на глубоком откате без фрактала добавляется недостающая пара точек.",
+  "author": "Aleksandr Bubnov",
+  "author_url": "https://www.mql5.com/en/users/sondertrade",
+  "published": "2026-11-10T09:15Z",
+  "updated": "2026-12-05T10:46Z",
+  "url": "https://www.mql5.com/en/code/79373",
+  "files": [
+    "/en/code/download/79373/ZigaZagaLite.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79373-ziga-zaga-lite-h1",
+  "saved_files": [
+    "ZigaZagaLite.mq5"
+  ]
+}

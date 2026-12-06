@@ -1,0 +1,18 @@
+{
+  "id": "78660",
+  "title": "ICT Premium / Discount and OTE - dealing range, standard deviations, IPDA ranges",
+  "short_description": "ICT dealing range from confirmed swings: premium and discount zones, equilibrium, the OTE band (62 - 79 %, 70.5 %), standard deviation targets and the IPDA 20 / 40 / 60-day ranges. No repaint. Alerts and EA buffers.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-10-21T13:57Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78660",
+  "files": [
+    "/en/code/download/78660/PremiumDiscountOTE.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78660-ict-premium-discount-and-ote-dealing-range-standard-deviatio",
+  "saved_files": [
+    "PremiumDiscountOTE.mq5"
+  ]
+}

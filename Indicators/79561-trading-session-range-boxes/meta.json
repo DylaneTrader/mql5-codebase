@@ -1,0 +1,19 @@
+{
+  "id": "79561",
+  "title": "Trading Session Range Boxes",
+  "short_description": "Draws the Tokyo, London and New York trading sessions as coloured boxes that span the high and low of each session.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-11-15T15:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79561",
+  "files": [
+    "/en/code/download/79561/FXEA_Session_Highlighter.mq5",
+    "/en/code/download/79561/session_highlighter.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79561-trading-session-range-boxes",
+  "saved_files": [
+    "FXEA_Session_Highlighter.mq5"
+  ]
+}

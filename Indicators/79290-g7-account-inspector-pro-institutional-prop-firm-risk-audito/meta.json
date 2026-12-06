@@ -1,0 +1,20 @@
+{
+  "id": "79290",
+  "title": "G7 Account Inspector Pro - Institutional Prop Firm Risk Auditor and Performance HUD",
+  "short_description": "Institutional on-chart account inspector, behavioral signature analyzer, EA vs manual breakdown, and prop firm drawdown auditor with 1-click HUD.",
+  "author": "Sophea Khin",
+  "author_url": "https://www.mql5.com/en/users/khinsophea",
+  "published": "2026-11-08T03:52Z",
+  "updated": "2026-11-20T07:04Z",
+  "url": "https://www.mql5.com/en/code/79290",
+  "files": [
+    "/en/code/download/79290/G7_Account_Inspector_Pro.mq5",
+    "/en/code/download/79290/Screenshot_2026-11-08_104529.png",
+    "/en/code/download/79290/Screenshot_2026-11-08_104551.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79290-g7-account-inspector-pro-institutional-prop-firm-risk-audito",
+  "saved_files": [
+    "G7_Account_Inspector_Pro.mq5"
+  ]
+}

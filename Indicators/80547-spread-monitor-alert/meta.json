@@ -1,0 +1,18 @@
+{
+  "id": "80547",
+  "title": "Spread Monitor Alert",
+  "short_description": "Spread monitor for Gold (XAUUSD) and any symbol on MT5. Shows the spread now, its average and the highest of the day in a small panel and alerts when the spread opens above your limit or above twice the average. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-12-05T15:16Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80547",
+  "files": [
+    "/en/code/download/80547/Spread_Monitor_Alert_v1_00.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80547-spread-monitor-alert",
+  "saved_files": [
+    "Spread_Monitor_Alert_v1_00.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "78181",
+  "title": "Basket Break-Even Lines - buy, sell and net break-even with target price",
+  "short_description": "Several buys and sells open on one symbol? The indicator draws where all buys, all sells and the whole basket break even, and the price for a profit target. Planned entries can be added to see the break-even before you trade.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-10-16T13:54Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78181",
+  "files": [
+    "/en/code/download/78181/BasketBreakEven.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78181-basket-break-even-lines-buy-sell-and-net-break-even-with-tar",
+  "saved_files": [
+    "BasketBreakEven.mq5"
+  ]
+}

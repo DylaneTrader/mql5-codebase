@@ -1,0 +1,18 @@
+{
+  "id": "78262",
+  "title": "Fractal Dimension Trend Strength Index",
+  "short_description": "A rolling, Katz-style fractal dimension of price that collapses toward 1.0 during directional moves and rises toward 2.0 during choppy, range-bound action, giving traders a single number for how \"trendy\" the current market is.",
+  "author": "Bosede Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/bosede01",
+  "published": "2026-10-11T06:26Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78262",
+  "files": [
+    "/en/code/download/78262/FractalDimensionTrendStrength.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78262-fractal-dimension-trend-strength-index",
+  "saved_files": [
+    "FractalDimensionTrendStrength.mq5"
+  ]
+}

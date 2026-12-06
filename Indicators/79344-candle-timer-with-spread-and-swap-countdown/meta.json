@@ -1,0 +1,18 @@
+{
+  "id": "79344",
+  "title": "Candle Timer with Spread and Swap Countdown",
+  "short_description": "Countdown to the close of the current bar, the live spread in points and the time left until the next server midnight, when brokers roll positions over and charge swap.",
+  "author": "Dragos Mihai Ofrim",
+  "author_url": "https://www.mql5.com/en/users/dragos27",
+  "published": "2026-11-09T12:38Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79344",
+  "files": [
+    "/en/code/download/79344/CandleTimer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79344-candle-timer-with-spread-and-swap-countdown",
+  "saved_files": [
+    "CandleTimer.mq5"
+  ]
+}

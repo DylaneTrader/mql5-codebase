@@ -1,0 +1,18 @@
+{
+  "id": "76550",
+  "title": "MT5 Vertical Scroll",
+  "short_description": "This allows mt5 chart to scroll like tradingview chart with auto button to reset",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2026-08-25T08:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76550",
+  "files": [
+    "/en/code/download/76550/scalefix.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76550-mt5-vertical-scroll",
+  "saved_files": [
+    "scalefix.mq5"
+  ]
+}

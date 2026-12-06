@@ -1,0 +1,18 @@
+{
+  "id": "78474",
+  "title": "Compression Breakout Channels with Buy and Sell Volume",
+  "short_description": "Finds volatility compressions as they form, boxes each one as a channel with ATR edge bands and marks the bar that breaks out of it. Inside the live channels: buy and sell volume split from M1 bars, drawn as candles and text, plus a gauge of the current volume delta. Breakout arrows in buffers for EAs.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-10-16T21:47Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78474",
+  "files": [
+    "/en/code/download/78474/CompressionBreakoutChannels.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78474-compression-breakout-channels-with-buy-and-sell-volume",
+  "saved_files": [
+    "CompressionBreakoutChannels.mq5"
+  ]
+}

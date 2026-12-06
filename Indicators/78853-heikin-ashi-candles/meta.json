@@ -1,0 +1,19 @@
+{
+  "id": "78853",
+  "title": "Heikin Ashi Candles",
+  "short_description": "A clean Heikin Ashi indicator that draws on the main chart window. It also adds one horizontal line at the average price, (Open + High + Low + Close) / 4, of the last closed candle of a chosen timeframe. By default this is H1, and the line uses the normal candles, not Heikin Ashi.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-10-26T16:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78853",
+  "files": [
+    "/en/code/download/78853/Screenshot_From_2026-10-26_18-28-55.png",
+    "/en/code/download/78853/HA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78853-heikin-ashi-candles",
+  "saved_files": [
+    "HA.mq5"
+  ]
+}

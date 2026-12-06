@@ -1,0 +1,25 @@
+{
+  "id": "76989",
+  "title": "SuperTrend TV",
+  "short_description": "A SuperTrend that returns the same values as TradingView's ta.supertrend, shipped with the tool that proves it bar for bar against the Pine reference",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-05T18:56Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76989",
+  "files": [
+    "/en/code/download/76989/pine_supertrend.py",
+    "/en/code/download/76989/selftest.py",
+    "/en/code/download/76989/verify.py",
+    "/en/code/download/76989/ExportSuperTrendTV.mq5",
+    "/en/code/download/76989/MakeScreenshotTV.mq5",
+    "/en/code/download/76989/SuperTrendTV.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76989-supertrend-tv",
+  "saved_files": [
+    "ExportSuperTrendTV.mq5",
+    "MakeScreenshotTV.mq5",
+    "SuperTrendTV.mq5"
+  ]
+}

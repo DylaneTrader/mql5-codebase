@@ -1,0 +1,18 @@
+{
+  "id": "79741",
+  "title": "MTF Trend Dashboard — trend, position and volatility on six timeframes at a glance",
+  "short_description": "One on-chart table for M15, H1, H4, D1, W1 and MN1: EMA slope, price vs EMA, Donchian position, ATR percentile and a combined UP / DOWN / RANGE regime. Completed bars only. Any symbol.",
+  "author": "Shipra Gupta",
+  "author_url": "https://www.mql5.com/en/users/sgupta30",
+  "published": "2026-11-18T07:46Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79741",
+  "files": [
+    "/en/code/download/79741/MTFTrendDashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79741-mtf-trend-dashboard-trend-position-and-volatility-on-six-tim",
+  "saved_files": [
+    "MTFTrendDashboard.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "79730",
+  "title": "Volatility Squeeze Scanner — Bollinger inside Keltner, with momentum histogram",
+  "short_description": "Shows when volatility is compressed (Bollinger Bands inside the Keltner Channel) and which way it releases. Red dots = squeeze on, green = released, four-colour momentum histogram. Wilder ATR, closed bars, no repaint.",
+  "author": "Shipra Gupta",
+  "author_url": "https://www.mql5.com/en/users/sgupta30",
+  "published": "2026-11-18T05:33Z",
+  "updated": "2026-11-18T05:57Z",
+  "url": "https://www.mql5.com/en/code/79730",
+  "files": [
+    "/en/code/download/79730/SqueezeScanner.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79730-volatility-squeeze-scanner-bollinger-inside-keltner-with-mom",
+  "saved_files": [
+    "SqueezeScanner.mq5"
+  ]
+}

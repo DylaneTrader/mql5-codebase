@@ -1,0 +1,21 @@
+{
+  "id": "76982",
+  "title": "Pending Order Inspector MT5",
+  "short_description": "Read-only panel that checks a BUY STOP or SELL STOP against the symbol contract before you send it: price tick grid, volume minimum/step/maximum, stop distances and order permissions. It never sends, changes or suggests anything.",
+  "author": "Erdem Mumin Kaynak",
+  "author_url": "https://www.mql5.com/en/users/erdemmmkaynak",
+  "published": "2026-09-05T16:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76982",
+  "files": [
+    "/en/code/download/76982/01-invalid.png",
+    "/en/code/download/76982/02-checks-pass.png",
+    "/en/code/download/76982/03-scope.png",
+    "/en/code/download/76982/PendingOrderInspector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76982-pending-order-inspector-mt5",
+  "saved_files": [
+    "PendingOrderInspector.mq5"
+  ]
+}

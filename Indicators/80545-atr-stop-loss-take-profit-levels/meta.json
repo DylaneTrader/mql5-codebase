@@ -1,0 +1,18 @@
+{
+  "id": "80545",
+  "title": "ATR Stop Loss Take Profit Levels",
+  "short_description": "ATR stop loss and take profit levels for Gold (XAUUSD) and any symbol on MT5. Draws the stop and two targets from the ATR for a buy at the ask and a sell at the bid, with the lot for your risk in percent of the balance. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-12-05T15:07Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80545",
+  "files": [
+    "/en/code/download/80545/ATR_Stop_Loss_Take_Profit_Levels_v1_00.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80545-atr-stop-loss-take-profit-levels",
+  "saved_files": [
+    "ATR_Stop_Loss_Take_Profit_Levels_v1_00.mq5"
+  ]
+}

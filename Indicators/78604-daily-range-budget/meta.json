@@ -1,0 +1,18 @@
+{
+  "id": "78604",
+  "title": "Daily Range Budget",
+  "short_description": "Shows how much of the average daily range (ADR) has already been used today, and plots the two prices that todays high and low could still reach if the day ends with an average range. Shows how much of the average daily range (ADR) has already been used today, and draws the two prices that todays high and low can still reach if the day ends with an average range.",
+  "author": "Aleksei Labuzin",
+  "author_url": "https://www.mql5.com/en/users/leshii",
+  "published": "2026-11-19T11:17Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78604",
+  "files": [
+    "/en/code/download/78604/Daily_Range_Budget.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78604-daily-range-budget",
+  "saved_files": [
+    "Daily_Range_Budget.mq5"
+  ]
+}

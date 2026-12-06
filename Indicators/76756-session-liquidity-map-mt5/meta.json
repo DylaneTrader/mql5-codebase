@@ -1,0 +1,19 @@
+{
+  "id": "76756",
+  "title": "Session Liquidity Map MT5",
+  "short_description": "A broker time session map for MT5 that displays Asia, London and New York ranges with their confirmed highs and lows.",
+  "author": "Waseem Shahrukh",
+  "author_url": "https://www.mql5.com/en/users/shahrukhktk",
+  "published": "2026-09-01T11:27Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76756",
+  "files": [
+    "/en/code/download/76756/Session_Liquidity_Map_MT5.mq5",
+    "/en/code/download/76756/Session_Liquidity_Map_MT5.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76756-session-liquidity-map-mt5",
+  "saved_files": [
+    "Session_Liquidity_Map_MT5.mq5"
+  ]
+}

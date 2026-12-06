@@ -1,0 +1,18 @@
+{
+  "id": "77854",
+  "title": "Arixis Backtest Robustness Analyzer",
+  "short_description": "A free open-source MT5 utility for analyzing historical trading performance beyond Profit Factor.",
+  "author": "Abel Masferrer Vinolas",
+  "author_url": "https://www.mql5.com/en/users/abel.masferrer",
+  "published": "2026-09-30T10:58Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77854",
+  "files": [
+    "/en/code/download/77854/ArixisBacktestRobustnessAnalyzer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77854-arixis-backtest-robustness-analyzer",
+  "saved_files": [
+    "ArixisBacktestRobustnessAnalyzer.mq5"
+  ]
+}

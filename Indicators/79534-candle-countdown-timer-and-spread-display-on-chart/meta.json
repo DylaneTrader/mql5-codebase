@@ -1,0 +1,19 @@
+{
+  "id": "79534",
+  "title": "Candle Countdown Timer and Spread Display on Chart",
+  "short_description": "Shows the time left until the current candle closes and the current spread in a corner of the chart. The countdown updates every second, even when no new ticks arrive.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-14T15:26Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79534",
+  "files": [
+    "/en/code/download/79534/CandleTimerSpread.mq5",
+    "/en/code/download/79534/CandleTimerSpread_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79534-candle-countdown-timer-and-spread-display-on-chart",
+  "saved_files": [
+    "CandleTimerSpread.mq5"
+  ]
+}

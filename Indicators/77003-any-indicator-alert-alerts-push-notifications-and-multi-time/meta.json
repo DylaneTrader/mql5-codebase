@@ -1,0 +1,19 @@
+{
+  "id": "77003",
+  "title": "Any Indicator Alert - alerts, push notifications and multi-timeframe for any custom indicator, no source code needed",
+  "short_description": "Attach it to a chart, type the name of any custom indicator, and it alerts you on that indicator's own buffers - popup, sound, push notification to your phone, or email. It reads the indicator through iCustom, so no source is needed: a compiled .ex5 you downloaded is enough. It can also read that indicator from a higher timeframe, and it re-checks closed bars to tell you whether the indicator repaints or merely lags. It opens in EXPLORE mode, which lists every buffer the indicator has and what is in each one, because \"which buffer holds the signal\" is the question that stops most people using iCustom at all.",
+  "author": "Ayaz",
+  "author_url": "https://www.mql5.com/en/users/ayazkakepoto",
+  "published": "2026-09-06T03:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77003",
+  "files": [
+    "/en/code/download/77003/anyindicatoralert-explore.png",
+    "/en/code/download/77003/AnyIndicatorAlert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77003-any-indicator-alert-alerts-push-notifications-and-multi-time",
+  "saved_files": [
+    "AnyIndicatorAlert.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "63055",
+  "title": "Heiken Ashi ATR Blend",
+  "short_description": "Heiken Ashi ATR Blend combines smoothed Heiken Ashi candles, ATR-based volatility filtering, and fast/slow EMA trend confirmation to identify potential trend-change signals.",
+  "author": "Tshidiso Ephraim Mpakanyane",
+  "author_url": "https://www.mql5.com/en/users/protimetrader",
+  "published": "2026-09-18T15:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/63055",
+  "files": [
+    "/en/code/download/63055/HeikenAshiATRBlend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/63055-heiken-ashi-atr-blend",
+  "saved_files": [
+    "HeikenAshiATRBlend.mq5"
+  ]
+}

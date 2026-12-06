@@ -1,0 +1,18 @@
+{
+  "id": "78854",
+  "title": "Session Boxes Asia London New York",
+  "short_description": "Draws Asia, London and New York session boxes on the chart with each session's high and low.",
+  "author": "Jani Licenji",
+  "author_url": "https://www.mql5.com/en/users/stille100",
+  "published": "2026-10-27T08:31Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78854",
+  "files": [
+    "/en/code/download/78854/SessionBoxes.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78854-session-boxes-asia-london-new-york",
+  "saved_files": [
+    "SessionBoxes.mq5"
+  ]
+}

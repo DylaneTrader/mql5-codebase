@@ -1,0 +1,18 @@
+{
+  "id": "75988",
+  "title": "Channel Breakout Dashboard",
+  "short_description": "Channel Breakout Dashboard is an informational panel (not an automated trading robot) that runs on the MetaTrader 5 chart and centralizes, in one place, several market conditions that would otherwise require 4-5 separate indicators open at the same time.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-08-11T03:38Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75988",
+  "files": [
+    "/en/code/download/75988/Channel_Breakout_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75988-channel-breakout-dashboard",
+  "saved_files": [
+    "Channel_Breakout_Dashboard.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "78589",
+  "title": "ICT Kill Zones - Asian, London, New York in New York time, with summer time",
+  "short_description": "ICT kill zones (Asian, London, New York, London Close) at the right New York hours on any broker, with US and EU summer time. High / low boxes, levels until price takes them, midnight open. Alerts and buffers for EAs.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-10-19T21:15Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78589",
+  "files": [
+    "/en/code/download/78589/ICTKillZones.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78589-ict-kill-zones-asian-london-new-york-in-new-york-time-with-s",
+  "saved_files": [
+    "ICTKillZones.mq5"
+  ]
+}

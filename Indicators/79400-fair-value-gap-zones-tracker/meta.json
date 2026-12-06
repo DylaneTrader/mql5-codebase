@@ -1,0 +1,19 @@
+{
+  "id": "79400",
+  "title": "Fair Value Gap Zones Tracker",
+  "short_description": "Fair value gap (FVG) indicator for MT5 on Gold (XAUUSD), forex and indices: three candle gaps on closed bars, ATR size filter, the open part shrinks as price fills it, mitigation by touch, midline or full fill. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-11-10T12:04Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79400",
+  "files": [
+    "/en/code/download/79400/Fair_Value_Gap_Zones_Tracker_v1_00.mq5",
+    "/en/code/download/79400/xpro_fair_value_gap_zones_tracker.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79400-fair-value-gap-zones-tracker",
+  "saved_files": [
+    "Fair_Value_Gap_Zones_Tracker_v1_00.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "76360",
+  "title": "Risk Lot Panel",
+  "short_description": "On-chart panel that turns a risk setting into a lot size and shows what the broker's volume step and minimum lot do to that risk. Display only - it never places, modifies or closes an order.",
+  "author": "Lee De Tai",
+  "author_url": "https://www.mql5.com/en/users/leelabs",
+  "published": "2026-10-23T07:59Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/76360",
+  "files": [
+    "/en/code/download/76360/RiskLotPanel.mq5",
+    "/en/code/download/76360/RiskLotPanel_EURUSD_H1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76360-risk-lot-panel",
+  "saved_files": [
+    "RiskLotPanel.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "79763",
+  "title": "Spread By Hour - average and max spread per hour, live spread vs usual",
+  "short_description": "Average and maximum spread for each server hour from bar history, live spread vs the usual spread of this hour, and the spread cost of 1 lot.",
+  "author": "Saad Ferdi",
+  "author_url": "https://www.mql5.com/en/users/saadbig02",
+  "published": "2026-11-18T14:55Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79763",
+  "files": [
+    "/en/code/download/79763/Spread_By_Hour.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79763-spread-by-hour-average-and-max-spread-per-hour-live-spread-v",
+  "saved_files": [
+    "Spread_By_Hour.mq5"
+  ]
+}

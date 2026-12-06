@@ -1,0 +1,18 @@
+{
+  "id": "76083",
+  "title": "Reverse RSI Bands",
+  "short_description": "Reverse RSI Bands is a leading indicator that mathematically reverse-engineers the RSI formula. It plots precise target price bands directly on the main chart, showing exactly at what price the RSI will hit your specified overbought or oversold levels in real-time.",
+  "author": "Alex David Hernandez Maturrano",
+  "author_url": "https://www.mql5.com/en/users/adhernandezm",
+  "published": "2026-08-15T01:26Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76083",
+  "files": [
+    "/en/code/download/76083/Reverse_RSI_Bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76083-reverse-rsi-bands",
+  "saved_files": [
+    "Reverse_RSI_Bands.mq5"
+  ]
+}

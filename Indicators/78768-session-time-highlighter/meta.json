@@ -1,0 +1,18 @@
+{
+  "id": "78768",
+  "title": "Session Time Highlighter",
+  "short_description": "Highlights the Asia, London and New York sessions and the London/New York overlap using real local time and daylight saving rules, so the session boxes are correct on any broker.",
+  "author": "Wycliffe Wanjala Wanyonyi",
+  "author_url": "https://www.mql5.com/en/users/wycliffewanyonyi",
+  "published": "2026-10-24T11:11Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78768",
+  "files": [
+    "/en/code/download/78768/SessionTimeHighlighter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78768-session-time-highlighter",
+  "saved_files": [
+    "SessionTimeHighlighter.mq5"
+  ]
+}

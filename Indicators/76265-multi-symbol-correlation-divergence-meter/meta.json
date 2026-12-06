@@ -1,0 +1,18 @@
+{
+  "id": "76265",
+  "title": "Multi-Symbol Correlation Divergence Meter",
+  "short_description": "Tracks the rolling correlation between the current chart symbol and a chosen reference symbol, and flags the moment they decouple while their price spread is statistically stretched.",
+  "author": "Adeolu Kayode Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adeolu01",
+  "published": "2026-08-18T13:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76265",
+  "files": [
+    "/en/code/download/76265/MultiSymbolCorrelationDivergenceMeter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76265-multi-symbol-correlation-divergence-meter",
+  "saved_files": [
+    "MultiSymbolCorrelationDivergenceMeter.mq5"
+  ]
+}

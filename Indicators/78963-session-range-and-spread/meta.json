@@ -1,0 +1,20 @@
+{
+  "id": "78963",
+  "title": "Session Range and Spread",
+  "short_description": "Draws Asia, London and New York session high/low boxes with each session's range in pips or price, plus a live spread and open-sessions panel.",
+  "author": "Maniya Hem Bhadreshbhai",
+  "author_url": "https://www.mql5.com/en/users/hemgaming",
+  "published": "2026-10-29T16:53Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78963",
+  "files": [
+    "/en/code/download/78963/SessionRangeSpread.mq5",
+    "/en/code/download/78963/session-range-spread-xauusd-m15.png",
+    "/en/code/download/78963/session-range-spread-eurusd-h1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78963-session-range-and-spread",
+  "saved_files": [
+    "SessionRangeSpread.mq5"
+  ]
+}

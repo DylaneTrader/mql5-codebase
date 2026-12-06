@@ -1,0 +1,18 @@
+{
+  "id": "77945",
+  "title": "ICT Killzones and Session Pivots",
+  "short_description": "ICT killzones for MetaTrader 5: Asia, London and New York sessions drawn in New York time with automatic daylight-saving conversion, session highs and lows carried forward until price takes them, previous day, week and month levels, opening prices and time markers. One file, no DLL.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-10-03T00:08Z",
+  "updated": "2026-10-09T14:15Z",
+  "url": "https://www.mql5.com/en/code/77945",
+  "files": [
+    "/en/code/download/77945/KillzonesSessionPivots.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77945-ict-killzones-and-session-pivots",
+  "saved_files": [
+    "KillzonesSessionPivots.mq5"
+  ]
+}

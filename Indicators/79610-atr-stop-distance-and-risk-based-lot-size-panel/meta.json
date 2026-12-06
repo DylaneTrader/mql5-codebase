@@ -1,0 +1,19 @@
+{
+  "id": "79610",
+  "title": "ATR Stop Distance and Risk-Based Lot Size Panel",
+  "short_description": "Panel that shows the ATR of the last closed bar, a stop-loss distance derived from it, the money at risk for a chosen percentage of the balance and the lot size that matches that risk.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-11-16T08:14Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79610",
+  "files": [
+    "/en/code/download/79610/FXEA_ATR_Lot_Panel.mq5",
+    "/en/code/download/79610/atr_lot_panel.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79610-atr-stop-distance-and-risk-based-lot-size-panel",
+  "saved_files": [
+    "FXEA_ATR_Lot_Panel.mq5"
+  ]
+}

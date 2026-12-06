@@ -1,0 +1,18 @@
+{
+  "id": "77908",
+  "title": "Arixis Market Regime Map - Trend, Range and Volatility Classifier",
+  "short_description": "Arixis Market Regime Map is a non-repainting MT5 indicator that classifies market conditions as Trend Up, Trend Down, Range or Transition using price efficiency, normalized slope, volatility, market structure and multi-horizon agreement.",
+  "author": "Abel Masferrer Vinolas",
+  "author_url": "https://www.mql5.com/en/users/abel.masferrer",
+  "published": "2026-10-02T22:13Z",
+  "updated": "2026-10-02T22:16Z",
+  "url": "https://www.mql5.com/en/code/77908",
+  "files": [
+    "/en/code/download/77908/ArixisMarketRegimeMap.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77908-arixis-market-regime-map-trend-range-and-volatility-classifi",
+  "saved_files": [
+    "ArixisMarketRegimeMap.mq5"
+  ]
+}

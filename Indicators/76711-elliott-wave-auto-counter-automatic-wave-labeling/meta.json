@@ -1,0 +1,19 @@
+{
+  "id": "76711",
+  "title": "Elliott Wave Auto Counter / Automatic Wave Labeling",
+  "short_description": "Automatically detects swing pivots and labels a rule-validated Elliott Wave count (1-2-3-4-5 impulse and A-B-C correction) directly on the chart, with a Fibonacci info panel. For guidance only, always confirm manually.",
+  "author": "Andrijana Radojevic",
+  "author_url": "https://www.mql5.com/en/users/andrijana998",
+  "published": "2026-08-29T21:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76711",
+  "files": [
+    "/en/code/download/76711/ElliotWave.mq5",
+    "/en/code/download/76711/Screenshot_2026-08-29_235348.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76711-elliott-wave-auto-counter-automatic-wave-labeling",
+  "saved_files": [
+    "ElliotWave.mq5"
+  ]
+}

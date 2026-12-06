@@ -1,0 +1,20 @@
+{
+  "id": "78857",
+  "title": "Broker Time - server, UTC, New York, London, Sydney, Tokyo with the right summer time (class + session lines)",
+  "short_description": "CBrokerTime converts server time, UTC, New York, London, Sydney and Tokyo with the real summer time of every year and finds your broker's clock from the history (also in the tester). The indicator draws session lines and a clock panel.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-10-26T19:18Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78857",
+  "files": [
+    "/en/code/download/78857/BrokerTimeLines.mq5",
+    "/en/code/download/78857/BrokerTime.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78857-broker-time-server-utc-new-york-london-sydney-tokyo-with-the",
+  "saved_files": [
+    "BrokerTimeLines.mq5",
+    "BrokerTime.mqh"
+  ]
+}

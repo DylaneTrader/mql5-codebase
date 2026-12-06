@@ -1,0 +1,18 @@
+{
+  "id": "77285",
+  "title": "MSB Pro Algo Neon Account Dashboard for MT5",
+  "short_description": "Free neon-style MT5 account dashboard displaying balance, equity, floating P/L, daily realized P/L, win rate and open positions directly on the chart.",
+  "author": "Kemal Mustafa Ozkan",
+  "author_url": "https://www.mql5.com/en/users/mustafa_ozkan",
+  "published": "2026-09-12T20:34Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/77285",
+  "files": [
+    "/en/code/download/77285/MSB_Pro_ALGO_Neon_Account_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77285-msb-pro-algo-neon-account-dashboard-for-mt5",
+  "saved_files": [
+    "MSB_Pro_ALGO_Neon_Account_Dashboard.mq5"
+  ]
+}

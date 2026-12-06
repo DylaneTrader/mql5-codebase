@@ -1,0 +1,19 @@
+{
+  "id": "78003",
+  "title": "Memory Sequence",
+  "short_description": "A specified moment in time can be analyzed through multiple synced timeframes from 1 host chart for a symbol.",
+  "author": "Abraham Correa",
+  "author_url": "https://www.mql5.com/en/users/tangerinelover1",
+  "published": "2026-10-04T00:13Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78003",
+  "files": [
+    "/en/code/download/78003/StrategicVisual2MemorySequence.mq5",
+    "/en/code/download/78003/StrategicVisual2MemorySequence.mq4"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78003-memory-sequence",
+  "saved_files": [
+    "StrategicVisual2MemorySequence.mq5"
+  ]
+}

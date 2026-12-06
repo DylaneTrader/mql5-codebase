@@ -1,0 +1,19 @@
+{
+  "id": "79603",
+  "title": "Donchian Breakout Channel with ATR Trailing Stop",
+  "short_description": "Plots a Donchian channel built from closed bars, arrows after a close outside the channel and a two-colour ATR trailing stop line that follows the breakout direction.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-11-16T01:53Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79603",
+  "files": [
+    "/en/code/download/79603/FXEA_Donchian_Trail.mq5",
+    "/en/code/download/79603/donchian_trail.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79603-donchian-breakout-channel-with-atr-trailing-stop",
+  "saved_files": [
+    "FXEA_Donchian_Trail.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "77935",
+  "title": "Prop Firm Daily Loss Tracker - Daily Loss Limit Monitor",
+  "short_description": "Shows the day's result against the daily and max loss limits of a prop firm account, with a warning alert, in a panel on the chart.",
+  "author": "Amedeo Nustriani",
+  "author_url": "https://www.mql5.com/en/users/ame1983",
+  "published": "2026-10-02T17:02Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77935",
+  "files": [
+    "/en/code/download/77935/PropFirmDailyLossTracker.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77935-prop-firm-daily-loss-tracker-daily-loss-limit-monitor",
+  "saved_files": [
+    "PropFirmDailyLossTracker.mq5"
+  ]
+}

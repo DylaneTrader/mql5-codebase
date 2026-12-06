@@ -1,0 +1,19 @@
+{
+  "id": "79481",
+  "title": "Correlation Matrix Dashboard",
+  "short_description": "Live rolling-correlation heatmap across your watchlist spot hidden overlapping exposure before you stack three different trades that are secretly one trade.",
+  "author": "Omowumi Deborah Adebayo",
+  "author_url": "https://www.mql5.com/en/users/omowumi_adebayo",
+  "published": "2026-11-12T20:05Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79481",
+  "files": [
+    "/en/code/download/79481/fig1_correlation_matrix_dashboard.png",
+    "/en/code/download/79481/CorrelationMatrixDashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79481-correlation-matrix-dashboard",
+  "saved_files": [
+    "CorrelationMatrixDashboard.mq5"
+  ]
+}

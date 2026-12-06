@@ -1,0 +1,18 @@
+{
+  "id": "76909",
+  "title": "Change in State of Delivery",
+  "short_description": "Concept: Identifies market microstructure turning points based on ICT/SMC principles.",
+  "author": "Asma Batool",
+  "author_url": "https://www.mql5.com/en/users/asma381",
+  "published": "2026-09-03T14:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76909",
+  "files": [
+    "/en/code/download/76909/CISD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76909-change-in-state-of-delivery",
+  "saved_files": [
+    "CISD.mq5"
+  ]
+}

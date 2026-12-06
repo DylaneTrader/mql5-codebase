@@ -1,0 +1,19 @@
+{
+  "id": "76113",
+  "title": "Stop Geometry Visualizer MT5",
+  "short_description": "Read-only MT5 indicator that visualizes broker Stops Level and Freeze Level references on the chart.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-08-13T18:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76113",
+  "files": [
+    "/en/code/download/76113/stop-geometry-visualizer-cover-750x500.png",
+    "/en/code/download/76113/StopGeometryVisualizerMT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76113-stop-geometry-visualizer-mt5",
+  "saved_files": [
+    "StopGeometryVisualizerMT5.mq5"
+  ]
+}

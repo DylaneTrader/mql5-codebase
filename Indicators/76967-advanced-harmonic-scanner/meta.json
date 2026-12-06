@@ -1,0 +1,18 @@
+{
+  "id": "76967",
+  "title": "Advanced Harmonic Scanner",
+  "short_description": "The Advanced Harmonic & RSI Reversal Scanner solves both problems. By combining precise Fibonacci geometry (to find the location of a reversal) with an RSI exhaustion filter (to time the exact moment of the reversal), this script prevents you from catching falling knives",
+  "author": "Asma Batool",
+  "author_url": "https://www.mql5.com/en/users/asma381",
+  "published": "2026-09-05T06:44Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76967",
+  "files": [
+    "/en/code/download/76967/AdvancedHarmonicScanner.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76967-advanced-harmonic-scanner",
+  "saved_files": [
+    "AdvancedHarmonicScanner.mq5"
+  ]
+}

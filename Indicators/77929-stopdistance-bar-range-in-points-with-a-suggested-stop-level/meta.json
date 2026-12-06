@@ -1,0 +1,18 @@
+{
+  "id": "77929",
+  "title": "StopDistance - bar range in points with a suggested stop level",
+  "short_description": "Shows the range of every bar in points, its moving average (SMA or EMA) and a suggested stop distance (average x factor). A stop tighter than the typical bar range gets taken out by ordinary noise; the indicator makes that threshold visible in points, the same unit a stop loss is set in.",
+  "author": "Bohdan Klok",
+  "author_url": "https://www.mql5.com/en/users/kbposht",
+  "published": "2026-10-10T10:28Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77929",
+  "files": [
+    "/en/code/download/77929/StopDistance.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77929-stopdistance-bar-range-in-points-with-a-suggested-stop-level",
+  "saved_files": [
+    "StopDistance.mq5"
+  ]
+}

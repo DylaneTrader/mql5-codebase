@@ -1,0 +1,18 @@
+{
+  "id": "76573",
+  "title": "Price Action Volumetric Order Blocks MT5",
+  "short_description": "Open-source MT5 indicator for confirmed market structure, volumetric order blocks and estimated buy/sell activity.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-25T11:28Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/76573",
+  "files": [
+    "/en/code/download/76573/Price_Action_Volumetric_Order_Blocks_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76573-price-action-volumetric-order-blocks-mt5",
+  "saved_files": [
+    "Price_Action_Volumetric_Order_Blocks_MT5.mq5"
+  ]
+}

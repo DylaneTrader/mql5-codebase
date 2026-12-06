@@ -1,0 +1,18 @@
+{
+  "id": "80558",
+  "title": "Candlestick Pattern Scanner with honest statistics (engulfing, pin bar, stars, no repaint)",
+  "short_description": "Seven candlestick patterns with exact rules, trend / swing / size filters against clutter, and a statistics table that compares every pattern with the base rate of the same chart. Closed candles only, no repaint, buffers for EAs.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-12-05T21:06Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80558",
+  "files": [
+    "/en/code/download/80558/CandlePatternStats.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80558-candlestick-pattern-scanner-with-honest-statistics-engulfing",
+  "saved_files": [
+    "CandlePatternStats.mq5"
+  ]
+}

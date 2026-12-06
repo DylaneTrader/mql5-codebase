@@ -1,0 +1,19 @@
+{
+  "id": "79611",
+  "title": "Six-Timeframe EMA Trend Direction Panel",
+  "short_description": "Compares a fast and a slow EMA on M5, M15, M30, H1, H4 and D1 and shows UP, DOWN or FLAT for each timeframe in one panel on the chart.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-11-16T08:14Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79611",
+  "files": [
+    "/en/code/download/79611/FXEA_MTF_Dashboard.mq5",
+    "/en/code/download/79611/mtf_dashboard.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79611-six-timeframe-ema-trend-direction-panel",
+  "saved_files": [
+    "FXEA_MTF_Dashboard.mq5"
+  ]
+}

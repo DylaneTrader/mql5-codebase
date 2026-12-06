@@ -1,0 +1,18 @@
+{
+  "id": "79598",
+  "title": "True Trading Cost - Net Risk Reward Calculator for MT5",
+  "short_description": "Free MT5 chart planner with draggable entry, stop and target levels, spread, risk-based lots, fees, estimated swap, break-even and net risk/reward. Indicator only; no orders.",
+  "author": "Sondang Manik",
+  "author_url": "https://www.mql5.com/en/users/fxliner",
+  "published": "2026-11-15T23:07Z",
+  "updated": "2026-11-24T12:00Z",
+  "url": "https://www.mql5.com/en/code/79598",
+  "files": [
+    "/en/code/download/79598/TrueTradingCostNetRR_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79598-true-trading-cost-net-risk-reward-calculator-for-mt5",
+  "saved_files": [
+    "TrueTradingCostNetRR_MT5.mq5"
+  ]
+}

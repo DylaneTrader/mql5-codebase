@@ -1,0 +1,18 @@
+{
+  "id": "76439",
+  "title": "Hurst Exponent Regime Switch Indicator",
+  "short_description": "Estimates the rolling Hurst exponent of price via rescaled-range (R/S) analysis and plots it as a color-coded oscillator that flags whether the market is currently trending, mean-reverting, or moving like a random walk.",
+  "author": "Adedayo David Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adedayogbadebo2004",
+  "published": "2026-08-21T22:38Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76439",
+  "files": [
+    "/en/code/download/76439/HurstExponentRegimeSwitch.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76439-hurst-exponent-regime-switch-indicator",
+  "saved_files": [
+    "HurstExponentRegimeSwitch.mq5"
+  ]
+}

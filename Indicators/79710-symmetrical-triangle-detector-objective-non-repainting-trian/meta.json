@@ -1,0 +1,19 @@
+{
+  "id": "79710",
+  "title": "Symmetrical Triangle Detector - objective, non-repainting triangle rules with Gann box",
+  "short_description": "Detects horizontal symmetrical triangles with objective, non-repainting rules (pivot zigzag, 3+2 touches, symmetry, no wicks or bodies breaking the lines) and draws them to the apex with breakout arrows and an optional Gann box.",
+  "author": "Augusto Martin D'anna",
+  "author_url": "https://www.mql5.com/en/users/augustodanna",
+  "published": "2026-11-17T15:28Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79710",
+  "files": [
+    "/en/code/download/79710/SymmetricTriangle.mq5",
+    "/en/code/download/79710/cb_tri.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79710-symmetrical-triangle-detector-objective-non-repainting-trian",
+  "saved_files": [
+    "SymmetricTriangle.mq5"
+  ]
+}

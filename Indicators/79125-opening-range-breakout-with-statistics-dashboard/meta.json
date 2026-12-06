@@ -1,0 +1,18 @@
+{
+  "id": "79125",
+  "title": "Opening Range Breakout with Statistics Dashboard",
+  "short_description": "Draws the daily opening range and its breakout levels, with a dashboard showing how the range resolved over your lookback: broken up, down, both ways or not at all, and how often a breakout hit its target before the opposite side.",
+  "author": "Vira Ohloblia",
+  "author_url": "https://www.mql5.com/en/users/gepabene",
+  "published": "2026-11-03T11:45Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79125",
+  "files": [
+    "/en/code/download/79125/OpeningRangeBreakout.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79125-opening-range-breakout-with-statistics-dashboard",
+  "saved_files": [
+    "OpeningRangeBreakout.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "78902",
+  "title": "Spread Heatmap - typical spread for every hour and weekday, in server time or New York time",
+  "short_description": "A table on the chart: the typical spread of the symbol for every hour and weekday, read from the history of your broker. Green is cheap, red is expensive. Hours in server time, UTC or a city with the right summer time. Read-only.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-10-27T21:43Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78902",
+  "files": [
+    "/en/code/download/78902/SpreadHeatmap.mq5",
+    "/en/code/download/78902/BrokerTime.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78902-spread-heatmap-typical-spread-for-every-hour-and-weekday-in",
+  "saved_files": [
+    "SpreadHeatmap.mq5",
+    "BrokerTime.mqh"
+  ]
+}

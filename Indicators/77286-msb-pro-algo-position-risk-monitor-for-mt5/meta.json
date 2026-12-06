@@ -1,0 +1,18 @@
+{
+  "id": "77286",
+  "title": "MSB Pro ALGO Position Risk Monitor for MT5",
+  "short_description": "Free MT5 position risk monitor displaying stop-loss risk, account risk percentage, positions without SL and individual position risk directly on the chart.",
+  "author": "Kemal Mustafa Ozkan",
+  "author_url": "https://www.mql5.com/en/users/mustafa_ozkan",
+  "published": "2026-09-12T20:51Z",
+  "updated": "2026-11-15T18:53Z",
+  "url": "https://www.mql5.com/en/code/77286",
+  "files": [
+    "/en/code/download/77286/MSB_Pro_ALGO_Position_Risk_Monitor_V1_20.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77286-msb-pro-algo-position-risk-monitor-for-mt5",
+  "saved_files": [
+    "MSB_Pro_ALGO_Position_Risk_Monitor_V1_20.mq5"
+  ]
+}

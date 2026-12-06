@@ -1,0 +1,18 @@
+{
+  "id": "78641",
+  "title": "Trend Buy/Sell Zones with Auto Lot Size - Risk Panel",
+  "short_description": "Highlights potential buy zones in uptrends and sell zones in downtrends on closed candles (no repainting), with automatic lot size for your balance and a daily loss guard.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-10-21T06:45Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78641",
+  "files": [
+    "/en/code/download/78641/AlgoFX.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78641-trend-buy-sell-zones-with-auto-lot-size-risk-panel",
+  "saved_files": [
+    "AlgoFX.mq5"
+  ]
+}

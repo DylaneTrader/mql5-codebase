@@ -1,0 +1,18 @@
+{
+  "id": "77413",
+  "title": "Enhanced Spread Monitor",
+  "short_description": "Spread Monitor is a simple information indicator for MetaTrader 5. It displays the current spread in pips in the form of a compact graphical panel with colour-coded indicators and a level bar.",
+  "author": "Musa Khunarikov",
+  "author_url": "https://www.mql5.com/en/users/musa1994",
+  "published": "2026-10-18T16:08Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77413",
+  "files": [
+    "/en/code/download/77413/Spread_Monitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77413-enhanced-spread-monitor",
+  "saved_files": [
+    "Spread_Monitor.mq5"
+  ]
+}

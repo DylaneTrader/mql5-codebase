@@ -1,0 +1,19 @@
+{
+  "id": "79791",
+  "title": "Donchian Channel with Breakout Alerts",
+  "short_description": "Donchian Channel (highest high and lowest low of the last N bars) with a middle line, breakout arrows on the chart and alerts by pop-up window, push notification or e-mail when price breaks out of the channel.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-19T09:44Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79791",
+  "files": [
+    "/en/code/download/79791/DonchianBreakout.mq5",
+    "/en/code/download/79791/DonchianBreakout_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79791-donchian-channel-with-breakout-alerts",
+  "saved_files": [
+    "DonchianBreakout.mq5"
+  ]
+}

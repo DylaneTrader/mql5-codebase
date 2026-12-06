@@ -1,0 +1,19 @@
+{
+  "id": "79663",
+  "title": "Session VWAP with Standard Deviation Bands",
+  "short_description": "Session-anchored VWAP with volume-weighted standard deviation bands. It restarts at every daily, weekly or monthly session open and shows how far price has stretched from the average price paid during the session.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-16T16:05Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79663",
+  "files": [
+    "/en/code/download/79663/SessionVWAP_SD_Bands.mq5",
+    "/en/code/download/79663/SessionVWAP_SD_Bands_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79663-session-vwap-with-standard-deviation-bands",
+  "saved_files": [
+    "SessionVWAP_SD_Bands.mq5"
+  ]
+}

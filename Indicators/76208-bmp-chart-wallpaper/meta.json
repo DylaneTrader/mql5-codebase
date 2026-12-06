@@ -1,0 +1,18 @@
+{
+  "id": "76208",
+  "title": "BMP Chart Wallpaper",
+  "short_description": "BMP Chart Wallpaper Background for MT5",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2026-08-16T21:53Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76208",
+  "files": [
+    "/en/code/download/76208/FilesBmpBackground.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76208-bmp-chart-wallpaper",
+  "saved_files": [
+    "FilesBmpBackground.mq5"
+  ]
+}

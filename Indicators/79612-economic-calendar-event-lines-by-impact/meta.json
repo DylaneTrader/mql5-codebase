@@ -1,0 +1,19 @@
+{
+  "id": "79612",
+  "title": "Economic Calendar Event Lines by Impact",
+  "short_description": "Draws a dotted vertical line at the release time of each economic calendar event of the selected currencies, coloured by impact, from the built-in MetaTrader 5 calendar.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-11-16T08:15Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79612",
+  "files": [
+    "/en/code/download/79612/FXEA_News_Marker.mq5",
+    "/en/code/download/79612/news_marker.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79612-economic-calendar-event-lines-by-impact",
+  "saved_files": [
+    "FXEA_News_Marker.mq5"
+  ]
+}

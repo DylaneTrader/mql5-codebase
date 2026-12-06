@@ -1,0 +1,19 @@
+{
+  "id": "79071",
+  "title": "Prop Firm Guard Panel",
+  "short_description": "Prop Firm Guard Panel is an on-chart panel for prop firm challenges and funded accounts. It shows in real time the daily loss used and the room left, the max loss room and equity floor, and the progress toward the profit target. The start-of-day balance is rebuilt from today's closed deals, so the values stay correct after a restart. Colors change from green to orange to red as limits get closer, with optional popup and push alerts. Auto, dark or light theme. Display only: it never opens, modifies or closes trades.",
+  "author": "Redouane Moundji",
+  "author_url": "https://www.mql5.com/en/users/redouanemoundji",
+  "published": "2026-11-03T09:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79071",
+  "files": [
+    "/en/code/download/79071/PropFirmGuardPanel.mq5",
+    "/en/code/download/79071/PropFirmGuardPanel.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79071-prop-firm-guard-panel",
+  "saved_files": [
+    "PropFirmGuardPanel.mq5"
+  ]
+}

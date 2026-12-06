@@ -1,0 +1,19 @@
+{
+  "id": "79535",
+  "title": "Supertrend Indicator with Trend Color Change",
+  "short_description": "Supertrend trend-following indicator based on ATR. The line changes color and side of the price when the trend changes, with optional signal arrows and alerts.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-14T15:34Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79535",
+  "files": [
+    "/en/code/download/79535/SupertrendColor.mq5",
+    "/en/code/download/79535/SupertrendColor_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79535-supertrend-indicator-with-trend-color-change",
+  "saved_files": [
+    "SupertrendColor.mq5"
+  ]
+}

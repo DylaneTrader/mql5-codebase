@@ -1,0 +1,18 @@
+{
+  "id": "78643",
+  "title": "Prior Bar Break Odds with Level Bars and a Rolling Hit Rate",
+  "short_description": "Measures, on the chart's own history, how often a bar takes out the prior high or the prior low after bullish and after bearish bars, at up to five levels spaced by the average range. Each level carries a probability bar, and a table scores the favored side over all bars and over the last 200.",
+  "author": "Bruno Nunes Myrrha Ribeiro",
+  "author_url": "https://www.mql5.com/en/users/bruno_myrrha",
+  "published": "2026-10-21T10:29Z",
+  "updated": "2026-10-21T10:37Z",
+  "url": "https://www.mql5.com/en/code/78643",
+  "files": [
+    "/en/code/download/78643/PriorBarBreakOdds.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78643-prior-bar-break-odds-with-level-bars-and-a-rolling-hit-rate",
+  "saved_files": [
+    "PriorBarBreakOdds.mq5"
+  ]
+}

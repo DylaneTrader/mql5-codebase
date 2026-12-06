@@ -1,0 +1,18 @@
+{
+  "id": "75991",
+  "title": "News Trading Dashboard",
+  "short_description": "News Trading Dashboard is an informational on-chart panel (it does not trade automatically) that monitors market volatility in real time to detect \"news spike\" moments the sudden price moves that occur when economic data is released (NFP, CPI, interest rate decisions, etc.).",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-08-11T04:48Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75991",
+  "files": [
+    "/en/code/download/75991/News_Trading_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75991-news-trading-dashboard",
+  "saved_files": [
+    "News_Trading_Dashboard.mq5"
+  ]
+}

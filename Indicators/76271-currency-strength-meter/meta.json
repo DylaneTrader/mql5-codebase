@@ -1,0 +1,19 @@
+{
+  "id": "76271",
+  "title": "Currency Strength Meter",
+  "short_description": "Ranks the 8 major currencies by relative strength on a live on-chart panel, calculated from the average percentage change of every available cross pair not just USD pairs so weak/strong currencies are visible at a glance, independent of whichever chart you have open.",
+  "author": "Olamide Daniel Adebayo",
+  "author_url": "https://www.mql5.com/en/users/stridz_z",
+  "published": "2026-08-18T14:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76271",
+  "files": [
+    "/en/code/download/76271/CurrencyStrengthMeter.mq5",
+    "/en/code/download/76271/CurrencyStrengthMeter_screenshot.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76271-currency-strength-meter",
+  "saved_files": [
+    "CurrencyStrengthMeter.mq5"
+  ]
+}

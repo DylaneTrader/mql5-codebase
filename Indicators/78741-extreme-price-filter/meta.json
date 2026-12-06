@@ -1,0 +1,18 @@
+{
+  "id": "78741",
+  "title": "Extreme Price Filter",
+  "short_description": "An indicator to reveal the the time candles breached an extreme price boundary",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2026-10-23T14:55Z",
+  "updated": "2026-11-04T17:07Z",
+  "url": "https://www.mql5.com/en/code/78741",
+  "files": [
+    "/en/code/download/78741/Extreme_Price_Filter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78741-extreme-price-filter",
+  "saved_files": [
+    "Extreme_Price_Filter.mq5"
+  ]
+}

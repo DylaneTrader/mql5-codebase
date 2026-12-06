@@ -1,0 +1,18 @@
+{
+  "id": "78918",
+  "title": "Supply Demand Zones",
+  "short_description": "Supply and demand zones for Gold (XAUUSD), EURUSD and any symbol: zones from swing highs and lows sized by ATR, fresh or tested, merged, broken ones removed, alerts and 5 buffers for EAs. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-10-28T21:08Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78918",
+  "files": [
+    "/en/code/download/78918/Supply_Demand_Zones.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78918-supply-demand-zones",
+  "saved_files": [
+    "Supply_Demand_Zones.mq5"
+  ]
+}

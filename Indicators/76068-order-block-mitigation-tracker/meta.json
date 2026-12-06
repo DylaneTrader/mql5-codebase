@@ -1,0 +1,18 @@
+{
+  "id": "76068",
+  "title": "Order Block Mitigation Tracker",
+  "short_description": "An MT5 indicator that detects ATR-filtered institutional order blocks and tracks, in real time, whether each zone has been mitigated by returning price.",
+  "author": "Adeolu Kayode Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adeolu01",
+  "published": "2026-08-12T17:02Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76068",
+  "files": [
+    "/en/code/download/76068/Order_Block_Mitigation_Tracker_l13.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76068-order-block-mitigation-tracker",
+  "saved_files": [
+    "Order_Block_Mitigation_Tracker_l13.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79675",
+  "title": "Session Range Boxes with Asia Breakout Alert",
+  "short_description": "Draws Asia, London and New York session boxes with high/low range and an optional Asia breakout alert.",
+  "author": "Maximilian Lukas Limbrunner",
+  "author_url": "https://www.mql5.com/en/users/gamer1603",
+  "published": "2026-11-17T06:53Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79675",
+  "files": [
+    "/en/code/download/79675/SessionRange_750x394.png",
+    "/en/code/download/79675/SessionRange.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79675-session-range-boxes-with-asia-breakout-alert",
+  "saved_files": [
+    "SessionRange.mq5"
+  ]
+}

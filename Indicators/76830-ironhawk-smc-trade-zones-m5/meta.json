@@ -1,0 +1,18 @@
+{
+  "id": "76830",
+  "title": "IronHawk SMC Trade Zones M5",
+  "short_description": "A closed-bar M5 indicator combining market structure, liquidity sweeps, BOS/CHoCH and momentum to display Entry, SL, TP1 and TP2, with retail-frequency signals and clickable setup history.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-09-01T21:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76830",
+  "files": [
+    "/en/code/download/76830/IHSMC_V2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76830-ironhawk-smc-trade-zones-m5",
+  "saved_files": [
+    "IHSMC_V2.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79660",
+  "title": "Opening Range Breakout (ORB) Box with Breakout Arrows",
+  "short_description": "An indicator that draws the opening range of each trading day as a box, extends its high and low through the session, and marks the first breakout with a buy or sell arrow.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-16T15:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79660",
+  "files": [
+    "/en/code/download/79660/ORB_Box.mq5",
+    "/en/code/download/79660/ORB_Box_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79660-opening-range-breakout-orb-box-with-breakout-arrows",
+  "saved_files": [
+    "ORB_Box.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79038",
+  "title": "ORB Box + VWAP Stats - opening range box, 1R/2R targets, session VWAP and historical break statistics",
+  "short_description": "Draws the opening range of a configurable session (start time and length in minutes, with a server time zone adjustment), the 1R and 2R levels above and below the box, and the session VWAP (tick volume, or real volume when the broker provides it). A small panel counts, over the last N finished sessions, how many broke the range up only, down only, on both sides, or not at all, and how often price reached 1R and 2R after the first break. The statistics are historical counts: they describe the past and do not predict anything. Only closed bars are used, so nothing repaints; optional popup, push and sound alerts fire once per direction per session when a closed bar closes outside the box. Eight buffers (range, targets, VWAP, break state) can be read from an Expert Advisor with iCustom(). Works on M1 to M30, recalculates only new bars and deletes its chart objects when removed. Read-only: it never trades. No DLLs, no web requests.",
+  "author": "Jefry Francisco Rodriguez Campos",
+  "author_url": "https://www.mql5.com/en/users/jefryrodriguez",
+  "published": "2026-10-31T19:51Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79038",
+  "files": [
+    "/en/code/download/79038/ORBVWAPStats.png",
+    "/en/code/download/79038/ORBVWAPStats.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79038-orb-box-vwap-stats-opening-range-box-1r-2r-targets-session-v",
+  "saved_files": [
+    "ORBVWAPStats.mq5"
+  ]
+}

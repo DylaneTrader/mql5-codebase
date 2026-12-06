@@ -1,0 +1,19 @@
+{
+  "id": "79039",
+  "title": "Key Levels with Touch Counter - previous day/week/month highs and lows plus round numbers, with touch and sweep counts",
+  "short_description": "Draws the previous day, previous week and previous month high and low, plus automatic round-number levels around the current price. Every level carries a label with how many times price touched it and how many times a bar swept it (pierced the level and closed back on the original side). Counts use closed bars only, so they do not repaint. Optional alerts (popup, push, email, sound) for sweeps and new touches. Touch tolerance is a fraction of ATR or a fixed number of points. The 6 previous-period levels and their touch counts are exposed in 12 indicator buffers for use from an Expert Advisor with iCustom(). Works on any timeframe up to H4. Read-only: it never opens, modifies or closes a trade. No DLLs, no web requests.",
+  "author": "Jefry Francisco Rodriguez Campos",
+  "author_url": "https://www.mql5.com/en/users/jefryrodriguez",
+  "published": "2026-10-31T19:52Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79039",
+  "files": [
+    "/en/code/download/79039/KeyLevelsTouch.mq5",
+    "/en/code/download/79039/KeyLevelsTouch.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79039-key-levels-with-touch-counter-previous-day-week-month-highs",
+  "saved_files": [
+    "KeyLevelsTouch.mq5"
+  ]
+}

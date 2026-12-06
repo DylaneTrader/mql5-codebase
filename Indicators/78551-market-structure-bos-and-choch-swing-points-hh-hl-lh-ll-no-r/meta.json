@@ -1,0 +1,18 @@
+{
+  "id": "78551",
+  "title": "Market Structure BOS and CHoCH - swing points HH / HL / LH / LL, no repaint, alerts",
+  "short_description": "Market structure in the way of Smart Money Concepts: swing highs and lows with HH / HL / LH / LL labels, BOS (break of structure) and CHoCH (change of character) lines. Swings count only after their right candles close, so nothing repaints. Alerts and a trend buffer for EAs.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-10-18T20:16Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78551",
+  "files": [
+    "/en/code/download/78551/MarketStructureBOS.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78551-market-structure-bos-and-choch-swing-points-hh-hl-lh-ll-no-r",
+  "saved_files": [
+    "MarketStructureBOS.mq5"
+  ]
+}

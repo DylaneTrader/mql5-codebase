@@ -1,0 +1,18 @@
+{
+  "id": "79760",
+  "title": "Swap Cost Panel — tonight's rollover cost for every open position",
+  "short_description": "On-chart panel that estimates tonight's swap for each open position in account currency, marks the triple-swap day, and compares it with the cost of closing before rollover and re-opening after (spread + commission).",
+  "author": "Shipra Gupta",
+  "author_url": "https://www.mql5.com/en/users/sgupta30",
+  "published": "2026-11-18T13:22Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79760",
+  "files": [
+    "/en/code/download/79760/SwapCostPanel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79760-swap-cost-panel-tonight-s-rollover-cost-for-every-open-posit",
+  "saved_files": [
+    "SwapCostPanel.mq5"
+  ]
+}

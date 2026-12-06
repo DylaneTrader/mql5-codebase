@@ -1,0 +1,19 @@
+{
+  "id": "78247",
+  "title": "Simple Anchored VWAP - Institutional Volume Benchmark",
+  "short_description": "Clean and efficient Anchored VWAP (AVWAP) indicator for MetaTrader 5. Calculates volume-weighted average price from a user-defined anchor date with optional volatility standard deviation bands.",
+  "author": "Maksim Ermolin",
+  "author_url": "https://www.mql5.com/en/users/ermolin81",
+  "published": "2026-10-10T16:13Z",
+  "updated": "2026-10-22T10:29Z",
+  "url": "https://www.mql5.com/en/code/78247",
+  "files": [
+    "/en/code/download/78247/Simple_Anchored_VWAP.mq5",
+    "/en/code/download/78247/Simple_AVWAP_Chart.jpg"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78247-simple-anchored-vwap-institutional-volume-benchmark",
+  "saved_files": [
+    "Simple_Anchored_VWAP.mq5"
+  ]
+}

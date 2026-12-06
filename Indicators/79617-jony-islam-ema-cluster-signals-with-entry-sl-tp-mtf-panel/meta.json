@@ -1,0 +1,18 @@
+{
+  "id": "79617",
+  "title": "JONY ISLAM  EMA Cluster Signals with Entry SL TP  MTF Panel",
+  "short_description": "JONY ISLAM EMA Cluster Signals is a technical indicator that plots a 4-EMA cluster cloud to identify trend direction. It generates Buy/Sell arrow signals and automatically calculates Entry, Stop Loss, and TP1-TP3 levels using ATR. It also features a built-in Multi-Timeframe (M1-W1) trend panel.",
+  "author": "Jony Islam",
+  "author_url": "https://www.mql5.com/en/users/mk10my",
+  "published": "2026-11-16T04:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79617",
+  "files": [
+    "/en/code/download/79617/JONY_ISLAM.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79617-jony-islam-ema-cluster-signals-with-entry-sl-tp-mtf-panel",
+  "saved_files": [
+    "JONY_ISLAM.mq5"
+  ]
+}

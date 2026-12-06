@@ -1,0 +1,23 @@
+{
+  "id": "79577",
+  "title": "Thanos AI Level Strength",
+  "short_description": "Unbroken swing highs and lows, shaded by strength: how old each level is and how many times price was turned away from it.",
+  "author": "Effiong Lolang",
+  "author_url": "https://www.mql5.com/en/users/effilang",
+  "published": "2026-11-15T15:41Z",
+  "updated": "2026-11-18T21:43Z",
+  "url": "https://www.mql5.com/en/code/79577",
+  "files": [
+    "/en/code/download/79577/Thanos_Level_Strength.mq5",
+    "/en/code/download/79577/cb3_1_overview.png",
+    "/en/code/download/79577/cb3_2_themes.png",
+    "/en/code/download/79577/cb3_3_styles.png",
+    "/en/code/download/79577/cb3_4_new201.png",
+    "/en/code/download/79577/cb3_5_settings.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79577-thanos-ai-level-strength",
+  "saved_files": [
+    "Thanos_Level_Strength.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "77559",
+  "title": "Session Candle Counter: candles numbered from the cash open, DST aware",
+  "short_description": "Numbers every candle of the current trading day starting at the cash open of Frankfurt, London, New York or Tokyo. The anchor is converted from exchange local time to broker server time with automatic daylight saving, so the first candle after the open is always number one, in summer and in winter.",
+  "author": "Timon-pascal Krueger",
+  "author_url": "https://www.mql5.com/en/users/sg_mephisot",
+  "published": "2026-09-21T15:02Z",
+  "updated": "2026-09-22T10:50Z",
+  "url": "https://www.mql5.com/en/code/77559",
+  "files": [
+    "/en/code/download/77559/SessionCandleCounter.mq5",
+    "/en/code/download/77559/sessioncandlecounter_ger40_m5.png",
+    "/en/code/download/77559/sessioncandlecounter_us30_m5.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77559-session-candle-counter-candles-numbered-from-the-cash-open-d",
+  "saved_files": [
+    "SessionCandleCounter.mq5"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "78665",
+  "title": "Margin Call Radar",
+  "short_description": "Read-only panel that shows the distance to margin call and stop out in money, percent of equity and points, plus adverse price and equity shock scenarios. Hedge-aware, does not trade.",
+  "author": "Serhii Semenov",
+  "author_url": "https://www.mql5.com/en/users/ssemenov",
+  "published": "2026-10-21T19:09Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78665",
+  "files": [
+    "/en/code/download/78665/MarginCallRadar.png",
+    "/en/code/download/78665/MarginCallRadar.mq5",
+    "/en/code/download/78665/RadarCore.mqh",
+    "/en/code/download/78665/MarginCallRadarTests.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78665-margin-call-radar",
+  "saved_files": [
+    "MarginCallRadar.mq5",
+    "RadarCore.mqh",
+    "MarginCallRadarTests.mq5"
+  ]
+}

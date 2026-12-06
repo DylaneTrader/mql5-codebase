@@ -1,0 +1,18 @@
+{
+  "id": "78239",
+  "title": "QCL Heikin Flow MT5",
+  "short_description": "QCL Heikin Flow applies two-stage smoothing to Heikin Ashi candles, helping traders filter price noise and visualize trend direction. Features adjustable smoothing periods, four moving average methods, and customizable candle colors.",
+  "author": "Ahmadreza Najafi",
+  "author_url": "https://www.mql5.com/en/users/quantchartlab",
+  "published": "2026-10-10T12:12Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78239",
+  "files": [
+    "/en/code/download/78239/QCL_Smoothed_Heikin_Ashi_v1_02.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78239-qcl-heikin-flow-mt5",
+  "saved_files": [
+    "QCL_Smoothed_Heikin_Ashi_v1_02.mq5"
+  ]
+}

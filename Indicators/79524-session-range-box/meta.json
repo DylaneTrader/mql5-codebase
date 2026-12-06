@@ -1,0 +1,19 @@
+{
+  "id": "79524",
+  "title": "Session Range Box",
+  "short_description": "Draw Asian, London and New York session ranges as chart boxes with high/low lines, labels and an optional LondonNew York overlap. Configure GMT or broker-server hours and review the latest session statistics in a panel.",
+  "author": "Pavel Polikarpov",
+  "author_url": "https://www.mql5.com/en/users/krechet233",
+  "published": "2026-11-14T12:19Z",
+  "updated": "2026-11-26T16:55Z",
+  "url": "https://www.mql5.com/en/code/79524",
+  "files": [
+    "/en/code/download/79524/SessionRangeBox.mq5",
+    "/en/code/download/79524/screenshot_750x500.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79524-session-range-box",
+  "saved_files": [
+    "SessionRangeBox.mq5"
+  ]
+}

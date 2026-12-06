@@ -1,0 +1,18 @@
+{
+  "id": "76702",
+  "title": "Nadaraya_Watson_Envelope_NR",
+  "short_description": "Calculates a non-repainting Nadaraya-Watson envelope using Gaussian smoothing and marks price crosses beyond the upper and lower bands with arrows.",
+  "author": "Derrick Njagi Bundi",
+  "author_url": "https://www.mql5.com/en/users/derrick-254",
+  "published": "2026-08-29T17:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76702",
+  "files": [
+    "/en/code/download/76702/Nadaraya_Watson_Envelope_NR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76702-nadaraya-watson-envelope-nr",
+  "saved_files": [
+    "Nadaraya_Watson_Envelope_NR.mq5"
+  ]
+}

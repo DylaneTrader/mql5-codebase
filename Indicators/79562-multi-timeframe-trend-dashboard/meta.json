@@ -1,0 +1,19 @@
+{
+  "id": "79562",
+  "title": "Multi-Timeframe Trend Dashboard",
+  "short_description": "A compact dashboard that classifies EMA trends across multiple timeframes and displays slope, ATR distance, duration and an alignment summary.",
+  "author": "Pavel Polikarpov",
+  "author_url": "https://www.mql5.com/en/users/krechet233",
+  "published": "2026-11-15T08:36Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79562",
+  "files": [
+    "/en/code/download/79562/MtfTrendDashboard.mq5",
+    "/en/code/download/79562/screenshot_750x500.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79562-multi-timeframe-trend-dashboard",
+  "saved_files": [
+    "MtfTrendDashboard.mq5"
+  ]
+}

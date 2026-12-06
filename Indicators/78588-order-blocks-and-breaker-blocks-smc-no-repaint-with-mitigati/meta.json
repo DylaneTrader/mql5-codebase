@@ -1,0 +1,18 @@
+{
+  "id": "78588",
+  "title": "Order Blocks and Breaker Blocks (SMC) - no repaint, with mitigation and alerts",
+  "short_description": "Marks the order block behind each break of market structure (the last opposite candle before the move), tracks when it is used and turns failed blocks into breaker blocks. No repaint. Alerts and buffers for EAs.",
+  "author": "Muhammad Muqeem Korejo",
+  "author_url": "https://www.mql5.com/en/users/korejo123",
+  "published": "2026-10-19T21:12Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78588",
+  "files": [
+    "/en/code/download/78588/OrderBlocks.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78588-order-blocks-and-breaker-blocks-smc-no-repaint-with-mitigati",
+  "saved_files": [
+    "OrderBlocks.mq5"
+  ]
+}

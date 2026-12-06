@@ -1,0 +1,19 @@
+{
+  "id": "79514",
+  "title": "Previous Day High, Low and Close Levels",
+  "short_description": "Draws the previous day High, Low and Close as horizontal levels on the chart, with optional history for several past days, extension of today's levels to the right and price labels.",
+  "author": "Theophilus Adebomi Adeniyi",
+  "author_url": "https://www.mql5.com/en/users/adeniyisaliucharles",
+  "published": "2026-11-13T20:46Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79514",
+  "files": [
+    "/en/code/download/79514/PrevDayLevels.mq5",
+    "/en/code/download/79514/PrevDayLevels_fig1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79514-previous-day-high-low-and-close-levels",
+  "saved_files": [
+    "PrevDayLevels.mq5"
+  ]
+}

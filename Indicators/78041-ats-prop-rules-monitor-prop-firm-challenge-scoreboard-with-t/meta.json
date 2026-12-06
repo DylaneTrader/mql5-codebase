@@ -1,0 +1,21 @@
+{
+  "id": "78041",
+  "title": "ATS Prop Rules Monitor - prop firm challenge scoreboard with the room left on every rule",
+  "short_description": "One panel for the rules of a prop firm challenge: daily loss, maximum loss (static or trailing), profit target, minimum trading days and the best-day (consistency) rule. For each one it shows how much is used and how much room is left, in money. \"One more trade\" tells you the largest lot size that still keeps a stop-out inside the room left today and in the max-loss room. Read-only: it never opens, changes or closes a trade. The presets hold typical values; firms change their rules, so check yours and use the Custom preset. Built on the ATS Risk Library (ATS_RiskLib.mqh, included).",
+  "author": "Andrea Michelon",
+  "author_url": "https://www.mql5.com/en/users/andyxi",
+  "published": "2026-10-04T17:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/78041",
+  "files": [
+    "/en/code/download/78041/ATS_Prop_Rules_Monitor.mq5",
+    "/en/code/download/78041/ATS_RiskLib.mqh",
+    "/en/code/download/78041/codebase_1_overview.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/78041-ats-prop-rules-monitor-prop-firm-challenge-scoreboard-with-t",
+  "saved_files": [
+    "ATS_Prop_Rules_Monitor.mq5",
+    "ATS_RiskLib.mqh"
+  ]
+}

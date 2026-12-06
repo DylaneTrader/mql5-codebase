@@ -1,0 +1,18 @@
+{
+  "id": "76269",
+  "title": "Candle Body-to-Wick Pressure Oscillator",
+  "short_description": "Converts the body-to-wick makeup of every candle into a bounded conviction reading, then smooths it into an oscillator that flags buyer/seller pressure and automatically marks divergence against price.",
+  "author": "Sanmi Samuel Ojo",
+  "author_url": "https://www.mql5.com/en/users/sanmisam",
+  "published": "2026-08-18T14:27Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/76269",
+  "files": [
+    "/en/code/download/76269/CandleBodyWickPressureOscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/76269-candle-body-to-wick-pressure-oscillator",
+  "saved_files": [
+    "CandleBodyWickPressureOscillator.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "77790",
+  "title": "Broker Contract Change Watch MT5",
+  "short_description": "Tracks changes to 18 broker contract properties against a saved baseline, with before and after values, a chart panel and a local CSV audit trail.",
+  "author": "Waseem Shahrukh",
+  "author_url": "https://www.mql5.com/en/users/shahrukhktk",
+  "published": "2026-09-28T16:50Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/77790",
+  "files": [
+    "/en/code/download/77790/Broker_Contract_Change_Watch_MT5.mq5",
+    "/en/code/download/77790/Broker_Contract_Change_Watch_MT5.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/77790-broker-contract-change-watch-mt5",
+  "saved_files": [
+    "Broker_Contract_Change_Watch_MT5.mq5"
+  ]
+}
