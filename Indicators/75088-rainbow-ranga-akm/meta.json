@@ -1,0 +1,18 @@
+{
+  "id": "75088",
+  "title": "Rainbow Ranga - AKM",
+  "short_description": "This indicator is essentially a GPS based on envelope as channel gauging and weather radar for the market wrapped into one. Instead of just giving you a bunch of lines to guess at, it calculates the mathematical \"stretch\" of the market and combines it with a multi-timeframe trend analysis to tell you exactly where you are. if price is outside band it is some fundamental shift in momentum happening if you are on wrong side then quit and stay away or go with trend on pull backs",
+  "author": "Amarnath Kondiyan Mohan",
+  "author_url": "https://www.mql5.com/en/users/amarfx",
+  "published": "2026-07-17T16:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75088",
+  "files": [
+    "/en/code/download/75088/Rainbow_Envelopes.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75088-rainbow-ranga-akm",
+  "saved_files": [
+    "Rainbow_Envelopes.mq5"
+  ]
+}

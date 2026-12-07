@@ -1,0 +1,18 @@
+{
+  "id": "80649",
+  "title": "HalfTrend Signals",
+  "short_description": "HalfTrend line that flips only after a confirmed swing, with arrows.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-07T09:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80649",
+  "files": [
+    "/en/code/download/80649/HalfTrend_Signals.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80649-halftrend-signals",
+  "saved_files": [
+    "HalfTrend_Signals.mq5"
+  ]
+}

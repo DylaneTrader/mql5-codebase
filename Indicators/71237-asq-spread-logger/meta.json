@@ -1,0 +1,18 @@
+{
+  "id": "71237",
+  "title": "ASQ Spread Logger",
+  "short_description": "Real-time spread monitor with statistics panel, CSV logging & alerts",
+  "author": "Muharrem Rogova",
+  "author_url": "https://www.mql5.com/en/users/robin2.0",
+  "published": "2026-04-01T03:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71237",
+  "files": [
+    "/en/code/download/71237/ASQ_SpreadLogger.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71237-asq-spread-logger",
+  "saved_files": [
+    "ASQ_SpreadLogger.mq5"
+  ]
+}

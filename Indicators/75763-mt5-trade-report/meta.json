@@ -1,0 +1,18 @@
+{
+  "id": "75763",
+  "title": "MT5 Trade Report",
+  "short_description": "Displays a complete trading statistics table directly on the chart Net Profit, Profit Factor, Drawdown, Win Rate and more calculated from your full account history. Purely informational, free for everyone.",
+  "author": "Cahyo Hadi Prasetyo",
+  "author_url": "https://www.mql5.com/en/users/cahyohp",
+  "published": "2026-08-06T17:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75763",
+  "files": [
+    "/en/code/download/75763/ReportTable.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75763-mt5-trade-report",
+  "saved_files": [
+    "ReportTable.mq5"
+  ]
+}

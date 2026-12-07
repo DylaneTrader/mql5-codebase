@@ -1,0 +1,18 @@
+{
+  "id": "62998",
+  "title": "Disconnect Alerts for MT5",
+  "short_description": "Trade server disconnect alerts utility for MT5.",
+  "author": "Ryan L Johnson",
+  "author_url": "https://www.mql5.com/en/users/rjo",
+  "published": "2025-08-24T14:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62998",
+  "files": [
+    "/en/code/download/62998/Disconnect_Alerts.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/62998-disconnect-alerts-for-mt5",
+  "saved_files": [
+    "Disconnect_Alerts.mq5"
+  ]
+}

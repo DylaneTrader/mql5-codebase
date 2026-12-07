@@ -1,0 +1,18 @@
+{
+  "id": "63485",
+  "title": "Renko_Subwindow_ATRTrend",
+  "short_description": "A combination of many known indicators",
+  "author": null,
+  "author_url": null,
+  "published": "2025-10-07T12:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63485",
+  "files": [
+    "/en/code/download/63485/Renko_Subwindow_ATRTrend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/63485-renko-subwindow-atrtrend",
+  "saved_files": [
+    "Renko_Subwindow_ATRTrend.mq5"
+  ]
+}

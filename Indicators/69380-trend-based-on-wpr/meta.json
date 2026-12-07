@@ -1,0 +1,21 @@
+{
+  "id": "69380",
+  "title": "Trend based on WPR",
+  "short_description": "This indicator combine WPR and total profit/loss. I don't know how to tell you more about this indicator but you can try it.",
+  "author": "namakulabu",
+  "author_url": "https://www.mql5.com/en/users/namakulabu",
+  "published": "2026-02-13T07:11Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/69380",
+  "files": [
+    "/en/code/download/69380/GBPUSDM30.png",
+    "/en/code/download/69380/Total_Lot_vs_WPR_II.mq5",
+    "/en/code/download/69380/Total_Lot_vx_WPR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69380-trend-based-on-wpr",
+  "saved_files": [
+    "Total_Lot_vs_WPR_II.mq5",
+    "Total_Lot_vx_WPR.mq5"
+  ]
+}

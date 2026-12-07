@@ -1,0 +1,18 @@
+{
+  "id": "70268",
+  "title": "ExMachina Prop Dashboard",
+  "short_description": "Real-time prop firm rule tracker: daily drawdown, max drawdown, profit target progress, trading days count, and challenge status with visual progress bars. Presets for FTMO, MyFundedFX, E8, TFT, and Bulenox. Pure indicator no trade interference.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-07T10:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70268",
+  "files": [
+    "/en/code/download/70268/ExMachina_PropDashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/70268-exmachina-prop-dashboard",
+  "saved_files": [
+    "ExMachina_PropDashboard.mq5"
+  ]
+}

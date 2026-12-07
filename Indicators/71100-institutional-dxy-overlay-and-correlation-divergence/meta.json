@@ -1,0 +1,18 @@
+{
+  "id": "71100",
+  "title": "Institutional DXY Overlay and Correlation Divergence",
+  "short_description": "A professional intermarket analysis tool. It overlays the USD Index (DXY) on any chart to identify SMT Divergences and institutional correlation shifts in real-time.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-27T17:06Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/71100",
+  "files": [
+    "/en/code/download/71100/Institutional_DXY_Overlay.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71100-institutional-dxy-overlay-and-correlation-divergence",
+  "saved_files": [
+    "Institutional_DXY_Overlay.mq5"
+  ]
+}

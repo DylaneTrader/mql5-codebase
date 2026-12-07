@@ -1,0 +1,19 @@
+{
+  "id": "73129",
+  "title": "Spread Monitor",
+  "short_description": "Allows to monitor spread and swaps!",
+  "author": "Volodymyr Bobal",
+  "author_url": "https://www.mql5.com/en/users/cresceent",
+  "published": "2026-05-21T18:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73129",
+  "files": [
+    "/en/code/download/73129/img.png",
+    "/en/code/download/73129/SpreadMonitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73129-spread-monitor",
+  "saved_files": [
+    "SpreadMonitor.mq5"
+  ]
+}

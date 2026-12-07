@@ -1,0 +1,20 @@
+{
+  "id": "64706",
+  "title": "OHLC Candles with extreme tick price tracking",
+  "short_description": "This is an OHLC candlestick chart which records the highest ask and lowest bid on each new bar",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-10-10T14:00Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/64706",
+  "files": [
+    "/en/code/download/64706/OHLC_Candles_with_extreme_tick_tracking_v2.mq5",
+    "/en/code/download/64706/OHLC_Candles_with_max_tick_tracking.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/64706-ohlc-candles-with-extreme-tick-price-tracking",
+  "saved_files": [
+    "OHLC_Candles_with_extreme_tick_tracking_v2.mq5",
+    "OHLC_Candles_with_max_tick_tracking.mq5"
+  ]
+}

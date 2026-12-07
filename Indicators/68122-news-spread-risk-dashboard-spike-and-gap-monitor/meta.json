@@ -1,0 +1,18 @@
+{
+  "id": "68122",
+  "title": "News Spread Risk Dashboard (Spike and Gap Monitor)",
+  "short_description": "A compact on-chart dashboard that monitors live spread behavior, tracks rolling Min/Max/Avg, and warns on abnormal spread spikes (news, low liquidity, rollover) using adaptive or fixed thresholds with optional alerts.",
+  "author": "Arnold Holm",
+  "author_url": "https://www.mql5.com/en/users/stratcorealpha",
+  "published": "2026-01-11T11:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68122",
+  "files": [
+    "/en/code/download/68122/News-Gap-Spread-Risk-Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/68122-news-spread-risk-dashboard-spike-and-gap-monitor",
+  "saved_files": [
+    "News-Gap-Spread-Risk-Dashboard.mq5"
+  ]
+}

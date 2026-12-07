@@ -1,0 +1,20 @@
+{
+  "id": "66064",
+  "title": "ATR_Momentum_Colour",
+  "short_description": "combination of many familiar indicators for beginner traders",
+  "author": null,
+  "author_url": null,
+  "published": "2025-12-16T13:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/66064",
+  "files": [
+    "/en/code/download/66064/ATR_Momentum_Color.mq5",
+    "/en/code/download/66064/ATR_Momentum_Color_2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/66064-atr-momentum-colour",
+  "saved_files": [
+    "ATR_Momentum_Color.mq5",
+    "ATR_Momentum_Color_2.mq5"
+  ]
+}

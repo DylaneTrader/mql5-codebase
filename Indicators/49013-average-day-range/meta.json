@@ -1,0 +1,18 @@
+{
+  "id": "49013",
+  "title": "Average Day Range",
+  "short_description": "Average Daily Range Indicator.",
+  "author": "Artyom Trishkin",
+  "author_url": "https://www.mql5.com/en/users/artmedia70",
+  "published": "2025-11-22T13:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49013",
+  "files": [
+    "/en/code/download/49013/AverageDayRange.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49013-average-day-range",
+  "saved_files": [
+    "AverageDayRange.mq5"
+  ]
+}

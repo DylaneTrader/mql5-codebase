@@ -1,0 +1,19 @@
+{
+  "id": "71793",
+  "title": "QuantumAlgo Trade Panel",
+  "short_description": "QuantumAlgo Trade Panel is a professional-grade trading utility for MetaTrader 5, designed to bridge the gap between complex institutional strategies and seamless execution. Whether you are a Scalper, Swing Trader, or follow Smart Money Concepts, this panel automates your risk management and technical analysis, allowing you to focus purely on the setup.",
+  "author": "Husain Haider Zaidi",
+  "author_url": "https://www.mql5.com/en/users/husainzaidi0105",
+  "published": "2026-04-10T19:43Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/71793",
+  "files": [
+    "/en/code/download/71793/Trade_Manager_set.png",
+    "/en/code/download/71793/QuantumAlgo_Indicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71793-quantumalgo-trade-panel",
+  "saved_files": [
+    "QuantumAlgo_Indicator.mq5"
+  ]
+}

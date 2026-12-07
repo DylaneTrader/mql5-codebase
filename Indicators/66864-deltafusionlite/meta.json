@@ -1,0 +1,18 @@
+{
+  "id": "66864",
+  "title": "DeltaFusionLite",
+  "short_description": "DeltaFusion Lite is the simplified version of the DeltaFusionPro indicator for MT4. It calculates and displays Cumulative Delta and Net Delta, giving traders a clear view of buying and selling pressure within each candle. By analyzing the distribution of volume between bid and ask, it helps identify market sentiment shifts, potential reversals, and various types of divergences between price and volume.",
+  "author": "Francesco Secchi",
+  "author_url": "https://www.mql5.com/en/users/francescosecchi",
+  "published": "2025-12-06T02:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/66864",
+  "files": [
+    "/en/code/download/66864/DeltaFusionLite.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/66864-deltafusionlite",
+  "saved_files": [
+    "DeltaFusionLite.mq5"
+  ]
+}

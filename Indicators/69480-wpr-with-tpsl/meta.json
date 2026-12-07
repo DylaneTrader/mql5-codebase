@@ -1,0 +1,19 @@
+{
+  "id": "69480",
+  "title": "WPR With TPSL",
+  "short_description": "WPR indicator in chart window with TPSL",
+  "author": "namakulabu",
+  "author_url": "https://www.mql5.com/en/users/namakulabu",
+  "published": "2026-02-15T18:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/69480",
+  "files": [
+    "/en/code/download/69480/ETHH1.png",
+    "/en/code/download/69480/WPR_WITH_TPSL.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69480-wpr-with-tpsl",
+  "saved_files": [
+    "WPR_WITH_TPSL.mq5"
+  ]
+}

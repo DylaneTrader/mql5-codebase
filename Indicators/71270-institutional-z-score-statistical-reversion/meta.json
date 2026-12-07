@@ -1,0 +1,18 @@
+{
+  "id": "71270",
+  "title": "Institutional Z-Score Statistical Reversion",
+  "short_description": "A professional quantitative oscillator that replaces traditional retail momentum indicators like the RSI, it calculates the statistical standard deviation of price action to identify mathematically exhausted reversals.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-31T10:19Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71270",
+  "files": [
+    "/en/code/download/71270/ZScore_Reversion.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71270-institutional-z-score-statistical-reversion",
+  "saved_files": [
+    "ZScore_Reversion.mq5"
+  ]
+}

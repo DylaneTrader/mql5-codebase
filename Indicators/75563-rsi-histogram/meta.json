@@ -1,0 +1,20 @@
+{
+  "id": "75563",
+  "title": "RSI Histogram",
+  "short_description": "This is an MQL5 custom indicator for MetaTrader 5 called RSI Histogram. It plots the standard RSI line in a separate window, plus a color-coded histogram version of the same RSI values that changes color based on momentum:",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-08-01T06:00Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75563",
+  "files": [
+    "/en/code/download/75563/RSI_Histogram_EN.mq5",
+    "/en/code/download/75563/Screenshot_from_2026-08-01_08-15-04.png",
+    "/en/code/download/75563/Screenshot_from_2026-08-01_08-49-58.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75563-rsi-histogram",
+  "saved_files": [
+    "RSI_Histogram_EN.mq5"
+  ]
+}

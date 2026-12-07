@@ -1,0 +1,18 @@
+{
+  "id": "75859",
+  "title": "Stochastic Reversal Signal",
+  "short_description": "A non-repainting Stochastic-based indicator that generates buy and sell signals based on extreme zone crossovers, featuring an alternating signal filter and bar-close alerts.",
+  "author": "Ahmad Arju Sholeh",
+  "author_url": "https://www.mql5.com/en/users/arju0612_",
+  "published": "2026-08-08T13:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75859",
+  "files": [
+    "/en/code/download/75859/STC_CROSS.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75859-stochastic-reversal-signal",
+  "saved_files": [
+    "STC_CROSS.mq5"
+  ]
+}

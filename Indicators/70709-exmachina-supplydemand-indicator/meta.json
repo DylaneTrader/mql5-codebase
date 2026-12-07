@@ -1,0 +1,20 @@
+{
+  "id": "70709",
+  "title": "ExMachina SupplyDemand Indicator",
+  "short_description": "ExMachina Supply & Demand Zones is a professional indicator that automatically detects supply and demand zones on any chart using impulse-based detection with ATR filtering. Version 2.0 introduces multi-candle impulse detection, full range measurement, zone merging, touch tracking, proximity alerts, and an ExMachina dark theme that transforms your chart into a professional trading workspace.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-18T03:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70709",
+  "files": [
+    "/en/code/download/70709/ExMachina_SupplyDemand.mq5",
+    "/en/code/download/70709/ExMachina_SupplyDemand_Description_v2.txt",
+    "/en/code/download/70709/ExMachina_SupplyDemand_Screenshot.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/70709-exmachina-supplydemand-indicator",
+  "saved_files": [
+    "ExMachina_SupplyDemand.mq5"
+  ]
+}

@@ -1,13 +1,38 @@
-# Indicators MT5 (384)
+# Indicators MT5 (683)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
+| 2026-12-07 | [MTF Trend Dashboard](Indicators/80666-mtf-trend-dashboard/README.md) | Deian Ivanov | 1 |
+| 2026-12-07 | [Fair Value Gaps Zones](Indicators/80664-fair-value-gaps-zones/README.md) | Deian Ivanov | 1 |
+| 2026-12-07 | [Donchian Breakout Arrows](Indicators/80661-donchian-breakout-arrows/README.md) |  | 1 |
+| 2026-12-07 | [Trading Sessions Boxes](Indicators/80662-trading-sessions-boxes/README.md) | Deian Ivanov | 1 |
+| 2026-12-07 | [Market Structure BOS CHoCH](Indicators/80663-market-structure-bos-choch/README.md) | Deian Ivanov | 1 |
+| 2026-12-07 | [Previous Day Week Month High Low](Indicators/80659-previous-day-week-month-high-low/README.md) | Deian Ivanov | 1 |
+| 2026-12-07 | [VWAP Bands (Day Week Month)](Indicators/80660-vwap-bands-day-week-month/README.md) | Deian Ivanov | 1 |
+| 2026-12-07 | [Heiken Ashi Smoothed Candles](Indicators/80657-heiken-ashi-smoothed-candles/README.md) | Deian Ivanov | 1 |
+| 2026-12-07 | [Pivot Points Pro (Classic Fibonacci Camarilla Woodie)](Indicators/80658-pivot-points-pro-classic-fibonacci-camarilla-woodie/README.md) | Deian Ivanov | 1 |
+| 2026-12-07 | [Squeeze Momentum (Bollinger-Keltner)](Indicators/80654-squeeze-momentum-bollinger-keltner/README.md) |  | 1 |
+| 2026-12-07 | [WaveTrend Oscillator Cross Dots](Indicators/80655-wavetrend-oscillator-cross-dots/README.md) |  | 1 |
+| 2026-12-07 | [QQE MOD Momentum Columns](Indicators/80656-qqe-mod-momentum-columns/README.md) |  | 1 |
+| 2026-12-07 | [Range Filter Buy Sell](Indicators/80652-range-filter-buy-sell/README.md) |  | 1 |
+| 2026-12-07 | [Hull MA Color Turn Signals](Indicators/80653-hull-ma-color-turn-signals/README.md) |  | 1 |
+| 2026-12-07 | [HalfTrend Signals](Indicators/80649-halftrend-signals/README.md) |  | 1 |
+| 2026-12-07 | [Chandelier Exit Signals](Indicators/80650-chandelier-exit-signals/README.md) |  | 1 |
+| 2026-12-07 | [SSL Channel Signals](Indicators/80651-ssl-channel-signals/README.md) | Deian Ivanov | 1 |
+| 2026-12-07 | [SuperTrend Signals with Alerts](Indicators/80648-supertrend-signals-with-alerts/README.md) |  | 1 |
+| 2026-12-07 | [UT Bot Alerts - ATR Trailing Stop with Arrows](Indicators/80647-ut-bot-alerts-atr-trailing-stop-with-arrows/README.md) | Deian Ivanov | 1 |
+| 2026-12-07 | [Equity and Drawdown Tracker HUD - Read-Only Risk and Prop Firm Monitor](Indicators/80484-equity-and-drawdown-tracker-hud-read-only-risk-and-prop-firm/README.md) | Sathit Manichot | 1 |
+| 2026-12-07 | [Session and Rollover Spread Monitor - Market Hours and Liquidity Guard](Indicators/80483-session-and-rollover-spread-monitor-market-hours-and-liquidi/README.md) | Sathit Manichot | 1 |
+| 2026-12-07 | [RiskLot ATR Calculator - Equity Lot Size and Spread Cost HUD](Indicators/80482-risklot-atr-calculator-equity-lot-size-and-spread-cost-hud/README.md) | Sathit Manichot | 1 |
+| 2026-12-06 | [Server-Midnight Daily Floating Drawdown and Spread Spike HUD](Indicators/80627-server-midnight-daily-floating-drawdown-and-spread-spike-hud/README.md) | Denis Remy Khansa | 1 |
+| 2026-12-06 | [Identifying the highest and lowest price levels over a specific period](Indicators/80585-identifying-the-highest-and-lowest-price-levels-over-a-speci/README.md) |  | 1 |
+| 2026-12-06 | [Lot Sentinel – drag one stop line, get the exact lot size on any symbol](Indicators/80382-lot-sentinel-drag-one-stop-line-get-the-exact-lot-size-on-an/README.md) | Yuya Nakamura | 1 |
 | 2026-12-05 | [Candlestick Pattern Scanner with honest statistics (engulfing, pin bar, stars, no repaint)](Indicators/80558-candlestick-pattern-scanner-with-honest-statistics-engulfing/README.md) | Muhammad Muqeem Korejo | 1 |
 | 2026-12-05 | [ADR Levels: Average Daily Range, range used in percent, projected high and low (no repaint)](Indicators/80557-adr-levels-average-daily-range-range-used-in-percent-project/README.md) | Muhammad Muqeem Korejo | 2 |
 | 2026-12-05 | [Broker Time Panel - server clock, local zone, measured offset, candle close countdown](Indicators/80554-broker-time-panel-server-clock-local-zone-measured-offset-ca/README.md) | Jevon Naldo Yoshield | 3 |
 | 2026-12-05 | [Spread Monitor Alert](Indicators/80547-spread-monitor-alert/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
-| 2026-12-05 | [Pivot Points Daily Weekly Monthly](Indicators/80546-pivot-points-daily-weekly-monthly/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
 | 2026-12-05 | [ATR Stop Loss Take Profit Levels](Indicators/80545-atr-stop-loss-take-profit-levels/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-12-05 | [Pivot Points Daily Weekly Monthly](Indicators/80546-pivot-points-daily-weekly-monthly/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
 | 2026-12-05 | [Smart Money Concepts MT5](Indicators/80535-smart-money-concepts-mt5/README.md) | Majid Ul Hassan | 1 |
 | 2026-12-04 | [Asia Session Range and Liquidity Sweep Zones (BSL/SSL) with Live HUD](Indicators/80391-asia-session-range-and-liquidity-sweep-zones-bsl-ssl-with-li/README.md) | Shahzaib Muhammad Munir | 1 |
 | 2026-12-04 | [Prop Firm Risk Headroom Monitor](Indicators/80508-prop-firm-risk-headroom-monitor/README.md) | Luke John Smith | 1 |
@@ -105,9 +130,9 @@
 | 2026-11-18 | [Swap Cost Panel — tonight's rollover cost for every open position](Indicators/79760-swap-cost-panel-tonight-s-rollover-cost-for-every-open-posit/README.md) | Shipra Gupta | 1 |
 | 2026-11-18 | [MTF Trend Dashboard — trend, position and volatility on six timeframes at a glance](Indicators/79756-mtf-trend-dashboard-trend-position-and-volatility-on-six-tim/README.md) | Shipra Gupta | 1 |
 | 2026-11-18 | [RSI Top and Bottom Scalper](Indicators/79752-rsi-top-and-bottom-scalper/README.md) | Derrick Njagi Bundi | 1 |
+| 2026-11-18 | [Range Filter Buy and Sell](Indicators/79743-range-filter-buy-and-sell/README.md) |  | 1 |
 | 2026-11-18 | [Adaptive SuperTrend K-Means](Indicators/79745-adaptive-supertrend-k-means/README.md) |  | 1 |
 | 2026-11-18 | [Tester vs Live Trade Matcher](Indicators/79746-tester-vs-live-trade-matcher/README.md) | Thanh Trung Tran | 1 |
-| 2026-11-18 | [Range Filter Buy and Sell](Indicators/79743-range-filter-buy-and-sell/README.md) |  | 1 |
 | 2026-11-18 | [MTF Trend Dashboard — trend, position and volatility on six timeframes at a glance](Indicators/79741-mtf-trend-dashboard-trend-position-and-volatility-on-six-tim/README.md) | Shipra Gupta | 1 |
 | 2026-11-18 | [ATR Trailing Stop Line (Chandelier Exit)](Indicators/79737-atr-trailing-stop-line-chandelier-exit/README.md) | Theophilus Adebomi Adeniyi | 1 |
 | 2026-11-18 | [Kaufman Adaptive Moving Average (KAMA) Ribbon](Indicators/79736-kaufman-adaptive-moving-average-kama-ribbon/README.md) | Theophilus Adebomi Adeniyi | 1 |
@@ -129,22 +154,22 @@
 | 2026-11-16 | [Opening Range Breakout (ORB) Box with Breakout Arrows](Indicators/79660-opening-range-breakout-orb-box-with-breakout-arrows/README.md) | Theophilus Adebomi Adeniyi | 1 |
 | 2026-11-16 | [Mouteki DeMark Enhanced with FDI and Hurst Exponent - indicator for MetaTrader 5](Indicators/79641-mouteki-demark-enhanced-with-fdi-and-hurst-exponent-indicato/README.md) |  | 1 |
 | 2026-11-16 | [Economic Calendar Event Lines by Impact](Indicators/79612-economic-calendar-event-lines-by-impact/README.md) | Kenichiro Sakamoto | 1 |
-| 2026-11-16 | [Six-Timeframe EMA Trend Direction Panel](Indicators/79611-six-timeframe-ema-trend-direction-panel/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-11-16 | [ATR Stop Distance and Risk-Based Lot Size Panel](Indicators/79610-atr-stop-distance-and-risk-based-lot-size-panel/README.md) | Kenichiro Sakamoto | 1 |
+| 2026-11-16 | [Six-Timeframe EMA Trend Direction Panel](Indicators/79611-six-timeframe-ema-trend-direction-panel/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-11-16 | [Account Information Panel with Daily P/L and Equity Drawdown](Indicators/79609-account-information-panel-with-daily-p-l-and-equity-drawdown/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-11-16 | [Previous Day High/Low with First Touch Marker](Indicators/79585-previous-day-high-low-with-first-touch-marker/README.md) | Saad Ferdi | 1 |
 | 2026-11-16 | [JONY ISLAM  EMA Cluster Signals with Entry SL TP  MTF Panel](Indicators/79617-jony-islam-ema-cluster-signals-with-entry-sl-tp-mtf-panel/README.md) | Jony Islam | 1 |
 | 2026-11-16 | [Trend Filtered Donchian Breakout Channel](Indicators/79607-trend-filtered-donchian-breakout-channel/README.md) | Kenichiro Sakamoto | 1 |
-| 2026-11-16 | [RSI Pullback Zones Above Rising SMA](Indicators/79606-rsi-pullback-zones-above-rising-sma/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-11-16 | [Bollinger Keltner Squeeze Release Arrows](Indicators/79605-bollinger-keltner-squeeze-release-arrows/README.md) | Kenichiro Sakamoto | 1 |
-| 2026-11-16 | [Confirmed Swing Pivots with Trend MA](Indicators/79604-confirmed-swing-pivots-with-trend-ma/README.md) | Kenichiro Sakamoto | 1 |
-| 2026-11-16 | [Donchian Breakout Channel with ATR Trailing Stop](Indicators/79603-donchian-breakout-channel-with-atr-trailing-stop/README.md) | Kenichiro Sakamoto | 1 |
+| 2026-11-16 | [RSI Pullback Zones Above Rising SMA](Indicators/79606-rsi-pullback-zones-above-rising-sma/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-11-16 | [Previous Day and Week Levels with Round Numbers](Indicators/79602-previous-day-and-week-levels-with-round-numbers/README.md) | Kenichiro Sakamoto | 1 |
+| 2026-11-16 | [Donchian Breakout Channel with ATR Trailing Stop](Indicators/79603-donchian-breakout-channel-with-atr-trailing-stop/README.md) | Kenichiro Sakamoto | 1 |
+| 2026-11-16 | [Confirmed Swing Pivots with Trend MA](Indicators/79604-confirmed-swing-pivots-with-trend-ma/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-11-15 | [True Trading Cost - Net Risk Reward Calculator for MT5](Indicators/79598-true-trading-cost-net-risk-reward-calculator-for-mt5/README.md) | Sondang Manik | 1 |
 | 2026-11-15 | [Equivalence Checker: Regression Testing for MQL5 Indicators](Indicators/79594-equivalence-checker-regression-testing-for-mql5-indicators/README.md) | Victor Oluwasomidotun Akindipe | 1 |
 | 2026-11-15 | [Thanos AI Level Strength](Indicators/79577-thanos-ai-level-strength/README.md) | Effiong Lolang | 1 |
-| 2026-11-15 | [Spread and Cost Monitor Panel](Indicators/79565-spread-and-cost-monitor-panel/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-11-15 | [Trading Session Range Boxes](Indicators/79561-trading-session-range-boxes/README.md) | Kenichiro Sakamoto | 1 |
+| 2026-11-15 | [Spread and Cost Monitor Panel](Indicators/79565-spread-and-cost-monitor-panel/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-11-15 | [Currency Strength Ranking Panel](Indicators/79550-currency-strength-ranking-panel/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-11-15 | [Premium and Discount Zones Based on the Current Swing Range](Indicators/79576-premium-and-discount-zones-based-on-the-current-swing-range/README.md) | Theophilus Adebomi Adeniyi | 1 |
 | 2026-11-15 | [Break of Structure (BOS) and Change of Character (CHoCH) Labels](Indicators/79575-break-of-structure-bos-and-change-of-character-choch-labels/README.md) | Theophilus Adebomi Adeniyi | 1 |
@@ -186,10 +211,10 @@
 | 2026-11-09 | [Previous Day and Week High Low Levels](Indicators/79348-previous-day-and-week-high-low-levels/README.md) | Dragos Mihai Ofrim | 1 |
 | 2026-11-09 | [Trading Session Boxes: Tokyo, London, New York](Indicators/79346-trading-session-boxes-tokyo-london-new-york/README.md) | Dragos Mihai Ofrim | 1 |
 | 2026-11-09 | [Candle Timer with Spread and Swap Countdown](Indicators/79344-candle-timer-with-spread-and-swap-countdown/README.md) | Dragos Mihai Ofrim | 1 |
-| 2026-11-09 | [Spread and Swap Monitor](Indicators/79336-spread-and-swap-monitor/README.md) | Winston Teddy Meyn | 1 |
 | 2026-11-09 | [ATR Risk Planner](Indicators/79197-atr-risk-planner/README.md) | Winston Teddy Meyn | 1 |
-| 2026-11-09 | [MTF Trend Matrix](Indicators/79072-mtf-trend-matrix/README.md) | Winston Teddy Meyn | 1 |
+| 2026-11-09 | [Spread and Swap Monitor](Indicators/79336-spread-and-swap-monitor/README.md) | Winston Teddy Meyn | 1 |
 | 2026-11-09 | [Session Ranges + ADR Panel](Indicators/78936-session-ranges-adr-panel/README.md) | Winston Teddy Meyn | 1 |
+| 2026-11-09 | [MTF Trend Matrix](Indicators/79072-mtf-trend-matrix/README.md) | Winston Teddy Meyn | 1 |
 | 2026-11-08 | [G7 Account Inspector Pro - Institutional Prop Firm Risk Auditor and Performance HUD](Indicators/79290-g7-account-inspector-pro-institutional-prop-firm-risk-audito/README.md) | Sophea Khin | 1 |
 | 2026-11-08 | [G7 Institutional SMC Radar and AI Dashboard](Indicators/79287-g7-institutional-smc-radar-and-ai-dashboard/README.md) | Sophea Khin | 1 |
 | 2026-11-07 | [Order Blocks Zones SMC](Indicators/79271-order-blocks-zones-smc/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
@@ -209,11 +234,11 @@
 | 2026-11-02 | [Trend Regime Indicator](Indicators/79109-trend-regime-indicator/README.md) | Bruno Nunes Myrrha Ribeiro | 1 |
 | 2026-11-02 | [Fair Value Gaps](Indicators/79079-fair-value-gaps/README.md) | Vira Ohloblia | 1 |
 | 2026-11-02 | [Prop Firm Live Daily Breach Line (OrderCalcProfit and iCustom Ready)](Indicators/79080-prop-firm-live-daily-breach-line-ordercalcprofit-and-icustom/README.md) | Nazim Yurtcan | 1 |
-| 2026-11-02 | [Spread ATR Monitor - current, average and max spread vs ATR](Indicators/78714-spread-atr-monitor-current-average-and-max-spread-vs-atr/README.md) | Jefry Francisco Rodriguez Campos | 1 |
 | 2026-11-02 | [Risk Lot Panel - position size by risk and stop distance](Indicators/78713-risk-lot-panel-position-size-by-risk-and-stop-distance/README.md) | Jefry Francisco Rodriguez Campos | 1 |
+| 2026-11-02 | [Spread ATR Monitor - current, average and max spread vs ATR](Indicators/78714-spread-atr-monitor-current-average-and-max-spread-vs-atr/README.md) | Jefry Francisco Rodriguez Campos | 1 |
 | 2026-10-31 | [Key Levels with Touch Counter - previous day/week/month highs and lows plus round numbers, with touch and sweep counts](Indicators/79039-key-levels-with-touch-counter-previous-day-week-month-highs/README.md) | Jefry Francisco Rodriguez Campos | 1 |
-| 2026-10-31 | [ORB Box + VWAP Stats - opening range box, 1R/2R targets, session VWAP and historical break statistics](Indicators/79038-orb-box-vwap-stats-opening-range-box-1r-2r-targets-session-v/README.md) | Jefry Francisco Rodriguez Campos | 1 |
 | 2026-10-31 | [Session High Low Alerts - Asia, London and New York session highs and lows with non-repainting break alerts](Indicators/79036-session-high-low-alerts-asia-london-and-new-york-session-hig/README.md) | Jefry Francisco Rodriguez Campos | 1 |
+| 2026-10-31 | [ORB Box + VWAP Stats - opening range box, 1R/2R targets, session VWAP and historical break statistics](Indicators/79038-orb-box-vwap-stats-opening-range-box-1r-2r-targets-session-v/README.md) | Jefry Francisco Rodriguez Campos | 1 |
 | 2026-10-31 | [Candle Pattern Stats - engulfing, pin bar and inside bar with a rolling historical hit rate](Indicators/79037-candle-pattern-stats-engulfing-pin-bar-and-inside-bar-with-a/README.md) | Jefry Francisco Rodriguez Campos | 1 |
 | 2026-10-31 | [Session Range Breakout](Indicators/79016-session-range-breakout/README.md) | Vira Ohloblia | 1 |
 | 2026-10-30 | [Auto Fibo Extended](Indicators/78995-auto-fibo-extended/README.md) | Marian Beceanu | 1 |
@@ -386,3 +411,277 @@
 | 2026-08-11 | [Day Trader Dashboard](Indicators/75993-day-trader-dashboard/README.md) | Marian Beceanu | 1 |
 | 2026-08-11 | [News Trading Dashboard](Indicators/75991-news-trading-dashboard/README.md) | Marian Beceanu | 1 |
 | 2026-08-11 | [Channel Breakout Dashboard](Indicators/75988-channel-breakout-dashboard/README.md) | Marian Beceanu | 1 |
+| 2026-08-10 | [XAUUSD MTF Liquidity OB Reversal Breakout](Indicators/75965-xauusd-mtf-liquidity-ob-reversal-breakout/README.md) | Sanjoy Kumar Bhui | 1 |
+| 2026-08-10 | [Swing Trading Dashboard](Indicators/75964-swing-trading-dashboard/README.md) | Marian Beceanu | 1 |
+| 2026-08-10 | [Scalping Dashboard](Indicators/75960-scalping-dashboard/README.md) | Marian Beceanu | 1 |
+| 2026-08-10 | [Previous Week High Low Indicator](Indicators/75918-previous-week-high-low-indicator/README.md) | Olamide Daniel Adebayo | 1 |
+| 2026-08-10 | [Structure Range](Indicators/75937-structure-range/README.md) | Israr Hussain Shah | 1 |
+| 2026-08-09 | [Swing High Low - Non-Repainting Pivots with Push/Email Alerts](Indicators/75841-swing-high-low-non-repainting-pivots-with-push-email-alerts/README.md) | Hirpara Sahil Jivanbhai | 1 |
+| 2026-08-09 | [Risk Based Position Size Calculator](Indicators/75915-risk-based-position-size-calculator/README.md) | Olamide Daniel Adebayo | 1 |
+| 2026-08-08 | [Trend Regime Inspector for MetaTrader 5](Indicators/75868-trend-regime-inspector-for-metatrader-5/README.md) | Guad Bibar | 1 |
+| 2026-08-08 | [Stochastic Reversal Signal](Indicators/75859-stochastic-reversal-signal/README.md) | Ahmad Arju Sholeh | 1 |
+| 2026-08-07 | [Previous Day High Low Open Close Indicator](Indicators/75820-previous-day-high-low-open-close-indicator/README.md) | Olamide Daniel Adebayo | 1 |
+| 2026-08-07 | [Quantora Candle Strength Analyzer MT5 - Buyer Seller Pressure and Wick Analysis](Indicators/75817-quantora-candle-strength-analyzer-mt5-buyer-seller-pressure/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Moving Average Dashboard MT5 - Professional EMA SMA Trend Analysis](Indicators/75816-quantora-moving-average-dashboard-mt5-professional-ema-sma-t/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Multi-Timeframe MACD Dashboard MT5 - Professional MACD Momentum Analysis](Indicators/75815-quantora-multi-timeframe-macd-dashboard-mt5-professional-mac/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Multi-Timeframe RSI Dashboard MT5 - Professional RSI Momentum Analysis](Indicators/75813-quantora-multi-timeframe-rsi-dashboard-mt5-professional-rsi/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Multi-Timeframe Trend Dashboard MT5 - Professional EMA Trend Analysis](Indicators/75812-quantora-multi-timeframe-trend-dashboard-mt5-professional-em/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Market Volatility Monitor MT5 - Professional ATR and Volatility Dashboard](Indicators/75810-quantora-market-volatility-monitor-mt5-professional-atr-and/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Drawdown Monitor MT5 - Professional Account Risk and Drawdown Dashboard](Indicators/75809-quantora-drawdown-monitor-mt5-professional-account-risk-and/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Trade Statistics Dashboard MT5 - Professional Trading Performance Analytics](Indicators/75805-quantora-trade-statistics-dashboard-mt5-professional-trading/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Symbol Information Dashboard MT5 - Professional Symbol and Trading Specifications Panel](Indicators/75807-quantora-symbol-information-dashboard-mt5-professional-symbo/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Trading Session Monitor MT5 - Professional Market Session and Activity Monitor](Indicators/75804-quantora-trading-session-monitor-mt5-professional-market-ses/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Account Health Monitor MT5 - Professional Account Health and Risk Monitor](Indicators/75802-quantora-account-health-monitor-mt5-professional-account-hea/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Daily Profit Loss Monitor MT5 - Professional Daily Trading Performance Monitor](Indicators/75795-quantora-daily-profit-loss-monitor-mt5-professional-daily-tr/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Drawdown Monitor MT5 - Professional Account Risk and Equity Drawdown Monitor](Indicators/75794-quantora-drawdown-monitor-mt5-professional-account-risk-and/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Trading Journal Panel MT5 - Professional Daily Trading Performance Analyzer](Indicators/75793-quantora-trading-journal-panel-mt5-professional-daily-tradin/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Trading Clock MT5 - Professional Global Market Time Dashboard](Indicators/75792-quantora-trading-clock-mt5-professional-global-market-time-d/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Market Status Dashboard MT5 - Professional Real-Time Market Analysis Pan](Indicators/75788-quantora-market-status-dashboard-mt5-professional-real-time/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Symbol Information Panel MT5 - Professional Trading Specifications Dashboard](Indicators/75787-quantora-symbol-information-panel-mt5-professional-trading-s/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Pip Value Calculator MT5 - Professional Pip and Point Value Calculator](Indicators/75786-quantora-pip-value-calculator-mt5-professional-pip-and-point/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora ADR Calculator MT5 - Professional Average Daily Range Indicator](Indicators/75785-quantora-adr-calculator-mt5-professional-average-daily-range/README.md) | Bilal Gunay | 1 |
+| 2026-08-07 | [Quantora Session Clock MT5 - Professional Forex Trading Session Monitor](Indicators/75784-quantora-session-clock-mt5-professional-forex-trading-sessio/README.md) | Bilal Gunay | 1 |
+| 2026-08-06 | [MT5 Trade Report](Indicators/75763-mt5-trade-report/README.md) | Cahyo Hadi Prasetyo | 1 |
+| 2026-08-06 | [Session high-low indicator](Indicators/75742-session-high-low-indicator/README.md) | Olamide Daniel Adebayo | 1 |
+| 2026-08-06 | [Quantora Candle Countdown MT5 - Professional Candle Timer and Countdown Tool](Indicators/75751-quantora-candle-countdown-mt5-professional-candle-timer-and/README.md) | Bilal Gunay | 1 |
+| 2026-08-06 | [Spread Monitor](Indicators/75728-spread-monitor/README.md) | Marian Beceanu | 1 |
+| 2026-08-06 | [Volatility Regime](Indicators/75723-volatility-regime/README.md) | Marian Beceanu | 1 |
+| 2026-08-05 | [Global Macro Soros](Indicators/75691-global-macro-soros/README.md) | Marian Beceanu | 1 |
+| 2026-08-04 | [Bands StochRSI Extreme Reversal](Indicators/70944-bands-stochrsi-extreme-reversal/README.md) | Tshidiso Ephraim Mpakanyane | 1 |
+| 2026-08-04 | [SMC Order Block Detector with Alert for MT5](Indicators/75679-smc-order-block-detector-with-alert-for-mt5/README.md) | Ahmad Arju Sholeh | 1 |
+| 2026-08-02 | [SHK Heikin Ashi MACD Signal Arrows](Indicators/75612-shk-heikin-ashi-macd-signal-arrows/README.md) | Ramsha Shahrukh | 1 |
+| 2026-08-01 | [RSI Histogram](Indicators/75563-rsi-histogram/README.md) | Marian Beceanu | 1 |
+| 2026-08-01 | [EVT Crash Gauge](Indicators/75557-evt-crash-gauge/README.md) | Muhammad Minhas Qamar | 2 |
+| 2026-07-31 | [Sessionvolatilityheatmap](Indicators/75556-sessionvolatilityheatmap/README.md) | Adeolu Kayode Gbadebo | 1 |
+| 2026-07-31 | [Trade Journal and Performance Analytics Dashboard](Indicators/75553-trade-journal-and-performance-analytics-dashboard/README.md) | Adeolu Kayode Gbadebo | 1 |
+| 2026-07-31 | [SAX Forecaster](Indicators/75543-sax-forecaster/README.md) | Muhammad Minhas Qamar | 3 |
+| 2026-07-31 | [Session Scalping Zones](Indicators/75530-session-scalping-zones/README.md) | Phan Van Khoa | 1 |
+| 2026-07-30 | [Relative Moving Average Indicator](Indicators/75472-relative-moving-average-indicator/README.md) | Muhammad Minhas Qamar | 9 |
+| 2026-07-29 | [SniperGold SMC ProPlus  (Institutional Smart Money Concepts)](Indicators/75466-snipergold-smc-proplus-institutional-smart-money-concepts/README.md) | Waseem Shahrukh | 1 |
+| 2026-07-29 | [Clock (Spread)](Indicators/75452-clock-spread/README.md) | Marian Beceanu | 1 |
+| 2026-07-29 | [Mediana Trendline](Indicators/75447-mediana-trendline/README.md) | Marian Beceanu | 1 |
+| 2026-07-28 | [Channel Sun Signals](Indicators/75432-channel-sun-signals/README.md) | Marian Beceanu | 1 |
+| 2026-07-28 | [SimpleTradeStats](Indicators/74021-simpletradestats/README.md) | Eduard Gluhov | 1 |
+| 2026-07-26 | [Smart Trend Score](Indicators/74796-smart-trend-score/README.md) | Marian Beceanu | 1 |
+| 2026-07-25 | [Session-Based Liquidity Breakout](Indicators/75338-session-based-liquidity-breakout/README.md) | Israr Hussain Shah | 1 |
+| 2026-07-24 | [The Quantitative Microstructure Matrix (SMC / FVG / Z-Score Engine)](Indicators/75332-the-quantitative-microstructure-matrix-smc-fvg-z-score-engin/README.md) |  | 1 |
+| 2026-07-22 | [PRO SCREENER](Indicators/75251-pro-screener/README.md) | Syed Jawad Hussain Naqvi | 1 |
+| 2026-07-22 | [Breakout Distance - Donchian channel with distance-to-trigger panel in ATR units](Indicators/75245-breakout-distance-donchian-channel-with-distance-to-trigger/README.md) | Munkhtur Borjigon | 1 |
+| 2026-07-22 | [Draw On Liquidity + Kill Zone](Indicators/75244-draw-on-liquidity-kill-zone/README.md) | Robby Suhendrawan | 1 |
+| 2026-07-21 | [Asian Session Breakout / BhanuCodeLab](Indicators/75221-asian-session-breakout-bhanucodelab/README.md) | Bhanu Chandra Raju Indukuri | 1 |
+| 2026-07-21 | [Footprint XRay (Order Flow Volume Delta)](Indicators/75210-footprint-xray-order-flow-volume-delta/README.md) | Israr Hussain Shah | 1 |
+| 2026-07-20 | [Value Area Levels / BhanuCodeLab](Indicators/75056-value-area-levels-bhanucodelab/README.md) | Bhanu Chandra Raju Indukuri | 1 |
+| 2026-07-20 | [Portfolio Correlation and Margin Risk Calculator](Indicators/75172-portfolio-correlation-and-margin-risk-calculator/README.md) | Cristian David Castillo Arrieta | 1 |
+| 2026-07-19 | [Volume Strength Compass / BhanuCodeLab](Indicators/75081-volume-strength-compass-bhanucodelab/README.md) | Bhanu Chandra Raju Indukuri | 1 |
+| 2026-07-19 | [SMMA Levels MTF / BhanuCodeLab](Indicators/75087-smma-levels-mtf-bhanucodelab/README.md) | Bhanu Chandra Raju Indukuri | 1 |
+| 2026-07-19 | [Pivot SuperTrend / BhanuCodeLab](Indicators/75110-pivot-supertrend-bhanucodelab/README.md) | Bhanu Chandra Raju Indukuri | 1 |
+| 2026-07-17 | [Rainbow Ranga - AKM](Indicators/75088-rainbow-ranga-akm/README.md) | Amarnath Kondiyan Mohan | 1 |
+| 2026-07-16 | [MACD TradingView Style for MT5](Indicators/74050-macd-tradingview-style-for-mt5/README.md) | Marco Rosato | 1 |
+| 2026-07-15 | [AIS Smoothed Linear Trend](Indicators/74004-ais-smoothed-linear-trend/README.md) | Aleksej Poljakov | 1 |
+| 2026-07-15 | [MA Gauge Pro - AKM](Indicators/75000-ma-gauge-pro-akm/README.md) | Amarnath Kondiyan Mohan | 1 |
+| 2026-07-15 | [Alpha Beta Channel - AKM](Indicators/74997-alpha-beta-channel-akm/README.md) | Amarnath Kondiyan Mohan | 1 |
+| 2026-07-14 | [Alpha Beta Trend + Dashboard - AKM](Indicators/74958-alpha-beta-trend-dashboard-akm/README.md) | Amarnath Kondiyan Mohan | 1 |
+| 2026-07-13 | [Trend Flasher -AKM](Indicators/74932-trend-flasher-akm/README.md) | Amarnath Kondiyan Mohan | 1 |
+| 2026-07-13 | [CKS Position Risk Dashboard](Indicators/74913-cks-position-risk-dashboard/README.md) | Cheng Kah Seng | 1 |
+| 2026-07-11 | [Double Enevlopes (Historical Gauged)](Indicators/74860-double-enevlopes-historical-gauged/README.md) | Amarnath Kondiyan Mohan | 1 |
+| 2026-07-10 | [KCI Directional Matrix](Indicators/74839-kci-directional-matrix/README.md) | Syamsurizal Dimjati | 1 |
+| 2026-07-10 | [KCI Volatility Distance](Indicators/74838-kci-volatility-distance/README.md) | Syamsurizal Dimjati | 1 |
+| 2026-07-09 | [Envelope SAR](Indicators/74734-envelope-sar/README.md) | Amarnath Kondiyan Mohan | 1 |
+| 2026-07-09 | [Profit Loss calendar](Indicators/74795-profit-loss-calendar/README.md) | Zbynek Liska | 1 |
+| 2026-07-08 | [Chart Navigator MT5 Light](Indicators/73795-chart-navigator-mt5-light/README.md) | Ivan Butko | 1 |
+| 2026-07-05 | [BBandsPsar](Indicators/74648-bbandspsar/README.md) | Daniel Opoku | 1 |
+| 2026-07-02 | [KCI Standard: A Pure Kinematic Computing Engine for Market Singularity Detection](Indicators/74580-kci-standard-a-pure-kinematic-computing-engine-for-market-si/README.md) | Syamsurizal Dimjati | 3 |
+| 2026-07-02 | [Market Structure SMC: Swings, BOS/CHoCH, Order Blocks, FVG, QML](Indicators/74575-market-structure-smc-swings-bos-choch-order-blocks-fvg-qml/README.md) | Yeoh Joo Yam | 1 |
+| 2026-07-02 | [Spread Monitor Panel - live spread with spike alerts](Indicators/74565-spread-monitor-panel-live-spread-with-spike-alerts/README.md) | Dror Munk | 1 |
+| 2026-07-01 | [Prop Firm Risk Dashboard - daily loss and drawdown monitor](Indicators/74553-prop-firm-risk-dashboard-daily-loss-and-drawdown-monitor/README.md) | Dror Munk | 1 |
+| 2026-07-01 | [Consecutive Bars (with history)](Indicators/74521-consecutive-bars-with-history/README.md) | Ryan L Johnson | 1 |
+| 2026-06-30 | [Multi-Timeframe Candle Map](Indicators/74513-multi-timeframe-candle-map/README.md) | Talal N Z Aljarusha | 1 |
+| 2026-06-30 | [SR Zone Scanner](Indicators/74492-sr-zone-scanner/README.md) | Zbynek Liska | 1 |
+| 2026-06-29 | [Pip Value Calculator](Indicators/74475-pip-value-calculator/README.md) | Zbynek Liska | 1 |
+| 2026-06-27 | [ATR Ranked Support and Resistance Zones](Indicators/74421-atr-ranked-support-and-resistance-zones/README.md) | Talal N Z Aljarusha | 1 |
+| 2026-06-26 | [Spread Calculator](Indicators/74383-spread-calculator/README.md) | Opengates Success International | 1 |
+| 2026-06-26 | [OnChart Candle Countdown Clock](Indicators/74382-onchart-candle-countdown-clock/README.md) | Opengates Success International | 1 |
+| 2026-06-23 | [Premium Discount Range Mapper](Indicators/74286-premium-discount-range-mapper/README.md) | Talal N Z Aljarusha | 1 |
+| 2026-06-21 | [FVG Imbalance Marker Helper](Indicators/74209-fvg-imbalance-marker-helper/README.md) | Talal N Z Aljarusha | 1 |
+| 2026-06-21 | [Confirmed Swing Points Helper](Indicators/74206-confirmed-swing-points-helper/README.md) | Talal N Z Aljarusha | 1 |
+| 2026-06-20 | [Daily Range Tracker](Indicators/74185-daily-range-tracker/README.md) | Zbynek Liska | 1 |
+| 2026-06-20 | [Swap Meter](Indicators/74183-swap-meter/README.md) | Zbynek Liska | 1 |
+| 2026-06-20 | [Spread Meter](Indicators/74181-spread-meter/README.md) | Zbynek Liska | 1 |
+| 2026-06-18 | [Gold FVG Finder](Indicators/73049-gold-fvg-finder/README.md) | Roman Mudarisov | 1 |
+| 2026-06-18 | [Session Boxes](Indicators/74119-session-boxes/README.md) | Duy Van Nguy | 1 |
+| 2026-06-16 | [Long-Term Trend TRIX Oscillator](Indicators/72996-long-term-trend-trix-oscillator/README.md) | Edoardo Centorame | 1 |
+| 2026-06-10 | [Geometric signal validation for indicator signals](Indicators/73859-geometric-signal-validation-for-indicator-signals/README.md) | Conor Mcnamara | 1 |
+| 2026-06-09 | [Multi Forex Scanner MT5](Indicators/73845-multi-forex-scanner-mt5/README.md) | Carlos Oliveira | 1 |
+| 2026-06-06 | [Institutional Ornstein-Uhlenbeck Equilibrium Matrix](Indicators/73731-institutional-ornstein-uhlenbeck-equilibrium-matrix/README.md) |  | 1 |
+| 2026-05-30 | [Institutional Markov Chain Transition Matrix](Indicators/73457-institutional-markov-chain-transition-matrix/README.md) |  | 1 |
+| 2026-05-28 | [fair value gap/imbalance](Indicators/73418-fair-value-gap-imbalance/README.md) | Reza Rahmad | 1 |
+| 2026-05-28 | [Institutional Market Reversal - The SMC way](Indicators/73414-institutional-market-reversal-the-smc-way/README.md) | Elvis Wangai Muriithi | 1 |
+| 2026-05-25 | [Real-Time Spread Monitor with Session Statistics](Indicators/73289-real-time-spread-monitor-with-session-statistics/README.md) | Lorenzo Caputo | 1 |
+| 2026-05-25 | [XAUUSD Spread Alert Utility MT5](Indicators/73293-xauusd-spread-alert-utility-mt5/README.md) | Brijesh Jaiswal | 1 |
+| 2026-05-25 | [Gold Spread ATR Trend Panel MT5](Indicators/73288-gold-spread-atr-trend-panel-mt5/README.md) | Brijesh Jaiswal | 1 |
+| 2026-05-22 | [Heiken ashi as series](Indicators/73176-heiken-ashi-as-series/README.md) |  | 1 |
+| 2026-05-21 | [Spread Monitor](Indicators/73129-spread-monitor/README.md) | Volodymyr Bobal | 1 |
+| 2026-05-21 | [Institutional Harmonic Volumetric Gravity Center](Indicators/73132-institutional-harmonic-volumetric-gravity-center/README.md) |  | 1 |
+| 2026-05-19 | [MACD Multi-color Histogram with Signal Line](Indicators/73046-macd-multi-color-histogram-with-signal-line/README.md) | Farhad Soltani | 2 |
+| 2026-05-19 | [ADX Wilder with Bollinger Bands](Indicators/73026-adx-wilder-with-bollinger-bands/README.md) | Farhad Soltani | 1 |
+| 2026-05-18 | [Fixed-Width Fractional Differencing (FFD)](Indicators/72499-fixed-width-fractional-differencing-ffd/README.md) | Patrick Murimi Njoroge | 2 |
+| 2026-05-14 | [Institutional Kinematic Price Physics (Velocity and Acceleration)](Indicators/72936-institutional-kinematic-price-physics-velocity-and-accelerat/README.md) |  | 1 |
+| 2026-05-13 | [Momentum and news impact candles](Indicators/72881-momentum-and-news-impact-candles/README.md) | Conor Mcnamara | 1 |
+| 2026-05-13 | [Inside Bar](Indicators/72878-inside-bar/README.md) | Reza Rahmad | 1 |
+| 2026-05-12 | [MACD Institutional](Indicators/71832-macd-institutional/README.md) | FERNANDO JAVIER DE MENDONCA | 1 |
+| 2026-05-12 | [Institutional Kalman Filter (Dynamic True Price Estimator)](Indicators/72850-institutional-kalman-filter-dynamic-true-price-estimator/README.md) |  | 1 |
+| 2026-05-06 | [Institutional Shannon Entropy (Predictability Index)](Indicators/72675-institutional-shannon-entropy-predictability-index/README.md) |  | 1 |
+| 2026-05-04 | [Weekend Gap Statistics and Distribution Analyzer](Indicators/72596-weekend-gap-statistics-and-distribution-analyzer/README.md) | Illia Ivanov | 1 |
+| 2026-05-03 | [Chart Water Mark](Indicators/72575-chart-water-mark/README.md) | Robby Suhendrawan | 1 |
+| 2026-05-03 | [Swap Fee Monitor Panel](Indicators/71664-swap-fee-monitor-panel/README.md) | Kayode Michael Oyetunde | 1 |
+| 2026-05-03 | [Correlation Matrix Heatmap with Interactive Dashboard](Indicators/71813-correlation-matrix-heatmap-with-interactive-dashboard/README.md) | Kayode Michael Oyetunde | 1 |
+| 2026-04-28 | [Institutional Fourier Transform (DFT) Dominant Cycle  Language: MQL5](Indicators/72401-institutional-fourier-transform-dft-dominant-cycle-language/README.md) |  | 1 |
+| 2026-04-25 | [Super Trend](Indicators/72345-super-trend/README.md) | Hammad Dilber | 1 |
+| 2026-04-22 | [Self-Aware Trend System](Indicators/72247-self-aware-trend-system/README.md) | Hammad Dilber | 1 |
+| 2026-04-22 | [Daily Risk Monitor Lite](Indicators/72204-daily-risk-monitor-lite/README.md) | Yang Yu Qun | 3 |
+| 2026-04-19 | [Machine Learning Supertrend](Indicators/72110-machine-learning-supertrend/README.md) | Hammad Dilber | 1 |
+| 2026-04-19 | [XANDER Adaptive Cross](Indicators/72094-xander-adaptive-cross/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-04-18 | [Market Clock Pro](Indicators/72068-market-clock-pro/README.md) | Marcelo Alejandro Borasi | 1 |
+| 2026-04-17 | [Institutional GARCH(1,1) Volatility Forecaster](Indicators/72043-institutional-garch-1-1-volatility-forecaster/README.md) |  | 1 |
+| 2026-04-12 | [Precision Sniper](Indicators/71860-precision-sniper/README.md) | Hammad Dilber | 1 |
+| 2026-04-12 | [Institutional StatArb and Cointegration Spread Z-Score](Indicators/71862-institutional-statarb-and-cointegration-spread-z-score/README.md) |  | 1 |
+| 2026-04-11 | [XANDER Pulse Candles](Indicators/71816-xander-pulse-candles/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-04-11 | [Half Line For Exit 123](Indicators/71806-half-line-for-exit-123/README.md) | namakulabu | 1 |
+| 2026-04-10 | [QuantumAlgo Trade Panel](Indicators/71793-quantumalgo-trade-panel/README.md) | Husain Haider Zaidi | 1 |
+| 2026-04-09 | [Mini Prop-Firm Traders Utility Dashboard](Indicators/71723-mini-prop-firm-traders-utility-dashboard/README.md) | Opengates Success International | 1 |
+| 2026-04-08 | [Fibonacci Structure Engine](Indicators/71701-fibonacci-structure-engine/README.md) | Hammad Dilber | 1 |
+| 2026-04-07 | [ASQ PropGuard](Indicators/71584-asq-propguard/README.md) |  | 1 |
+| 2026-04-07 | [Institutional K-Means Machine Learning Liquidity Clusters](Indicators/71641-institutional-k-means-machine-learning-liquidity-clusters/README.md) |  | 1 |
+| 2026-04-06 | [HTF Reversal Divergences](Indicators/71611-htf-reversal-divergences/README.md) | Hammad Dilber | 1 |
+| 2026-04-06 | [ASQ Candle Scanner](Indicators/71504-asq-candle-scanner/README.md) |  | 1 |
+| 2026-04-06 | [Institutional Fractal Dimension Index (Regime Detector)](Indicators/71577-institutional-fractal-dimension-index-regime-detector/README.md) |  | 1 |
+| 2026-04-05 | [Imbalance Finder (FVG)](Indicators/71540-imbalance-finder-fvg/README.md) | TECHAURORA - FZCO | 1 |
+| 2026-04-04 | [Smart Money Concepts](Indicators/71497-smart-money-concepts/README.md) | Hammad Dilber | 1 |
+| 2026-04-04 | [Pivot point](Indicators/71470-pivot-point/README.md) | namakulabu | 2 |
+| 2026-04-04 | [BarStats Indicator – Lightweight, EA-friendly MT5 Tool](Indicators/71463-barstats-indicator-lightweight-ea-friendly-mt5-tool/README.md) | Yang Yu Qun | 1 |
+| 2026-04-03 | [Fair Value Gap FVG MT5](Indicators/71423-fair-value-gap-fvg-mt5/README.md) | Kestutis Balciunas | 1 |
+| 2026-04-02 | [ExMachina CandleTimer Lite](Indicators/70112-exmachina-candletimer-lite/README.md) |  | 1 |
+| 2026-04-01 | [Institutional Nadaraya-Watson Kernel Regression](Indicators/71353-institutional-nadaraya-watson-kernel-regression/README.md) |  | 1 |
+| 2026-04-01 | [Multi-Symbol Alert Panel](Indicators/71346-multi-symbol-alert-panel/README.md) | Hammad Dilber | 1 |
+| 2026-04-01 | [Institutional Gaussian Signal Filter (Zero-Lag ALMA)](Indicators/71322-institutional-gaussian-signal-filter-zero-lag-alma/README.md) |  | 1 |
+| 2026-04-01 | [ASQ Spread Logger](Indicators/71237-asq-spread-logger/README.md) | Muharrem Rogova | 1 |
+| 2026-03-31 | [Candle Body Ratio](Indicators/71301-candle-body-ratio/README.md) | Hammad Dilber | 1 |
+| 2026-03-31 | [ASQ Divergence Detector](Indicators/71239-asq-divergence-detector/README.md) | Muharrem Rogova | 1 |
+| 2026-03-31 | [Institutional Cumulative Volume Delta (CVD)](Indicators/71298-institutional-cumulative-volume-delta-cvd/README.md) |  | 1 |
+| 2026-03-31 | [Institutional Z-Score Statistical Reversion](Indicators/71270-institutional-z-score-statistical-reversion/README.md) |  | 1 |
+| 2026-03-31 | [Institutional Unmitigated Order Block Matrix](Indicators/71269-institutional-unmitigated-order-block-matrix/README.md) |  | 1 |
+| 2026-03-30 | [Institutional Toxic Flow and Tick Speedometer](Indicators/71243-institutional-toxic-flow-and-tick-speedometer/README.md) |  | 1 |
+| 2026-03-30 | [Sniper Pro](Indicators/71231-sniper-pro/README.md) | Hammad Dilber | 1 |
+| 2026-03-30 | [ICT Silver Bullet and Macro Imbalance Filter](Indicators/71186-ict-silver-bullet-and-macro-imbalance-filter/README.md) |  | 1 |
+| 2026-03-28 | [ASQ SuperTrend](Indicators/71118-asq-supertrend/README.md) | Muharrem Rogova | 1 |
+| 2026-03-27 | [Institutional DXY Overlay and Correlation Divergence](Indicators/71100-institutional-dxy-overlay-and-correlation-divergence/README.md) |  | 1 |
+| 2026-03-26 | [ICT True Open and Power of 3 (PO3) Lines](Indicators/71047-ict-true-open-and-power-of-3-po3-lines/README.md) | Amanda Vitoria De Paula Pereira | 1 |
+| 2026-03-25 | [SMC Liquidity Sweep and Rejection Detector](Indicators/71025-smc-liquidity-sweep-and-rejection-detector/README.md) | Amanda Vitoria De Paula Pereira | 1 |
+| 2026-03-24 | [Institutional Currency Exposure Monitor](Indicators/70991-institutional-currency-exposure-monitor/README.md) | Amanda Vitoria De Paula Pereira | 1 |
+| 2026-03-24 | [ZigZag Support and Resistance Detection](Indicators/60339-zigzag-support-and-resistance-detection/README.md) | Tshidiso Ephraim Mpakanyane | 1 |
+| 2026-03-23 | [CRT Indicator(MTF) : Explorer](Indicators/70903-crt-indicator-mtf-explorer/README.md) | Chukwubuikem Okeke | 1 |
+| 2026-03-21 | [SMC Fair Value Gap (FVG) Auto-Detector](Indicators/70854-smc-fair-value-gap-fvg-auto-detector/README.md) |  | 1 |
+| 2026-03-21 | [MACD Tradingview version](Indicators/70833-macd-tradingview-version/README.md) | Sopheak Khlot | 1 |
+| 2026-03-20 | [ExMachina Heikin Ashi](Indicators/70827-exmachina-heikin-ashi/README.md) |  | 1 |
+| 2026-03-20 | [ExMachina Smart Money Concepts](Indicators/70826-exmachina-smart-money-concepts/README.md) |  | 1 |
+| 2026-03-18 | [ExMachina SupplyDemand Indicator](Indicators/70709-exmachina-supplydemand-indicator/README.md) |  | 1 |
+| 2026-03-16 | [Inside Bar Detector with Alerts](Indicators/70649-inside-bar-detector-with-alerts/README.md) | Ezequiel Henrique Melo Do Nascimento | 1 |
+| 2026-03-16 | [Trade With MA Trends ATR TPSL Line and The Line Of  Pivot Point](Indicators/70646-trade-with-ma-trends-atr-tpsl-line-and-the-line-of-pivot-poi/README.md) | namakulabu | 1 |
+| 2026-03-16 | [Bid-Ask Pressure Dashboard](Indicators/70631-bid-ask-pressure-dashboard/README.md) | Chukwubuikem Okeke | 1 |
+| 2026-03-12 | [RSI Price Action Breakout Indicator](Indicators/69244-rsi-price-action-breakout-indicator/README.md) |  | 1 |
+| 2026-03-10 | [CRT Indicator(STF) : Explorer](Indicators/70379-crt-indicator-stf-explorer/README.md) | Chukwubuikem Okeke | 1 |
+| 2026-03-07 | [ExMachina Prop Dashboard](Indicators/70268-exmachina-prop-dashboard/README.md) |  | 1 |
+| 2026-03-02 | [Last Structure Indicator :  LSB Explorer](Indicators/70076-last-structure-indicator-lsb-explorer/README.md) | Chukwubuikem Okeke | 1 |
+| 2026-02-28 | [Combine Multi Timeframe Trends into one trend using MA.](Indicators/47717-combine-multi-timeframe-trends-into-one-trend-using-ma/README.md) | namakulabu | 2 |
+| 2026-02-25 | [Previous Day highs and lows](Indicators/69923-previous-day-highs-and-lows/README.md) | 59848 | 1 |
+| 2026-02-25 | [Trade With MA](Indicators/69899-trade-with-ma/README.md) | namakulabu | 1 |
+| 2026-02-23 | [Modern Time Panel - Candle Time](Indicators/69811-modern-time-panel-candle-time/README.md) | Boni Darmawan | 1 |
+| 2026-02-22 | [Spread Monitor and Filter](Indicators/69096-spread-monitor-and-filter/README.md) |  | 2 |
+| 2026-02-21 | [WPR Monitoring MTF Trend](Indicators/69719-wpr-monitoring-mtf-trend/README.md) | namakulabu | 1 |
+| 2026-02-20 | [Fractal Maturity Oscillator FMO](Indicators/69694-fractal-maturity-oscillator-fmo/README.md) | Syamsurizal Dimjati | 2 |
+| 2026-02-18 | [SessionRangeBoxes](Indicators/69586-sessionrangeboxes/README.md) |  | 1 |
+| 2026-02-18 | [WPR for Overbought and Oversold](Indicators/69597-wpr-for-overbought-and-oversold/README.md) | namakulabu | 1 |
+| 2026-02-17 | [Timeframe Quality Analyzer](Indicators/69537-timeframe-quality-analyzer/README.md) | Rajesh Kumar Nait | 1 |
+| 2026-02-15 | [WPR With TPSL](Indicators/69480-wpr-with-tpsl/README.md) | namakulabu | 1 |
+| 2026-02-15 | [ZigZag BOS CHoCH Detection](Indicators/65980-zigzag-bos-choch-detection/README.md) | Tshidiso Ephraim Mpakanyane | 1 |
+| 2026-02-13 | [Trend based on WPR](Indicators/69380-trend-based-on-wpr/README.md) | namakulabu | 2 |
+| 2026-02-11 | [Multi-timeframe RSI scanner with visual dashboard and alerts](Indicators/69317-multi-timeframe-rsi-scanner-with-visual-dashboard-and-alerts/README.md) | Jaume Sancho Serra | 1 |
+| 2026-02-10 | [Candle Close Timer – MT5 Indicator](Indicators/69252-candle-close-timer-mt5-indicator/README.md) | Abderrahmane Benali | 1 |
+| 2026-02-09 | [Support and Resistance(SNR) Sentinel  Indicator](Indicators/69219-support-and-resistance-snr-sentinel-indicator/README.md) | Chukwubuikem Okeke | 1 |
+| 2026-01-27 | [Binary tradng based on candle colors](Indicators/68693-binary-tradng-based-on-candle-colors/README.md) | Soewono Effendi | 1 |
+| 2026-01-22 | [SuperTrend Quant Pro Elite: Adaptive Statistical Trend Engine](Indicators/68507-supertrend-quant-pro-elite-adaptive-statistical-trend-engine/README.md) | mazen nafee | 1 |
+| 2026-01-20 | [Log](Indicators/68441-log/README.md) | Tadeas Rusnak | 1 |
+| 2026-01-17 | [iCrosshair - Real-Time Candle Metrics on Hover](Indicators/68324-icrosshair-real-time-candle-metrics-on-hover/README.md) | awran5 | 1 |
+| 2026-01-15 | [Risk calculator for MT 5](Indicators/47308-risk-calculator-for-mt-5/README.md) |  | 1 |
+| 2026-01-14 | [Adaptive VWAP Institutional](Indicators/68227-adaptive-vwap-institutional/README.md) | awran5 | 1 |
+| 2026-01-12 | [ASZ - Adaptive Structure ZigZag](Indicators/68185-asz-adaptive-structure-zigzag/README.md) | awran5 | 1 |
+| 2026-01-11 | [Session Daylight Gradient — Ambient Forex Session Overlay](Indicators/68147-session-daylight-gradient-ambient-forex-session-overlay/README.md) | Arnold Holm | 1 |
+| 2026-01-11 | [News Spread Risk Dashboard (Spike and Gap Monitor)](Indicators/68122-news-spread-risk-dashboard-spike-and-gap-monitor/README.md) | Arnold Holm | 1 |
+| 2026-01-10 | [Wick Rejection Scanner Dashboard (Multi-Symbol / Multi-TF)](Indicators/68101-wick-rejection-scanner-dashboard-multi-symbol-multi-tf/README.md) | Arnold Holm | 1 |
+| 2026-01-10 | [PropGuard MT5 Daily Loss and Max Drawdown Dead-Line Visualizer (Dashboard and Line)](Indicators/68087-propguard-mt5-daily-loss-and-max-drawdown-dead-line-visualiz/README.md) | Arnold Holm | 1 |
+| 2026-01-04 | [Price Channel](Indicators/66837-price-channel/README.md) | Swordless 无剑 | 1 |
+| 2026-01-02 | [BBMA Oma Ally OmniView](Indicators/67831-bbma-oma-ally-omniview/README.md) | Alexander P. | 1 |
+| 2026-01-01 | [iMy](Indicators/47721-imy/README.md) | Renat Akhtyamov | 1 |
+| 2025-12-27 | [Coloured Bollinger Bands Indicating Narrowing and Widenning Phases](Indicators/66540-coloured-bollinger-bands-indicating-narrowing-and-widenning/README.md) |  | 1 |
+| 2025-12-26 | [MA Price display](Indicators/47895-ma-price-display/README.md) | Alexey Viktorov | 1 |
+| 2025-12-16 | [ATR_Momentum_Colour](Indicators/66064-atr-momentum-colour/README.md) |  | 2 |
+| 2025-12-15 | [AIS Central Axis](Indicators/66029-ais-central-axis/README.md) | Aleksej Poljakov | 1 |
+| 2025-12-15 | [Range Vector Fibo Logic (Indicator) - One Candle Strategy](Indicators/67168-range-vector-fibo-logic-indicator-one-candle-strategy/README.md) | Ravi Gurung | 1 |
+| 2025-12-12 | [Intraday Triple Performance](Indicators/48170-intraday-triple-performance/README.md) | Pueblo | 1 |
+| 2025-12-11 | [Stochastic Momentum Colour Candles](Indicators/48208-stochastic-momentum-colour-candles/README.md) |  | 1 |
+| 2025-12-08 | [Aklamavo Quarters Theory](Indicators/66977-aklamavo-quarters-theory/README.md) | Sylvester Aklamavo | 1 |
+| 2025-12-06 | [DeltaFusionLite](Indicators/66864-deltafusionlite/README.md) | Francesco Secchi | 1 |
+| 2025-12-04 | [AIS Extremum](Indicators/65617-ais-extremum/README.md) | Aleksej Poljakov | 1 |
+| 2025-11-29 | [Tillson T3](Indicators/66616-tillson-t3/README.md) | Vladislav Boyko | 1 |
+| 2025-11-28 | [Dynamic Gaussian Channel](Indicators/65370-dynamic-gaussian-channel/README.md) |  | 1 |
+| 2025-11-27 | [RSI MA Signal Indicator](Indicators/65365-rsi-ma-signal-indicator/README.md) | Kemran Feitulov | 1 |
+| 2025-11-25 | [HorizontalTrendLines](Indicators/48745-horizontaltrendlines/README.md) | Ihor Herasko | 1 |
+| 2025-11-24 | [Simple_Session_Price_Change](Indicators/48933-simple-session-price-change/README.md) | MrBrooklin | 1 |
+| 2025-11-23 | [Confluence Index Stoch+RSI+MACD](Indicators/66295-confluence-index-stoch-rsi-macd/README.md) | Thibauld Charles Ghislain Robin | 1 |
+| 2025-11-22 | [Average Day Range](Indicators/49013-average-day-range/README.md) | Artyom Trishkin | 1 |
+| 2025-11-18 | [Daily Lot Statistics](Indicators/66164-daily-lot-statistics/README.md) | Duy Van Nguy | 1 |
+| 2025-11-12 | [Open Range BreakOut](Indicators/65361-open-range-breakout/README.md) | Hieronymos Junior Starch | 1 |
+| 2025-11-08 | [ATR Cycles](Indicators/65801-atr-cycles/README.md) | Ryan L Johnson | 1 |
+| 2025-11-06 | [Statistical Zigzag](Indicators/65723-statistical-zigzag/README.md) | Conor Mcnamara | 1 |
+| 2025-11-02 | [Custom Exponential Moving Average (EMA) Indicator for MT5](Indicators/64378-custom-exponential-moving-average-ema-indicator-for-mt5/README.md) | Tiago Azevedo Amorim Martins | 1 |
+| 2025-11-01 | [CVD (Cumulative Volume Delta)](Indicators/65527-cvd-cumulative-volume-delta/README.md) | Salman Soltaniyan | 1 |
+| 2025-10-31 | [Price / Volume indicator](Indicators/50133-price-volume-indicator/README.md) | Yevgeniy Koshtenko | 1 |
+| 2025-10-27 | [RSI MA Signal Indicator](Indicators/65373-rsi-ma-signal-indicator/README.md) | Kemran Feitulov | 1 |
+| 2025-10-25 | [Wave Weis Bar Force](Indicators/64084-wave-weis-bar-force/README.md) | Gustavo Duca De Aguiar | 1 |
+| 2025-10-23 | [ATR without iATR() with smoothing Wilder by William210.mq5](Indicators/50547-atr-without-iatr-with-smoothing-wilder-by-william210-mq5/README.md) | Gerard William G J B M Dinh Sy | 1 |
+| 2025-10-21 | [Bollinger Bands Squeeze](Indicators/65117-bollinger-bands-squeeze/README.md) |  | 2 |
+| 2025-10-19 | [MACD Histogram MC](Indicators/65050-macd-histogram-mc/README.md) |  | 1 |
+| 2025-10-18 | [ZZVolatility](Indicators/50597-zzvolatility/README.md) | Aleksandr Slavskii | 1 |
+| 2025-10-16 | [Consolidation](Indicators/64955-consolidation/README.md) | Elena Lysenkova | 1 |
+| 2025-10-16 | [Zigzag Custom Timeframe](Indicators/64951-zigzag-custom-timeframe/README.md) | Conor Mcnamara | 1 |
+| 2025-10-12 | [Find Pin Bars](Indicators/63672-find-pin-bars/README.md) | Artyom Trishkin | 1 |
+| 2025-10-11 | [Fractals Dynamic](Indicators/51001-fractals-dynamic/README.md) | Ivan Butko | 1 |
+| 2025-10-11 | [TimeBar](Indicators/51015-timebar/README.md) | Ivan Butko | 1 |
+| 2025-10-10 | [OHLC Candles with extreme tick price tracking](Indicators/64706-ohlc-candles-with-extreme-tick-price-tracking/README.md) | Conor Mcnamara | 2 |
+| 2025-10-10 | [OHLC Candles with Ask and Bid](Indicators/64697-ohlc-candles-with-ask-and-bid/README.md) | Conor Mcnamara | 1 |
+| 2025-10-07 | [Renko_Subwindow_ATRTrend](Indicators/63485-renko-subwindow-atrtrend/README.md) |  | 1 |
+| 2025-10-02 | [Candle Move](Indicators/64360-candle-move/README.md) | Duy Van Nguy | 1 |
+| 2025-10-01 | [Volatility Step Channel](Indicators/64332-volatility-step-channel/README.md) | Conor Mcnamara | 1 |
+| 2025-10-01 | [RSI Alert - Multi Timeframe Overbought/Oversold Detector](Indicators/64312-rsi-alert-multi-timeframe-overbought-oversold-detector/README.md) | Duy Van Nguy | 1 |
+| 2025-09-28 | [PriceVar](Indicators/63139-pricevar/README.md) | HENRIQUE ARAUJO | 1 |
+| 2025-09-27 | [Balance Of Power](Indicators/63099-balance-of-power/README.md) | HENRIQUE ARAUJO | 1 |
+| 2025-09-20 | [Pinbar Detector](Indicators/63932-pinbar-detector/README.md) | Duy Van Nguy | 1 |
+| 2025-09-19 | [RSI adjusted SuperTrend](Indicators/63920-rsi-adjusted-supertrend/README.md) | Mohammed Kaddour | 1 |
+| 2025-09-18 | [Stochastic_Threads](Indicators/62740-stochastic-threads/README.md) |  | 1 |
+| 2025-09-13 | [ZIGZAG CALIBRATION TOOLS](Indicators/62603-zigzag-calibration-tools/README.md) | Salah Hachani | 1 |
+| 2025-09-07 | [WaveTrend](Indicators/63475-wavetrend/README.md) | Duy Van Nguy | 1 |
+| 2025-09-03 | [MACD Signal Line indicator for MT5](Indicators/63350-macd-signal-line-indicator-for-mt5/README.md) | Ryan L Johnson | 2 |
+| 2025-09-03 | [MA of RSI](Indicators/63307-ma-of-rsi/README.md) | Tonny Obare | 1 |
+| 2025-09-01 | [Fractal CCI FIlter](Indicators/62145-fractal-cci-filter/README.md) | Josemir Da Silva Dias | 1 |
+| 2025-08-31 | [ZigZag WaveSize](Indicators/62147-zigzag-wavesize/README.md) | Ivan Butko | 1 |
+| 2025-08-31 | [Adaptive CCI](Indicators/62155-adaptive-cci/README.md) | Josemir Da Silva Dias | 1 |
+| 2025-08-24 | [Disconnect Alerts for MT5](Indicators/62998-disconnect-alerts-for-mt5/README.md) | Ryan L Johnson | 1 |
+| 2025-08-22 | [Candle Pattern Recognition Unit](Indicators/62938-candle-pattern-recognition-unit/README.md) | Conor Mcnamara | 1 |
+| 2025-08-21 | [Price increase Indicator](Indicators/54163-price-increase-indicator/README.md) |  | 1 |
+| 2025-08-17 | [Average Range](Indicators/54247-average-range/README.md) | Mahmut Deniz | 1 |
+| 2025-08-16 | [Profit Maximiser](Indicators/54410-profit-maximiser/README.md) | Mahmut Deniz | 1 |
+| 2025-08-15 | [Price Percentage Zigzag (No timeframes)](Indicators/62673-price-percentage-zigzag-no-timeframes/README.md) | Conor Mcnamara | 1 |
+| 2025-08-14 | [EQ Dashboard](Indicators/61499-eq-dashboard/README.md) | Ivan Butko | 1 |
+| 2025-08-08 | [AIS Correlation](Indicators/61261-ais-correlation/README.md) | Aleksej Poljakov | 1 |
+| 2025-08-08 | [Bollinger Bands Crossover Signals](Indicators/62377-bollinger-bands-crossover-signals/README.md) | Abderrahmane Benali | 1 |
+| 2025-08-07 | [Custom Fractals](Indicators/61233-custom-fractals/README.md) | Francisco Gomes Da Silva | 1 |

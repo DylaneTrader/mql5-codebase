@@ -1,0 +1,19 @@
+{
+  "id": "73049",
+  "title": "Gold FVG Finder",
+  "short_description": "The indicator identifies areas of imbalance (Fair Value Gaps) on the chart and signals them with an arrow when the price returns to them. It is suitable for Gold, Forex and any liquid instruments on timeframes ranging from M5 to H4.",
+  "author": "Roman Mudarisov",
+  "author_url": "https://www.mql5.com/en/users/nazarkeyko",
+  "published": "2026-06-18T14:25Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/73049",
+  "files": [
+    "/en/code/download/73049/AlgoForge_FVG_Finder_Single.mq5",
+    "/en/code/download/73049/AlgoScr_mql5.jpg"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73049-gold-fvg-finder",
+  "saved_files": [
+    "AlgoForge_FVG_Finder_Single.mq5"
+  ]
+}

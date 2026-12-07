@@ -1,0 +1,18 @@
+{
+  "id": "64312",
+  "title": "RSI Alert - Multi Timeframe Overbought/Oversold Detector",
+  "short_description": "A simple yet effective RSI indicator that monitors overbought and oversold conditions on any symbol and timeframe. Sends instant alerts via pop-up and mobile notifications when RSI crosses your defined thresholds.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2025-10-01T04:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/64312",
+  "files": [
+    "/en/code/download/64312/RSI_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/64312-rsi-alert-multi-timeframe-overbought-oversold-detector",
+  "saved_files": [
+    "RSI_Alert.mq5"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "80382",
+  "title": "Lot Sentinel – drag one stop line, get the exact lot size on any symbol",
+  "short_description": "Lot Sentinel shows the exact lot size for the stop loss you drag on the chart. Drag one red line to your stop level: the panel instantly shows the position size for your risk (% of balance, % of equity or a fixed amount), the actual risk after rounding, and a take-profit level at your reward ratio. The loss per lot uses the broker's own tick size and tick value, so it is accurate on forex, gold, indices, stocks and crypto. The lot is always rounded down, so the real risk never exceeds your setting. The indicator never opens or modifies trades.",
+  "author": "Yuya Nakamura",
+  "author_url": "https://www.mql5.com/en/users/yuyanakamura",
+  "published": "2026-12-06T11:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80382",
+  "files": [
+    "/en/code/download/80382/lotsentinel_EURUSD.png",
+    "/en/code/download/80382/lotsentinel_USTEC.png",
+    "/en/code/download/80382/lotsentinel_XAUUSD.png",
+    "/en/code/download/80382/LotSentinel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80382-lot-sentinel-drag-one-stop-line-get-the-exact-lot-size-on-an",
+  "saved_files": [
+    "LotSentinel.mq5"
+  ]
+}

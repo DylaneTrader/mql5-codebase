@@ -1,0 +1,18 @@
+{
+  "id": "71611",
+  "title": "HTF Reversal Divergences",
+  "short_description": "A multi timeframe indicator which features RSI divergence. + Buy/Sell signals Inspired from trading view.",
+  "author": "Hammad Dilber",
+  "author_url": "https://www.mql5.com/en/users/homirana",
+  "published": "2026-04-06T21:29Z",
+  "updated": "2026-04-07T08:04Z",
+  "url": "https://www.mql5.com/en/code/71611",
+  "files": [
+    "/en/code/download/71611/HTF_Reversal_Divergences.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71611-htf-reversal-divergences",
+  "saved_files": [
+    "HTF_Reversal_Divergences.mq5"
+  ]
+}

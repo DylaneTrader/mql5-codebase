@@ -1,0 +1,18 @@
+{
+  "id": "80656",
+  "title": "QQE MOD Momentum Columns",
+  "short_description": "Two QQE lines plus a Bollinger filter: blue/red/gray momentum columns.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-07T09:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80656",
+  "files": [
+    "/en/code/download/80656/QQE_MOD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80656-qqe-mod-momentum-columns",
+  "saved_files": [
+    "QQE_MOD.mq5"
+  ]
+}

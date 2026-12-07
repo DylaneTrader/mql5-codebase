@@ -1,0 +1,18 @@
+{
+  "id": "75805",
+  "title": "Quantora Trade Statistics Dashboard MT5 - Professional Trading Performance Analytics",
+  "short_description": "Professional open-source Trade Statistics Dashboard for MetaTrader 5. Analyzes trading history with win rate, profit factor, reward/risk, streaks, BUY/SELL performance, lot statistics and floating P/L.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T11:42Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75805",
+  "files": [
+    "/en/code/download/75805/Quantora_Trade_Statistics_Dashboard_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75805-quantora-trade-statistics-dashboard-mt5-professional-trading",
+  "saved_files": [
+    "Quantora_Trade_Statistics_Dashboard_MT5.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "72878",
+  "title": "Inside Bar",
+  "short_description": "Automatically detect Inside Bar patterns, draw projection rectangles, and receive realtime alerts all in one powerful indicator. Swing And Full Margin trader",
+  "author": "Reza Rahmad",
+  "author_url": "https://www.mql5.com/en/users/reizamv",
+  "published": "2026-05-13T06:26Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/72878",
+  "files": [
+    "/en/code/download/72878/inside_bar.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72878-inside-bar",
+  "saved_files": [
+    "inside_bar.mq5"
+  ]
+}

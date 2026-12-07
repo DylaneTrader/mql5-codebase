@@ -1,0 +1,18 @@
+{
+  "id": "80652",
+  "title": "Range Filter Buy Sell",
+  "short_description": "Smoothed range filter that ignores noise, with bands and Buy/Sell arrows.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-07T09:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80652",
+  "files": [
+    "/en/code/download/80652/Range_Filter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80652-range-filter-buy-sell",
+  "saved_files": [
+    "Range_Filter.mq5"
+  ]
+}

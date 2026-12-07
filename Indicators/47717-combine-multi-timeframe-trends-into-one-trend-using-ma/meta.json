@@ -1,0 +1,21 @@
+{
+  "id": "47717",
+  "title": "Combine Multi Timeframe Trends into one trend using MA.",
+  "short_description": "Combine Multi Timeframe Trends into one trend using MA.",
+  "author": "namakulabu",
+  "author_url": "https://www.mql5.com/en/users/namakulabu",
+  "published": "2026-02-28T13:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47717",
+  "files": [
+    "/en/code/download/47717/BULLISH_AND_BEARISH.mq5",
+    "/en/code/download/47717/ETHM30.png",
+    "/en/code/download/47717/MTF_MA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47717-combine-multi-timeframe-trends-into-one-trend-using-ma",
+  "saved_files": [
+    "BULLISH_AND_BEARISH.mq5",
+    "MTF_MA.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "80655",
+  "title": "WaveTrend Oscillator Cross Dots",
+  "short_description": "WaveTrend oscillator with OB/OS levels and cross dots in extreme zones.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-07T09:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80655",
+  "files": [
+    "/en/code/download/80655/WaveTrend_Oscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80655-wavetrend-oscillator-cross-dots",
+  "saved_files": [
+    "WaveTrend_Oscillator.mq5"
+  ]
+}

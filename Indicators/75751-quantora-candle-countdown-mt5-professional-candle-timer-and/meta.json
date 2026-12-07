@@ -1,0 +1,18 @@
+{
+  "id": "75751",
+  "title": "Quantora Candle Countdown MT5 - Professional Candle Timer and Countdown Tool",
+  "short_description": "Professional open-source Candle Countdown for MetaTrader 5. Displays a live digital candle timer, progress bar, elapsed and remaining time, market status and configurable countdown alerts with a modern Quantora dashboard.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-06T15:27Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75751",
+  "files": [
+    "/en/code/download/75751/Quantora_Candle_Countdown_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75751-quantora-candle-countdown-mt5-professional-candle-timer-and",
+  "saved_files": [
+    "Quantora_Candle_Countdown_MT5.mq5"
+  ]
+}

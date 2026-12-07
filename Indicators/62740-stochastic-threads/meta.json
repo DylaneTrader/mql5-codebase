@@ -1,0 +1,18 @@
+{
+  "id": "62740",
+  "title": "Stochastic_Threads",
+  "short_description": "Overlaying multiple stochastics with different periods will help beginner traders.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-09-18T12:51Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62740",
+  "files": [
+    "/en/code/download/62740/Stochastic_Threads.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/62740-stochastic-threads",
+  "saved_files": [
+    "Stochastic_Threads.mq5"
+  ]
+}

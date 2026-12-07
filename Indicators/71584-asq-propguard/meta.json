@@ -1,0 +1,18 @@
+{
+  "id": "71584",
+  "title": "ASQ PropGuard",
+  "short_description": "ASQ PropGuard is a real-time prop firm rule monitor for MetaTrader 5. It tracks daily loss limits, maximum drawdown, profit targets, and trading day requirements all displayed on a dark-themed chart overlay with color-coded progress bars and a live pass/fail verdict.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-04-07T16:26Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71584",
+  "files": [
+    "/en/code/download/71584/ASQ_PropGuard_v2_00.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71584-asq-propguard",
+  "saved_files": [
+    "ASQ_PropGuard_v2_00.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "70631",
+  "title": "Bid-Ask Pressure Dashboard",
+  "short_description": "A lightweight tick-driven dashboard that reveals short-term Bid-Ask pressure directly on the chart.",
+  "author": "Chukwubuikem Okeke",
+  "author_url": "https://www.mql5.com/en/users/bikeen",
+  "published": "2026-03-16T07:44Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/70631",
+  "files": [
+    "/en/code/download/70631/Bid-Ask_Pressure.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/70631-bid-ask-pressure-dashboard",
+  "saved_files": [
+    "Bid-Ask_Pressure.mq5"
+  ]
+}

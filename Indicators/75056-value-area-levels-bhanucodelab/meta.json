@@ -1,0 +1,18 @@
+{
+  "id": "75056",
+  "title": "Value Area Levels / BhanuCodeLab",
+  "short_description": "Value Area Levels is a session-based Value Area indicator for MetaTrader 5. It calculates and displays Value Area High, Point of Control, and Value Area Low levels for the developing, previous, and historical profiles.",
+  "author": "Bhanu Chandra Raju Indukuri",
+  "author_url": "https://www.mql5.com/en/users/bhanuchandraraju",
+  "published": "2026-07-20T15:38Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75056",
+  "files": [
+    "/en/code/download/75056/ValueAreaLevelsBhanuCodeLab.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75056-value-area-levels-bhanucodelab",
+  "saved_files": [
+    "ValueAreaLevelsBhanuCodeLab.mq5"
+  ]
+}

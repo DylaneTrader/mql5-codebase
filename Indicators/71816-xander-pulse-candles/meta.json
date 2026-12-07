@@ -1,0 +1,18 @@
+{
+  "id": "71816",
+  "title": "XANDER Pulse Candles",
+  "short_description": "RSI momentum candle indicator for MT5. Colors every candle by momentum state in four bias levels plus neutral, no separate oscillator window. Three modes. Gold, forex and indices. Updated October 2026 (v1.3). Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-04-11T14:49Z",
+  "updated": "2026-10-25T10:32Z",
+  "url": "https://www.mql5.com/en/code/71816",
+  "files": [
+    "/en/code/download/71816/XANDER_Pulse_Candles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71816-xander-pulse-candles",
+  "saved_files": [
+    "XANDER_Pulse_Candles.mq5"
+  ]
+}

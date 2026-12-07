@@ -1,0 +1,18 @@
+{
+  "id": "73457",
+  "title": "Institutional Markov Chain Transition Matrix",
+  "short_description": "A quantitative stochastic probability engine that utilizes Markov Chain transition matrices to mathematically forecast the percentage chance of bullish or bearish continuation on the next algorithmic execution cycle.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-05-30T09:20Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73457",
+  "files": [
+    "/en/code/download/73457/Markov_Chain_Matrix.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73457-institutional-markov-chain-transition-matrix",
+  "saved_files": [
+    "Markov_Chain_Matrix.mq5"
+  ]
+}

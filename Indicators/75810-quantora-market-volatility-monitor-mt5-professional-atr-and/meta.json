@@ -1,0 +1,18 @@
+{
+  "id": "75810",
+  "title": "Quantora Market Volatility Monitor MT5 - Professional ATR and Volatility Dashboard",
+  "short_description": "Professional open-source Market Volatility Monitor for MetaTrader 5. Analyzes current ATR, average ATR, ATR ratio, daily range and spread to classify market volatility in real time.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T11:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75810",
+  "files": [
+    "/en/code/download/75810/Quantora_Market_Volatility_Monitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75810-quantora-market-volatility-monitor-mt5-professional-atr-and",
+  "saved_files": [
+    "Quantora_Market_Volatility_Monitor.mq5"
+  ]
+}

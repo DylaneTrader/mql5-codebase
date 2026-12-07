@@ -1,0 +1,18 @@
+{
+  "id": "74521",
+  "title": "Consecutive Bars (with history)",
+  "short_description": "An oscillator that shows 4 line studies: 1 for consecutive up bars, 1 for consecutive down bars, 1 for the average consecutive up bars, and 1 for the average consecutive down bars.",
+  "author": "Ryan L Johnson",
+  "author_url": "https://www.mql5.com/en/users/rjo",
+  "published": "2026-07-01T02:02Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74521",
+  "files": [
+    "/en/code/download/74521/Consecutive_Bars_v1_50.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74521-consecutive-bars-with-history",
+  "saved_files": [
+    "Consecutive_Bars_v1_50.mq5"
+  ]
+}

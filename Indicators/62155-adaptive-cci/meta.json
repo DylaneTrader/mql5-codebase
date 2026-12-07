@@ -1,0 +1,18 @@
+{
+  "id": "62155",
+  "title": "Adaptive CCI",
+  "short_description": "Adaptive CCI - Commodity Channel Index with dynamically adjusting upper and lower limits based on market volatility. Eliminates fixed thresholds (like 100/-100) by using EMA-smoothed peaks and troughs, providing more reliable overbought/oversold signals tailored to each asset's current volatility. Perfect for identifying high-probability reversal points with adaptive confirmation levels.",
+  "author": "Josemir Da Silva Dias",
+  "author_url": "https://www.mql5.com/en/users/jhoe125",
+  "published": "2025-08-31T12:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62155",
+  "files": [
+    "/en/code/download/62155/CCI_Adaptative.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/62155-adaptive-cci",
+  "saved_files": [
+    "CCI_Adaptative.mq5"
+  ]
+}

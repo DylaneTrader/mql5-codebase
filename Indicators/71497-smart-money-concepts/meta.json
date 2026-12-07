@@ -1,0 +1,18 @@
+{
+  "id": "71497",
+  "title": "Smart Money Concepts",
+  "short_description": "An indicator which features full Smart Money Concept (SMC) + Break Of Structure (BOS) + Change Of Character (COC) + Fair Value Gap (FVG) Detection and Buy/Sell signals.",
+  "author": "Hammad Dilber",
+  "author_url": "https://www.mql5.com/en/users/homirana",
+  "published": "2026-04-04T17:04Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71497",
+  "files": [
+    "/en/code/download/71497/SmartMoneyConcepts.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71497-smart-money-concepts",
+  "saved_files": [
+    "SmartMoneyConcepts.mq5"
+  ]
+}

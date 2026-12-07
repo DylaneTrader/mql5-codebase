@@ -1,0 +1,21 @@
+{
+  "id": "71470",
+  "title": "Pivot point",
+  "short_description": "Line to change direction",
+  "author": "namakulabu",
+  "author_url": "https://www.mql5.com/en/users/namakulabu",
+  "published": "2026-04-04T06:27Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71470",
+  "files": [
+    "/en/code/download/71470/BTCM30.png",
+    "/en/code/download/71470/Pivot_Point.mq5",
+    "/en/code/download/71470/Pivot_Point_II.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71470-pivot-point",
+  "saved_files": [
+    "Pivot_Point.mq5",
+    "Pivot_Point_II.mq5"
+  ]
+}

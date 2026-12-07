@@ -1,0 +1,18 @@
+{
+  "id": "47721",
+  "title": "iMy",
+  "short_description": "In the graphical representation, techanalysis represents the trend line to the right of the candles on the breakdown (in green). After the breakdown, the movement along the red line is assumed.",
+  "author": "Renat Akhtyamov",
+  "author_url": "https://www.mql5.com/en/users/ya_programmer",
+  "published": "2026-01-01T13:44Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47721",
+  "files": [
+    "/en/code/download/47721/iMy.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47721-imy",
+  "saved_files": [
+    "iMy.mq5"
+  ]
+}

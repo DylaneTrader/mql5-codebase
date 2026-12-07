@@ -1,0 +1,19 @@
+{
+  "id": "71862",
+  "title": "Institutional StatArb and Cointegration Spread Z-Score",
+  "short_description": "A quantitative multi-asset oscillator designed for Statistical Arbitrage (Pairs Trading), it calculates the logarithmic spread between two correlated assets and measures its Z-Score to identify risk-neutral mean-reverting opportunities.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-04-12T18:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71862",
+  "files": [
+    "/en/code/download/71862/Print_r6y.jpg",
+    "/en/code/download/71862/StatArb_Spread_ZScore.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71862-institutional-statarb-and-cointegration-spread-z-score",
+  "saved_files": [
+    "StatArb_Spread_ZScore.mq5"
+  ]
+}

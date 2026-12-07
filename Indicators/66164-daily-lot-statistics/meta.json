@@ -1,0 +1,18 @@
+{
+  "id": "66164",
+  "title": "Daily Lot Statistics",
+  "short_description": "Modern indicator that displays your daily trading statistics directly on your MT5 chart. Track your trading performance with a beautiful flat design panel showing lots traded, number of orders, and profit/loss for each day.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2025-11-18T04:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/66164",
+  "files": [
+    "/en/code/download/66164/DailyLoss_Statistics.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/66164-daily-lot-statistics",
+  "saved_files": [
+    "DailyLoss_Statistics.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "69923",
+  "title": "Previous Day highs and lows",
+  "short_description": "Draws the previous day High, Low, and Close as horizontal reference lines on the chart for a configurable number of past days. Yesterday's levels extend into today as live support and resistance, with optional touch alerts.",
+  "author": "59848",
+  "author_url": "https://www.mql5.com/en/users/59848",
+  "published": "2026-02-25T23:36Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/69923",
+  "files": [
+    "/en/code/download/69923/Previous_Day_High_and_lows.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69923-previous-day-highs-and-lows",
+  "saved_files": [
+    "Previous_Day_High_and_lows.mq5"
+  ]
+}

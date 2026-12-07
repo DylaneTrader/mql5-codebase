@@ -1,0 +1,18 @@
+{
+  "id": "62377",
+  "title": "Bollinger Bands Crossover Signals",
+  "short_description": "Indicator Description Bollinger Bands Crossover Signals Name: Bollinger Bands Crossover Signals Version: 1.1 Author: BENALI Link: https://www.mql5.com/en/users/dahmi_benali",
+  "author": "Abderrahmane Benali",
+  "author_url": "https://www.mql5.com/en/users/dahmi_benali",
+  "published": "2025-08-08T01:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62377",
+  "files": [
+    "/en/code/download/62377/Bollinger_Band_Signal.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/62377-bollinger-bands-crossover-signals",
+  "saved_files": [
+    "Bollinger_Band_Signal.mq5"
+  ]
+}

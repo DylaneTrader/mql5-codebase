@@ -1,0 +1,20 @@
+{
+  "id": "69694",
+  "title": "Fractal Maturity Oscillator FMO",
+  "short_description": "The FMO indicator is a technical analysis tool that measures \"trend age\" using fractal cycles. Its purpose is to help traders determine whether a trend is still young (safe to follow) or over-aged (high risk). A Conceptual Synthesis of Psychology, Sociology, and Life Cycles This work presents a deep analysis of human life through a numerical matrix (3, 7, 39, 49), using it as a conceptual lens for understanding psychology, sociology, and developmental cycles. It is not a conventional scientific framework. Rather, it is a synthesized model integrating esoteric, psychological, and sociological perspectives into a unified cyclical structure. The goal is to organize and interpret human development through layered, interacting cycles.",
+  "author": "Syamsurizal Dimjati",
+  "author_url": "https://www.mql5.com/en/users/ritzfalih",
+  "published": "2026-02-20T19:14Z",
+  "updated": "2026-02-27T06:51Z",
+  "url": "https://www.mql5.com/en/code/69694",
+  "files": [
+    "/en/code/download/69694/FractalMaturityOsc.mq5",
+    "/en/code/download/69694/FractalMaturityOsc_pV_1_1a.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69694-fractal-maturity-oscillator-fmo",
+  "saved_files": [
+    "FractalMaturityOsc.mq5",
+    "FractalMaturityOsc_pV_1_1a.mq5"
+  ]
+}

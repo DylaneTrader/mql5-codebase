@@ -1,0 +1,18 @@
+{
+  "id": "74838",
+  "title": "KCI Volatility Distance",
+  "short_description": "The KCI Volatility Distance is an advanced, adaptive algorithm meticulously engineered to map market momentum and trend direction with pure precision. Utilizing a proprietary matrix-based calculation, this tool dynamically filters out market noise and provides a strictly quantitative perspective on directional strength. Built with a highly optimized Object-Oriented Programming (OOP) core, it is designed for both visual trading clarity and seamless integration into Expert Advisors or Machine Learning modules, ensuring ultra-light CPU performance across multiple assets.",
+  "author": "Syamsurizal Dimjati",
+  "author_url": "https://www.mql5.com/en/users/ritzfalih",
+  "published": "2026-07-10T11:14Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74838",
+  "files": [
+    "/en/code/download/74838/KCI_Volatility_Distance.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74838-kci-volatility-distance",
+  "saved_files": [
+    "KCI_Volatility_Distance.mq5"
+  ]
+}

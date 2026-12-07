@@ -1,0 +1,18 @@
+{
+  "id": "71701",
+  "title": "Fibonacci Structure Engine",
+  "short_description": "A Market Structure indicator featuring Fibonacci Intelligence to provide accurate Buy/Sell signals.",
+  "author": "Hammad Dilber",
+  "author_url": "https://www.mql5.com/en/users/homirana",
+  "published": "2026-04-08T20:01Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71701",
+  "files": [
+    "/en/code/download/71701/FibStructureEngine.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71701-fibonacci-structure-engine",
+  "saved_files": [
+    "FibStructureEngine.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "74648",
+  "title": "BBandsPsar",
+  "short_description": "BBandsPsar is a custom hybrid indicator that fuses Bollinger Bands volatility framework with the Parabolic SARs trend-following logic. By integrating these two methodologies, it effectively reconciles market volatility with emerging trend dynamics within a single, cohesive tool.",
+  "author": "Daniel Opoku",
+  "author_url": "https://www.mql5.com/en/users/wamek",
+  "published": "2026-07-05T13:45Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74648",
+  "files": [
+    "/en/code/download/74648/BBandsPsar.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74648-bbandspsar",
+  "saved_files": [
+    "BBandsPsar.mq5"
+  ]
+}

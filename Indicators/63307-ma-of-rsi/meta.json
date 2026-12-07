@@ -1,0 +1,18 @@
+{
+  "id": "63307",
+  "title": "MA of RSI",
+  "short_description": "This powerful tool filters the classic RSI through a moving average, providing a smoother, more reliable signal line for pinpointing entries, exits, and trend direction with unparalleled clarity.",
+  "author": "Tonny Obare",
+  "author_url": "https://www.mql5.com/en/users/tonny",
+  "published": "2025-09-03T11:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63307",
+  "files": [
+    "/en/code/download/63307/MA_of_RSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/63307-ma-of-rsi",
+  "saved_files": [
+    "MA_of_RSI.mq5"
+  ]
+}

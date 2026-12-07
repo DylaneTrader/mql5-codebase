@@ -1,0 +1,18 @@
+{
+  "id": "74183",
+  "title": "Swap Meter",
+  "short_description": "Swap Meter displays the live SELL and BUY swap rates for your current chart symbol in a clean, color-coded panel and instantly alerts you the moment your broker changes either rate.",
+  "author": "Zbynek Liska",
+  "author_url": "https://www.mql5.com/en/users/foxqcw",
+  "published": "2026-06-20T11:02Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74183",
+  "files": [
+    "/en/code/download/74183/zSwapMeter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74183-swap-meter",
+  "saved_files": [
+    "zSwapMeter.mq5"
+  ]
+}

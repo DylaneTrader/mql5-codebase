@@ -1,0 +1,18 @@
+{
+  "id": "65801",
+  "title": "ATR Cycles",
+  "short_description": "A volatility filter based on 3 ATR's: a fast ATR, a middle ATR, and a slow ATR",
+  "author": "Ryan L Johnson",
+  "author_url": "https://www.mql5.com/en/users/rjo",
+  "published": "2025-11-08T14:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/65801",
+  "files": [
+    "/en/code/download/65801/ATR_Cycles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/65801-atr-cycles",
+  "saved_files": [
+    "ATR_Cycles.mq5"
+  ]
+}

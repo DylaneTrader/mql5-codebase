@@ -1,0 +1,18 @@
+{
+  "id": "74119",
+  "title": "Session Boxes",
+  "short_description": "Session Boxes is a custom indicator for MetaTrader 5 that draws color-coded rectangular boxes on the chart representing the high-low range of the Asia, London, and New York trading sessions. The indicator uses H1 data internally and supports configurable session hours in GMT along with a broker server offset parameter",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2026-06-18T13:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74119",
+  "files": [
+    "/en/code/download/74119/DVN_Session_Boxes.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74119-session-boxes",
+  "saved_files": [
+    "DVN_Session_Boxes.mq5"
+  ]
+}

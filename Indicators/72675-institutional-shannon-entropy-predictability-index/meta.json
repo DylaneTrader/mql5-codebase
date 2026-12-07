@@ -1,0 +1,18 @@
+{
+  "id": "72675",
+  "title": "Institutional Shannon Entropy (Predictability Index)",
+  "short_description": "A quantitative Information Theory engine that calculates the Shannon Entropy of price distribution to mathematically measure market randomness and algorithmic predictability.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-05-06T20:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72675",
+  "files": [
+    "/en/code/download/72675/Shannon_Entropy.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72675-institutional-shannon-entropy-predictability-index",
+  "saved_files": [
+    "Shannon_Entropy.mq5"
+  ]
+}

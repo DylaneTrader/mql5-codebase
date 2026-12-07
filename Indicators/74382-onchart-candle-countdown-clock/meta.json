@@ -1,0 +1,18 @@
+{
+  "id": "74382",
+  "title": "OnChart Candle Countdown Clock",
+  "short_description": "On-Chart Candle Countdown Clock is a simple indicator created to display the countdown timing of the last candle on any time frame.",
+  "author": "Opengates Success International",
+  "author_url": "https://www.mql5.com/en/users/opengates2012",
+  "published": "2026-06-26T09:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74382",
+  "files": [
+    "/en/code/download/74382/Candle_countdown_clock.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74382-onchart-candle-countdown-clock",
+  "saved_files": [
+    "Candle_countdown_clock.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "65527",
+  "title": "CVD (Cumulative Volume Delta)",
+  "short_description": "Lightweight CVD (Cumulative Volume Delta) for MT5 M1-based, shows buy/sell pressure as candles with optional resets.",
+  "author": "Salman Soltaniyan",
+  "author_url": "https://www.mql5.com/en/users/salmansoltaniyan",
+  "published": "2025-11-01T18:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/65527",
+  "files": [
+    "/en/code/download/65527/CVD_MT5_v3_m1_codebase.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/65527-cvd-cumulative-volume-delta",
+  "saved_files": [
+    "CVD_MT5_v3_m1_codebase.mq5"
+  ]
+}

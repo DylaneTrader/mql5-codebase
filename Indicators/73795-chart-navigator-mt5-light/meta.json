@@ -1,0 +1,18 @@
+{
+  "id": "73795",
+  "title": "Chart Navigator MT5 Light",
+  "short_description": "Chart Navigator MT5 Light a mini-chart for quickly navigating the price chart and instantly jumping to your markers on it",
+  "author": "Ivan Butko",
+  "author_url": "https://www.mql5.com/en/users/capitalplus",
+  "published": "2026-07-08T14:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73795",
+  "files": [
+    "/en/code/download/73795/Chart_Navigator_MT5_Light.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73795-chart-navigator-mt5-light",
+  "saved_files": [
+    "Chart_Navigator_MT5_Light.mq5"
+  ]
+}

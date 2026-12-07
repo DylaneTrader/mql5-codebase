@@ -1,0 +1,18 @@
+{
+  "id": "75081",
+  "title": "Volume Strength Compass / BhanuCodeLab",
+  "short_description": "Volume Strength Compass is a volume-analysis indicator for MetaTrader 5 that evaluates market activity using Relative Volume, candle body strength, close position, and volume intensity. The indicator classifies each candle into different volume conditions such as normal volume, low volume, high volume,climax volume, bullish effort, bearish effort, and absorption. The results are displayed using colored volume columns, background highlights, signal labels, an average-volume line, and a real-time dashboard. The indicator can use tick volume, real volume, or automatically select real volume when available. It also supports alerts on either the current live candle or after candle closure.",
+  "author": "Bhanu Chandra Raju Indukuri",
+  "author_url": "https://www.mql5.com/en/users/bhanuchandraraju",
+  "published": "2026-07-19T14:40Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/75081",
+  "files": [
+    "/en/code/download/75081/VolumeStrengthCompassBhanuCodeLab.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75081-volume-strength-compass-bhanucodelab",
+  "saved_files": [
+    "VolumeStrengthCompassBhanuCodeLab.mq5"
+  ]
+}

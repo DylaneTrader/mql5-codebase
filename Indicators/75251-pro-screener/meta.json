@@ -1,0 +1,19 @@
+{
+  "id": "75251",
+  "title": "PRO SCREENER",
+  "short_description": "Take control of your trading performance with the Pro Dashboard Screener Designed for serious traders, this utility provides a clean, professional, and real-time overview of your account's health directly on your chart.",
+  "author": "Syed Jawad Hussain Naqvi",
+  "author_url": "https://www.mql5.com/en/users/alikazim098765",
+  "published": "2026-07-22T10:13Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/75251",
+  "files": [
+    "/en/code/download/75251/Account_Dashboard_Pro.mq5",
+    "/en/code/download/75251/pro-dashboard-screener-screen-4598-preview.jpg"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75251-pro-screener",
+  "saved_files": [
+    "Account_Dashboard_Pro.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "64951",
+  "title": "Zigzag Custom Timeframe",
+  "short_description": "It's the classic zigzag with a timeframe input to display a HTF zigzag on a LTF chart",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-10-16T18:19Z",
+  "updated": "2026-10-07T17:15Z",
+  "url": "https://www.mql5.com/en/code/64951",
+  "files": [
+    "/en/code/download/64951/Custom_Timeframe_Zigzag.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/64951-zigzag-custom-timeframe",
+  "saved_files": [
+    "Custom_Timeframe_Zigzag.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "48745",
+  "title": "HorizontalTrendLines",
+  "short_description": "MT5 version of the indicator https://www.mql5.com/ru/code/25465",
+  "author": "Ihor Herasko",
+  "author_url": "https://www.mql5.com/en/users/scriptong",
+  "published": "2025-11-25T13:24Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48745",
+  "files": [
+    "/en/code/download/48745/HorizontalTrendLines.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/48745-horizontaltrendlines",
+  "saved_files": [
+    "HorizontalTrendLines.mq5"
+  ]
+}

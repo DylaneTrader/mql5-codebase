@@ -1,0 +1,18 @@
+{
+  "id": "71301",
+  "title": "Candle Body Ratio",
+  "short_description": "An original indicator designed to analyze price action and provide buy/sell signals.",
+  "author": "Hammad Dilber",
+  "author_url": "https://www.mql5.com/en/users/homirana",
+  "published": "2026-03-31T20:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71301",
+  "files": [
+    "/en/code/download/71301/CandleBodyRatio.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71301-candle-body-ratio",
+  "saved_files": [
+    "CandleBodyRatio.mq5"
+  ]
+}

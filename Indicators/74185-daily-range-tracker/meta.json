@@ -1,0 +1,18 @@
+{
+  "id": "74185",
+  "title": "Daily Range Tracker",
+  "short_description": "Daily Range Tracker Live Today's Range vs Average Daily Range. Daily Range Tracker shows you, at a glance, how much of the symbol's typical daily movement has already happened today helping you judge whether the day still has room to run or is already exhausted.",
+  "author": "Zbynek Liska",
+  "author_url": "https://www.mql5.com/en/users/foxqcw",
+  "published": "2026-06-20T12:42Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74185",
+  "files": [
+    "/en/code/download/74185/zDaily_Range_Tracker.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74185-daily-range-tracker",
+  "saved_files": [
+    "zDaily_Range_Tracker.mq5"
+  ]
+}

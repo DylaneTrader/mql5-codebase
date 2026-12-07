@@ -1,0 +1,18 @@
+{
+  "id": "75785",
+  "title": "Quantora ADR Calculator MT5 - Professional Average Daily Range Indicator",
+  "short_description": "Professional open-source ADR Calculator for MetaTrader 5. Calculates Average Daily Range, current day range, ADR usage percentage, remaining range and projected ADR High/Low levels with a modern Quantora dashboard.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T08:48Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75785",
+  "files": [
+    "/en/code/download/75785/Quantora_ADR_Calculator_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75785-quantora-adr-calculator-mt5-professional-average-daily-range",
+  "saved_files": [
+    "Quantora_ADR_Calculator_MT5.mq5"
+  ]
+}

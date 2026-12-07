@@ -1,0 +1,18 @@
+{
+  "id": "71577",
+  "title": "Institutional Fractal Dimension Index (Regime Detector)",
+  "short_description": "An advanced quantitative filter based on Chaos Theory and fractal geometry, it calculates the intrinsic dimensionality of the price curve to instantly classify market regimes into trending or mean-reverting states.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-04-06T05:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71577",
+  "files": [
+    "/en/code/download/71577/Fractal_Regime_Detector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71577-institutional-fractal-dimension-index-regime-detector",
+  "saved_files": [
+    "Fractal_Regime_Detector.mq5"
+  ]
+}

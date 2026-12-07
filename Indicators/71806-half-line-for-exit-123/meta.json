@@ -1,0 +1,19 @@
+{
+  "id": "71806",
+  "title": "Half Line For Exit 123",
+  "short_description": "Using arrow to open a position and the middle line to exit from the position that is currently open.",
+  "author": "namakulabu",
+  "author_url": "https://www.mql5.com/en/users/namakulabu",
+  "published": "2026-04-11T07:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71806",
+  "files": [
+    "/en/code/download/71806/BTCM15.png",
+    "/en/code/download/71806/HalfLine4Exit123.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71806-half-line-for-exit-123",
+  "saved_files": [
+    "HalfLine4Exit123.mq5"
+  ]
+}

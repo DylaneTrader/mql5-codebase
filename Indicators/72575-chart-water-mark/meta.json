@@ -1,0 +1,18 @@
+{
+  "id": "72575",
+  "title": "Chart Water Mark",
+  "short_description": "Chart Water Mark Transform your MetaTrader 5 charts to look as elegant and professional as TradingView.",
+  "author": "Robby Suhendrawan",
+  "author_url": "https://www.mql5.com/en/users/suhendrawan",
+  "published": "2026-05-03T18:13Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72575",
+  "files": [
+    "/en/code/download/72575/Chart_Water_Mark.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72575-chart-water-mark",
+  "saved_files": [
+    "Chart_Water_Mark.mq5"
+  ]
+}

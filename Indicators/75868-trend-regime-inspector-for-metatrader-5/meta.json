@@ -1,0 +1,18 @@
+{
+  "id": "75868",
+  "title": "Trend Regime Inspector for MetaTrader 5",
+  "short_description": "Open-source indicator combining moving-average direction, ADX and Kaufman's Efficiency Ratio into a transparent trend-condition score. Informational only; no trade execution.",
+  "author": "Guad Bibar",
+  "author_url": "https://www.mql5.com/en/users/jojobar",
+  "published": "2026-08-08T16:53Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75868",
+  "files": [
+    "/en/code/download/75868/TrendRegimeInspector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75868-trend-regime-inspector-for-metatrader-5",
+  "saved_files": [
+    "TrendRegimeInspector.mq5"
+  ]
+}

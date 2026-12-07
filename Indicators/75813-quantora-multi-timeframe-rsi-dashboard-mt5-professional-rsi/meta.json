@@ -1,0 +1,18 @@
+{
+  "id": "75813",
+  "title": "Quantora Multi-Timeframe RSI Dashboard MT5 - Professional RSI Momentum Analysis",
+  "short_description": "Professional open-source Multi-Timeframe RSI Dashboard for MetaTrader 5. Analyzes RSI across M1, M5, M15, M30, H1, H4 and D1 to monitor momentum, overbought and oversold conditions in real time.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T12:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75813",
+  "files": [
+    "/en/code/download/75813/Quantora_Multi-Timeframe_RSI_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75813-quantora-multi-timeframe-rsi-dashboard-mt5-professional-rsi",
+  "saved_files": [
+    "Quantora_Multi-Timeframe_RSI_Dashboard.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "73845",
+  "title": "Multi Forex Scanner MT5",
+  "short_description": "Instead of having to analyze each pair individually, you can see at a glance what are the most promising pairs according to your own criteria.",
+  "author": "Carlos Oliveira",
+  "author_url": "https://www.mql5.com/en/users/cv4ever",
+  "published": "2026-06-09T22:08Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73845",
+  "files": [
+    "/en/code/download/73845/FXTT_Fx_Scanner.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73845-multi-forex-scanner-mt5",
+  "saved_files": [
+    "FXTT_Fx_Scanner.mq5"
+  ]
+}

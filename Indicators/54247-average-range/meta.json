@@ -1,0 +1,18 @@
+{
+  "id": "54247",
+  "title": "Average Range",
+  "short_description": "It is an indicator that determines target levels according to the average of price movements.",
+  "author": "Mahmut Deniz",
+  "author_url": "https://www.mql5.com/en/users/mahmutdeniz",
+  "published": "2025-08-17T12:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/54247",
+  "files": [
+    "/en/code/download/54247/AverageRange.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/54247-average-range",
+  "saved_files": [
+    "AverageRange.mq5"
+  ]
+}

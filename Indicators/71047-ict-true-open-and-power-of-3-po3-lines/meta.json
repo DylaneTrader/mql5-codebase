@@ -1,0 +1,19 @@
+{
+  "id": "71047",
+  "title": "ICT True Open and Power of 3 (PO3) Lines",
+  "short_description": "A lightweight, essential utility for ICT and SMC traders. It automatically plots the True Daily, Weekly, and Monthly Open prices, serving as the foundation for the Power of 3 (Accumulation, Manipulation, Distribution) concept.",
+  "author": "Amanda Vitoria De Paula Pereira",
+  "author_url": "https://www.mql5.com/en/users/kayruyuta",
+  "published": "2026-03-26T08:22Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/71047",
+  "files": [
+    "/en/code/download/71047/ICT_True_Open.mq5",
+    "/en/code/download/71047/Print.jpg"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71047-ict-true-open-and-power-of-3-po3-lines",
+  "saved_files": [
+    "ICT_True_Open.mq5"
+  ]
+}

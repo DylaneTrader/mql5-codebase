@@ -1,0 +1,18 @@
+{
+  "id": "72094",
+  "title": "XANDER Adaptive Cross",
+  "short_description": "Adaptive moving average crossover indicator for MT5. A range aware fast line and an efficiency aware slow line, color coded bias and arrows on each cross. Gold, forex and indices. Updated October 2026 (v1.2). Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-04-19T11:11Z",
+  "updated": "2026-10-25T10:24Z",
+  "url": "https://www.mql5.com/en/code/72094",
+  "files": [
+    "/en/code/download/72094/XANDER_Adaptive_Cross.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72094-xander-adaptive-cross",
+  "saved_files": [
+    "XANDER_Adaptive_Cross.mq5"
+  ]
+}

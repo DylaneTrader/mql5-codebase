@@ -1,0 +1,18 @@
+{
+  "id": "71832",
+  "title": "MACD Institutional",
+  "short_description": "MACD Institutional is an advanced indicator designed for traders looking to trade in line with the \"smart money\". Unlike the standard MACD, which processes every tick or candlestick close indiscriminately, this indicator reconstructs the price structure using a dynamic volume filter before calculating its moving averages.",
+  "author": "FERNANDO JAVIER DE MENDONCA",
+  "author_url": "https://www.mql5.com/en/users/openingwolf",
+  "published": "2026-05-12T14:13Z",
+  "updated": "2026-06-11T14:23Z",
+  "url": "https://www.mql5.com/en/code/71832",
+  "files": [
+    "/en/code/download/71832/MACDint_150.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71832-macd-institutional",
+  "saved_files": [
+    "MACDint_150.mq5"
+  ]
+}

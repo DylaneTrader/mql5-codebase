@@ -1,0 +1,19 @@
+{
+  "id": "69244",
+  "title": "RSI Price Action Breakout Indicator",
+  "short_description": "A high-precision trend reversal indicator combining RSI exhaustion zones with candlestick breakout patterns.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-12T13:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/69244",
+  "files": [
+    "/en/code/download/69244/Cover_RSI.png",
+    "/en/code/download/69244/RSI_Price_Action_Breakout.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69244-rsi-price-action-breakout-indicator",
+  "saved_files": [
+    "RSI_Price_Action_Breakout.mq5"
+  ]
+}

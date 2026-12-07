@@ -1,0 +1,18 @@
+{
+  "id": "68693",
+  "title": "Binary tradng based on candle colors",
+  "short_description": "A simple binary trading strategy that counts candle colors.",
+  "author": "Soewono Effendi",
+  "author_url": "https://www.mql5.com/en/users/seffx",
+  "published": "2026-01-27T06:24Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68693",
+  "files": [
+    "/en/code/download/68693/simple-candle-colors.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/68693-binary-tradng-based-on-candle-colors",
+  "saved_files": [
+    "simple-candle-colors.mq5"
+  ]
+}

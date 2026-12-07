@@ -1,0 +1,18 @@
+{
+  "id": "63475",
+  "title": "WaveTrend",
+  "short_description": "The WaveTrend Indicator (WT) is a powerful technical analysis tool designed to identify trend direction and potential reversal points. It plots two lines, WT1 and WT2 , in a separate window, calculated based on price momentum and smoothed averages.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2025-09-07T08:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63475",
+  "files": [
+    "/en/code/download/63475/WaveTrend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/63475-wavetrend",
+  "saved_files": [
+    "WaveTrend.mq5"
+  ]
+}

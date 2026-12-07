@@ -1,0 +1,19 @@
+{
+  "id": "69899",
+  "title": "Trade With MA",
+  "short_description": "Trade using MA. An easy indicator to identify the trend direction on a specific timeframe.",
+  "author": "namakulabu",
+  "author_url": "https://www.mql5.com/en/users/namakulabu",
+  "published": "2026-02-25T14:10Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/69899",
+  "files": [
+    "/en/code/download/69899/Trade_With_MA.mq5",
+    "/en/code/download/69899/XAUUSDH1a.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69899-trade-with-ma",
+  "saved_files": [
+    "Trade_With_MA.mq5"
+  ]
+}

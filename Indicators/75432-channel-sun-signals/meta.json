@@ -1,0 +1,20 @@
+{
+  "id": "75432",
+  "title": "Channel Sun Signals",
+  "short_description": "Overview Channel Sun Signals plots an adaptive, triangular-weighted moving-average channel (a center line plus an upper and lower band) around price, and marks potential reversal points where price pierces a band and then closes back inside it. It is built on the same \"band-break-then-reversal\" logic used by classic TMA/CG-style channel indicators, but rewritten natively for MT5 including its own multi-timeframe engine that does not rely on iCustom() or an external .ex5 file, so the indicator works standalone once compiled.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-07-28T16:48Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75432",
+  "files": [
+    "/en/code/download/75432/Channel_Sun_Signals_ENG.mq5",
+    "/en/code/download/75432/Screenshot_from_2026-07-28_18-54-15.png",
+    "/en/code/download/75432/Screenshot_from_2026-07-28_18-55-49.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75432-channel-sun-signals",
+  "saved_files": [
+    "Channel_Sun_Signals_ENG.mq5"
+  ]
+}

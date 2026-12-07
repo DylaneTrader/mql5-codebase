@@ -1,0 +1,20 @@
+{
+  "id": "72499",
+  "title": "Fixed-Width Fractional Differencing (FFD)",
+  "short_description": "MQL5 implementation of the fixed-width fractional differencing (FFD) method from López de Prado's Advances in Financial Machine Learning (Chapter 5). Transforms a non-stationary price series into a stationary one while preserving maximum historical memory; output cross-validates against the Python afml library to within 1e-12.",
+  "author": "Patrick Murimi Njoroge",
+  "author_url": "https://www.mql5.com/en/users/patricknjoroge743",
+  "published": "2026-05-18T12:37Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/72499",
+  "files": [
+    "/en/code/download/72499/FFD.mq5",
+    "/en/code/download/72499/FFDEngine.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72499-fixed-width-fractional-differencing-ffd",
+  "saved_files": [
+    "FFD.mq5",
+    "FFDEngine.mqh"
+  ]
+}

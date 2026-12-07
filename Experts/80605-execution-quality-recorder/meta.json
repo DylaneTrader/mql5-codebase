@@ -1,0 +1,18 @@
+{
+  "id": "80605",
+  "title": "Execution Quality Recorder",
+  "short_description": "Records every fill on the account and shows how it was executed: slippage against the requested price on entries and on stop-loss and take-profit exits, the spread at the fill and the execution delay. Per-symbol panel, hour-by-hour heatmap, CSV log and a side-by-side broker comparison. It does not trade.",
+  "author": "Webline Technologies (PVT) LTD",
+  "author_url": "https://www.mql5.com/en/users/deamonshell99",
+  "published": "2026-12-06T17:17Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80605",
+  "files": [
+    "/en/code/download/80605/ExecutionQualityRecorder.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80605-execution-quality-recorder",
+  "saved_files": [
+    "ExecutionQualityRecorder.mq5"
+  ]
+}

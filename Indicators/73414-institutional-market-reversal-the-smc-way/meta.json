@@ -1,0 +1,18 @@
+{
+  "id": "73414",
+  "title": "Institutional Market Reversal - The SMC way",
+  "short_description": "IMR is a multi-layered quantitative reversal finder designed for discretionary price-action traders who refuse to trade blind. It helps traders understand what's the current market regime. Whether its an accumulation, distribution or continuation.",
+  "author": "Elvis Wangai Muriithi",
+  "author_url": "https://www.mql5.com/en/users/29741143",
+  "published": "2026-05-28T18:10Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73414",
+  "files": [
+    "/en/code/download/73414/Institutional_Market_Reversal.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73414-institutional-market-reversal-the-smc-way",
+  "saved_files": [
+    "Institutional_Market_Reversal.mq5"
+  ]
+}

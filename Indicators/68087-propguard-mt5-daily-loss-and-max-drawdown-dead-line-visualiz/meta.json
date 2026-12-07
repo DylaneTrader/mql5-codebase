@@ -1,0 +1,18 @@
+{
+  "id": "68087",
+  "title": "PropGuard MT5 Daily Loss and Max Drawdown Dead-Line Visualizer (Dashboard and Line)",
+  "short_description": "A chart-based risk monitor for prop-firm style rules: draws a live Dead-Line price level showing where your Daily Loss Limit or Overall Max Drawdown would be violated, based on equity, open exposure, and optional trailing drawdown.",
+  "author": "Arnold Holm",
+  "author_url": "https://www.mql5.com/en/users/stratcorealpha",
+  "published": "2026-01-10T14:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68087",
+  "files": [
+    "/en/code/download/68087/Dead-Line-Visualizer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/68087-propguard-mt5-daily-loss-and-max-drawdown-dead-line-visualiz",
+  "saved_files": [
+    "Dead-Line-Visualizer.mq5"
+  ]
+}

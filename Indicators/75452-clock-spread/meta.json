@@ -1,0 +1,19 @@
+{
+  "id": "75452",
+  "title": "Clock (Spread)",
+  "short_description": "What this indicator does Clock (Spread).mq5 is a MetaTrader 5 chart indicator that displays a small text label in the corner of the chart showing: Countdown timer until the current candle closes (in HH:MM:SS or MM:SS format, depending on timeframe) Current spread (Ask − Bid, in points), shown in parentheses next to the timer. Changelog: Version 2.20: - Spread now colors dynamically based on direction (green = increasing, red = decreasing) - Added configurable inputs for the spread colors",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-07-29T09:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75452",
+  "files": [
+    "/en/code/download/75452/Clock_jSpread2.mq5",
+    "/en/code/download/75452/Screenshot_from_2026-07-29_12-02-37.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75452-clock-spread",
+  "saved_files": [
+    "Clock_jSpread2.mq5"
+  ]
+}

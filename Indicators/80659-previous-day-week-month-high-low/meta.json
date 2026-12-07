@@ -1,0 +1,18 @@
+{
+  "id": "80659",
+  "title": "Previous Day Week Month High Low",
+  "short_description": "Previous Day/Week/Month High, Low and Close levels with break alerts.",
+  "author": "Deian Ivanov",
+  "author_url": "https://www.mql5.com/en/users/deianivanov",
+  "published": "2026-12-07T09:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80659",
+  "files": [
+    "/en/code/download/80659/Previous_High_Low.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80659-previous-day-week-month-high-low",
+  "saved_files": [
+    "Previous_High_Low.mq5"
+  ]
+}

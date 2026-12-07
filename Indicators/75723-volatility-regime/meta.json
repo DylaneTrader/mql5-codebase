@@ -1,0 +1,19 @@
+{
+  "id": "75723",
+  "title": "Volatility Regime",
+  "short_description": "This is a volatility regime indicator, displayed in a separate window below the chart. The core idea: it calculates a historical percentile of the current volatility (0-100%) and classifies the market into 5 \"regimes\" from extreme calm to extreme chaos. On top of that, it has a full visual dashboard (a text panel on the chart) with a trading signal, SL/TP, MTF (multi-timeframe) filters, volume, VIX, and, in the current version, a probabilistic \"confidence meter\" score.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-08-06T05:25Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75723",
+  "files": [
+    "/en/code/download/75723/Screenshot_from_2026-08-06_07-25-52.png",
+    "/en/code/download/75723/Volatility_Regime.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75723-volatility-regime",
+  "saved_files": [
+    "Volatility_Regime.mq5"
+  ]
+}

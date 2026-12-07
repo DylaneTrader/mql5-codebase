@@ -1,0 +1,18 @@
+{
+  "id": "74383",
+  "title": "Spread Calculator",
+  "short_description": "Spread calculator is created to display the current spread on any currency pair on the chart.",
+  "author": "Opengates Success International",
+  "author_url": "https://www.mql5.com/en/users/opengates2012",
+  "published": "2026-06-26T09:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74383",
+  "files": [
+    "/en/code/download/74383/Spread_Calculator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74383-spread-calculator",
+  "saved_files": [
+    "Spread_Calculator.mq5"
+  ]
+}

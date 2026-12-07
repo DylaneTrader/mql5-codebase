@@ -1,0 +1,18 @@
+{
+  "id": "70903",
+  "title": "CRT Indicator(MTF) : Explorer",
+  "short_description": "Multi-timeframe CRT Indicator(Explorer) that detects higher timeframe setups and projects CRH/CRL levels onto lower timeframe charts using Fibonacci objects for clear, real-time context.",
+  "author": "Chukwubuikem Okeke",
+  "author_url": "https://www.mql5.com/en/users/bikeen",
+  "published": "2026-03-23T07:29Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/70903",
+  "files": [
+    "/en/code/download/70903/CRT_Explorer_-_MTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/70903-crt-indicator-mtf-explorer",
+  "saved_files": [
+    "CRT_Explorer_-_MTF.mq5"
+  ]
+}

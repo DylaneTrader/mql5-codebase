@@ -1,0 +1,18 @@
+{
+  "id": "75786",
+  "title": "Quantora Pip Value Calculator MT5 - Professional Pip and Point Value Calculator",
+  "short_description": "Professional open-source Pip Value Calculator for MetaTrader 5. Calculates broker-specific pip and point values using real symbol specifications, lot size, tick size, tick value and account currency.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T08:53Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75786",
+  "files": [
+    "/en/code/download/75786/Quantora_Pip_Value_Calculator_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75786-quantora-pip-value-calculator-mt5-professional-pip-and-point",
+  "saved_files": [
+    "Quantora_Pip_Value_Calculator_MT5.mq5"
+  ]
+}

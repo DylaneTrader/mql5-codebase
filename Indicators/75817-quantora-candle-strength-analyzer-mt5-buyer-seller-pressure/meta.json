@@ -1,0 +1,18 @@
+{
+  "id": "75817",
+  "title": "Quantora Candle Strength Analyzer MT5 - Buyer Seller Pressure and Wick Analysis",
+  "short_description": "Professional open-source Candle Strength Analyzer for MetaTrader 5. Analyzes candle body, upper and lower wicks, buyer/seller pressure, rejection, range expansion and candle strength in real time.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T12:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75817",
+  "files": [
+    "/en/code/download/75817/Quantora_Candle_Strength_Analyzer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75817-quantora-candle-strength-analyzer-mt5-buyer-seller-pressure",
+  "saved_files": [
+    "Quantora_Candle_Strength_Analyzer.mq5"
+  ]
+}

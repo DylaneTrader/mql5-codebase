@@ -1,0 +1,20 @@
+{
+  "id": "65117",
+  "title": "Bollinger Bands Squeeze",
+  "short_description": "It signals a period of low market volatility that is about to end, foreshadowing a significant price move.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-10-21T10:00Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/65117",
+  "files": [
+    "/en/code/download/65117/Bollinger_bands_squeeze.mq5",
+    "/en/code/download/65117/Bollinger_Squeeze_Advanced.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/65117-bollinger-bands-squeeze",
+  "saved_files": [
+    "Bollinger_bands_squeeze.mq5",
+    "Bollinger_Squeeze_Advanced.mq5"
+  ]
+}

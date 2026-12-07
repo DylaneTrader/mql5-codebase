@@ -1,0 +1,20 @@
+{
+  "id": "75691",
+  "title": "Global Macro Soros",
+  "short_description": "Global Macro Soros. A multi-timeframe trend-agreement indicator inspired by George Soros's macro trading style.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-08-05T02:20Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75691",
+  "files": [
+    "/en/code/download/75691/Global_Macro_Soros.mq5",
+    "/en/code/download/75691/Screenshot_from_2026-08-05_04-47-30.png",
+    "/en/code/download/75691/Screenshot_from_2026-08-05_04-49-07.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75691-global-macro-soros",
+  "saved_files": [
+    "Global_Macro_Soros.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "71025",
+  "title": "SMC Liquidity Sweep and Rejection Detector",
+  "short_description": "A high-precision indicator designed to detect institutional liquidity sweeps (stop hunts). It identifies price rejection beyond recent swing levels, marking potential high-probability reversal zones without lagging indicators.",
+  "author": "Amanda Vitoria De Paula Pereira",
+  "author_url": "https://www.mql5.com/en/users/kayruyuta",
+  "published": "2026-03-25T20:18Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71025",
+  "files": [
+    "/en/code/download/71025/Print.jpg",
+    "/en/code/download/71025/SMC_Liquidity_Detector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71025-smc-liquidity-sweep-and-rejection-detector",
+  "saved_files": [
+    "SMC_Liquidity_Detector.mq5"
+  ]
+}

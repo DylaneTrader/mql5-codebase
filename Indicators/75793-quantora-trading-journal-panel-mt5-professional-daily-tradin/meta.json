@@ -1,0 +1,18 @@
+{
+  "id": "75793",
+  "title": "Quantora Trading Journal Panel MT5 - Professional Daily Trading Performance Analyzer",
+  "short_description": "Professional open-source Trading Journal Panel for MetaTrader 5. Analyzes closed trades and displays win rate, profit factor, net profit, average results and account performance in a real-time dashboard.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T09:28Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75793",
+  "files": [
+    "/en/code/download/75793/quantora_Trading_Journal_Panel_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75793-quantora-trading-journal-panel-mt5-professional-daily-tradin",
+  "saved_files": [
+    "quantora_Trading_Journal_Panel_MT5.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "70076",
+  "title": "Last Structure Indicator :  LSB Explorer",
+  "short_description": "This is an experimental Last Structure Break (LSB) price action indicator that uncovers meaningful market structures and potential trading edges through intelligent support and resistance analysis.",
+  "author": "Chukwubuikem Okeke",
+  "author_url": "https://www.mql5.com/en/users/bikeen",
+  "published": "2026-03-02T13:56Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/70076",
+  "files": [
+    "/en/code/download/70076/Last_Structure_Indicator_-_SINGLE_PHASE.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/70076-last-structure-indicator-lsb-explorer",
+  "saved_files": [
+    "Last_Structure_Indicator_-_SINGLE_PHASE.mq5"
+  ]
+}

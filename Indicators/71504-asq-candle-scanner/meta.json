@@ -1,0 +1,18 @@
+{
+  "id": "71504",
+  "title": "ASQ Candle Scanner",
+  "short_description": "On-chart candle analysis indicator with structure tags, sentiment, and trend arrows for MetaTrader 5.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-04-06T08:49Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71504",
+  "files": [
+    "/en/code/download/71504/ASQ_CandleScanner.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71504-asq-candle-scanner",
+  "saved_files": [
+    "ASQ_CandleScanner.mq5"
+  ]
+}

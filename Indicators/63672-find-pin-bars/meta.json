@@ -1,0 +1,18 @@
+{
+  "id": "63672",
+  "title": "Find Pin Bars",
+  "short_description": "The indicator searches the chart for Price Action patterns \"Pin Bar\" and puts icons on the bar with the found pattern.",
+  "author": "Artyom Trishkin",
+  "author_url": "https://www.mql5.com/en/users/artmedia70",
+  "published": "2025-10-12T12:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63672",
+  "files": [
+    "/en/code/download/63672/iPinBars.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/63672-find-pin-bars",
+  "saved_files": [
+    "iPinBars.mq5"
+  ]
+}

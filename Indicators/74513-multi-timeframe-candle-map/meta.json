@@ -1,0 +1,19 @@
+{
+  "id": "74513",
+  "title": "Multi-Timeframe Candle Map",
+  "short_description": "An educational MT5 panel that maps the live price vertically inside four developing candles and summarizes location alignment, dispersion, candle direction and time remaining.",
+  "author": "Talal N Z Aljarusha",
+  "author_url": "https://www.mql5.com/en/users/talaleissa",
+  "published": "2026-06-30T19:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74513",
+  "files": [
+    "/en/code/download/74513/Multi_Timeframe_Candle_Map.mq5",
+    "/en/code/download/74513/Multi_Timeframe_Candle_Map.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74513-multi-timeframe-candle-map",
+  "saved_files": [
+    "Multi_Timeframe_Candle_Map.mq5"
+  ]
+}

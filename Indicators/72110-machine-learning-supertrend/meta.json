@@ -1,0 +1,18 @@
+{
+  "id": "72110",
+  "title": "Machine Learning Supertrend",
+  "short_description": "A machine-learning inspired approach towards trending regimes. Providing accurate signals and backtest confidence built-in",
+  "author": "Hammad Dilber",
+  "author_url": "https://www.mql5.com/en/users/homirana",
+  "published": "2026-04-19T15:25Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72110",
+  "files": [
+    "/en/code/download/72110/ML_SuperTrend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72110-machine-learning-supertrend",
+  "saved_files": [
+    "ML_SuperTrend.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "75784",
+  "title": "Quantora Session Clock MT5 - Professional Forex Trading Session Monitor",
+  "short_description": "Professional open-source Session Clock for MetaTrader 5. Displays Sydney, Tokyo, London and New York trading sessions with live status, countdown timers, progress bars, overlap information and configurable alerts.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T08:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75784",
+  "files": [
+    "/en/code/download/75784/Quantora_Session_Clock_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75784-quantora-session-clock-mt5-professional-forex-trading-sessio",
+  "saved_files": [
+    "Quantora_Session_Clock_MT5.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "69219",
+  "title": "Support and Resistance(SNR) Sentinel  Indicator",
+  "short_description": "Adaptive Support & Resistance indicator that automatically detects, tracks, and updates the nearest valid S/R levels using configurable confirmation bars. Levels dynamically shift after confirmed breakouts and extend forward in real time.",
+  "author": "Chukwubuikem Okeke",
+  "author_url": "https://www.mql5.com/en/users/bikeen",
+  "published": "2026-02-09T10:22Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/69219",
+  "files": [
+    "/en/code/download/69219/SNR_SENTINEL.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69219-support-and-resistance-snr-sentinel-indicator",
+  "saved_files": [
+    "SNR_SENTINEL.mq5"
+  ]
+}

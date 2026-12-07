@@ -1,0 +1,18 @@
+{
+  "id": "80651",
+  "title": "SSL Channel Signals",
+  "short_description": "SSL channel: SMA of highs/lows that swap on trend change, with arrows.",
+  "author": "Deian Ivanov",
+  "author_url": "https://www.mql5.com/en/users/deianivanov",
+  "published": "2026-12-07T09:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80651",
+  "files": [
+    "/en/code/download/80651/SSL_Channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80651-ssl-channel-signals",
+  "saved_files": [
+    "SSL_Channel.mq5"
+  ]
+}

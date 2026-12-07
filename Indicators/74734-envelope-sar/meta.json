@@ -1,0 +1,18 @@
+{
+  "id": "74734",
+  "title": "Envelope SAR",
+  "short_description": "This indicator is a trend-momentum oscillator that tracks where price sits relative to its structural volatility channel using a normalized relationship between the Parabolic SAR and Envelopes.",
+  "author": "Amarnath Kondiyan Mohan",
+  "author_url": "https://www.mql5.com/en/users/amarfx",
+  "published": "2026-07-09T13:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74734",
+  "files": [
+    "/en/code/download/74734/EnvSAR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74734-envelope-sar",
+  "saved_files": [
+    "EnvSAR.mq5"
+  ]
+}

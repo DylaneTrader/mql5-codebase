@@ -1,0 +1,20 @@
+{
+  "id": "74553",
+  "title": "Prop Firm Risk Dashboard - daily loss and drawdown monitor",
+  "short_description": "A read-only on-chart panel that tracks your account against a daily-loss limit and a max-drawdown limit, with color-coded OK / WARNING / DANGER status. Monitoring only - it does not place, modify or close any orders.",
+  "author": "Dror Munk",
+  "author_url": "https://www.mql5.com/en/users/dmck",
+  "published": "2026-07-01T19:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74553",
+  "files": [
+    "/en/code/download/74553/PropFirmRiskDashboard.mq5",
+    "/en/code/download/74553/PropFirmRiskDashboard_panel.png",
+    "/en/code/download/74553/PropFirmRiskDashboard_screenshot.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74553-prop-firm-risk-dashboard-daily-loss-and-drawdown-monitor",
+  "saved_files": [
+    "PropFirmRiskDashboard.mq5"
+  ]
+}

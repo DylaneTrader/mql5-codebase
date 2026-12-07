@@ -1,0 +1,18 @@
+{
+  "id": "80483",
+  "title": "Session and Rollover Spread Monitor - Market Hours and Liquidity Guard",
+  "short_description": "Session & Rollover Spread Monitor is a clean on-chart utility displaying active Tokyo, London, and New York trading sessions alongside a configurable Daily Rollover caution window and real-time spread analytics.",
+  "author": "Sathit Manichot",
+  "author_url": "https://www.mql5.com/en/users/hook007",
+  "published": "2026-12-07T03:23Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80483",
+  "files": [
+    "/en/code/download/80483/Session_Rollover_Spread_Monitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80483-session-and-rollover-spread-monitor-market-hours-and-liquidi",
+  "saved_files": [
+    "Session_Rollover_Spread_Monitor.mq5"
+  ]
+}

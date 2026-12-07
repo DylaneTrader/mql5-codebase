@@ -1,0 +1,18 @@
+{
+  "id": "72850",
+  "title": "Institutional Kalman Filter (Dynamic True Price Estimator)",
+  "short_description": "An aerospace-grade state estimation algorithm that dynamically filters out market noise and manipulation wicks to reveal the true underlying execution price with zero static phase-lag.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-05-12T11:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72850",
+  "files": [
+    "/en/code/download/72850/Kalman_Filter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72850-institutional-kalman-filter-dynamic-true-price-estimator",
+  "saved_files": [
+    "Kalman_Filter.mq5"
+  ]
+}

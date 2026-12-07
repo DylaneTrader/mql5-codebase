@@ -1,0 +1,18 @@
+{
+  "id": "74050",
+  "title": "MACD TradingView Style for MT5",
+  "short_description": "MACD indicator replicating TradingViews visual style for MT5. 4-colour histogram, SMA-based signal line values match TradingView bar-for-bar.",
+  "author": "Marco Rosato",
+  "author_url": "https://www.mql5.com/en/users/littefrido",
+  "published": "2026-07-16T14:34Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74050",
+  "files": [
+    "/en/code/download/74050/MACD_TradingView_Style.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74050-macd-tradingview-style-for-mt5",
+  "saved_files": [
+    "MACD_TradingView_Style.mq5"
+  ]
+}

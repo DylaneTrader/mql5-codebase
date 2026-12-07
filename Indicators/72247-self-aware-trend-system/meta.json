@@ -1,0 +1,18 @@
+{
+  "id": "72247",
+  "title": "Self-Aware Trend System",
+  "short_description": "Self-Aware Trend System (SATS) is an advanced MQL5 indicator that combines an adaptive SuperTrend engine with a Trend Quality Index (TQI) dashboard, offering dynamic signal detection, risk management levels, and self-learning calibration for smarter, more reliable trade entries.",
+  "author": "Hammad Dilber",
+  "author_url": "https://www.mql5.com/en/users/homirana",
+  "published": "2026-04-22T21:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72247",
+  "files": [
+    "/en/code/download/72247/SelfAwareTrendSystem.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72247-self-aware-trend-system",
+  "saved_files": [
+    "SelfAwareTrendSystem.mq5"
+  ]
+}

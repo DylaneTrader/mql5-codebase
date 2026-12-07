@@ -1,0 +1,18 @@
+{
+  "id": "65370",
+  "title": "Dynamic Gaussian Channel",
+  "short_description": "This indicator builds a dynamic price channel using Gaussian smoothing to determine support and resistance lines. It calculates smoothed high and low price values for a given period, finds their extrema and displays three lines: upper resistance (maximum of smoothed high), lower support (minimum of smoothed low) and the middle line between them, forming an adaptive trading channel.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-11-28T13:25Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/65370",
+  "files": [
+    "/en/code/download/65370/Dynamic_Gaussian_Channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/65370-dynamic-gaussian-channel",
+  "saved_files": [
+    "Dynamic_Gaussian_Channel.mq5"
+  ]
+}

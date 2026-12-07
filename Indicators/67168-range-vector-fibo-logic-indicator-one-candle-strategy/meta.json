@@ -1,0 +1,21 @@
+{
+  "id": "67168",
+  "title": "Range Vector Fibo Logic (Indicator) - One Candle Strategy",
+  "short_description": "A professional visual indicator for the popular \"One Candle\" Daily Breakout strategy (0.9 SL / 1.25 TP). Automates the vector analysis for Gold (XAUUSD).",
+  "author": "Ravi Gurung",
+  "author_url": "https://www.mql5.com/en/users/talkingmarkets",
+  "published": "2025-12-15T11:02Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/67168",
+  "files": [
+    "/en/code/download/67168/One_Candle_Strategy_Chart-Indicator_750x389.png",
+    "/en/code/download/67168/RVFL-Indicator-Input_Settings_471x389.png",
+    "/en/code/download/67168/RVFL-Indicator-Logo_391x391.png",
+    "/en/code/download/67168/RVFLOneCandleStrategy.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/67168-range-vector-fibo-logic-indicator-one-candle-strategy",
+  "saved_files": [
+    "RVFLOneCandleStrategy.mq5"
+  ]
+}

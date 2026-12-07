@@ -1,0 +1,18 @@
+{
+  "id": "75245",
+  "title": "Breakout Distance - Donchian channel with distance-to-trigger panel in ATR units",
+  "short_description": "Most channel indicators tell you where the breakout level is. This one tells you how far away from it you are, right now, in a form you can act on.",
+  "author": "Munkhtur Borjigon",
+  "author_url": "https://www.mql5.com/en/users/wyliedev",
+  "published": "2026-07-22T09:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75245",
+  "files": [
+    "/en/code/download/75245/BreakoutDistance.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75245-breakout-distance-donchian-channel-with-distance-to-trigger",
+  "saved_files": [
+    "BreakoutDistance.mq5"
+  ]
+}

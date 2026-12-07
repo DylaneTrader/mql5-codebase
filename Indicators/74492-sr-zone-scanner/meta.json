@@ -1,0 +1,18 @@
+{
+  "id": "74492",
+  "title": "SR Zone Scanner",
+  "short_description": "Multi-timeframe Support & Resistance zone scanner with strength rating and instant alerts M15, H1, H4, D1.",
+  "author": "Zbynek Liska",
+  "author_url": "https://www.mql5.com/en/users/foxqcw",
+  "published": "2026-06-30T05:30Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/74492",
+  "files": [
+    "/en/code/download/74492/zSRZones.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74492-sr-zone-scanner",
+  "saved_files": [
+    "zSRZones.mq5"
+  ]
+}

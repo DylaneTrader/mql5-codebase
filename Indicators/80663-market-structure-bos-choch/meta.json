@@ -1,0 +1,18 @@
+{
+  "id": "80663",
+  "title": "Market Structure BOS CHoCH",
+  "short_description": "Swing labels (HH/HL/LH/LL) with BOS and CHoCH lines and alerts.",
+  "author": "Deian Ivanov",
+  "author_url": "https://www.mql5.com/en/users/deianivanov",
+  "published": "2026-12-07T09:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80663",
+  "files": [
+    "/en/code/download/80663/Market_Structure_BOS_CHoCH.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80663-market-structure-bos-choch",
+  "saved_files": [
+    "Market_Structure_BOS_CHoCH.mq5"
+  ]
+}

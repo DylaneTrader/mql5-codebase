@@ -1,0 +1,18 @@
+{
+  "id": "72401",
+  "title": "Institutional Fourier Transform (DFT) Dominant Cycle  Language: MQL5",
+  "short_description": "A digital signal processing (DSP) engine that applies the Discrete Fourier Transform (DFT) to market data, isolating the dominant cyclical frequency to project turning points and eliminate phase-lag.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-04-28T14:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72401",
+  "files": [
+    "/en/code/download/72401/Fourier_DFT_Cycle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72401-institutional-fourier-transform-dft-dominant-cycle-language",
+  "saved_files": [
+    "Fourier_DFT_Cycle.mq5"
+  ]
+}

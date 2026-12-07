@@ -1,0 +1,18 @@
+{
+  "id": "50133",
+  "title": "Price / Volume indicator",
+  "short_description": "One of the simpler chips for machine learning",
+  "author": "Yevgeniy Koshtenko",
+  "author_url": "https://www.mql5.com/en/users/koshtenko",
+  "published": "2025-10-31T13:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50133",
+  "files": [
+    "/en/code/download/50133/Shtenco_Oscillator_Vol.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50133-price-volume-indicator",
+  "saved_files": [
+    "Shtenco_Oscillator_Vol.mq5"
+  ]
+}

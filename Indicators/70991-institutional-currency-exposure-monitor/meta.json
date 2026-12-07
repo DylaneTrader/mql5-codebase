@@ -1,0 +1,19 @@
+{
+  "id": "70991",
+  "title": "Institutional Currency Exposure Monitor",
+  "short_description": "An institutional-grade dashboard that breaks down your open positions and calculates your true net lot exposure per individual currency, preventing invisible systemic risks and over-leveraging.",
+  "author": "Amanda Vitoria De Paula Pereira",
+  "author_url": "https://www.mql5.com/en/users/kayruyuta",
+  "published": "2026-03-24T22:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70991",
+  "files": [
+    "/en/code/download/70991/Captura_de_tela_2026-03-24_194337.jpg",
+    "/en/code/download/70991/Exposure_Monitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/70991-institutional-currency-exposure-monitor",
+  "saved_files": [
+    "Exposure_Monitor.mq5"
+  ]
+}

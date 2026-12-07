@@ -1,0 +1,18 @@
+{
+  "id": "71423",
+  "title": "Fair Value Gap FVG MT5",
+  "short_description": "Detects and draws Fair Value Gaps (price imbalances) on your chart a core concept in ICT/Smart Money methodology. Tracks when price returns to fill the gap.",
+  "author": "Kestutis Balciunas",
+  "author_url": "https://www.mql5.com/en/users/forexobroker",
+  "published": "2026-04-03T10:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71423",
+  "files": [
+    "/en/code/download/71423/Fair_Value_Gap_FVG.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71423-fair-value-gap-fvg-mt5",
+  "saved_files": [
+    "Fair_Value_Gap_FVG.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "71186",
+  "title": "ICT Silver Bullet and Macro Imbalance Filter",
+  "short_description": "An institutional time and price filter that highlights strict macroeconomic trading windows and automatically projects Fair Value Gaps exclusively when institutional volume is present.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-30T04:20Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71186",
+  "files": [
+    "/en/code/download/71186/ICT_Silver_Bullet_Filter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71186-ict-silver-bullet-and-macro-imbalance-filter",
+  "saved_files": [
+    "ICT_Silver_Bullet_Filter.mq5"
+  ]
+}

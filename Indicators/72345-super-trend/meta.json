@@ -1,0 +1,18 @@
+{
+  "id": "72345",
+  "title": "Super Trend",
+  "short_description": "The Supertrend indicator plots an ATR-based dynamic trend line on the MetaTrader 5 chart, switching between a green uptrend and red downtrend line with optional buy/sell arrow signals at every trend reversal.",
+  "author": "Hammad Dilber",
+  "author_url": "https://www.mql5.com/en/users/homirana",
+  "published": "2026-04-25T20:53Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/72345",
+  "files": [
+    "/en/code/download/72345/Supertrend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72345-super-trend",
+  "saved_files": [
+    "Supertrend.mq5"
+  ]
+}

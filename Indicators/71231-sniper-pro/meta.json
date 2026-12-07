@@ -1,0 +1,18 @@
+{
+  "id": "71231",
+  "title": "Sniper Pro",
+  "short_description": "Multi-timeframe confluence indicator designed to snipe accurate entries. Inspired from TradingView",
+  "author": "Hammad Dilber",
+  "author_url": "https://www.mql5.com/en/users/homirana",
+  "published": "2026-03-30T20:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71231",
+  "files": [
+    "/en/code/download/71231/Sniper_Pro.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71231-sniper-pro",
+  "saved_files": [
+    "Sniper_Pro.mq5"
+  ]
+}

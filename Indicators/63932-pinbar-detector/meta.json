@@ -1,0 +1,18 @@
+{
+  "id": "63932",
+  "title": "Pinbar Detector",
+  "short_description": "This MQL5 indicator identifies Upward (Bullish) and Downward (Bearish) Pinbars, displayed with customizable arrows (lime for upward, red for downward). It allows fine-tuning of detection parameters like tail body ratio and protrusion. Pop-up and push notification alerts signal new pinbars. Ideal for traders seeking precise reversal pattern detection.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2025-09-20T08:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63932",
+  "files": [
+    "/en/code/download/63932/Pinbar_Detector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/63932-pinbar-detector",
+  "saved_files": [
+    "Pinbar_Detector.mq5"
+  ]
+}

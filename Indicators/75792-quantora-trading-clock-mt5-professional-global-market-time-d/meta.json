@@ -1,0 +1,18 @@
+{
+  "id": "75792",
+  "title": "Quantora Trading Clock MT5 - Professional Global Market Time Dashboard",
+  "short_description": "Professional open-source Trading Clock for MetaTrader 5. Displays broker server time, local time, UTC and Sydney, Tokyo, London and New York market times with live session status and overlap information.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T09:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75792",
+  "files": [
+    "/en/code/download/75792/Quantora_Trading_Clock.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75792-quantora-trading-clock-mt5-professional-global-market-time-d",
+  "saved_files": [
+    "Quantora_Trading_Clock.mq5"
+  ]
+}

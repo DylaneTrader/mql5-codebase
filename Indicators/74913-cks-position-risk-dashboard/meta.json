@@ -1,0 +1,19 @@
+{
+  "id": "74913",
+  "title": "CKS Position Risk Dashboard",
+  "short_description": "A read-only MT5 dashboard for risk-based lot sizing, account health, broker volume limits and current symbol exposure.",
+  "author": "Cheng Kah Seng",
+  "author_url": "https://www.mql5.com/en/users/ksbaba055ks",
+  "published": "2026-07-13T12:16Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74913",
+  "files": [
+    "/en/code/download/74913/UPLOAD_1_CKS_Dashboard.mq5",
+    "/en/code/download/74913/UPLOAD_2_CKS_Preview.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74913-cks-position-risk-dashboard",
+  "saved_files": [
+    "UPLOAD_1_CKS_Dashboard.mq5"
+  ]
+}

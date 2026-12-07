@@ -1,0 +1,19 @@
+{
+  "id": "80647",
+  "title": "UT Bot Alerts - ATR Trailing Stop with Arrows",
+  "short_description": "ATR trailing stop with Buy/Sell arrows, popup and push alerts.",
+  "author": "Deian Ivanov",
+  "author_url": "https://www.mql5.com/en/users/deianivanov",
+  "published": "2026-12-07T09:21Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80647",
+  "files": [
+    "/en/code/download/80647/UT_Bot_Alerts.mq5",
+    "/en/code/download/80647/UT_Bot_Alerts.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80647-ut-bot-alerts-atr-trailing-stop-with-arrows",
+  "saved_files": [
+    "UT_Bot_Alerts.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "69252",
+  "title": "Candle Close Timer – MT5 Indicator",
+  "short_description": "Indicator Description Candle Close Timer Name: Candle Close Timer Version: 1.0 Author: BENTRADE TRADING Link: https://www.mql5.com/en/users/dahmi_benali",
+  "author": "Abderrahmane Benali",
+  "author_url": "https://www.mql5.com/en/users/dahmi_benali",
+  "published": "2026-02-10T01:31Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/69252",
+  "files": [
+    "/en/code/download/69252/Candle_Close_Timer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69252-candle-close-timer-mt5-indicator",
+  "saved_files": [
+    "Candle_Close_Timer.mq5"
+  ]
+}

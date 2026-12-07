@@ -1,0 +1,18 @@
+{
+  "id": "71860",
+  "title": "Precision Sniper",
+  "short_description": "Precision Sniper is a multi-confluence MT5 indicator inspired by TradingView's top signal tools, grading every buy/sell signal (A+, A, B, C) based on EMA structure, RSI, MACD, ADX, VWAP, and volume alignment, with 8 presets, HTF bias confirmation, auto TP/SL levels, trailing stop, and a built-in backtest dashboard.",
+  "author": "Hammad Dilber",
+  "author_url": "https://www.mql5.com/en/users/homirana",
+  "published": "2026-04-12T18:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71860",
+  "files": [
+    "/en/code/download/71860/PrecisionSniper.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71860-precision-sniper",
+  "saved_files": [
+    "PrecisionSniper.mq5"
+  ]
+}

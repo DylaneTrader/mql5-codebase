@@ -1,0 +1,18 @@
+{
+  "id": "71353",
+  "title": "Institutional Nadaraya-Watson Kernel Regression",
+  "short_description": "A quantitative machine learning envelope that utilizes Nadaraya-Watson kernel regression math to dynamically project statistically significant mean-reversion zones without relying on traditional standard deviation.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-04-01T23:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71353",
+  "files": [
+    "/en/code/download/71353/Nadaraya_Watson.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71353-institutional-nadaraya-watson-kernel-regression",
+  "saved_files": [
+    "Nadaraya_Watson.mq5"
+  ]
+}

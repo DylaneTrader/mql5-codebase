@@ -1,0 +1,18 @@
+{
+  "id": "68147",
+  "title": "Session Daylight Gradient — Ambient Forex Session Overlay",
+  "short_description": "A lightweight chart overlay that paints a smooth daylight gradient across Pacific, Asia, London, and New York sessionsplus optional session separators, event labels, and sunray highlights for scheduled news. Includes UTC/Broker/PC time modes and a manual DST shift.",
+  "author": "Arnold Holm",
+  "author_url": "https://www.mql5.com/en/users/stratcorealpha",
+  "published": "2026-01-11T23:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68147",
+  "files": [
+    "/en/code/download/68147/Session-Daylight-Gradient.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/68147-session-daylight-gradient-ambient-forex-session-overlay",
+  "saved_files": [
+    "Session-Daylight-Gradient.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "71118",
+  "title": "ASQ SuperTrend",
+  "short_description": "ATR-based trend indicator with 3 ATR modes (Wilder/SMA/EMA), dynamic color line, signal arrows, trend duration, distance in pips, trend strength rating, signal counter, expanded dashboard, 4-channel alerts. Free.",
+  "author": "Muharrem Rogova",
+  "author_url": "https://www.mql5.com/en/users/robin2.0",
+  "published": "2026-03-28T06:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71118",
+  "files": [
+    "/en/code/download/71118/ASQ_SuperTrend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71118-asq-supertrend",
+  "saved_files": [
+    "ASQ_SuperTrend.mq5"
+  ]
+}

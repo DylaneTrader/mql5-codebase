@@ -1,0 +1,18 @@
+{
+  "id": "64697",
+  "title": "OHLC Candles with Ask and Bid",
+  "short_description": "A candlestick chart which connects the ask price and bid price to the high and low of the candles",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-10-10T11:02Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/64697",
+  "files": [
+    "/en/code/download/64697/OHLC_Candles_with_Ask_and_Bid.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/64697-ohlc-candles-with-ask-and-bid",
+  "saved_files": [
+    "OHLC_Candles_with_Ask_and_Bid.mq5"
+  ]
+}

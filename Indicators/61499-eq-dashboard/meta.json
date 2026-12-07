@@ -1,0 +1,18 @@
+{
+  "id": "61499",
+  "title": "EQ Dashboard",
+  "short_description": "Historical equity of one-time and one-time open virtual positions to analyse the efficiency of spread/equity trading",
+  "author": "Ivan Butko",
+  "author_url": "https://www.mql5.com/en/users/capitalplus",
+  "published": "2025-08-14T12:35Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61499",
+  "files": [
+    "/en/code/download/61499/EQ_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/61499-eq-dashboard",
+  "saved_files": [
+    "EQ_Dashboard.mq5"
+  ]
+}

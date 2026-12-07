@@ -1,0 +1,18 @@
+{
+  "id": "64332",
+  "title": "Volatility Step Channel",
+  "short_description": "A channel which calculates local highs and local lows with volatility-adjusted lines",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-10-01T15:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/64332",
+  "files": [
+    "/en/code/download/64332/Volatility_Step_Channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/64332-volatility-step-channel",
+  "saved_files": [
+    "Volatility_Step_Channel.mq5"
+  ]
+}

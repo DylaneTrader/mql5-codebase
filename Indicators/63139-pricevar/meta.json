@@ -1,0 +1,18 @@
+{
+  "id": "63139",
+  "title": "PriceVar",
+  "short_description": "PriceVar% is an indicator designed to measure the percentage difference between the price and a moving average, highlighting the strength of the market movement in relation to a reference value.",
+  "author": "HENRIQUE ARAUJO",
+  "author_url": "https://www.mql5.com/en/users/araujo_br",
+  "published": "2025-09-28T12:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63139",
+  "files": [
+    "/en/code/download/63139/PriceVar.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/63139-pricevar",
+  "saved_files": [
+    "PriceVar.mq5"
+  ]
+}

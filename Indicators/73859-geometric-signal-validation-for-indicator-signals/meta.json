@@ -1,0 +1,18 @@
+{
+  "id": "73859",
+  "title": "Geometric signal validation for indicator signals",
+  "short_description": "A state engine to provide geometric signal validation for indicator signals",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2026-06-10T12:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73859",
+  "files": [
+    "/en/code/download/73859/Geometric_Signal_Validator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73859-geometric-signal-validation-for-indicator-signals",
+  "saved_files": [
+    "Geometric_Signal_Validator.mq5"
+  ]
+}

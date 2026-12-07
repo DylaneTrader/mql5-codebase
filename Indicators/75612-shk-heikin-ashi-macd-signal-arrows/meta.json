@@ -1,0 +1,19 @@
+{
+  "id": "75612",
+  "title": "SHK Heikin Ashi MACD Signal Arrows",
+  "short_description": "A MetaTrader 5 chart indicator that draws Heikin Ashi candles, confirmed buy and sell arrows, optional MACD histogram divergence filtering, and configurable alerts.",
+  "author": "Ramsha Shahrukh",
+  "author_url": "https://www.mql5.com/en/users/ramshafazal",
+  "published": "2026-08-02T19:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75612",
+  "files": [
+    "/en/code/download/75612/EURUSDM15.png",
+    "/en/code/download/75612/SHK_Professional_Heikin_Ashi_Signals.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75612-shk-heikin-ashi-macd-signal-arrows",
+  "saved_files": [
+    "SHK_Professional_Heikin_Ashi_Signals.mq5"
+  ]
+}

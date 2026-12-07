@@ -1,0 +1,18 @@
+{
+  "id": "68101",
+  "title": "Wick Rejection Scanner Dashboard (Multi-Symbol / Multi-TF)",
+  "short_description": "Scan multiple symbols and timeframes for wick-based rejection candles and display the latest signals in a clean on-chart dashboard with strength scoring, signal age, optional markers, and alerts.",
+  "author": "Arnold Holm",
+  "author_url": "https://www.mql5.com/en/users/stratcorealpha",
+  "published": "2026-01-10T21:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68101",
+  "files": [
+    "/en/code/download/68101/Wick-Rejection-Scanner-Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/68101-wick-rejection-scanner-dashboard-multi-symbol-multi-tf",
+  "saved_files": [
+    "Wick-Rejection-Scanner-Dashboard.mq5"
+  ]
+}

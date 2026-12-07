@@ -1,0 +1,18 @@
+{
+  "id": "74997",
+  "title": "Alpha Beta Channel - AKM",
+  "short_description": "1. The Core Tracking Engine (Alpha-Beta Filter)At its core, the indicator utilizes an Alpha-Beta filtera lightweight, steady-state version of a Kalman filter designed to track position and velocity.Predictive Calculation: Instead of simply averaging past prices like an SMA or EMA, the engine calculates a predicted price based on current velocity ($v$).Error Correction:",
+  "author": "Amarnath Kondiyan Mohan",
+  "author_url": "https://www.mql5.com/en/users/amarfx",
+  "published": "2026-07-15T02:10Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74997",
+  "files": [
+    "/en/code/download/74997/Alpha_Beta_Channel_-_AKM.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74997-alpha-beta-channel-akm",
+  "saved_files": [
+    "Alpha_Beta_Channel_-_AKM.mq5"
+  ]
+}

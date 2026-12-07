@@ -1,7 +1,8 @@
-# Experts MT5 (1787)
+# Experts MT5 (1788)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
+| 2026-12-06 | [Execution Quality Recorder](Experts/80605-execution-quality-recorder/README.md) | Webline Technologies (PVT) LTD | 1 |
 | 2026-12-04 | [Risk Calculator - lot size by risk percent and ATR stop](Experts/80503-risk-calculator-lot-size-by-risk-percent-and-atr-stop/README.md) | Chia-yi Wu | 3 |
 | 2026-12-04 | [XAUUSD Hang Seng Split: a free gold EA that reads the Hong Kong market](Experts/80499-xauusd-hang-seng-split-a-free-gold-ea-that-reads-the-hong-ko/README.md) | Tomasz Wojciech Forszpaniak | 1 |
 | 2026-12-04 | [Equity Guard](Experts/80491-equity-guard/README.md) | Gunay Guleryuz | 1 |

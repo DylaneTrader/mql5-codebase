@@ -1,0 +1,20 @@
+{
+  "id": "71813",
+  "title": "Correlation Matrix Heatmap with Interactive Dashboard",
+  "short_description": "Interactive Correlation Heatmap using high-performance MQL5 matrix functions. > Features a draggable, minimizable dashboard with instant multi-timeframe switching and a vivid 5-band color scale for real-time currency relationship analysis.",
+  "author": "Kayode Michael Oyetunde",
+  "author_url": "https://www.mql5.com/en/users/kayodem",
+  "published": "2026-05-03T13:23Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/71813",
+  "files": [
+    "/en/code/download/71813/CorrelationMatrixDashboard.mq5",
+    "/en/code/download/71813/Dashboard.png",
+    "/en/code/download/71813/DashboardMinimse.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71813-correlation-matrix-heatmap-with-interactive-dashboard",
+  "saved_files": [
+    "CorrelationMatrixDashboard.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "75557",
+  "title": "EVT Crash Gauge",
+  "short_description": "Extreme Value Theory (EVT) ported into MQL5 for gauging potential crashes and upsets in the market.",
+  "author": "Muhammad Minhas Qamar",
+  "author_url": "https://www.mql5.com/en/users/ayantrader",
+  "published": "2026-08-01T00:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75557",
+  "files": [
+    "/en/code/download/75557/EVTCrashGauge.mq5",
+    "/en/code/download/75557/GPDModel.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75557-evt-crash-gauge",
+  "saved_files": [
+    "EVTCrashGauge.mq5",
+    "GPDModel.mqh"
+  ]
+}

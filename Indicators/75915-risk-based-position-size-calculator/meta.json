@@ -1,0 +1,19 @@
+{
+  "id": "75915",
+  "title": "Risk Based Position Size Calculator",
+  "short_description": "Draggable Entry, Stop-Loss and Take-Profit lines with a live on-chart panel that calculates the exact lot size for a chosen account risk. No manual math, no guessing drag the lines, read the size.",
+  "author": "Olamide Daniel Adebayo",
+  "author_url": "https://www.mql5.com/en/users/stridz_z",
+  "published": "2026-08-09T16:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75915",
+  "files": [
+    "/en/code/download/75915/RiskBasedPositionSizeCalculator_y2h.mq5",
+    "/en/code/download/75915/RiskCalc_screenshot_61y.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75915-risk-based-position-size-calculator",
+  "saved_files": [
+    "RiskBasedPositionSizeCalculator_y2h.mq5"
+  ]
+}

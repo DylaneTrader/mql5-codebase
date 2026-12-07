@@ -1,0 +1,18 @@
+{
+  "id": "63099",
+  "title": "Balance Of Power",
+  "short_description": "The Balance of Power (BOP) is an indicator originally developed by Igor Livshin in 2001 to measure the balance of power between buyers and sellers during each candle.",
+  "author": "HENRIQUE ARAUJO",
+  "author_url": "https://www.mql5.com/en/users/araujo_br",
+  "published": "2025-09-27T12:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/63099",
+  "files": [
+    "/en/code/download/63099/Balance_Of_Power.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/63099-balance-of-power",
+  "saved_files": [
+    "Balance_Of_Power.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "72936",
+  "title": "Institutional Kinematic Price Physics (Velocity and Acceleration)",
+  "short_description": "A quantitative physics engine that applies differential calculus to price action, extracting true Market Velocity (1st Derivative) and Market Acceleration (2nd Derivative) to predict trend exhaustion before it happens.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-05-14T17:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72936",
+  "files": [
+    "/en/code/download/72936/Kinematic_Physics.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72936-institutional-kinematic-price-physics-velocity-and-accelerat",
+  "saved_files": [
+    "Kinematic_Physics.mq5"
+  ]
+}

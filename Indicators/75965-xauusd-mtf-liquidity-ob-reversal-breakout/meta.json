@@ -1,0 +1,18 @@
+{
+  "id": "75965",
+  "title": "XAUUSD MTF Liquidity OB Reversal Breakout",
+  "short_description": "XAUUSD MTF Liquidity & Order Block Reversal Strategy A professional Smart Money Concepts (SMC) based MT5 indicator designed primarily for **XAUUSD (Gold)**. The strategy combines multi-timeframe liquidity, order blocks, liquidity sweeps, breakout/reversal confirmation, and M1 swing-based risk management to identify high-probability BUY and SELL opportunities. Strategy Features Multi-Timeframe Liquidity Detection The indicator identifies important liquidity and order-block levels from: * Best Day-wise Liquidity * H4 Liquidity & Order Blocks * M30 Liquidity & Order Blocks * M15 Liquidity & Order Blocks * M5 Liquidity & Order Blocks The strongest day-wise liquidity replaces simple Previous Day High/Low logic and searches historical daily candles for significant liquidity concentrations.",
+  "author": "Sanjoy Kumar Bhui",
+  "author_url": "https://www.mql5.com/en/users/sanjoybhui",
+  "published": "2026-08-10T19:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75965",
+  "files": [
+    "/en/code/download/75965/XAUUSD_MTF_Liquidity_OB_Reversal_t20.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75965-xauusd-mtf-liquidity-ob-reversal-breakout",
+  "saved_files": [
+    "XAUUSD_MTF_Liquidity_OB_Reversal_t20.mq5"
+  ]
+}

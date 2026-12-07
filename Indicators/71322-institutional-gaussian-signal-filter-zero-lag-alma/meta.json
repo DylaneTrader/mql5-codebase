@@ -1,0 +1,18 @@
+{
+  "id": "71322",
+  "title": "Institutional Gaussian Signal Filter (Zero-Lag ALMA)",
+  "short_description": "A quantitative Gaussian filter designed to replace lagging retail moving averages by applying advanced digital signal processing to eliminate market noise without sacrificing responsiveness.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-04-01T11:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71322",
+  "files": [
+    "/en/code/download/71322/Gaussian_Filter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71322-institutional-gaussian-signal-filter-zero-lag-alma",
+  "saved_files": [
+    "Gaussian_Filter.mq5"
+  ]
+}

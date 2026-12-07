@@ -1,0 +1,18 @@
+{
+  "id": "75795",
+  "title": "Quantora Daily Profit Loss Monitor MT5 - Professional Daily Trading Performance Monitor",
+  "short_description": "Professional open-source Daily Profit and Loss Monitor for MetaTrader 5. Tracks daily closed profit, losses, floating P/L, win rate, daily return and configurable profit targets and loss limits.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T09:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75795",
+  "files": [
+    "/en/code/download/75795/Quantora_Daily_Profit_Loss_Monitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75795-quantora-daily-profit-loss-monitor-mt5-professional-daily-tr",
+  "saved_files": [
+    "Quantora_Daily_Profit_Loss_Monitor.mq5"
+  ]
+}

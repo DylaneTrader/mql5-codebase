@@ -1,0 +1,18 @@
+{
+  "id": "75172",
+  "title": "Portfolio Correlation and Margin Risk Calculator",
+  "short_description": "Computes the historical Pearson correlation between any set of instruments and the combined margin your account would need to hold all of them at once, as a percentage of your equity. Runs natively in MetaTrader 5 with no external libraries, no Python, and no AI set your symbol list and lot sizes as inputs and it reports the full matrix in the Experts tab and on the chart, refreshing on a timer.",
+  "author": "Cristian David Castillo Arrieta",
+  "author_url": "https://www.mql5.com/en/users/thiabot",
+  "published": "2026-07-20T03:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75172",
+  "files": [
+    "/en/code/download/75172/PortRiskCalc.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75172-portfolio-correlation-and-margin-risk-calculator",
+  "saved_files": [
+    "PortRiskCalc.mq5"
+  ]
+}

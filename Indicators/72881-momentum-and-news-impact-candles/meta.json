@@ -1,0 +1,18 @@
+{
+  "id": "72881",
+  "title": "Momentum and news impact candles",
+  "short_description": "A candlestick chart which colors OHLC candles based on directional price momentum and news impact",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2026-05-13T09:56Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/72881",
+  "files": [
+    "/en/code/download/72881/Momentum_Candles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72881-momentum-and-news-impact-candles",
+  "saved_files": [
+    "Momentum_Candles.mq5"
+  ]
+}

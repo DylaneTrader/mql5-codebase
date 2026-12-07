@@ -1,0 +1,18 @@
+{
+  "id": "72043",
+  "title": "Institutional GARCH(1,1) Volatility Forecaster",
+  "short_description": "A predictive quantitative engine that replaces lagging retail ATR, it utilizes the Nobel-prize-winning GARCH(1,1) econometric model to mathematically forecast future market volatility and variance.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-04-17T22:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72043",
+  "files": [
+    "/en/code/download/72043/GARCH_Forecaster.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72043-institutional-garch-1-1-volatility-forecaster",
+  "saved_files": [
+    "GARCH_Forecaster.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "75466",
+  "title": "SniperGold SMC ProPlus  (Institutional Smart Money Concepts)",
+  "short_description": "SMC chart indicator: market structure (BOS/CHoCH), volume weighted order blocks, multi timeframe FVG, equal highs/lows, liquidity sweeps, premium/discount zones, a 3 time frame bias panel and an optional trade setup readout. Closed bar logic only (no repaint). It draws and alerts, it does not place trades.",
+  "author": "Waseem Shahrukh",
+  "author_url": "https://www.mql5.com/en/users/shahrukhktk",
+  "published": "2026-07-29T21:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75466",
+  "files": [
+    "/en/code/download/75466/SMC_Settings.png",
+    "/en/code/download/75466/SMC_Settings_2.png",
+    "/en/code/download/75466/SniperGold_SMC_ProPlus_v4_3.mq5",
+    "/en/code/download/75466/XAUUSDH1.png",
+    "/en/code/download/75466/XAUUSDM15.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75466-snipergold-smc-proplus-institutional-smart-money-concepts",
+  "saved_files": [
+    "SniperGold_SMC_ProPlus_v4_3.mq5"
+  ]
+}

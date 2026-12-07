@@ -1,0 +1,18 @@
+{
+  "id": "75221",
+  "title": "Asian Session Breakout / BhanuCodeLab",
+  "short_description": "Asian Session Breakout identifies the price range formed during the Asian trading session and monitors how price behaves after that session ends. The Asian High and Asian Low remain extended until the end of the broker trading day. This makes the range useful as an intraday support-and-resistance zone during the European and US sessions. A compact dashboard displays the current range values, configured session time, breakout status, breakout confirmation method, and confirmation timeframe. The indicator does not open or manage trades. It provides market structure and breakout information for discretionary trading or EA development.",
+  "author": "Bhanu Chandra Raju Indukuri",
+  "author_url": "https://www.mql5.com/en/users/bhanuchandraraju",
+  "published": "2026-07-21T15:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75221",
+  "files": [
+    "/en/code/download/75221/AsianSessionBreakoutBhanuCodeLab.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75221-asian-session-breakout-bhanucodelab",
+  "saved_files": [
+    "AsianSessionBreakoutBhanuCodeLab.mq5"
+  ]
+}

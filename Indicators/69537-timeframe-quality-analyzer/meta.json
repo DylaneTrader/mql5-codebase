@@ -1,0 +1,18 @@
+{
+  "id": "69537",
+  "title": "Timeframe Quality Analyzer",
+  "short_description": "Find Perfect Timeframe to trade",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2026-02-17T06:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/69537",
+  "files": [
+    "/en/code/download/69537/TimeFrame_Quality_Analyzer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69537-timeframe-quality-analyzer",
+  "saved_files": [
+    "TimeFrame_Quality_Analyzer.mq5"
+  ]
+}

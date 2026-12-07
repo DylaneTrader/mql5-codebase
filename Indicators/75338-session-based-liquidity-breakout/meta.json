@@ -1,0 +1,18 @@
+{
+  "id": "75338",
+  "title": "Session-Based Liquidity Breakout",
+  "short_description": "Session-Based Liquidity Breakout & Fibonacci Retracement Strategy (often used in Forex or Crypto trading). It simplifies trading by avoiding complex Smart Money Concepts (SMC) like Order Blocks or Fair Value Gaps, relying instead on Asian Session liquidity, timing (session open), and Fibonacci levels.",
+  "author": "Israr Hussain Shah",
+  "author_url": "https://www.mql5.com/en/users/searchmixed",
+  "published": "2026-07-25T06:13Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75338",
+  "files": [
+    "/en/code/download/75338/AsianFibBreakout.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75338-session-based-liquidity-breakout",
+  "saved_files": [
+    "AsianFibBreakout.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "75802",
+  "title": "Quantora Account Health Monitor MT5 - Professional Account Health and Risk Monitor",
+  "short_description": "Professional open-source Account Health Monitor for MetaTrader 5. Monitors balance, equity, margin, drawdown, exposure and trading conditions with a real-time 0-100 Account Health Score.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T11:22Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75802",
+  "files": [
+    "/en/code/download/75802/Quantora_Account_Health_Monitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75802-quantora-account-health-monitor-mt5-professional-account-hea",
+  "saved_files": [
+    "Quantora_Account_Health_Monitor.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "74286",
+  "title": "Premium Discount Range Mapper",
+  "short_description": "A lightweight educational MetaTrader 5 indicator that maps Premium, Equilibrium and Discount areas from a selected market range.",
+  "author": "Talal N Z Aljarusha",
+  "author_url": "https://www.mql5.com/en/users/talaleissa",
+  "published": "2026-06-23T11:00Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74286",
+  "files": [
+    "/en/code/download/74286/Premium_Discount_Range_Mapper.mq5",
+    "/en/code/download/74286/premium_discount_range_mapper_preview_750.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74286-premium-discount-range-mapper",
+  "saved_files": [
+    "Premium_Discount_Range_Mapper.mq5"
+  ]
+}

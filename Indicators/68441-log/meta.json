@@ -1,0 +1,18 @@
+{
+  "id": "68441",
+  "title": "Log",
+  "short_description": "Multi-Mode Logarithmic Transform Indicator.",
+  "author": "Tadeas Rusnak",
+  "author_url": "https://www.mql5.com/en/users/tadeas.rusnak",
+  "published": "2026-01-20T17:49Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68441",
+  "files": [
+    "/en/code/download/68441/Log.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/68441-log",
+  "saved_files": [
+    "Log.mq5"
+  ]
+}

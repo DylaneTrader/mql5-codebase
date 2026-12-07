@@ -1,0 +1,18 @@
+{
+  "id": "73026",
+  "title": "ADX Wilder with Bollinger Bands",
+  "short_description": "This custom indicator displays the ADX Wilder, +DI, and -DI lines together with Bollinger Bands calculated on the ADX main line in a separate window. It helps traders evaluate both trend strength and the volatility range of ADX values. The middle, upper, and lower bands can be used to identify ADX expansion, contraction, and potential strength breakouts. The indicator is useful for confirming trending conditions, spotting increasing momentum, and detecting when ADX moves outside its normal range. Input parameters allow adjustment of the ADX period, Bollinger Bands period, deviation, and applied price settings.",
+  "author": "Farhad Soltani",
+  "author_url": "https://www.mql5.com/en/users/soltani128",
+  "published": "2026-05-19T01:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73026",
+  "files": [
+    "/en/code/download/73026/IndAdxWilderBollinger.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73026-adx-wilder-with-bollinger-bands",
+  "saved_files": [
+    "IndAdxWilderBollinger.mq5"
+  ]
+}

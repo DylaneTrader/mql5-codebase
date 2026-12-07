@@ -1,0 +1,18 @@
+{
+  "id": "64084",
+  "title": "Wave Weis Bar Force",
+  "short_description": "WaveWeisBarForce is a custom indicator based on Weis Waves logic. It accumulates volume into directional waves (bullish or bearish) and displays them as histograms with intensity levels. Bullish waves: 4 levels of green, from light to Lime. Bearish waves: 4 levels of red, from light to Red. WaveMax (white): shows the bar with the highest volume inside each wave. WaveClimax (yellow): highlights record accumulated volume across waves. This indicator helps traders visualise market pressure by volume accumulation and wave intensity, improving intraday and swing analysis.",
+  "author": "Gustavo Duca De Aguiar",
+  "author_url": "https://www.mql5.com/en/users/gustavoduca",
+  "published": "2025-10-25T13:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/64084",
+  "files": [
+    "/en/code/download/64084/WaveWeisBarForce.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/64084-wave-weis-bar-force",
+  "saved_files": [
+    "WaveWeisBarForce.mq5"
+  ]
+}

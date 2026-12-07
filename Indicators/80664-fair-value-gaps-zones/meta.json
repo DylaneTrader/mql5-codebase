@@ -1,0 +1,18 @@
+{
+  "id": "80664",
+  "title": "Fair Value Gaps Zones",
+  "short_description": "3-candle FVG / imbalance zones that extend until price fills them.",
+  "author": "Deian Ivanov",
+  "author_url": "https://www.mql5.com/en/users/deianivanov",
+  "published": "2026-12-07T09:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80664",
+  "files": [
+    "/en/code/download/80664/Fair_Value_Gaps.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80664-fair-value-gaps-zones",
+  "saved_files": [
+    "Fair_Value_Gaps.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "60339",
+  "title": "ZigZag Support and Resistance Detection",
+  "short_description": "ZigZag SNR Detection identifies support and resistance levels using ZigZag pivot points.",
+  "author": "Tshidiso Ephraim Mpakanyane",
+  "author_url": "https://www.mql5.com/en/users/protimetrader",
+  "published": "2026-03-24T00:35Z",
+  "updated": "2026-03-30T06:45Z",
+  "url": "https://www.mql5.com/en/code/60339",
+  "files": [
+    "/en/code/download/60339/ZigZagSNRDetection.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/60339-zigzag-support-and-resistance-detection",
+  "saved_files": [
+    "ZigZagSNRDetection.mq5"
+  ]
+}

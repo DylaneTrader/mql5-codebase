@@ -1,0 +1,18 @@
+{
+  "id": "72596",
+  "title": "Weekend Gap Statistics and Distribution Analyzer",
+  "short_description": "The Weekend Gap Statistics & Distribution Analyzer is a purely analytical MQL5 indicator designed to evaluate the historical behavior of weekend price gaps. It scans chart data to calculate gap closure rates and measures the adverse excursion (drawdown) experienced before a gap successfully closes. By providing statistical distributionsincluding the 70th and 90th percentiles of adverse heatthis tool enables traders to make data-driven decisions. It moves beyond simple averages, allowing traders to properly assess risk, filter out low-probability instruments, and optimize stop-loss placement when fading weekend gaps.",
+  "author": "Illia Ivanov",
+  "author_url": "https://www.mql5.com/en/users/laeda",
+  "published": "2026-05-04T08:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/72596",
+  "files": [
+    "/en/code/download/72596/WeekendGapStats.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/72596-weekend-gap-statistics-and-distribution-analyzer",
+  "saved_files": [
+    "WeekendGapStats.mq5"
+  ]
+}

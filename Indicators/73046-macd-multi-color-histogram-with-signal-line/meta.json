@@ -1,0 +1,20 @@
+{
+  "id": "73046",
+  "title": "MACD Multi-color Histogram with Signal Line",
+  "short_description": "MACD Multi-color Histogram",
+  "author": "Farhad Soltani",
+  "author_url": "https://www.mql5.com/en/users/soltani128",
+  "published": "2026-05-19T07:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73046",
+  "files": [
+    "/en/code/download/73046/MacdColor.mq5",
+    "/en/code/download/73046/MovingAverages.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73046-macd-multi-color-histogram-with-signal-line",
+  "saved_files": [
+    "MacdColor.mq5",
+    "MovingAverages.mqh"
+  ]
+}

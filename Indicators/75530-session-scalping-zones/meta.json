@@ -1,0 +1,19 @@
+{
+  "id": "75530",
+  "title": "Session Scalping Zones",
+  "short_description": "Session-Based Scalping Indicator for MetaTrader 5. It automatically marks the Asian session high and low, then generates scalping signals at the London open when price breaks or retests those levels. The indicator draws dynamic session ranges, sends alerts and push notifications, and includes optional trend, volume and time filters. Works on M1, M5 and M15 charts for any symbol.",
+  "author": "Phan Van Khoa",
+  "author_url": "https://www.mql5.com/en/users/khoaphan0511",
+  "published": "2026-07-31T13:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75530",
+  "files": [
+    "/en/code/download/75530/session_scalper.mq5",
+    "/en/code/download/75530/session_scalper_shot.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75530-session-scalping-zones",
+  "saved_files": [
+    "session_scalper.mq5"
+  ]
+}

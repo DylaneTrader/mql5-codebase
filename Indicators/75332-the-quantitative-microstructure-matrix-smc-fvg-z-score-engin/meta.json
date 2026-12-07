@@ -1,0 +1,19 @@
+{
+  "id": "75332",
+  "title": "The Quantitative Microstructure Matrix (SMC / FVG / Z-Score Engine)",
+  "short_description": "Stop trading retail noise. This is an institutional-grade, asynchronous multi-asset scanner. It combines True Fractal CHOCH, Z-Score volumetric anomalies, and Fair Value Gap (FVG) validation to detect high-probability Order Blocks without freezing your terminal.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-07-24T23:56Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75332",
+  "files": [
+    "/en/code/download/75332/Capture_dr_cran_2026-07-24_234441.png",
+    "/en/code/download/75332/Microstructure_Matrix.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75332-the-quantitative-microstructure-matrix-smc-fvg-z-score-engin",
+  "saved_files": [
+    "Microstructure_Matrix.mq5"
+  ]
+}

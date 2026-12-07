@@ -1,0 +1,19 @@
+{
+  "id": "73293",
+  "title": "XAUUSD Spread Alert Utility MT5",
+  "short_description": "Educational MT5 chart utility that monitors XAUUSD spread on the chart and alerts when spread rises above user-defined warning or danger levels.",
+  "author": "Brijesh Jaiswal",
+  "author_url": "https://www.mql5.com/en/users/2rockworld",
+  "published": "2026-05-25T17:25Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73293",
+  "files": [
+    "/en/code/download/73293/106.png",
+    "/en/code/download/73293/XAUUSD_Spread_Alert_Utility_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73293-xauusd-spread-alert-utility-mt5",
+  "saved_files": [
+    "XAUUSD_Spread_Alert_Utility_MT5.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "75210",
+  "title": "Footprint XRay (Order Flow Volume Delta)",
+  "short_description": "An institutional-grade order flow and footprint chart indicator ported from Pine Script to MQL5. It dynamically deconstructs major timeframe bars using lower timeframe (LTF) historical tick/real volume to compute buy/sell volume delta at each price level. The indicator features automatic timeframe selection, Point of Control (POC) highlighting, Stacked Imbalances, extreme Absorption detection, Unfinished Business (UB) tracking with live mitigation, and real-time alert triggers.",
+  "author": "Israr Hussain Shah",
+  "author_url": "https://www.mql5.com/en/users/searchmixed",
+  "published": "2026-07-21T11:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75210",
+  "files": [
+    "/en/code/download/75210/footprint.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75210-footprint-xray-order-flow-volume-delta",
+  "saved_files": [
+    "footprint.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "69586",
+  "title": "SessionRangeBoxes",
+  "short_description": "Draws colored range boxes for the Asian, London, and New York sessions on any chart. Includes a stats panel showing average session ranges in pips and optional breakout alerts when price exits a session box.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-02-18T19:08Z",
+  "updated": "2026-02-25T22:10Z",
+  "url": "https://www.mql5.com/en/code/69586",
+  "files": [
+    "/en/code/download/69586/SessionRangeboxes.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69586-sessionrangeboxes",
+  "saved_files": [
+    "SessionRangeboxes.mq5"
+  ]
+}

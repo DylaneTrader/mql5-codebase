@@ -1,0 +1,18 @@
+{
+  "id": "65361",
+  "title": "Open Range BreakOut",
+  "short_description": "The Open Range Breakout (ORB) indicator is a powerful technical analysis tool that identifies and tracks price breakouts from the opening range of trading sessions. This indicator is based on the concept that the high and low prices established during the first minutes of a trading session often serve as significant support and resistance levels throughout the remainder of the day. The indicator automatically calculates the opening range based on user-defined time periods, plots multiple price targets, and provides visual and audio alerts for potential trading opportunities. It is designed to help traders identify high-probability breakout trades and retest scenarios.",
+  "author": "Hieronymos Junior Starch",
+  "author_url": "https://www.mql5.com/en/users/starchile04",
+  "published": "2025-11-12T21:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/65361",
+  "files": [
+    "/en/code/download/65361/Open_Range_Breakout-H-Max.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/65361-open-range-breakout",
+  "saved_files": [
+    "Open_Range_Breakout-H-Max.mq5"
+  ]
+}

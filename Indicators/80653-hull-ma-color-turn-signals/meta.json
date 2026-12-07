@@ -1,0 +1,18 @@
+{
+  "id": "80653",
+  "title": "Hull MA Color Turn Signals",
+  "short_description": "Hull Moving Average colored by slope, with turn arrows and alerts.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-07T09:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80653",
+  "files": [
+    "/en/code/download/80653/Hull_MA_Color.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80653-hull-ma-color-turn-signals",
+  "saved_files": [
+    "Hull_MA_Color.mq5"
+  ]
+}

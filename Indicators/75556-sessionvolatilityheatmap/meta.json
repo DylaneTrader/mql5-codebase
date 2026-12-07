@@ -1,0 +1,18 @@
+{
+  "id": "75556",
+  "title": "Sessionvolatilityheatmap",
+  "short_description": "Shows average price range per hour of the trading day as an on-chart heatmap, plus Asian/London/New York session shading behind the candles so you can see when a symbol actually moves, not just guess.",
+  "author": "Adeolu Kayode Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adeolu01",
+  "published": "2026-07-31T21:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75556",
+  "files": [
+    "/en/code/download/75556/Sessionvolatilityheatmap.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75556-sessionvolatilityheatmap",
+  "saved_files": [
+    "Sessionvolatilityheatmap.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "80666",
+  "title": "MTF Trend Dashboard",
+  "short_description": "One panel with the trend on M5-D1: EMA, price vs EMA, RSI and summary.",
+  "author": "Deian Ivanov",
+  "author_url": "https://www.mql5.com/en/users/deianivanov",
+  "published": "2026-12-07T09:39Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80666",
+  "files": [
+    "/en/code/download/80666/MTF_Trend_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80666-mtf-trend-dashboard",
+  "saved_files": [
+    "MTF_Trend_Dashboard.mq5"
+  ]
+}

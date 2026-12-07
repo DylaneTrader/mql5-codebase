@@ -1,0 +1,19 @@
+{
+  "id": "70854",
+  "title": "SMC Fair Value Gap (FVG) Auto-Detector",
+  "short_description": "A clean, lightweight, and non-repainting indicator that automatically detects and draws Smart Money Concepts (SMC) Fair Value Gaps (FVG) directly on your chart across any timeframe.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-21T17:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70854",
+  "files": [
+    "/en/code/download/70854/Captura_de_tela_2026-03-21_141255.jpg",
+    "/en/code/download/70854/SMC_FVG_Auto_Detector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/70854-smc-fair-value-gap-fvg-auto-detector",
+  "saved_files": [
+    "SMC_FVG_Auto_Detector.mq5"
+  ]
+}

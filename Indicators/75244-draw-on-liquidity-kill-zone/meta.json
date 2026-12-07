@@ -1,0 +1,19 @@
+{
+  "id": "75244",
+  "title": "Draw On Liquidity + Kill Zone",
+  "short_description": "The Draw On Liquidity (DOL) indicator automatically plots these essential levels on your chart and highlights high-probability trading windows through session kill zones. With full customization options, it provides a clean, professional, and highly informative display to enhance your trading decisions.",
+  "author": "Robby Suhendrawan",
+  "author_url": "https://www.mql5.com/en/users/suhendrawan",
+  "published": "2026-07-22T08:33Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75244",
+  "files": [
+    "/en/code/download/75244/Screenshot_5.png",
+    "/en/code/download/75244/TradingLabsID_-_DOL.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75244-draw-on-liquidity-kill-zone",
+  "saved_files": [
+    "TradingLabsID_-_DOL.mq5"
+  ]
+}

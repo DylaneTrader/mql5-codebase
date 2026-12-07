@@ -1,0 +1,19 @@
+{
+  "id": "74796",
+  "title": "Smart Trend Score",
+  "short_description": "Smart Trend Score is a clean and lightweight MetaTrader 5 indicator designed to identify high-quality trading opportunities using multiple trend and momentum filters.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-07-26T01:21Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74796",
+  "files": [
+    "/en/code/download/74796/Screenshot_from_2026-07-09_12-16-48.png",
+    "/en/code/download/74796/SmartTrendScore_v2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74796-smart-trend-score",
+  "saved_files": [
+    "SmartTrendScore_v2.mq5"
+  ]
+}

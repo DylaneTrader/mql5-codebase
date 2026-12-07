@@ -1,0 +1,18 @@
+{
+  "id": "74839",
+  "title": "KCI Directional Matrix",
+  "short_description": "The KCI-Directional Matrix (KCI-DX) is an advanced, physics-inspired analytical tool that extracts market kinematics by measuring price path length and volatility energy. Unlike conventional momentum tools, KCI-DX employs a dynamic Z-Score normalization combined with a Sigmoid activation function. This ensures the output is flawlessly bounded between 0 and 100, providing hyper-responsive trend strength identification and directional bias without distortion from historical extremes.",
+  "author": "Syamsurizal Dimjati",
+  "author_url": "https://www.mql5.com/en/users/ritzfalih",
+  "published": "2026-07-10T11:14Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74839",
+  "files": [
+    "/en/code/download/74839/KCI-Directional_X.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74839-kci-directional-matrix",
+  "saved_files": [
+    "KCI-Directional_X.mq5"
+  ]
+}

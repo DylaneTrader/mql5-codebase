@@ -1,0 +1,20 @@
+{
+  "id": "73288",
+  "title": "Gold Spread ATR Trend Panel MT5",
+  "short_description": "Educational MT5 chart panel for XAUUSD showing live spread, ATR volatility, EMA trend bias, RSI condition, daily range and active trading session.",
+  "author": "Brijesh Jaiswal",
+  "author_url": "https://www.mql5.com/en/users/2rockworld",
+  "published": "2026-05-25T15:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73288",
+  "files": [
+    "/en/code/download/73288/32.png",
+    "/en/code/download/73288/Gold_Spread_ATR_Trend_Panel_750x500.png",
+    "/en/code/download/73288/Gold_Spread_ATR_Trend_Panel_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73288-gold-spread-atr-trend-panel-mt5",
+  "saved_files": [
+    "Gold_Spread_ATR_Trend_Panel_MT5.mq5"
+  ]
+}

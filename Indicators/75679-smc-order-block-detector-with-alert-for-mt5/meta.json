@@ -1,0 +1,18 @@
+{
+  "id": "75679",
+  "title": "SMC Order Block Detector with Alert for MT5",
+  "short_description": "The SMC Order Block Detector indicator features an Advanced Smart Money Concepts (SMC) Order Block (OB) Engine inspired by the TradingHub 3.0 methodology. It is specifically engineered to automatically detect, track, and manage institutional Order Blocks with high precision on MetaTrader 5. A key highlight of this indicator is its Smart Overlap Management: when new Order Blocks form and overlap with existing active zones, the algorithm intelligently evaluates their Fair Value Gap (FVG) sizes. It automatically filters out and deactivates weaker or redundant zones, ensuring that only the highest-probability institutional levels remain on your chart.",
+  "author": "Ahmad Arju Sholeh",
+  "author_url": "https://www.mql5.com/en/users/arju0612_",
+  "published": "2026-08-04T17:28Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75679",
+  "files": [
+    "/en/code/download/75679/SMC_Order_Block_Detector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75679-smc-order-block-detector-with-alert-for-mt5",
+  "saved_files": [
+    "SMC_Order_Block_Detector.mq5"
+  ]
+}

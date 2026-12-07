@@ -1,0 +1,19 @@
+{
+  "id": "74575",
+  "title": "Market Structure SMC: Swings, BOS/CHoCH, Order Blocks, FVG, QML",
+  "short_description": "SMC/ICT market-structure indicator for MT5: swing highs/lows, BOS (continuation) and CHoCH (reversal) confirmed on close, Order Blocks, Fair Value Gaps, and QML (Quasimodo) levels. Every feature is toggle-able, with adjustable swing sensitivity and colors. Works on any symbol and timeframe.",
+  "author": "Yeoh Joo Yam",
+  "author_url": "https://www.mql5.com/en/users/yeohjooyam",
+  "published": "2026-07-02T09:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74575",
+  "files": [
+    "/en/code/download/74575/LW_MarketStructure_SMC.mq5",
+    "/en/code/download/74575/Screenshot_2026-07-02_165240.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74575-market-structure-smc-swings-bos-choch-order-blocks-fvg-qml",
+  "saved_files": [
+    "LW_MarketStructure_SMC.mq5"
+  ]
+}

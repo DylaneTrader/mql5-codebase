@@ -1,0 +1,18 @@
+{
+  "id": "69811",
+  "title": "Modern Time Panel - Candle Time",
+  "short_description": "Modern Time Panel for MT5 The Modern Time Panel is a sleek, minimalist custom indicator for MetaTrader 5 that helps you track time with precision. Fixed neatly at the top-right corner of your chart, it displays the current Broker Time, Local Time, and a live countdown to the next candlestick (New Bar). Built with an independent 1-second timer, the countdown continuously runs even when the market is slow or there are no incoming ticks. Fully customizable and dark-mode friendly, it is the perfect non-intrusive tool to ensure you never miss a candle close.",
+  "author": "Boni Darmawan",
+  "author_url": "https://www.mql5.com/en/users/misterbot",
+  "published": "2026-02-23T10:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/69811",
+  "files": [
+    "/en/code/download/69811/Candle_Time.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69811-modern-time-panel-candle-time",
+  "saved_files": [
+    "Candle_Time.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "47308",
+  "title": "Risk calculator for MT 5",
+  "short_description": "The indicator calculates your risk as a percentage and gives you the lot size that is acceptable for your risk. You only need to specify the risk in per cent and the stop size in pips.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-01-15T13:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47308",
+  "files": [
+    "/en/code/download/47308/Lot_calculator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47308-risk-calculator-for-mt-5",
+  "saved_files": [
+    "Lot_calculator.mq5"
+  ]
+}

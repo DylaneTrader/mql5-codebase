@@ -1,0 +1,18 @@
+{
+  "id": "75742",
+  "title": "Session high-low indicator",
+  "short_description": "Locks in the high and low of any user-defined session Asian, London, New York, or a fully custom window and draws it on the chart as a live-updating box or line pair. No repainting, no discretion the range is measured directly from the bars, not estimated.",
+  "author": "Olamide Daniel Adebayo",
+  "author_url": "https://www.mql5.com/en/users/stridz_z",
+  "published": "2026-08-06T15:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75742",
+  "files": [
+    "/en/code/download/75742/SessionHighLow.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75742-session-high-low-indicator",
+  "saved_files": [
+    "SessionHighLow.mq5"
+  ]
+}

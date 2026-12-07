@@ -1,0 +1,18 @@
+{
+  "id": "64378",
+  "title": "Custom Exponential Moving Average (EMA) Indicator for MT5",
+  "short_description": "This indicator calculates and displays the Exponential Moving Average (EMA) on the MetaTrader 5 chart. Fully customisable period. Allows selection of the applied price (Close, Open, High, Low, Median, Typical, Weighted). Uses the standard EMA formula, initialised from an SMA of the first bars. Can be used as a standalone technical analysis tool or integrated into automated trading systems for trend-following and moving average crossover strategies.",
+  "author": "Tiago Azevedo Amorim Martins",
+  "author_url": "https://www.mql5.com/en/users/titinhoamorim",
+  "published": "2025-11-02T13:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/64378",
+  "files": [
+    "/en/code/download/64378/CustomEMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/64378-custom-exponential-moving-average-ema-indicator-for-mt5",
+  "saved_files": [
+    "CustomEMA.mq5"
+  ]
+}

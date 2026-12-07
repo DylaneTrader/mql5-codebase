@@ -1,0 +1,18 @@
+{
+  "id": "75816",
+  "title": "Quantora Moving Average Dashboard MT5 - Professional EMA SMA Trend Analysis",
+  "short_description": "Professional open-source Moving Average Dashboard for MetaTrader 5. Monitors EMA 20, EMA 50, EMA 100, EMA 200, SMA 50 and SMA 200 with price position, trend structure, MA Score and overall market bias.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T12:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75816",
+  "files": [
+    "/en/code/download/75816/Quantora_Moving_Average_Dashboard_MT5_v1_00.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75816-quantora-moving-average-dashboard-mt5-professional-ema-sma-t",
+  "saved_files": [
+    "Quantora_Moving_Average_Dashboard_MT5_v1_00.mq5"
+  ]
+}

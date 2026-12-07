@@ -1,0 +1,19 @@
+{
+  "id": "70944",
+  "title": "Bands StochRSI Extreme Reversal",
+  "short_description": "Bands StochRSI Extreme Reversal spots mean-reversion signals where price closes back inside the Bollinger Band after Stochastic RSI hit an extreme zone, with an on-chart status panel.",
+  "author": "Tshidiso Ephraim Mpakanyane",
+  "author_url": "https://www.mql5.com/en/users/protimetrader",
+  "published": "2026-08-04T20:17Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70944",
+  "files": [
+    "/en/code/download/70944/BBStochRSIXReversal.mq5",
+    "/en/code/download/70944/preview.gif"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/70944-bands-stochrsi-extreme-reversal",
+  "saved_files": [
+    "BBStochRSIXReversal.mq5"
+  ]
+}

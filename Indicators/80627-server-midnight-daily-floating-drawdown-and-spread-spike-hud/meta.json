@@ -1,0 +1,18 @@
+{
+  "id": "80627",
+  "title": "Server-Midnight Daily Floating Drawdown and Spread Spike HUD",
+  "short_description": "Read-only chart HUD tracking server-midnight daily floating drawdown (Max Balance/Equity anchor), remaining daily buffer, per-Magic P&L attribution, and 23:00-00:15 rollover spread spikes.",
+  "author": "Denis Remy Khansa",
+  "author_url": "https://www.mql5.com/en/users/dkhansa",
+  "published": "2026-12-06T21:16Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80627",
+  "files": [
+    "/en/code/download/80627/Azimuth_Midnight_Drawdown_HUD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80627-server-midnight-daily-floating-drawdown-and-spread-spike-hud",
+  "saved_files": [
+    "Azimuth_Midnight_Drawdown_HUD.mq5"
+  ]
+}

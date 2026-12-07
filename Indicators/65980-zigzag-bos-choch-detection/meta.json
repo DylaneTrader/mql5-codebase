@@ -1,0 +1,18 @@
+{
+  "id": "65980",
+  "title": "ZigZag BOS CHoCH Detection",
+  "short_description": "ZigZag BOS CHoCH Detection indicator is based on the original MetaQuotes ZigZag algorithm and extends it by detecting and marking market structure events. It tracks recent ZigZag swing points and automatically identifies Break of Structure (BOS) and Change of Character (CHoCH) using pivot trend confirmation. BOS and CHoCH levels are drawn directly on the chart with labeled horizontal lines for clearer price action analysis.",
+  "author": "Tshidiso Ephraim Mpakanyane",
+  "author_url": "https://www.mql5.com/en/users/protimetrader",
+  "published": "2026-02-15T00:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/65980",
+  "files": [
+    "/en/code/download/65980/ZigZagBOSCHoCH.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/65980-zigzag-bos-choch-detection",
+  "saved_files": [
+    "ZigZagBOSCHoCH.mq5"
+  ]
+}

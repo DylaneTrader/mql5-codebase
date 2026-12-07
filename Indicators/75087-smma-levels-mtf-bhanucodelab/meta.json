@@ -1,0 +1,18 @@
+{
+  "id": "75087",
+  "title": "SMMA Levels MTF / BhanuCodeLab",
+  "short_description": "SMMA Levels MTF is a multi-timeframe Smoothed Moving Average indicator for MetaTrader 5. The indicator calculates SMMA values from several selectable timeframes and displays them together on the current chart.",
+  "author": "Bhanu Chandra Raju Indukuri",
+  "author_url": "https://www.mql5.com/en/users/bhanuchandraraju",
+  "published": "2026-07-19T14:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75087",
+  "files": [
+    "/en/code/download/75087/SMMALevelsMTFBhanuCodeLabs.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75087-smma-levels-mtf-bhanucodelab",
+  "saved_files": [
+    "SMMALevelsMTFBhanuCodeLabs.mq5"
+  ]
+}

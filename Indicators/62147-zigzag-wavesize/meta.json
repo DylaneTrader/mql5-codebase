@@ -1,0 +1,18 @@
+{
+  "id": "62147",
+  "title": "ZigZag WaveSize",
+  "short_description": "Modified standard ZigZag indicator with the addition of information about wavelength in pips, levels and different alerts logic",
+  "author": "Ivan Butko",
+  "author_url": "https://www.mql5.com/en/users/capitalplus",
+  "published": "2025-08-31T12:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62147",
+  "files": [
+    "/en/code/download/62147/ZigZag_WaveSize.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/62147-zigzag-wavesize",
+  "saved_files": [
+    "ZigZag_WaveSize.mq5"
+  ]
+}

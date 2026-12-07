@@ -1,0 +1,18 @@
+{
+  "id": "70827",
+  "title": "ExMachina Heikin Ashi",
+  "short_description": "Heikin Ashi overlay (color candles or line) with 5 smoothing methods, step filter, MTF, signal arrows, strength meter, dashboard, and 4-channel alerts (popup/sound/push/email). Free.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-20T19:48Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/70827",
+  "files": [
+    "/en/code/download/70827/ExMachina_HeikinAshi.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/70827-exmachina-heikin-ashi",
+  "saved_files": [
+    "ExMachina_HeikinAshi.mq5"
+  ]
+}

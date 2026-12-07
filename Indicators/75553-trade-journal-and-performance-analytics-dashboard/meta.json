@@ -1,0 +1,18 @@
+{
+  "id": "75553",
+  "title": "Trade Journal and Performance Analytics Dashboard",
+  "short_description": "A lightweight on-chart dashboard that reads your closed trade history and shows win rate, profit factor, streaks, and an equity curve no strategy inputs, just your own numbers, refreshed automatically.",
+  "author": "Adeolu Kayode Gbadebo",
+  "author_url": "https://www.mql5.com/en/users/adeolu01",
+  "published": "2026-07-31T20:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75553",
+  "files": [
+    "/en/code/download/75553/Tradeanalyticsdashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75553-trade-journal-and-performance-analytics-dashboard",
+  "saved_files": [
+    "Tradeanalyticsdashboard.mq5"
+  ]
+}

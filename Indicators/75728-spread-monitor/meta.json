@@ -1,0 +1,18 @@
+{
+  "id": "75728",
+  "title": "Spread Monitor",
+  "short_description": "The Spread Monitor is a professional statistical dashboard that evaluates the current market spread relative to its recent historical behavior. Instead of simply displaying the current spread, it determines whether the spread is unusually high, unusually low, or within its normal statistical range.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-08-06T09:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75728",
+  "files": [
+    "/en/code/download/75728/Spread_Monitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75728-spread-monitor",
+  "saved_files": [
+    "Spread_Monitor.mq5"
+  ]
+}

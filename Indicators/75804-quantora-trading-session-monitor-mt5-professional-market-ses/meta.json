@@ -1,0 +1,18 @@
+{
+  "id": "75804",
+  "title": "Quantora Trading Session Monitor MT5 - Professional Market Session and Activity Monitor",
+  "short_description": "Professional open-source Trading Session Monitor for MetaTrader 5. Tracks Sydney, Tokyo, London and New York sessions, overlaps, countdowns, spread, ATR and real-time market activity.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T11:28Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75804",
+  "files": [
+    "/en/code/download/75804/Quantora_Trading_Session_Monitor_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75804-quantora-trading-session-monitor-mt5-professional-market-ses",
+  "saved_files": [
+    "Quantora_Trading_Session_Monitor_MT5.mq5"
+  ]
+}

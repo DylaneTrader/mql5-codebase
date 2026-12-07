@@ -1,0 +1,18 @@
+{
+  "id": "75812",
+  "title": "Quantora Multi-Timeframe Trend Dashboard MT5 - Professional EMA Trend Analysis",
+  "short_description": "Professional open-source Multi-Timeframe Trend Dashboard for MetaTrader 5. Analyzes M1 to D1 using EMA 20, EMA 50 and price position to identify Bullish, Bearish and Neutral market conditions.",
+  "author": "Bilal Gunay",
+  "author_url": "https://www.mql5.com/en/users/quantora",
+  "published": "2026-08-07T12:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75812",
+  "files": [
+    "/en/code/download/75812/Quantora_Multi-Timeframe_Trend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75812-quantora-multi-timeframe-trend-dashboard-mt5-professional-em",
+  "saved_files": [
+    "Quantora_Multi-Timeframe_Trend.mq5"
+  ]
+}

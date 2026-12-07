@@ -1,0 +1,18 @@
+{
+  "id": "71269",
+  "title": "Institutional Unmitigated Order Block Matrix",
+  "short_description": "A dynamic Smart Money utility that identifies institutional Order Blocks backed by volume anomalies and automatically tracks their mitigation state to keep your charts clean and focused on fresh liquidity.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-31T10:01Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/71269",
+  "files": [
+    "/en/code/download/71269/Unmitigated_OB_Matrix.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71269-institutional-unmitigated-order-block-matrix",
+  "saved_files": [
+    "Unmitigated_OB_Matrix.mq5"
+  ]
+}

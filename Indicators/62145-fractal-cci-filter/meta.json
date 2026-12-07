@@ -1,0 +1,18 @@
+{
+  "id": "62145",
+  "title": "Fractal CCI FIlter",
+  "short_description": "Fractal with CCI Filter - Indicator that combines traditional fractals with the CCI filter to reduce false signals. Shows red arrows above the candles for bullish fractals (sell) when the CCI is above the configured threshold and green arrows below the candles for bearish fractals (buy) when the CCI is below the negative threshold. Perfect for identifying reversal points with greater reliability.",
+  "author": "Josemir Da Silva Dias",
+  "author_url": "https://www.mql5.com/en/users/jhoe125",
+  "published": "2025-09-01T12:42Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62145",
+  "files": [
+    "/en/code/download/62145/Fractal_CCI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/62145-fractal-cci-filter",
+  "saved_files": [
+    "Fractal_CCI.mq5"
+  ]
+}

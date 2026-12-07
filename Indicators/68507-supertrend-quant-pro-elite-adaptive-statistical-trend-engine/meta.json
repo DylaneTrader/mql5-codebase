@@ -1,0 +1,18 @@
+{
+  "id": "68507",
+  "title": "SuperTrend Quant Pro Elite: Adaptive Statistical Trend Engine",
+  "short_description": "An advanced, institutional-grade trend-following engine using Z-Score adaptive volatility, smart money volume filters, and a real-time MTF dashboard.",
+  "author": "mazen nafee",
+  "author_url": "https://www.mql5.com/en/users/mazennafee",
+  "published": "2026-01-22T15:09Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/68507",
+  "files": [
+    "/en/code/download/68507/SuperTrend_Quant_Pro_Elite.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/68507-supertrend-quant-pro-elite-adaptive-statistical-trend-engine",
+  "saved_files": [
+    "SuperTrend_Quant_Pro_Elite.mq5"
+  ]
+}

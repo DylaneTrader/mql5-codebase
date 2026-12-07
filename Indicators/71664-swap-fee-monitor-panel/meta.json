@@ -1,0 +1,21 @@
+{
+  "id": "71664",
+  "title": "Swap Fee Monitor Panel",
+  "short_description": "Swap Monitor Panel is a lightweight, fully customizable indicator that overlays a live swap rate dashboard directly on your MT5 chart. It scans every symbol in your MarketWatch window and presents long swap, short swap, estimated daily cost, and weekly cost side by side all in one clean, readable panel.",
+  "author": "Kayode Michael Oyetunde",
+  "author_url": "https://www.mql5.com/en/users/kayodem",
+  "published": "2026-05-03T13:24Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/71664",
+  "files": [
+    "/en/code/download/71664/Panel_input.png",
+    "/en/code/download/71664/Panel_Minimzed.png",
+    "/en/code/download/71664/Swap_Panel.png",
+    "/en/code/download/71664/SwapMonitorPanel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71664-swap-fee-monitor-panel",
+  "saved_files": [
+    "SwapMonitorPanel.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "69719",
+  "title": "WPR Monitoring MTF Trend",
+  "short_description": "monitoring varous trends of timeframes in one timeframes",
+  "author": "namakulabu",
+  "author_url": "https://www.mql5.com/en/users/namakulabu",
+  "published": "2026-02-21T09:34Z",
+  "updated": "2026-09-11T10:07Z",
+  "url": "https://www.mql5.com/en/code/69719",
+  "files": [
+    "/en/code/download/69719/ETHH1.png",
+    "/en/code/download/69719/WPR_TPSL_MONITORING_MTF_TREND.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69719-wpr-monitoring-mtf-trend",
+  "saved_files": [
+    "WPR_TPSL_MONITORING_MTF_TREND.mq5"
+  ]
+}

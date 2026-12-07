@@ -1,0 +1,34 @@
+{
+  "id": "75472",
+  "title": "Relative Moving Average Indicator",
+  "short_description": "A faithful MQL5 port of Daniel Bloch's Relative Moving Average framework. It ranks the current close inside its own window's distribution on a [0, 1] scale comparable across symbols, publishing the fractiles, regime classification, and directional consistency as readable buffers.",
+  "author": "Muhammad Minhas Qamar",
+  "author_url": "https://www.mql5.com/en/users/ayantrader",
+  "published": "2026-07-30T14:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75472",
+  "files": [
+    "/en/code/download/75472/AdverseMonitor.mqh",
+    "/en/code/download/75472/RegimeDetector.mqh",
+    "/en/code/download/75472/RmaCore.mqh",
+    "/en/code/download/75472/RmaDisplay.mqh",
+    "/en/code/download/75472/RmaTypes.mqh",
+    "/en/code/download/75472/SignalEngine.mqh",
+    "/en/code/download/75472/TradeManager.mqh",
+    "/en/code/download/75472/RMA_Engine.mq5",
+    "/en/code/download/75472/RMA_Panel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75472-relative-moving-average-indicator",
+  "saved_files": [
+    "AdverseMonitor.mqh",
+    "RegimeDetector.mqh",
+    "RmaCore.mqh",
+    "RmaDisplay.mqh",
+    "RmaTypes.mqh",
+    "SignalEngine.mqh",
+    "TradeManager.mqh",
+    "RMA_Engine.mq5",
+    "RMA_Panel.mq5"
+  ]
+}

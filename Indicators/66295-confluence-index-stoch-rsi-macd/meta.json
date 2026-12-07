@@ -1,0 +1,18 @@
+{
+  "id": "66295",
+  "title": "Confluence Index Stoch+RSI+MACD",
+  "short_description": "MULTI TF Confluence Index Stoch+RSI+MACD",
+  "author": "Thibauld Charles Ghislain Robin",
+  "author_url": "https://www.mql5.com/en/users/candlexbomb",
+  "published": "2025-11-23T11:42Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/66295",
+  "files": [
+    "/en/code/download/66295/MTF_NN.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/66295-confluence-index-stoch-rsi-macd",
+  "saved_files": [
+    "MTF_NN.mq5"
+  ]
+}

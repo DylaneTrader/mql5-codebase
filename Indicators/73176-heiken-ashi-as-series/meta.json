@@ -1,0 +1,18 @@
+{
+  "id": "73176",
+  "title": "Heiken ashi as series",
+  "short_description": "Heiken ashi with all buffers set as series",
+  "author": null,
+  "author_url": null,
+  "published": "2026-05-22T15:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73176",
+  "files": [
+    "/en/code/download/73176/Heiken_Ashi_Series.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73176-heiken-ashi-as-series",
+  "saved_files": [
+    "Heiken_Ashi_Series.mq5"
+  ]
+}

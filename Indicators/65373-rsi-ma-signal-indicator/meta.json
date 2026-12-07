@@ -1,0 +1,18 @@
+{
+  "id": "65373",
+  "title": "RSI MA Signal Indicator",
+  "short_description": "A simple signal indicator based on RSI and Moving Average. Plots Buy/Sell arrows when RSI is above/below 50 and Price is above/below the MA.",
+  "author": "Kemran Feitulov",
+  "author_url": "https://www.mql5.com/en/users/x45_c127h263570",
+  "published": "2025-10-27T18:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/65373",
+  "files": [
+    "/en/code/download/65373/RSI_MA_Signal.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/65373-rsi-ma-signal-indicator",
+  "saved_files": [
+    "RSI_MA_Signal.mq5"
+  ]
+}

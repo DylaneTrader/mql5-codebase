@@ -1,0 +1,18 @@
+{
+  "id": "75110",
+  "title": "Pivot SuperTrend / BhanuCodeLab",
+  "short_description": "Pivot SuperTrend BhanuCodeLab is a trend-following indicator that combines confirmed pivot points with an ATR-based trailing trend line to identify market direction, trend reversals, and potential BUY or SELL signals.",
+  "author": "Bhanu Chandra Raju Indukuri",
+  "author_url": "https://www.mql5.com/en/users/bhanuchandraraju",
+  "published": "2026-07-19T14:38Z",
+  "updated": "2026-11-13T08:23Z",
+  "url": "https://www.mql5.com/en/code/75110",
+  "files": [
+    "/en/code/download/75110/PivotSuperTrendBhanuCodeLab.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75110-pivot-supertrend-bhanucodelab",
+  "saved_files": [
+    "PivotSuperTrendBhanuCodeLab.mq5"
+  ]
+}

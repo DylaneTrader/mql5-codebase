@@ -1,0 +1,18 @@
+{
+  "id": "74932",
+  "title": "Trend Flasher -AKM",
+  "short_description": "A multi currency multi symbols super trend dashboard",
+  "author": "Amarnath Kondiyan Mohan",
+  "author_url": "https://www.mql5.com/en/users/amarfx",
+  "published": "2026-07-13T15:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74932",
+  "files": [
+    "/en/code/download/74932/Trend_Flasher_AK.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74932-trend-flasher-akm",
+  "saved_files": [
+    "Trend_Flasher_AK.mq5"
+  ]
+}

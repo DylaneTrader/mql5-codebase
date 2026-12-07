@@ -1,0 +1,18 @@
+{
+  "id": "54163",
+  "title": "Price increase Indicator",
+  "short_description": "A price increase indicator calculates margin and price changes in per cent.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-08-21T12:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/54163",
+  "files": [
+    "/en/code/download/54163/Price_increase_Indicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/54163-price-increase-indicator",
+  "saved_files": [
+    "Price_increase_Indicator.mq5"
+  ]
+}

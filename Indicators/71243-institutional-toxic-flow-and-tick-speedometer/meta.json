@@ -1,0 +1,18 @@
+{
+  "id": "71243",
+  "title": "Institutional Toxic Flow and Tick Speedometer",
+  "short_description": "A high-frequency trading utility designed to measure real-time tick velocity and detect toxic order flow spikes before they reflect entirely on standard price candles.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-03-30T22:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71243",
+  "files": [
+    "/en/code/download/71243/Institutional_Toxic_Flow.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71243-institutional-toxic-flow-and-tick-speedometer",
+  "saved_files": [
+    "Institutional_Toxic_Flow.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "62603",
+  "title": "ZIGZAG CALIBRATION TOOLS",
+  "short_description": "Allows you to easily visualize bullish and bearish periods confirmed by the zigzag indicator using vlines. You can control the display of the zigzag, choosing to start from the beginning of the chart or from a certain number of bars, as well as the display of labels showing the price of the peak or trough, the direction of the past period, and its amplitude in pips. Of course, it works on the main window as well as on sub-windows. WARNING!!! This is a valuable aid to understanding and calibrating indicators and developing strategies, but it is not intended for direct use. Translated with DeepL.com (free version)",
+  "author": "Salah Hachani",
+  "author_url": "https://www.mql5.com/en/users/parisparis",
+  "published": "2025-09-13T12:49Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62603",
+  "files": [
+    "/en/code/download/62603/calibration_indicator_with_zigzag.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/62603-zigzag-calibration-tools",
+  "saved_files": [
+    "calibration_indicator_with_zigzag.mq5"
+  ]
+}

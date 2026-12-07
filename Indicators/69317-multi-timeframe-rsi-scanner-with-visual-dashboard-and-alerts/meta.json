@@ -1,0 +1,19 @@
+{
+  "id": "69317",
+  "title": "Multi-timeframe RSI scanner with visual dashboard and alerts",
+  "short_description": "Production-ready multi-timeframe RSI scanner with intelligent alert retry system. Monitors up to 7 timeframes simultaneously, highlights convergence zones when 3+ TFs align, and now auto-retries failed notifications to ensure you never miss critical overbought/oversold setups.",
+  "author": "Jaume Sancho Serra",
+  "author_url": "https://www.mql5.com/en/users/whitechocolate",
+  "published": "2026-02-11T15:01Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/69317",
+  "files": [
+    "/en/code/download/69317/Captura.png",
+    "/en/code/download/69317/RSI_MultiTF_Alert_v1_6.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/69317-multi-timeframe-rsi-scanner-with-visual-dashboard-and-alerts",
+  "saved_files": [
+    "RSI_MultiTF_Alert_v1_6.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "48933",
+  "title": "Simple_Session_Price_Change",
+  "short_description": "The simplest indicator showing on the current symbol the price change in % since the opening of the trading session.",
+  "author": "MrBrooklin",
+  "author_url": "https://www.mql5.com/en/users/mrbrooklin",
+  "published": "2025-11-24T13:24Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48933",
+  "files": [
+    "/en/code/download/48933/Simple_Session_Price_Change.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/48933-simple-session-price-change",
+  "saved_files": [
+    "Simple_Session_Price_Change.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "74004",
+  "title": "AIS Smoothed Linear Trend",
+  "short_description": "This indicator displays the smoothed value of the linear trend",
+  "author": "Aleksej Poljakov",
+  "author_url": "https://www.mql5.com/en/users/aleksej1966",
+  "published": "2026-07-15T14:34Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/74004",
+  "files": [
+    "/en/code/download/74004/AIS_Smoothed_Linear_Trend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/74004-ais-smoothed-linear-trend",
+  "saved_files": [
+    "AIS_Smoothed_Linear_Trend.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "71723",
+  "title": "Mini Prop-Firm Traders Utility Dashboard",
+  "short_description": "This mini custom-built MetaTrader 5 dashboard is a robust, comprehensive risk management and performance based monitoring tool and utility created to give both Prop firm and personal funded traders full visibility and control over their trading activity in real time.",
+  "author": "Opengates Success International",
+  "author_url": "https://www.mql5.com/en/users/opengates2012",
+  "published": "2026-04-09T09:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/71723",
+  "files": [
+    "/en/code/download/71723/Mini_Prop-Firm_Traders_Info_Dashboard.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/71723-mini-prop-firm-traders-utility-dashboard",
+  "saved_files": [
+    "Mini_Prop-Firm_Traders_Info_Dashboard.mq5"
+  ]
+}

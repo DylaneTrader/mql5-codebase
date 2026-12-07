@@ -1,0 +1,18 @@
+{
+  "id": "75937",
+  "title": "Structure Range",
+  "short_description": "Sell Arrow SL Box: Extends UPWARDS from the Sell Arrow. Buy Arrow SL Box: Extends DOWNWARDS from the Buy Arrow.",
+  "author": "Israr Hussain Shah",
+  "author_url": "https://www.mql5.com/en/users/searchmixed",
+  "published": "2026-08-10T05:38Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75937",
+  "files": [
+    "/en/code/download/75937/Swing_Mitigation.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75937-structure-range",
+  "saved_files": [
+    "Swing_Mitigation.mq5"
+  ]
+}

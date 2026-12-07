@@ -1,0 +1,18 @@
+{
+  "id": "73418",
+  "title": "fair value gap/imbalance",
+  "short_description": "Dynamic Fair Value Gap (FVG) is an MQL5 indicator for MetaTrader 5 that automatically detects market price imbalances. This indicator is perfectly suited for traders utilizing the Smart Money Concepts (SMC) strategy.",
+  "author": "Reza Rahmad",
+  "author_url": "https://www.mql5.com/en/users/reizamv",
+  "published": "2026-05-28T21:43Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/73418",
+  "files": [
+    "/en/code/download/73418/FairValueGap.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/73418-fair-value-gap-imbalance",
+  "saved_files": [
+    "FairValueGap.mq5"
+  ]
+}

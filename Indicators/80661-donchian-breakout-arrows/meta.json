@@ -1,0 +1,18 @@
+{
+  "id": "80661",
+  "title": "Donchian Breakout Arrows",
+  "short_description": "Donchian channel with arrows on closes beyond the previous N-bar high/low.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-07T09:27Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80661",
+  "files": [
+    "/en/code/download/80661/Donchian_Breakout.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80661-donchian-breakout-arrows",
+  "saved_files": [
+    "Donchian_Breakout.mq5"
+  ]
+}

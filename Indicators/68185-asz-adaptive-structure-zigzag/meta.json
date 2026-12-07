@@ -1,0 +1,18 @@
+{
+  "id": "68185",
+  "title": "ASZ - Adaptive Structure ZigZag",
+  "short_description": "A robust Market Structure analyzer that adapts to volatility. ASZ uses a Hybrid ATR engine to filter noise and detect reliable Swing points. Non-repainting on confirmed bars.",
+  "author": "awran5",
+  "author_url": "https://www.mql5.com/en/users/awran5",
+  "published": "2026-01-12T22:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/68185",
+  "files": [
+    "/en/code/download/68185/ASZ.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/68185-asz-adaptive-structure-zigzag",
+  "saved_files": [
+    "ASZ.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "75543",
+  "title": "SAX Forecaster",
+  "short_description": "A forecaster made from Symbolic Aggregate approXimation (SAX)",
+  "author": "Muhammad Minhas Qamar",
+  "author_url": "https://www.mql5.com/en/users/ayantrader",
+  "published": "2026-07-31T15:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75543",
+  "files": [
+    "/en/code/download/75543/SAXAnalogs.mqh",
+    "/en/code/download/75543/SAXTransform.mqh",
+    "/en/code/download/75543/SAXAnalog.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75543-sax-forecaster",
+  "saved_files": [
+    "SAXAnalogs.mqh",
+    "SAXTransform.mqh",
+    "SAXAnalog.mq5"
+  ]
+}

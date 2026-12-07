@@ -1,0 +1,22 @@
+{
+  "id": "75447",
+  "title": "Mediana Trendline",
+  "short_description": "Draws parallel trend channels (Median, High, Low) on the current chart based on the last two closed candles of up to 7 higher timeframes (MN1, W1, D1, H4, H1, M30, M15), with individually configurable colors and line styles for each timeframe.",
+  "author": "Marian Beceanu",
+  "author_url": "https://www.mql5.com/en/users/zorbacc",
+  "published": "2026-07-29T03:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/75447",
+  "files": [
+    "/en/code/download/75447/Mediana_Trendline_EN.mq5",
+    "/en/code/download/75447/Screenshot_from_2026-07-29_06-31-17.png",
+    "/en/code/download/75447/Screenshot_from_2026-07-29_06-31-41.png",
+    "/en/code/download/75447/Screenshot_from_2026-07-29_06-32-00.png",
+    "/en/code/download/75447/Screenshot_from_2026-07-29_06-32-43.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/75447-mediana-trendline",
+  "saved_files": [
+    "Mediana_Trendline_EN.mq5"
+  ]
+}

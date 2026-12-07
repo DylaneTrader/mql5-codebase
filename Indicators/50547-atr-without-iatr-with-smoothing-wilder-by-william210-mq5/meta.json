@@ -1,0 +1,18 @@
+{
+  "id": "50547",
+  "title": "ATR without iATR() with smoothing Wilder by William210.mq5",
+  "short_description": "The goal is to show a code that shows the calculation of the ATR with Wilder smoothing",
+  "author": "Gerard William G J B M Dinh Sy",
+  "author_url": "https://www.mql5.com/en/users/william210",
+  "published": "2025-10-23T13:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50547",
+  "files": [
+    "/en/code/download/50547/ATR_without_iATR8y_with_smoothing_Wilder_by_William210.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50547-atr-without-iatr-with-smoothing-wilder-by-william210-mq5",
+  "saved_files": [
+    "ATR_without_iATR8y_with_smoothing_Wilder_by_William210.mq5"
+  ]
+}
