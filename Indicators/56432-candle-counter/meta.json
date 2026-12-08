@@ -1,0 +1,18 @@
+{
+  "id": "56432",
+  "title": "Candle Counter",
+  "short_description": "Candle counter is a powerful and versatile tool designed to help traders visualise and analyse the sequence of bars on their charts. This indicator automatically numbers each candle on the chart based on user-defined preferences, making it easy to follow specific candles, identify patterns and implement precise trading strategies.",
+  "author": "Gustavo Franthesco Kerntopf",
+  "author_url": "https://www.mql5.com/en/users/virologustavo",
+  "published": "2025-06-17T12:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56432",
+  "files": [
+    "/en/code/download/56432/Candle_counter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/56432-candle-counter",
+  "saved_files": [
+    "Candle_counter.mq5"
+  ]
+}

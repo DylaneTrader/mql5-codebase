@@ -1,0 +1,18 @@
+{
+  "id": "80726",
+  "title": "Volatility Squeeze Release Test with Control Mode",
+  "short_description": "A small test Expert Advisor for the volatility squeeze (Bollinger band inside the Keltner channel). It trades the release from closed bars only and has a control mode that runs the same rules without the squeeze condition.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-12-08T07:54Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80726",
+  "files": [
+    "/en/code/download/80726/SqueezeReleaseTest.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80726-volatility-squeeze-release-test-with-control-mode",
+  "saved_files": [
+    "SqueezeReleaseTest.mq5"
+  ]
+}

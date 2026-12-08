@@ -1,0 +1,18 @@
+{
+  "id": "52138",
+  "title": "CounterTrend Ema V1",
+  "short_description": "3 Ema moving averages identify trend change with rsi confirm",
+  "author": "Paul Conrad Carlson",
+  "author_url": "https://www.mql5.com/en/users/paultraderone",
+  "published": "2024-09-15T08:17Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52138",
+  "files": [
+    "/en/code/download/52138/EMA_Countertrend_V1_1.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/52138-countertrend-ema-v1",
+  "saved_files": [
+    "EMA_Countertrend_V1_1.mq5"
+  ]
+}

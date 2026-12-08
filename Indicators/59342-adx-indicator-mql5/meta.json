@@ -1,0 +1,18 @@
+{
+  "id": "59342",
+  "title": "ADX Indicator (MQL5)",
+  "short_description": "The ADX (Average Directional Index) Smoothed indicator enhances the standard ADX by applying dual exponential smoothing filters to reduce noise and provide clearer trend signals. It plots three lines: smoothed +DI (blue), -DI (red), and the main ADX line (green). This refined version helps traders identify trend strength and potential direction changes with reduced false signals. The indicator excels at confirming established trends and warning of weakening momentum before actual price reversals occur, making it valuable for both trend following strategies and determining optimal entry/exit points.",
+  "author": "Satnam Singh",
+  "author_url": "https://www.mql5.com/en/users/singhsatnam",
+  "published": "2025-05-13T10:49Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59342",
+  "files": [
+    "/en/code/download/59342/ADX.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/59342-adx-indicator-mql5",
+  "saved_files": [
+    "ADX.mq5"
+  ]
+}

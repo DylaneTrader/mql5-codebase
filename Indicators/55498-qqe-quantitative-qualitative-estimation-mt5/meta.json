@@ -1,0 +1,18 @@
+{
+  "id": "55498",
+  "title": "QQE Quantitative Qualitative Estimation MT5",
+  "short_description": "QQE MetaTrader indicator or Quantitative Qualitative Estimation, is based on a rather complex calculation of the smoothed RSI indicators. As a result, you get two lines in a separate indicator window the fast one and the slow one. There is also an important indicator level (50), which is used in signals. You can enable text, sound, and e-mail alerts for this indicator. This QQE implementation supports multi-timeframe analysis with upper timeframe display. The indicator is available for MT4, MT5",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-01T02:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55498",
+  "files": [
+    "/en/code/download/55498/QQE.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55498-qqe-quantitative-qualitative-estimation-mt5",
+  "saved_files": [
+    "QQE.mq5"
+  ]
+}

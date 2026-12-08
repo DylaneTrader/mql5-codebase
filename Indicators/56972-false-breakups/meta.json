@@ -1,0 +1,18 @@
+{
+  "id": "56972",
+  "title": "False Breakups",
+  "short_description": "The \"False Breakouts.mq5\" indicator is a tool for MetaTrader 5 that visually identifies and marks buy and sell points based on false breakouts of support and resistance. It uses buffers to display buy (blue) and sell (red) arrows, as well as lines for support (blue) and resistance (red), and additional arrows for market tops and bottoms. The indicator's main logic consists of detecting tops and bottoms based on the high and low prices of the candles, dynamically updating support and resistance levels. When the price breaks through support or resistance and then returns, the indicator generates buy or sell signals respectively. It is a useful tool for traders who operate strategies based on false breakouts.",
+  "author": "Francisco Gomes Da Silva",
+  "author_url": "https://www.mql5.com/en/users/franciscogomes5",
+  "published": "2025-06-04T11:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56972",
+  "files": [
+    "/en/code/download/56972/RompimentosFalsos.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/56972-false-breakups",
+  "saved_files": [
+    "RompimentosFalsos.mq5"
+  ]
+}

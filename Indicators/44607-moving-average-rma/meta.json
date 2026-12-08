@@ -1,0 +1,18 @@
+{
+  "id": "44607",
+  "title": "Moving Average-RMA",
+  "short_description": "RMA Relative Moving Average is a variant of EMA",
+  "author": "Xiang He",
+  "author_url": "https://www.mql5.com/en/users/mage0772",
+  "published": "2023-05-26T17:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/44607",
+  "files": [
+    "/en/code/download/44607/Relative_Moving_Average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/44607-moving-average-rma",
+  "saved_files": [
+    "Relative_Moving_Average.mq5"
+  ]
+}

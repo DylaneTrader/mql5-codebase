@@ -1,0 +1,18 @@
+{
+  "id": "47122",
+  "title": "No Repaint Heiken Ashi",
+  "short_description": "The Heiken Ashi indicator with no repaint or repaint mode input option.",
+  "author": "Le Minh Duc",
+  "author_url": "https://www.mql5.com/en/users/nocpinmylf",
+  "published": "2023-11-06T11:51Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47122",
+  "files": [
+    "/en/code/download/47122/NoRepaintHeikenAshi.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47122-no-repaint-heiken-ashi",
+  "saved_files": [
+    "NoRepaintHeikenAshi.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "80703",
+  "title": "Pips Scalper EA",
+  "short_description": "Pips Scalper EA is a price-action breakout and Stop-and-Reverse (SAR) scalping Expert Advisor for MetaTrader 5. Instead of relying on lagging indicators, it places symmetrical BuyStop and SellStop orders around the current price and manages exits and reversals dynamically in USD. Once an order triggers and floating profit reaches the specified USD trigger, the EA automatically trails the opposite pending stop order behind price using a real-time USD-to-price conversion based on symbol tick value and lot size. If the market reverses and activates the trailing stop order, the older position closes automatically on the next tickcompleting a seamless reversal cycle. Ideal for XAUUSD, indices, and major forex pairs.",
+  "author": "Deepak",
+  "author_url": "https://www.mql5.com/en/users/deepak89kumar",
+  "published": "2026-12-07T16:58Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80703",
+  "files": [
+    "/en/code/download/80703/Pip_Scalper_EA.png",
+    "/en/code/download/80703/Pip_Scalper_EA_Input.png",
+    "/en/code/download/80703/Pip_Scalper_EA_Ready.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80703-pips-scalper-ea",
+  "saved_files": [
+    "Pip_Scalper_EA_Ready.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "47606",
+  "title": "Candle Grids",
+  "short_description": "Draw a Rectangle on chart to plot custom grids based on points value on input",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2023-12-10T15:38Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47606",
+  "files": [
+    "/en/code/download/47606/Candle_Grids.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47606-candle-grids",
+  "saved_files": [
+    "Candle_Grids.mq5"
+  ]
+}

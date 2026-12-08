@@ -1,0 +1,18 @@
+{
+  "id": "57038",
+  "title": "BarDuration",
+  "short_description": "This is a simple indicator to display histogram of custom bars' durations in minutes. Applicable for renko boxes, PnF, equivolume bars, etc.",
+  "author": "Stanislav Korotky",
+  "author_url": "https://www.mql5.com/en/users/marketeer",
+  "published": "2025-03-14T14:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/57038",
+  "files": [
+    "/en/code/download/57038/BarDuration.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/57038-barduration",
+  "saved_files": [
+    "BarDuration.mq5"
+  ]
+}

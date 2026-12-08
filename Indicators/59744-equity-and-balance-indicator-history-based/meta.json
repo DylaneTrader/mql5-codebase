@@ -1,0 +1,18 @@
+{
+  "id": "59744",
+  "title": "Equity and Balance Indicator - History based",
+  "short_description": "This indicator reads the trade history and plots the Cumulative P & L over time, helping visual traders to see how much money they are making or losing over time. This current version has a difference of 0.02% marginal error, due to rounding floats, and calculation methods. It can be considered extremely precise with this marginal error.",
+  "author": "TheCoder",
+  "author_url": "https://www.mql5.com/en/users/brazilianguy3",
+  "published": "2025-05-24T23:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59744",
+  "files": [
+    "/en/code/download/59744/Cumulative_PnL.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/59744-equity-and-balance-indicator-history-based",
+  "saved_files": [
+    "Cumulative_PnL.mq5"
+  ]
+}

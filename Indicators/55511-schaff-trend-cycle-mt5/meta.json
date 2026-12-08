@@ -1,0 +1,18 @@
+{
+  "id": "55511",
+  "title": "Schaff Trend Cycle MT5",
+  "short_description": "Schaff Trend Cycle (MetaTrader indicator) is a cyclical oscillator created by calculating the stochastic over stochastic over a MACD line using cycles. The result is the improved version of the oscillator that is not choppy during the trends and reacts to the changes very fast. It was developed by Doug Schaff, who assumed that the currency trends accelerate and decelerate in cycles. Its algorithm was made public in 2008. Schaff Trend Cycle tries to combine two different methods of determining the trend direction changes MACD and smoothed stochastic oscillator. The value of the indicator fluctuates between 0 and 100. Two trigger levels are used 25 and 75. Optional alerts are available. You can download this indicator for MT4, MT5",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-02T14:18Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55511",
+  "files": [
+    "/en/code/download/55511/SchaffTrendCycle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55511-schaff-trend-cycle-mt5",
+  "saved_files": [
+    "SchaffTrendCycle.mq5"
+  ]
+}

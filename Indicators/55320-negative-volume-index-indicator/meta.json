@@ -1,0 +1,18 @@
+{
+  "id": "55320",
+  "title": "Negative Volume Index indicator",
+  "short_description": "Negative Volume Index (NVI) is a free technical indicator for advanced chart analysis in MT4, MT5 platforms. It is based on tick volume (can be substituted with real volume in MT5) and has two useful features added: Support for multi-timeframe (MTF) operation. Can be switched to show Positive Volume Index.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-29T14:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55320",
+  "files": [
+    "/en/code/download/55320/NVI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55320-negative-volume-index-indicator",
+  "saved_files": [
+    "NVI.mq5"
+  ]
+}

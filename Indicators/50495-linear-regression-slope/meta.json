@@ -1,0 +1,18 @@
+{
+  "id": "50495",
+  "title": "Linear Regression Slope",
+  "short_description": "Linear Regression Slope",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2024-06-25T21:10Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50495",
+  "files": [
+    "/en/code/download/50495/Linear_regression_slope.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50495-linear-regression-slope",
+  "saved_files": [
+    "Linear_regression_slope.mq5"
+  ]
+}

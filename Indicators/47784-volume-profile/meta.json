@@ -1,0 +1,18 @@
+{
+  "id": "47784",
+  "title": "Volume Profile",
+  "short_description": "This is an indicator for showing volume profile on the chart, using simple calculations and very fast execution.",
+  "author": "Mohammad Baset",
+  "author_url": "https://www.mql5.com/en/users/baset84",
+  "published": "2023-12-31T11:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47784",
+  "files": [
+    "/en/code/download/47784/Volume_Profile.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47784-volume-profile",
+  "saved_files": [
+    "Volume_Profile.mq5"
+  ]
+}

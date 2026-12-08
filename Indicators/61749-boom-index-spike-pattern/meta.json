@@ -1,0 +1,18 @@
+{
+  "id": "61749",
+  "title": "Boom Index Spike Pattern",
+  "short_description": "This MetaTrader 5 (MT5) custom indicator, boomSpikeBoxMitigationFinal.mq5, detects a specific bullish spike pattern on the chart and marks entry zones using rectangles and horizontal lines. Once the price returns to (\"mitigates\") the entry level, the entry line is shortened to the mitigation point.",
+  "author": "Israr Hussain Shah",
+  "author_url": "https://www.mql5.com/en/users/searchmixed",
+  "published": "2025-07-21T10:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61749",
+  "files": [
+    "/en/code/download/61749/candel_2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/61749-boom-index-spike-pattern",
+  "saved_files": [
+    "candel_2.mq5"
+  ]
+}

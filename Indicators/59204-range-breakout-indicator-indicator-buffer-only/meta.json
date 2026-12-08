@@ -1,0 +1,18 @@
+{
+  "id": "59204",
+  "title": "Range BreakOut Indicator - Indicator Buffer Only",
+  "short_description": "This indicator for Breakout Strategy. It doesn't print objects on the chart.",
+  "author": "Sopheak Khlot",
+  "author_url": "https://www.mql5.com/en/users/khlotsopheak",
+  "published": "2025-05-09T12:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59204",
+  "files": [
+    "/en/code/download/59204/RangeBreakOut.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/59204-range-breakout-indicator-indicator-buffer-only",
+  "saved_files": [
+    "RangeBreakOut.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "43704",
+  "title": "Asian Range Highlighter",
+  "short_description": "Highlights the Asian trading session",
+  "author": null,
+  "author_url": null,
+  "published": "2023-04-07T19:45Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/43704",
+  "files": [
+    "/en/code/download/43704/AsianRange.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/43704-asian-range-highlighter",
+  "saved_files": [
+    "AsianRange.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "55376",
+  "title": "Detrended Price Oscillator MT5",
+  "short_description": "Detrended Price Oscillator (MetaTrader indicator) a version of the price oscillator based on the difference between the current price and the simple moving average shifted by (Period / 2) + 1 bars. Unlike the stochastic oscillator, this indicator aims to show the short-term trend changes (price waves inside the long-term trend). The indicator is displayed in the separate window of the chart. You can use this Detrended Price Oscillator (DPO) indicator in both MT4 and MT5 versions of the platform.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T03:41Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/55376",
+  "files": [
+    "/en/code/download/55376/detrended_price_oscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55376-detrended-price-oscillator-mt5",
+  "saved_files": [
+    "detrended_price_oscillator.mq5"
+  ]
+}

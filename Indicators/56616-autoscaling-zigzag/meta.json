@@ -1,0 +1,18 @@
+{
+  "id": "56616",
+  "title": "Autoscaling Zigzag",
+  "short_description": "A zigzag indicator that uses a single input to adjust the step size for detecting wave direction changes",
+  "author": null,
+  "author_url": null,
+  "published": "2025-03-02T22:18Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56616",
+  "files": [
+    "/en/code/download/56616/Autoscaling_Zigzag.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/56616-autoscaling-zigzag",
+  "saved_files": [
+    "Autoscaling_Zigzag.mq5"
+  ]
+}

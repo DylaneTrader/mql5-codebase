@@ -1,0 +1,18 @@
+{
+  "id": "55455",
+  "title": "Gain/Loss Info MT5",
+  "short_description": "Gain/Loss Info MetaTrader indicator displays the gains and losses for all candles where the given threshold is surpassed. The values are calculated in points and percentage. The indicator can calculate gain/loss in two modes: plain candlestick Close and Open difference, and as difference between current Close and previous Close. You can set minimum change limits (for pips and percentage), change modes, and you can also control font color of the output numbers. The indicator is available for both MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-31T08:00Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55455",
+  "files": [
+    "/en/code/download/55455/GainLossInfo.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55455-gain-loss-info-mt5",
+  "saved_files": [
+    "GainLossInfo.mq5"
+  ]
+}

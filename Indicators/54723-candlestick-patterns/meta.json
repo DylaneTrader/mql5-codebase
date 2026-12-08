@@ -1,0 +1,18 @@
+{
+  "id": "54723",
+  "title": "Candlestick patterns",
+  "short_description": "This is a indicator displaying candlesticks patterns on a chart.",
+  "author": "Tomas Vesely",
+  "author_url": "https://www.mql5.com/en/users/globus2008",
+  "published": "2025-01-07T08:08Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/54723",
+  "files": [
+    "/en/code/download/54723/Candlestick_Patterns_v2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/54723-candlestick-patterns",
+  "saved_files": [
+    "Candlestick_Patterns_v2.mq5"
+  ]
+}

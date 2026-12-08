@@ -1,0 +1,18 @@
+{
+  "id": "49265",
+  "title": "Know Sure Thing",
+  "short_description": "Know Sure Thing (KST) oscillator indicator based on the rate of price change (ROC)",
+  "author": "Artyom Trishkin",
+  "author_url": "https://www.mql5.com/en/users/artmedia70",
+  "published": "2025-04-17T08:43Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49265",
+  "files": [
+    "/en/code/download/49265/KnowSureThing.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49265-know-sure-thing",
+  "saved_files": [
+    "KnowSureThing.mq5"
+  ]
+}

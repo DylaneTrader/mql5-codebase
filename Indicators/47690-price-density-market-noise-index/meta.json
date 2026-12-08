@@ -1,0 +1,18 @@
+{
+  "id": "47690",
+  "title": "Price Density - Market Noise Index",
+  "short_description": "A sophisticated tool that accurately measures market noise",
+  "author": "Wissam Hussein",
+  "author_url": "https://www.mql5.com/en/users/linkt",
+  "published": "2023-12-18T14:10Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47690",
+  "files": [
+    "/en/code/download/47690/PriceDensity_MT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47690-price-density-market-noise-index",
+  "saved_files": [
+    "PriceDensity_MT5.mq5"
+  ]
+}

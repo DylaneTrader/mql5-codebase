@@ -1,0 +1,18 @@
+{
+  "id": "51374",
+  "title": "Custom Bid Ask lines",
+  "short_description": "A customized bid and ask line which is labelled and clear to help visualize the bid and ask prices",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2024-08-11T01:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/51374",
+  "files": [
+    "/en/code/download/51374/Custom_BidAsk.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/51374-custom-bid-ask-lines",
+  "saved_files": [
+    "Custom_BidAsk.mq5"
+  ]
+}

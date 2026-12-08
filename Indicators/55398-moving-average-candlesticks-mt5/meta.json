@@ -1,0 +1,18 @@
+{
+  "id": "55398",
+  "title": "Moving Average Candlesticks MT5",
+  "short_description": "Moving Average Candlesticks MetaTrader indicator is a chart visualization of a standard moving average using the candlestick bars. It draws the candlesticks based on the moving average values calculated for Close, Open, Low, and High. It allows seeing a compact snapshot of the more detailed market information compared with the classic MA indicator. It works with any currency pair, timeframe, and MA mode. The indicator is available for MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T06:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55398",
+  "files": [
+    "/en/code/download/55398/MA-Candlesticks.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55398-moving-average-candlesticks-mt5",
+  "saved_files": [
+    "MA-Candlesticks.mq5"
+  ]
+}

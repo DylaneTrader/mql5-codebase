@@ -1,0 +1,18 @@
+{
+  "id": "55366",
+  "title": "CCI Arrows MT5",
+  "short_description": "CCI Arrows MetaTrader indicator will show you where the CCI cross with the zero occur (marking it with the red or blue arrow) to help you decide whether to go short or long. It has a minimal lag and a relatively high accuracy. This simple indicator is a good choice for those traders that prefer to keep it simple and hate complex indicators. CCI Arrows supports all types of alerts. The indicator is available in MT4 and MT5 versions.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T03:01Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/55366",
+  "files": [
+    "/en/code/download/55366/cci_arrows.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55366-cci-arrows-mt5",
+  "saved_files": [
+    "cci_arrows.mq5"
+  ]
+}

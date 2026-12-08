@@ -1,0 +1,19 @@
+{
+  "id": "54846",
+  "title": "Trend Equilibrium Indicator TrendEQ",
+  "short_description": "The Trend Equilibrium Indicator TrendEQ dynamically analyzes market movements by combining momentum and volatility. By scaling momentum with the markets volatility, the TrendEQ provides a reliable measure of trend strength and direction.",
+  "author": "Simon Draxler",
+  "author_url": "https://www.mql5.com/en/users/faimons",
+  "published": "2025-01-12T17:34Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/54846",
+  "files": [
+    "/en/code/download/54846/TrendEQ.mq5",
+    "/en/code/download/54846/XAUUSDH1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/54846-trend-equilibrium-indicator-trendeq",
+  "saved_files": [
+    "TrendEQ.mq5"
+  ]
+}

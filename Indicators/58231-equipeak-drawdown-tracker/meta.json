@@ -1,0 +1,19 @@
+{
+  "id": "58231",
+  "title": "EquiPeak Drawdown Tracker",
+  "short_description": "EquiPeak Drawdown Tracker is an indicator designed to monitor and record the maximum drawdown of your trading account in real time. It's not just a current drawdown indicator; it's especially useful for visually comparing your current drawdown with the maximum historical drawdown you expect or have previously recorded.",
+  "author": "Enrique Enguix",
+  "author_url": "https://www.mql5.com/en/users/envex",
+  "published": "2025-04-14T08:07Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/58231",
+  "files": [
+    "/en/code/download/58231/EquiPeak_Drawdown_tracker_ing.mq5",
+    "/en/code/download/58231/EquiPeak.jpg"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/58231-equipeak-drawdown-tracker",
+  "saved_files": [
+    "EquiPeak_Drawdown_tracker_ing.mq5"
+  ]
+}

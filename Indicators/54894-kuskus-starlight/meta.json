@@ -1,0 +1,18 @@
+{
+  "id": "54894",
+  "title": "Kuskus Starlight",
+  "short_description": "Kuskus Starlight is an oscillator that utilizes a Fisher price transformation to identify trends and potential reversals. The original MT4 code by Scriptor is available at: https://www.mql5.com/en/code/8365.",
+  "author": "Marteo Gonzales Cosme",
+  "author_url": "https://www.mql5.com/en/users/simartspoako",
+  "published": "2025-04-14T03:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/54894",
+  "files": [
+    "/en/code/download/54894/Kuskus_Starlight.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/54894-kuskus-starlight",
+  "saved_files": [
+    "Kuskus_Starlight.mq5"
+  ]
+}

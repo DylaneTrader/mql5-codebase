@@ -1,0 +1,24 @@
+{
+  "id": "58838",
+  "title": "Brooky Trend Strength for MT5",
+  "short_description": "This indicator calls 3 other subwindow indicators. All files go in your Indicators folder.",
+  "author": "Ryan L Johnson",
+  "author_url": "https://www.mql5.com/en/users/rjo",
+  "published": "2025-04-29T19:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/58838",
+  "files": [
+    "/en/code/download/58838/ATR_sep_win.mq5",
+    "/en/code/download/58838/Brooky_Trend_Strength.mq5",
+    "/en/code/download/58838/Custom_Moving_Average_sep_win.mq5",
+    "/en/code/download/58838/StdDev_sep_win.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/58838-brooky-trend-strength-for-mt5",
+  "saved_files": [
+    "ATR_sep_win.mq5",
+    "Brooky_Trend_Strength.mq5",
+    "Custom_Moving_Average_sep_win.mq5",
+    "StdDev_sep_win.mq5"
+  ]
+}

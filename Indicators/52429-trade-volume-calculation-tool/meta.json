@@ -1,0 +1,18 @@
+{
+  "id": "52429",
+  "title": "Trade Volume Calculation Tool",
+  "short_description": "This tool will calculate the acceptable lot size based on a stop loss distance and risk percentage",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2024-09-28T13:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52429",
+  "files": [
+    "/en/code/download/52429/Volume_Calculation_Tool.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/52429-trade-volume-calculation-tool",
+  "saved_files": [
+    "Volume_Calculation_Tool.mq5"
+  ]
+}

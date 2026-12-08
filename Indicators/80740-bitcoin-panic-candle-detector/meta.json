@@ -1,0 +1,18 @@
+{
+  "id": "80740",
+  "title": "Bitcoin Panic Candle Detector",
+  "short_description": "Bitcoin (BTCUSD) panic candle indicator for MT5. Marks closed candles with a range of 2.5 ATR or more, a close near the low or the high and tick volume twice the average, with arrows and an optional alert. Works on any symbol. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-12-08T13:04Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80740",
+  "files": [
+    "/en/code/download/80740/Bitcoin_Panic_Candle_Detector_v1_00.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80740-bitcoin-panic-candle-detector",
+  "saved_files": [
+    "Bitcoin_Panic_Candle_Detector_v1_00.mq5"
+  ]
+}

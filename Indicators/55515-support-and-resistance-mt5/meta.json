@@ -1,0 +1,18 @@
+{
+  "id": "55515",
+  "title": "Support and Resistance MT5",
+  "short_description": "Support and Resistance MetaTrader indicator as the name of this indicator suggests, it displays the support and resistance levels. It shows them directly on the chart, providing an easy help when you want to set stop-loss or take-profit level, or when you want to see the next market target. This indicator uses the standard MetaTrader Fractals indicator (by Bill Williams' method) and has no changeable input parameters. This indicator is available for MetaTrader version 4 and 5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-03T03:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55515",
+  "files": [
+    "/en/code/download/55515/Support_and_Resistance.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55515-support-and-resistance-mt5",
+  "saved_files": [
+    "Support_and_Resistance.mq5"
+  ]
+}

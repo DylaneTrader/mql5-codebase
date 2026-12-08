@@ -1,0 +1,18 @@
+{
+  "id": "61098",
+  "title": "Monthly VWAP",
+  "short_description": "Monthly VWAP (Volume Weighted Average Price) is an essential MQL5 indicator that calculates and displays the Volume Weighted Average Price for each trading month. It's a powerful tool for understanding long-term market sentiment, identifying key monthly fair value, and informing strategic decisions.",
+  "author": "Guillermo Pineda",
+  "author_url": "https://www.mql5.com/en/users/syllyon",
+  "published": "2025-07-03T16:56Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61098",
+  "files": [
+    "/en/code/download/61098/Monthly_VWAP.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/61098-monthly-vwap",
+  "saved_files": [
+    "Monthly_VWAP.mq5"
+  ]
+}

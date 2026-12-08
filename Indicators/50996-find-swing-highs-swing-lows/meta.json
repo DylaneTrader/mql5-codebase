@@ -1,0 +1,18 @@
+{
+  "id": "50996",
+  "title": "Find Swing Highs  Swing Lows",
+  "short_description": "The Swing High/Low Identifier for MetaTrader 5 marks significant swing highs and swing lows directly on your chart with color-coded arrows. This tool helps traders quickly identify key price levels, which can serve as resistance and support, and is ideal for trend reversal analysis, support and resistance mapping, and enhancing price action strategies. By highlighting these crucial swing points, it provides valuable insights for making informed trading decisions and optimizing trading strategies.",
+  "author": "Philani Mthembu",
+  "author_url": "https://www.mql5.com/en/users/11399929",
+  "published": "2024-07-22T23:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50996",
+  "files": [
+    "/en/code/download/50996/Find_SwingHigh_SwingLow.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50996-find-swing-highs-swing-lows",
+  "saved_files": [
+    "Find_SwingHigh_SwingLow.mq5"
+  ]
+}

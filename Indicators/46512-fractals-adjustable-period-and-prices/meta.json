@@ -1,0 +1,18 @@
+{
+  "id": "46512",
+  "title": "Fractals - adjustable period and prices",
+  "short_description": "Fractals - adjustable period and prices for MT5",
+  "author": null,
+  "author_url": null,
+  "published": "2023-09-21T10:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/46512",
+  "files": [
+    "/en/code/download/46512/Fractal_adjustable.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/46512-fractals-adjustable-period-and-prices",
+  "saved_files": [
+    "Fractal_adjustable.mq5"
+  ]
+}

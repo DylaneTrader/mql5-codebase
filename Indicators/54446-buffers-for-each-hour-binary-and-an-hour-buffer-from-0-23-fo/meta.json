@@ -1,0 +1,19 @@
+{
+  "id": "54446",
+  "title": "Buffers for each hour (binary) and an hour buffer from 0-23 - for data collection purposes",
+  "short_description": "Prototype for data collection. Dummy buffers for the data window (for data collection purposes) for the hour of the day, and an additional buffer for the hour of the day. Comments the hour of the day.",
+  "author": "samuk1000",
+  "author_url": "https://www.mql5.com/en/users/samuk1000",
+  "published": "2024-12-24T22:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/54446",
+  "files": [
+    "/en/code/download/54446/TheHour2.mq5",
+    "/en/code/download/54446/thehour_screenshot.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/54446-buffers-for-each-hour-binary-and-an-hour-buffer-from-0-23-fo",
+  "saved_files": [
+    "TheHour2.mq5"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "80738",
+  "title": "Demetra Expert Overlap Map - which of your EAs trade against each other",
+  "short_description": "Reads the account history and shows, Expert by Expert, how long two of them held positions on the same symbol at the same time. Choose opposite sides (they cancel out and both pay costs) or the same side (their risk adds up).",
+  "author": "Francesca Draoli",
+  "author_url": "https://www.mql5.com/en/users/draolifrancesca",
+  "published": "2026-12-08T12:49Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80738",
+  "files": [
+    "/en/code/download/80738/DEMETRA_Expert_Overlap_Map.mq5",
+    "/en/code/download/80738/01_opposite_sides.png",
+    "/en/code/download/80738/02_same_side.png",
+    "/en/code/download/80738/03_your_own_names.png",
+    "/en/code/download/80738/04_minimized_on_chart.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80738-demetra-expert-overlap-map-which-of-your-eas-trade-against-e",
+  "saved_files": [
+    "DEMETRA_Expert_Overlap_Map.mq5"
+  ]
+}

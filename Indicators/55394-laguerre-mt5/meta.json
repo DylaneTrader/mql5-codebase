@@ -1,0 +1,18 @@
+{
+  "id": "55394",
+  "title": "Laguerre MT5",
+  "short_description": "Laguerre MetaTrader indicator a completely custom indicator that doesn't rely on the standard MT4/MT5 indicators. It shows the weighted trendline in the separate window of the chart. It can be used for simple entry and exit signals. The indicator is available for both MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T05:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55394",
+  "files": [
+    "/en/code/download/55394/Laguerre.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55394-laguerre-mt5",
+  "saved_files": [
+    "Laguerre.mq5"
+  ]
+}

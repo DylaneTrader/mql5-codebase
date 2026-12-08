@@ -1,0 +1,19 @@
+{
+  "id": "50669",
+  "title": "Risk reward box",
+  "short_description": "This Indicator creates automatically a Risk/Reward Box on you all opened chart base on High, Low price with the old candles. You can use it easily to drag and change size and price to your desire wanted.",
+  "author": "Livio Alves",
+  "author_url": "https://www.mql5.com/en/users/livioalves",
+  "published": "2024-07-05T22:56Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50669",
+  "files": [
+    "/en/code/download/50669/RiskReward.png",
+    "/en/code/download/50669/riskrewardbox.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50669-risk-reward-box",
+  "saved_files": [
+    "riskrewardbox.mq5"
+  ]
+}

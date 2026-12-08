@@ -1,0 +1,18 @@
+{
+  "id": "55349",
+  "title": "Aroon Up, Down MT5",
+  "short_description": "Aroon Up & Down MetaTrader indicator detecting the local tops and bottoms of the chart it was applied to, this indicator provides the signals for buying and selling the currency pairs when they rise up from the bottom and fall from the top. The cross of the indicator lines provide a good signal to take the profit or to exit with a minimum loss. This indicator can send sound and e-mail alerts on the cross. It is available in both MT4 and MT5 versions.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T01:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55349",
+  "files": [
+    "/en/code/download/55349/Aroon_Up_Down.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55349-aroon-up-down-mt5",
+  "saved_files": [
+    "Aroon_Up_Down.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "47117",
+  "title": "wd.Range_DailyAvg",
+  "short_description": "This indicator helps user estimate the potential price movement for the current day, based on 20 days historical data and market trends.",
+  "author": "Widy Prasetyo",
+  "author_url": "https://www.mql5.com/en/users/widhie75",
+  "published": "2023-11-06T06:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47117",
+  "files": [
+    "/en/code/download/47117/wd_Range_DailyAvg.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47117-wd-range-dailyavg",
+  "saved_files": [
+    "wd_Range_DailyAvg.mq5"
+  ]
+}

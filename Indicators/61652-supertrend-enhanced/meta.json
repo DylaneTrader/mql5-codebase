@@ -1,0 +1,18 @@
+{
+  "id": "61652",
+  "title": "SuperTrend_Enhanced",
+  "short_description": "The SuperTrend Indicator is a dynamic trend-following tool based on ATR. It plots a colored line above or below price to indicate bullish or bearish conditions. When the price crosses the line, a signal arrow appears. Fully customizable with ATR period, multiplier, arrows, labels, and colors. Suitable for all instruments and timeframes. Ideal for scalping, swing, and intraday trading. Combine it with other indicators for stronger setups.",
+  "author": "Abderrahmane Benali",
+  "author_url": "https://www.mql5.com/en/users/dahmi_benali",
+  "published": "2025-07-18T15:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61652",
+  "files": [
+    "/en/code/download/61652/Super_Trend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/61652-supertrend-enhanced",
+  "saved_files": [
+    "Super_Trend.mq5"
+  ]
+}

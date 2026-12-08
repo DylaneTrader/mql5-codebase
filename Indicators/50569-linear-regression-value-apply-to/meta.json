@@ -1,0 +1,18 @@
+{
+  "id": "50569",
+  "title": "Linear Regression Value (apply to)",
+  "short_description": "Linear Regression Value indicator with an option that allows it to be applied to another indicator",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2024-06-30T20:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50569",
+  "files": [
+    "/en/code/download/50569/Linear_regression_value_eapply_toz.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50569-linear-regression-value-apply-to",
+  "saved_files": [
+    "Linear_regression_value_eapply_toz.mq5"
+  ]
+}

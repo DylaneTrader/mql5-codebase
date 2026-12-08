@@ -1,0 +1,19 @@
+{
+  "id": "80698",
+  "title": "MTF Trend Dashboard",
+  "short_description": "MTF Trend Dashboard is a lightweight multi-timeframe trend scanner for MetaTrader 5 that displays market direction across six key timeframes (M5, M15, M30, H1, H4, and D1) in one compact on-chart table. For each timeframe, the dashboard evaluates three trend factors: Fast/Slow EMA alignment (UP / DOWN) Current price position vs. Slow EMA (ABOVE / BELOW) RSI momentum value (bullish at 55+, bearish at 45-) These three factors combine into an individual timeframe signal (BUY, SELL, or FLAT) and an aggregated Overall Bias (STRONG BUY, BUY, MIXED, SELL, or STRONG SELL) at the bottom of the panel. Built with lightweight, handle-free calculations and zero chart buffers, it updates automatically on incoming ticks and via an internal timer. Fully customizable corner anchoring, X/Y offsets, font size, and color scheme.",
+  "author": "Deepak",
+  "author_url": "https://www.mql5.com/en/users/deepak89kumar",
+  "published": "2026-12-07T15:38Z",
+  "updated": "2026-12-07T15:54Z",
+  "url": "https://www.mql5.com/en/code/80698",
+  "files": [
+    "/en/code/download/80698/MTF_Trend_Dashboard_Trend.mq5",
+    "/en/code/download/80698/MTF_Trend_Dashboard_Trend.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80698-mtf-trend-dashboard",
+  "saved_files": [
+    "MTF_Trend_Dashboard_Trend.mq5"
+  ]
+}

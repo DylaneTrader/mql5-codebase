@@ -1,0 +1,18 @@
+{
+  "id": "47513",
+  "title": "wd.Multi_LineMA",
+  "short_description": "The MT5 custom indicator, named \"wd.Multi_LineMA.mq5,\" is designed to offer traders valuable insights into Moving Average values from a higher timeframe (MTF Multi TimeFrame). It encompasses additional visual features for in-depth analysis, such as the ability to view trails for a specified number of bars and a dynamic MA horizontal price line.",
+  "author": "Widy Prasetyo",
+  "author_url": "https://www.mql5.com/en/users/widhie75",
+  "published": "2023-12-05T05:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47513",
+  "files": [
+    "/en/code/download/47513/wd_Multi_LineMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47513-wd-multi-linema",
+  "saved_files": [
+    "wd_Multi_LineMA.mq5"
+  ]
+}

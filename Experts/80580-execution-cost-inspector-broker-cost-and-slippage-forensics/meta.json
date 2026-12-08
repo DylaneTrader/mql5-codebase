@@ -1,0 +1,19 @@
+{
+  "id": "80580",
+  "title": "Execution Cost Inspector — Broker Cost and Slippage Forensics",
+  "short_description": "Read-only MetaTrader 5 utility that breaks down commissions, swaps, entry/exit slippage, and estimated spread cost per MagicNumber, with 7D/30D/90D/YTD/ALL filtering, Strategy Tester sample demo mode, and one-click CSV ledger export.",
+  "author": "Maksim Agarkov",
+  "author_url": "https://www.mql5.com/en/users/mak7u",
+  "published": "2026-12-08T09:24Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80580",
+  "files": [
+    "/en/code/download/80580/ExecutionCostInspector.mq5",
+    "/en/code/download/80580/execution-cost-inspector-dashboard.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80580-execution-cost-inspector-broker-cost-and-slippage-forensics",
+  "saved_files": [
+    "ExecutionCostInspector.mq5"
+  ]
+}

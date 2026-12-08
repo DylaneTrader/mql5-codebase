@@ -1,0 +1,18 @@
+{
+  "id": "53959",
+  "title": "Converted from Pine Script - Fibonacci Bollinger Bands",
+  "short_description": "This Fibonacci Bollinger Bands indicator is a conversion from Pine Script (by Rashad) to the MQL5 language.",
+  "author": "Rama Destrian Hartadi",
+  "author_url": "https://www.mql5.com/en/users/vilraxq",
+  "published": "2024-12-03T16:34Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/53959",
+  "files": [
+    "/en/code/download/53959/Fibonacci_Bollinger_Bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/53959-converted-from-pine-script-fibonacci-bollinger-bands",
+  "saved_files": [
+    "Fibonacci_Bollinger_Bands.mq5"
+  ]
+}

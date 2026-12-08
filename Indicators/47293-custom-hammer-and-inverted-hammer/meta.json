@@ -1,0 +1,18 @@
+{
+  "id": "47293",
+  "title": "Custom Hammer and Inverted Hammer",
+  "short_description": "Custom Hammer and Inverted Hammer",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2023-11-18T17:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47293",
+  "files": [
+    "/en/code/download/47293/Wick_50_Perc.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47293-custom-hammer-and-inverted-hammer",
+  "saved_files": [
+    "Wick_50_Perc.mq5"
+  ]
+}

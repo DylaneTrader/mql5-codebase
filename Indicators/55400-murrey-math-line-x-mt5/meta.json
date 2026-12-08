@@ -1,0 +1,18 @@
+{
+  "id": "55400",
+  "title": "Murrey Math Line X MT5",
+  "short_description": "Murrey Math Line X MetaTrader indicator a pivot line indicator that will definitely help every trader who knows how to trade with support, resistance, and pivot lines. It displays 8 primary lines (with 5 more additional ones) on the main chart, helping you to find the best points to sell, buy, and exit your positions. The indicator can issue alerts when a candle closes after breaking any of the pivot lines. You can download this indicator for MT4 and MT5 platform.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T06:18Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55400",
+  "files": [
+    "/en/code/download/55400/Murrey_Math_Line_X.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55400-murrey-math-line-x-mt5",
+  "saved_files": [
+    "Murrey_Math_Line_X.mq5"
+  ]
+}

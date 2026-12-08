@@ -1,0 +1,18 @@
+{
+  "id": "80718",
+  "title": "RepaintCheck: does an indicator change its values after the bar closes?",
+  "short_description": "A Strategy Tester helper that tells you if an indicator repaints. It stores each closed bar's value, reads it again on every tick and counts the bars that changed. It never trades.",
+  "author": "Allan Aparece Ninal",
+  "author_url": "https://www.mql5.com/en/users/allanninal",
+  "published": "2026-12-08T02:22Z",
+  "updated": "2026-12-08T02:27Z",
+  "url": "https://www.mql5.com/en/code/80718",
+  "files": [
+    "/en/code/download/80718/RepaintCheck.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80718-repaintcheck-does-an-indicator-change-its-values-after-the-b",
+  "saved_files": [
+    "RepaintCheck.mq5"
+  ]
+}

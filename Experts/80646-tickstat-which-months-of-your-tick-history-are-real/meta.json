@@ -1,0 +1,18 @@
+{
+  "id": "80646",
+  "title": "TickStat - which months of your tick history are real",
+  "short_description": "Shows which months of the \"real ticks\" tester history are recorded ticks and which are built from M1 bars. Does not trade.",
+  "author": "Volodymyr Bobal",
+  "author_url": "https://www.mql5.com/en/users/cresceent",
+  "published": "2026-12-07T17:16Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80646",
+  "files": [
+    "/en/code/download/80646/TickStat.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80646-tickstat-which-months-of-your-tick-history-are-real",
+  "saved_files": [
+    "TickStat.mq5"
+  ]
+}

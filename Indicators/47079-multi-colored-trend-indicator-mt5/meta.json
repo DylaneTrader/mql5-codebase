@@ -1,0 +1,18 @@
+{
+  "id": "47079",
+  "title": "Multi colored trend indicator MT5",
+  "short_description": "This indicator uses two moving averages to calculate the market trend and changes color depending on the trend direction.",
+  "author": "Md Sakhawat Hossain",
+  "author_url": "https://www.mql5.com/en/users/sakhawatdhrubo",
+  "published": "2023-11-03T02:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47079",
+  "files": [
+    "/en/code/download/47079/Multi-colored_trend_indicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47079-multi-colored-trend-indicator-mt5",
+  "saved_files": [
+    "Multi-colored_trend_indicator.mq5"
+  ]
+}

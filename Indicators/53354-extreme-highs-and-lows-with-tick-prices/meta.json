@@ -1,0 +1,20 @@
+{
+  "id": "53354",
+  "title": "Extreme highs and lows with tick prices",
+  "short_description": "Marking the extreme highs and lows (OHLC) together with the extreme bid and ask prices",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2024-11-08T20:25Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/53354",
+  "files": [
+    "/en/code/download/53354/Extremes_with_tick_prices.mq5",
+    "/en/code/download/53354/Extremes_with_tick_prices_v2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/53354-extreme-highs-and-lows-with-tick-prices",
+  "saved_files": [
+    "Extremes_with_tick_prices.mq5",
+    "Extremes_with_tick_prices_v2.mq5"
+  ]
+}

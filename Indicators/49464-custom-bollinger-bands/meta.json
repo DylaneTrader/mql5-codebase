@@ -1,0 +1,18 @@
+{
+  "id": "49464",
+  "title": "Custom Bollinger Bands",
+  "short_description": "Standard Bollinger Bands indicator with averaging features added",
+  "author": "Lucas Moura Vidal Da Silva",
+  "author_url": "https://www.mql5.com/en/users/lucasmoura00",
+  "published": "2024-04-27T15:16Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49464",
+  "files": [
+    "/en/code/download/49464/BB_Personalizada.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49464-custom-bollinger-bands",
+  "saved_files": [
+    "BB_Personalizada.mq5"
+  ]
+}

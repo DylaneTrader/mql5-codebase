@@ -1,0 +1,18 @@
+{
+  "id": "55504",
+  "title": "Recent High/Low Alert MT5",
+  "short_description": "Recent High/Low Alert MetaTrader indicator displays two bands of maximum and minimum levels across recent N candles. By default, the maximum band is displayed with a blue line; the minimum band is displayed with a yellow line. Additionally, it can invoke a popup alert, send an email alert, or issue a notification alert when the current price (Bid) breaks recent High or Low level. All alerts can be turned off. If you use the email alert feature, do not forget to set the email settings in your MetaTrader platform's options window. Same with push-notifications. The indicator is available for both MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-02T01:26Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55504",
+  "files": [
+    "/en/code/download/55504/RecentHighLowAlert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55504-recent-high-low-alert-mt5",
+  "saved_files": [
+    "RecentHighLowAlert.mq5"
+  ]
+}

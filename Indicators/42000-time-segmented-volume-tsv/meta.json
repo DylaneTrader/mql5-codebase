@@ -1,0 +1,18 @@
+{
+  "id": "42000",
+  "title": "Time Segmented Volume (TSV)",
+  "short_description": "Based on the original Time Segmented Volume (TSV) developed by Worden Brothers, Inc.",
+  "author": null,
+  "author_url": null,
+  "published": "2023-01-01T16:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/42000",
+  "files": [
+    "/en/code/download/42000/Time_Segmented_Volume.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/42000-time-segmented-volume-tsv",
+  "saved_files": [
+    "Time_Segmented_Volume.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "48081",
+  "title": "Voitto Tappio Candle Gain Candle Loss MT5",
+  "short_description": "Show candle gain and candle loss in percent.",
+  "author": null,
+  "author_url": null,
+  "published": "2024-02-03T06:28Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48081",
+  "files": [
+    "/en/code/download/48081/Candle_GainLossInfo.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/48081-voitto-tappio-candle-gain-candle-loss-mt5",
+  "saved_files": [
+    "Candle_GainLossInfo.mq5"
+  ]
+}

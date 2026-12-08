@@ -1,0 +1,18 @@
+{
+  "id": "55363",
+  "title": "Candle Wicks Length Display Indicator MT5",
+  "short_description": "Candle Wicks Length Display MetaTrader indicator is an indicator that can display the length of candle wicks in pips directly on your chart. You can set the minimum length to be displayed. Alternatively, it can show wick lengths that are less than the given limit. The indicator supports all sorts of alerts and works with both MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T02:46Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/55363",
+  "files": [
+    "/en/code/download/55363/candlewicksdisplay.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55363-candle-wicks-length-display-indicator-mt5",
+  "saved_files": [
+    "candlewicksdisplay.mq5"
+  ]
+}

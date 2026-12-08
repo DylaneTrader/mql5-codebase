@@ -1,0 +1,18 @@
+{
+  "id": "55465",
+  "title": "Price Alert MT5",
+  "short_description": "Price Alert MetaTrader indicator can issue any type of alert when the price reaches certain levels set by a trader. There are three types of price levels: the first one is used when the price rises above certain level (displayed with the green line on the chart), the second one is used when the price falls below certain level (displayed with the red line on the chart), and the third one is used when the price reaches the certain level exactly (displayed with the yellow line). Three alert types include: native (popup), email, and push-notification. For email and push-notification alert features to work, you need to set up the email or MetaQuotes ID settings in your MetaTrader platform options window. The indicator is available for both MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-01T02:11Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55465",
+  "files": [
+    "/en/code/download/55465/PriceAlert_Panel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55465-price-alert-mt5",
+  "saved_files": [
+    "PriceAlert_Panel.mq5"
+  ]
+}

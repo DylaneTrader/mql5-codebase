@@ -1,0 +1,18 @@
+{
+  "id": "55517",
+  "title": "TD Sequential Ultimate MT5",
+  "short_description": "TD Sequential Ultimate MetaTrader indicator shows all parts of the TD Sequential method developed by the legendary technical analyst, Tom DeMark. TD Sequential Ultimate displays Buy and Sell Setups, including the Setup Perfection arrows, Buy and Sell Countdowns, including the failed count 13 attempts, and TDST Support and Resistance levels. Unlike many other implementations of the TD Sequential method, this indicator offers multiple improvements:",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-03T06:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55517",
+  "files": [
+    "/en/code/download/55517/TD_Sequential_Ultimate.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55517-td-sequential-ultimate-mt5",
+  "saved_files": [
+    "TD_Sequential_Ultimate.mq5"
+  ]
+}

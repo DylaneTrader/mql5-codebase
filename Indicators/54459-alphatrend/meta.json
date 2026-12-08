@@ -1,0 +1,18 @@
+{
+  "id": "54459",
+  "title": "AlphaTrend",
+  "short_description": "It is an indicator used to determine the trend, support and resistance level of the market. When volume data is available, it calculates using MFI, if not, it calculates using RSI. Momentum: RSI and MFI Volatility: ATR",
+  "author": "Mahmut Deniz",
+  "author_url": "https://www.mql5.com/en/users/mahmutdeniz",
+  "published": "2025-06-06T11:53Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/54459",
+  "files": [
+    "/en/code/download/54459/AlphaTrend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/54459-alphatrend",
+  "saved_files": [
+    "AlphaTrend.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "42657",
+  "title": "Advanced Line Chart",
+  "short_description": "Advanced Line Chart based on Japanese candlesticks.",
+  "author": "Igor Gerasimov",
+  "author_url": "https://www.mql5.com/en/users/darkblackdragon",
+  "published": "2023-02-04T05:19Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/42657",
+  "files": [
+    "/en/code/download/42657/Advanced_Line_Chart.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/42657-advanced-line-chart",
+  "saved_files": [
+    "Advanced_Line_Chart.mq5"
+  ]
+}

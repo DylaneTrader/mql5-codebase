@@ -1,0 +1,18 @@
+{
+  "id": "50895",
+  "title": "Hacking objects in an EX5",
+  "short_description": "A demonstration on how to modify objects in an indicator without having the source code",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2024-07-16T22:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50895",
+  "files": [
+    "/en/code/download/50895/Hacking_Objects.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50895-hacking-objects-in-an-ex5",
+  "saved_files": [
+    "Hacking_Objects.mq5"
+  ]
+}

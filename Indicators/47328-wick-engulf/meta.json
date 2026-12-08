@@ -1,0 +1,18 @@
+{
+  "id": "47328",
+  "title": "Wick Engulf",
+  "short_description": "A wick engulf candlestick pattern",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2023-11-21T12:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47328",
+  "files": [
+    "/en/code/download/47328/Wick_Engulf.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47328-wick-engulf",
+  "saved_files": [
+    "Wick_Engulf.mq5"
+  ]
+}

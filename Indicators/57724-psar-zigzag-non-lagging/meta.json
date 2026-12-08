@@ -1,0 +1,22 @@
+{
+  "id": "57724",
+  "title": "PSAR Zigzag (Non lagging)",
+  "short_description": "A zigzag based on the trend change of the parabolic sar",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-03-31T21:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/57724",
+  "files": [
+    "/en/code/download/57724/PSAR_Zigzag_v2.mq5",
+    "/en/code/download/57724/PSAR_Zigzag_v3.mq5",
+    "/en/code/download/57724/PSAR_Zigzag.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/57724-psar-zigzag-non-lagging",
+  "saved_files": [
+    "PSAR_Zigzag_v2.mq5",
+    "PSAR_Zigzag_v3.mq5",
+    "PSAR_Zigzag.mq5"
+  ]
+}

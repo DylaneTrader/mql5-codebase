@@ -1,0 +1,18 @@
+{
+  "id": "49004",
+  "title": "Harmonic Moving Average",
+  "short_description": "MQL5 version of harmonic moving average",
+  "author": "Sardion Maranatha",
+  "author_url": "https://www.mql5.com/en/users/roshjardine",
+  "published": "2024-04-03T20:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49004",
+  "files": [
+    "/en/code/download/49004/Harmonic_Moving_Average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49004-harmonic-moving-average",
+  "saved_files": [
+    "Harmonic_Moving_Average.mq5"
+  ]
+}

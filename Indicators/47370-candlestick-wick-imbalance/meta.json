@@ -1,0 +1,18 @@
+{
+  "id": "47370",
+  "title": "Candlestick Wick Imbalance",
+  "short_description": "Candlestick Wick Imbalance",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2023-11-23T17:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47370",
+  "files": [
+    "/en/code/download/47370/Candle_Imbalance.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47370-candlestick-wick-imbalance",
+  "saved_files": [
+    "Candle_Imbalance.mq5"
+  ]
+}

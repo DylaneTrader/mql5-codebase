@@ -1,0 +1,18 @@
+{
+  "id": "80706",
+  "title": "Trade Timing Performance Analyzer",
+  "short_description": "Analyses completed MT5 trades by hour and weekday, displaying win rate, net P/L, profit factor and a 7×24 performance heatmap.",
+  "author": "Luke John Smith",
+  "author_url": "https://www.mql5.com/en/users/market-",
+  "published": "2026-12-07T18:34Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80706",
+  "files": [
+    "/en/code/download/80706/MQLXpert_Trade_Timing_Performance_Analyzer_v1_01.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80706-trade-timing-performance-analyzer",
+  "saved_files": [
+    "MQLXpert_Trade_Timing_Performance_Analyzer_v1_01.mq5"
+  ]
+}

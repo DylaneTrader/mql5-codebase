@@ -1,0 +1,18 @@
+{
+  "id": "57684",
+  "title": "Ranging Market Detector",
+  "short_description": "An indicator which attempts to highlight a ranging market area",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-03-30T22:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/57684",
+  "files": [
+    "/en/code/download/57684/Ranging_Market_Detector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/57684-ranging-market-detector",
+  "saved_files": [
+    "Ranging_Market_Detector.mq5"
+  ]
+}

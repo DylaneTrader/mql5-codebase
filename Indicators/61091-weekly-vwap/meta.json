@@ -1,0 +1,18 @@
+{
+  "id": "61091",
+  "title": "Weekly VWAP",
+  "short_description": "Weekly VWAP (Volume Weighted Average Price) is a powerful MQL5 indicator that calculates and displays the Volume Weighted Average Price for each trading week. It's a crucial tool for identifying weekly fair value and understanding the underlying sentiment over a longer timeframe.",
+  "author": "Guillermo Pineda",
+  "author_url": "https://www.mql5.com/en/users/syllyon",
+  "published": "2025-07-03T16:28Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61091",
+  "files": [
+    "/en/code/download/61091/Weekly_VWAP.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/61091-weekly-vwap",
+  "saved_files": [
+    "Weekly_VWAP.mq5"
+  ]
+}

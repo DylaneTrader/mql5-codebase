@@ -1,0 +1,20 @@
+{
+  "id": "59368",
+  "title": "Swaps Monitor for a Single Symbol",
+  "short_description": "A simple utility for monitoring long and short swaps of a single symbol. If your broker-dealer's swaps are specified in points instead of account currency, this utility automatically converts points into account currency. Swaps are tripled on Wednesday. Horizontal and vertical alignment can be adjusted in the inputs.",
+  "author": "Ryan L Johnson",
+  "author_url": "https://www.mql5.com/en/users/rjo",
+  "published": "2025-05-14T01:27Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59368",
+  "files": [
+    "/en/code/download/59368/Swaps_Single_v4.mq5",
+    "/en/code/download/59368/Swaps_Single_v5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/59368-swaps-monitor-for-a-single-symbol",
+  "saved_files": [
+    "Swaps_Single_v4.mq5",
+    "Swaps_Single_v5.mq5"
+  ]
+}

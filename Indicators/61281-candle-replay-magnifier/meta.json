@@ -1,0 +1,18 @@
+{
+  "id": "61281",
+  "title": "Candle Replay Magnifier",
+  "short_description": "Candle Replay Magnifier visually replays historical candles over the current chart area for comparative analysis. This indicator overlays past price bars from a selected date onto the live chart, allowing traders to study candle patterns, volatility, and structure in real time. Includes dynamic range highlighting and detailed tooltips showing open, high, low, close, range, direction, time, and volume for each replay candle.",
+  "author": "Tshidiso Ephraim Mpakanyane",
+  "author_url": "https://www.mql5.com/en/users/protimetrader",
+  "published": "2025-07-10T12:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61281",
+  "files": [
+    "/en/code/download/61281/CandleReplayMagnifier.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/61281-candle-replay-magnifier",
+  "saved_files": [
+    "CandleReplayMagnifier.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "53041",
+  "title": "AutoFibo indicator of two last swings based on ZigZag",
+  "short_description": "The AutoFibo indicator is an advanced Fibonacci retracement tool that automatically draws Fibonacci levels based on the ZigZag pattern. This indicator is designed to help traders quickly identify potential support and resistance levels in trending markets.",
+  "author": "Marek Tomasz Korzeniewski",
+  "author_url": "https://www.mql5.com/en/users/sunokfx",
+  "published": "2024-10-25T12:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/53041",
+  "files": [
+    "/en/code/download/53041/AutoFibo_MK.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/53041-autofibo-indicator-of-two-last-swings-based-on-zigzag",
+  "saved_files": [
+    "AutoFibo_MK.mq5"
+  ]
+}

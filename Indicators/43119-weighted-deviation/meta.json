@@ -1,0 +1,18 @@
+{
+  "id": "43119",
+  "title": "Weighted deviation",
+  "short_description": "Weighted deviation",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2023-03-04T11:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/43119",
+  "files": [
+    "/en/code/download/43119/Weighted_deviation.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/43119-weighted-deviation",
+  "saved_files": [
+    "Weighted_deviation.mq5"
+  ]
+}

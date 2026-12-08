@@ -1,0 +1,18 @@
+{
+  "id": "60962",
+  "title": "EQ",
+  "short_description": "Historical equity of one-time and one-time open virtual positions to analyse the efficiency of spread/equity trading",
+  "author": "Ivan Butko",
+  "author_url": "https://www.mql5.com/en/users/capitalplus",
+  "published": "2025-07-30T12:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/60962",
+  "files": [
+    "/en/code/download/60962/EQ.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/60962-eq",
+  "saved_files": [
+    "EQ.mq5"
+  ]
+}

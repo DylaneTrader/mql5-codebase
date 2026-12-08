@@ -1,0 +1,20 @@
+{
+  "id": "50435",
+  "title": "Tick RSI Adaptive",
+  "short_description": "RSI adaptive indicator based on tick calculations",
+  "author": null,
+  "author_url": null,
+  "published": "2024-06-22T17:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50435",
+  "files": [
+    "/en/code/download/50435/TickRSI_adaptive.mq5",
+    "/en/code/download/50435/TickRSI_adaptive_v1_01.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50435-tick-rsi-adaptive",
+  "saved_files": [
+    "TickRSI_adaptive.mq5",
+    "TickRSI_adaptive_v1_01.mq5"
+  ]
+}

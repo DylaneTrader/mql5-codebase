@@ -1,0 +1,18 @@
+{
+  "id": "45033",
+  "title": "Strength Index Signal",
+  "short_description": "provides clear arrows which clearly show the direction of the currency pair.",
+  "author": null,
+  "author_url": null,
+  "published": "2023-06-19T13:42Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/45033",
+  "files": [
+    "/en/code/download/45033/Strength_Index_Signal_v1_0.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/45033-strength-index-signal",
+  "saved_files": [
+    "Strength_Index_Signal_v1_0.mq5"
+  ]
+}

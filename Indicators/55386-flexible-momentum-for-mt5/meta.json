@@ -1,0 +1,18 @@
+{
+  "id": "55386",
+  "title": "Flexible Momentum for MT5",
+  "short_description": "Flexible Momentum (MetaTrader indicator) calculates the change of a currency rate during a given period (in seconds) and displays the result as a number of points and percentage in the main chart window of the platform. It offers highly customizable alerts based on thresholds for maximum momentum in points and percentage. Because this indicator uses ticks history to calculate momentum, it works only in MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T05:40Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/55386",
+  "files": [
+    "/en/code/download/55386/flexiblemomentum.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55386-flexible-momentum-for-mt5",
+  "saved_files": [
+    "flexiblemomentum.mq5"
+  ]
+}

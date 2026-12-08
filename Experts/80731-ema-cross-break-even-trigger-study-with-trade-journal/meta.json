@@ -1,0 +1,18 @@
+{
+  "id": "80731",
+  "title": "EMA Cross Break-Even Trigger Study with Trade Journal",
+  "short_description": "A test Expert Advisor for the break-even rule. A simple EMA cross entry with an optional break-even stop and a CSV journal that records, for 8 trigger levels, whether each level was reached and whether price came back to the entry.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-12-08T07:55Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80731",
+  "files": [
+    "/en/code/download/80731/BreakEvenTest.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80731-ema-cross-break-even-trigger-study-with-trade-journal",
+  "saved_files": [
+    "BreakEvenTest.mq5"
+  ]
+}

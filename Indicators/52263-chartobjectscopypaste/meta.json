@@ -1,0 +1,24 @@
+{
+  "id": "52263",
+  "title": "ChartObjectsCopyPaste",
+  "short_description": "Copy and paste selected graphical objects between charts via Windows clipboard as text. Use Ctrl+Q on a source chart, then Ctrl+J on a target chart.",
+  "author": "Stanislav Korotky",
+  "author_url": "https://www.mql5.com/en/users/marketeer",
+  "published": "2024-09-20T17:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52263",
+  "files": [
+    "/en/code/download/52263/ChartObjectsCopyPaste.mq5",
+    "/en/code/download/52263/AutoPtr.mqh",
+    "/en/code/download/52263/MapArray.mqh",
+    "/en/code/download/52263/ObjectMonitorExt.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/52263-chartobjectscopypaste",
+  "saved_files": [
+    "ChartObjectsCopyPaste.mq5",
+    "AutoPtr.mqh",
+    "MapArray.mqh",
+    "ObjectMonitorExt.mqh"
+  ]
+}

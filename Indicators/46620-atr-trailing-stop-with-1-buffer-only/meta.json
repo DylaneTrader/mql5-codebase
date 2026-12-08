@@ -1,0 +1,18 @@
+{
+  "id": "46620",
+  "title": "ATR Trailing Stop with 1 Buffer only",
+  "short_description": "This is an edit of the Mod_ATR_Trailing_Stop by MQL5 user @Scriptor found here https://www.mql5.com/en/code/20423 . MT5 indicator .mql5 and .ex5 files, report any bugs, I'll fix.",
+  "author": null,
+  "author_url": null,
+  "published": "2023-09-27T18:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/46620",
+  "files": [
+    "/en/code/download/46620/ATR_Trailing_Stop_1_Buffer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/46620-atr-trailing-stop-with-1-buffer-only",
+  "saved_files": [
+    "ATR_Trailing_Stop_1_Buffer.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "55351",
+  "title": "Basing Candlesticks MT5",
+  "short_description": "Basing Candlesticks MetaTrader indicator is an automatic indicator that detects and marks basing candles on the chart. A basing candle is a candle with body length less than 50% of its high-low range. The indicator highlights the basing candles using histogram lines (in MT4) or custom candles (in MT5) directly in the main chart of the platform. The percentage criterion can be changed via input parameters. You can also turn on alerts for when a new basing candle appears.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T01:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55351",
+  "files": [
+    "/en/code/download/55351/Basing_Candlesticks.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55351-basing-candlesticks-mt5",
+  "saved_files": [
+    "Basing_Candlesticks.mq5"
+  ]
+}

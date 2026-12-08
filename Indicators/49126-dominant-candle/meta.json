@@ -1,0 +1,18 @@
+{
+  "id": "49126",
+  "title": "Dominant Candle",
+  "short_description": "Dominant Candle is a a two candlestick set where the wicks intersect each other but body of the candles are either gapped up, gapped down or equal",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2024-04-09T12:16Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49126",
+  "files": [
+    "/en/code/download/49126/Dominant.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49126-dominant-candle",
+  "saved_files": [
+    "Dominant.mq5"
+  ]
+}

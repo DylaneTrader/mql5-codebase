@@ -1,0 +1,18 @@
+{
+  "id": "46344",
+  "title": "Automatic Chart Refresher",
+  "short_description": "A tool which refreshes the chart automatically and will make active indicators update if something stopped plotting on the chart.",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2023-09-11T22:43Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/46344",
+  "files": [
+    "/en/code/download/46344/ChartRefresher.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/46344-automatic-chart-refresher",
+  "saved_files": [
+    "ChartRefresher.mq5"
+  ]
+}

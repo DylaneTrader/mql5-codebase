@@ -1,0 +1,18 @@
+{
+  "id": "56619",
+  "title": "Fibonacci ZigZag",
+  "short_description": "Zig Zag indicator that relies only on a minimum % of retracement to each previous wave , and optionally , being bigger than a specific size measured in atr units.",
+  "author": "Lorentzos Roussos",
+  "author_url": "https://www.mql5.com/en/users/lorio",
+  "published": "2025-03-02T23:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56619",
+  "files": [
+    "/en/code/download/56619/fiboZigZag.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/56619-fibonacci-zigzag",
+  "saved_files": [
+    "fiboZigZag.mq5"
+  ]
+}

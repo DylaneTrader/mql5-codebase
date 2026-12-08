@@ -1,0 +1,18 @@
+{
+  "id": "47594",
+  "title": "Strategy Checklist",
+  "short_description": "This indicator allows you to define a checklist for you to manually check and confirm your strategy before entering into a trade.",
+  "author": "Carlos Oliveira",
+  "author_url": "https://www.mql5.com/en/users/cv4ever",
+  "published": "2023-12-09T20:28Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47594",
+  "files": [
+    "/en/code/download/47594/FXTT_StrategyChecklist.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47594-strategy-checklist",
+  "saved_files": [
+    "FXTT_StrategyChecklist.mq5"
+  ]
+}

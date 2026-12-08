@@ -1,0 +1,18 @@
+{
+  "id": "57063",
+  "title": "Supertrend",
+  "short_description": "A SuperTrend indicator that plots trend direction using ATR volatility to create dynamic support/resistance levels for MetaTrader 5.",
+  "author": "Salman Soltaniyan",
+  "author_url": "https://www.mql5.com/en/users/salmansoltaniyan",
+  "published": "2025-03-15T10:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/57063",
+  "files": [
+    "/en/code/download/57063/supertrend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/57063-supertrend",
+  "saved_files": [
+    "supertrend.mq5"
+  ]
+}

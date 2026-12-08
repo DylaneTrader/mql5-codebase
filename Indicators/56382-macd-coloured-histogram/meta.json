@@ -1,0 +1,18 @@
+{
+  "id": "56382",
+  "title": "MACD coloured histogram",
+  "short_description": "The MACD Coloured Histogram is an enhanced version of the classic MACD (Moving Average Convergence Divergence) indicator, designed to provide a clearer and more intuitive visual analysis of market momentum. This indicator combines traditional MACD functionalities with a dynamic histogram that changes colour based on the relationship between the MACD Line and the Signal Line, allowing traders to quickly identify trends, reversal points and moments of indecision in the market.",
+  "author": "Gustavo Franthesco Kerntopf",
+  "author_url": "https://www.mql5.com/en/users/virologustavo",
+  "published": "2025-06-18T12:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56382",
+  "files": [
+    "/en/code/download/56382/MACD_Color_Histogram.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/56382-macd-coloured-histogram",
+  "saved_files": [
+    "MACD_Color_Histogram.mq5"
+  ]
+}

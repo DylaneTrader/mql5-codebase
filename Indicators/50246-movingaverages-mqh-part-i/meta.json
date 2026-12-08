@@ -1,0 +1,18 @@
+{
+  "id": "50246",
+  "title": "MovingAverages.mqh Part I",
+  "short_description": "MovingAverages.mqh Part I A multi timeframe version is available with colors for orientation, for developers or profitable traders for free. Offer under conditions. Other multi timeframe indicators are also available.",
+  "author": "Gerard William G J B M Dinh Sy",
+  "author_url": "https://www.mql5.com/en/users/william210",
+  "published": "2024-06-10T10:14Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50246",
+  "files": [
+    "/en/code/download/50246/MovingAverages_mqh_Part_I.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50246-movingaverages-mqh-part-i",
+  "saved_files": [
+    "MovingAverages_mqh_Part_I.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "55463",
+  "title": "Point and Figure",
+  "short_description": "Point-and-Figure MetaTrader 5 indicator is an indicator that can plot a point-and-figure chart directly in the main window of your normal MT5 chart. You can set up all the point-and-figure method parameters, such as the box size and the reversal distance, according to your preference. In addition, you can control all the display parameters of the PnF chart. This point-and-figure indicator supports all sorts of alerts. It is based on real ticks data, and thus is available only for MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-01T02:11Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55463",
+  "files": [
+    "/en/code/download/55463/Point-and-Figure.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55463-point-and-figure",
+  "saved_files": [
+    "Point-and-Figure.mq5"
+  ]
+}

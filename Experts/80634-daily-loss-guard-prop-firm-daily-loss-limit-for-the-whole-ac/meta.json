@@ -1,0 +1,18 @@
+{
+  "id": "80634",
+  "title": "Daily Loss Guard - prop-firm daily loss limit for the whole account",
+  "short_description": "Closes all positions and keeps the account flat for the rest of the day when equity falls a set percentage or amount below the start-of-day balance. Built for prop-firm daily loss rules.",
+  "author": "Volodymyr Bobal",
+  "author_url": "https://www.mql5.com/en/users/cresceent",
+  "published": "2026-12-07T17:16Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80634",
+  "files": [
+    "/en/code/download/80634/DailyLossGuard.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80634-daily-loss-guard-prop-firm-daily-loss-limit-for-the-whole-ac",
+  "saved_files": [
+    "DailyLossGuard.mq5"
+  ]
+}

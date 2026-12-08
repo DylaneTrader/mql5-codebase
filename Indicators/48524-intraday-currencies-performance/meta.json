@@ -1,0 +1,18 @@
+{
+  "id": "48524",
+  "title": "Intraday Currencies Performance",
+  "short_description": "A simple observatory of individual currencies.",
+  "author": "Pueblo",
+  "author_url": "https://www.mql5.com/en/users/pueblo",
+  "published": "2024-03-06T10:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48524",
+  "files": [
+    "/en/code/download/48524/Intraday_Currencies_Performance.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/48524-intraday-currencies-performance",
+  "saved_files": [
+    "Intraday_Currencies_Performance.mq5"
+  ]
+}

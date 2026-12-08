@@ -1,0 +1,18 @@
+{
+  "id": "80705",
+  "title": "GER40 Quiet Bid: a free DAX EA that buys quiet buying pressure",
+  "short_description": "This is a free, execution only EA for the DAX 40 on H1. It looks for one specific situation in the evening session: a quiet market where buyers have been steadily in control, while price hasn't run too far above its average. When all three line up, it buys.",
+  "author": "Tomasz Wojciech Forszpaniak",
+  "author_url": "https://www.mql5.com/en/users/tomekforszpania",
+  "published": "2026-12-07T17:33Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80705",
+  "files": [
+    "/en/code/download/80705/GER40_QuietBid.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80705-ger40-quiet-bid-a-free-dax-ea-that-buys-quiet-buying-pressur",
+  "saved_files": [
+    "GER40_QuietBid.mq5"
+  ]
+}

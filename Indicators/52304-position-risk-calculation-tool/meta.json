@@ -1,0 +1,18 @@
+{
+  "id": "52304",
+  "title": "Position Risk Calculation Tool",
+  "short_description": "An indicator that dynamically calculates risk (in percentages and money) based on the lot size and stop loss",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2024-09-22T16:59Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52304",
+  "files": [
+    "/en/code/download/52304/Risk_Calculation_Tool.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/52304-position-risk-calculation-tool",
+  "saved_files": [
+    "Risk_Calculation_Tool.mq5"
+  ]
+}

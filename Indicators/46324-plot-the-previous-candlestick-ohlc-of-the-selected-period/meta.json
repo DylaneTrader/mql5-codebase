@@ -1,0 +1,18 @@
+{
+  "id": "46324",
+  "title": "Plot the previous candlestick OHLC of the selected period",
+  "short_description": "It will automatically plot a colored horizontal line on the previous open/highs/lows/close of the selected period, and it will make the lines consistent on this price when switching timeframes.",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2023-09-10T15:14Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/46324",
+  "files": [
+    "/en/code/download/46324/Plot_Previous_OHLC.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/46324-plot-the-previous-candlestick-ohlc-of-the-selected-period",
+  "saved_files": [
+    "Plot_Previous_OHLC.mq5"
+  ]
+}

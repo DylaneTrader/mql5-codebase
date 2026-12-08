@@ -1,0 +1,18 @@
+{
+  "id": "55233",
+  "title": "BBMA ZoneZeroLoss (ZZL) Grandma Ally",
+  "short_description": "BBMA ZoneZeroLoss Histogram shows trading zones e.g. for \"Reentry\" setup for risk minimisation",
+  "author": "Alexander P.",
+  "author_url": "https://www.mql5.com/en/users/alepie",
+  "published": "2025-07-29T12:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55233",
+  "files": [
+    "/en/code/download/55233/BBMA_ZoneZeroLoss_1ZZL2_Oma_Ally.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55233-bbma-zonezeroloss-zzl-grandma-ally",
+  "saved_files": [
+    "BBMA_ZoneZeroLoss_1ZZL2_Oma_Ally.mq5"
+  ]
+}

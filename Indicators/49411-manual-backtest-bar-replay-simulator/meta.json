@@ -1,0 +1,18 @@
+{
+  "id": "49411",
+  "title": "Manual Backtest Bar Replay Simulator",
+  "short_description": "A simple indicator which may help you in manual backtest by just moving a vertical line to show hide bars.",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2024-04-23T22:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49411",
+  "files": [
+    "/en/code/download/49411/Bar_Replay_Simulator_Event.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49411-manual-backtest-bar-replay-simulator",
+  "saved_files": [
+    "Bar_Replay_Simulator_Event.mq5"
+  ]
+}

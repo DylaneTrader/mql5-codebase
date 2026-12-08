@@ -1,0 +1,18 @@
+{
+  "id": "44943",
+  "title": "Indicator PriceScale.mq5 - price scale for the visually impaired.",
+  "short_description": "Tortured small print in the terminal? This indicator makes price numbers visible!",
+  "author": "Aleksandr Slavskii",
+  "author_url": "https://www.mql5.com/en/users/s22aa",
+  "published": "2023-06-14T15:28Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/44943",
+  "files": [
+    "/en/code/download/44943/PriceScale.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/44943-indicator-pricescale-mq5-price-scale-for-the-visually-impair",
+  "saved_files": [
+    "PriceScale.mq5"
+  ]
+}

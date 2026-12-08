@@ -1,0 +1,19 @@
+{
+  "id": "59733",
+  "title": "Engulfing Pattern Indicator with Volume Confirmation",
+  "short_description": "This indicator detects bullish and bearish engulfing candlestick patterns with an optional volume filter to highlight stronger signals.",
+  "author": "Ezequiel Henrique Melo Do Nascimento",
+  "author_url": "https://www.mql5.com/en/users/ezhenrique",
+  "published": "2025-05-27T00:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59733",
+  "files": [
+    "/en/code/download/59733/volume_engulfing_preview.png",
+    "/en/code/download/59733/VolumeEngulfingPattern.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/59733-engulfing-pattern-indicator-with-volume-confirmation",
+  "saved_files": [
+    "VolumeEngulfingPattern.mq5"
+  ]
+}

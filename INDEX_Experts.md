@@ -1,7 +1,17 @@
-# Experts MT5 (1788)
+# Experts MT5 (1798)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
+| 2026-12-08 | [Execution Cost Inspector — Broker Cost and Slippage Forensics](Experts/80580-execution-cost-inspector-broker-cost-and-slippage-forensics/README.md) | Maksim Agarkov | 1 |
+| 2026-12-08 | [Bitcoin Falling Knife Grid EA](Experts/80733-bitcoin-falling-knife-grid-ea/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
+| 2026-12-08 | [EMA Cross Break-Even Trigger Study with Trade Journal](Experts/80731-ema-cross-break-even-trigger-study-with-trade-journal/README.md) | Kenichiro Sakamoto | 1 |
+| 2026-12-08 | [Session Range Breakout with Daily Realized Loss Cap](Experts/80729-session-range-breakout-with-daily-realized-loss-cap/README.md) | Kenichiro Sakamoto | 1 |
+| 2026-12-08 | [Volatility Squeeze Release Test with Control Mode](Experts/80726-volatility-squeeze-release-test-with-control-mode/README.md) | Kenichiro Sakamoto | 1 |
+| 2026-12-08 | [RepaintCheck: does an indicator change its values after the bar closes?](Experts/80718-repaintcheck-does-an-indicator-change-its-values-after-the-b/README.md) | Allan Aparece Ninal | 1 |
+| 2026-12-07 | [GER40 Quiet Bid: a free DAX EA that buys quiet buying pressure](Experts/80705-ger40-quiet-bid-a-free-dax-ea-that-buys-quiet-buying-pressur/README.md) | Tomasz Wojciech Forszpaniak | 1 |
+| 2026-12-07 | [Daily Loss Guard - prop-firm daily loss limit for the whole account](Experts/80634-daily-loss-guard-prop-firm-daily-loss-limit-for-the-whole-ac/README.md) | Volodymyr Bobal | 1 |
+| 2026-12-07 | [TickStat - which months of your tick history are real](Experts/80646-tickstat-which-months-of-your-tick-history-are-real/README.md) | Volodymyr Bobal | 1 |
+| 2026-12-07 | [Pips Scalper EA](Experts/80703-pips-scalper-ea/README.md) | Deepak | 1 |
 | 2026-12-06 | [Execution Quality Recorder](Experts/80605-execution-quality-recorder/README.md) | Webline Technologies (PVT) LTD | 1 |
 | 2026-12-04 | [Risk Calculator - lot size by risk percent and ATR stop](Experts/80503-risk-calculator-lot-size-by-risk-percent-and-atr-stop/README.md) | Chia-yi Wu | 3 |
 | 2026-12-04 | [XAUUSD Hang Seng Split: a free gold EA that reads the Hong Kong market](Experts/80499-xauusd-hang-seng-split-a-free-gold-ea-that-reads-the-hong-ko/README.md) | Tomasz Wojciech Forszpaniak | 1 |

@@ -1,0 +1,18 @@
+{
+  "id": "48058",
+  "title": "Moving Averages-14 different types",
+  "short_description": "This is an indicator to calculate 14 types of moving averages based on close price.",
+  "author": null,
+  "author_url": null,
+  "published": "2024-01-31T11:19Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48058",
+  "files": [
+    "/en/code/download/48058/All_MA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/48058-moving-averages-14-different-types",
+  "saved_files": [
+    "All_MA.mq5"
+  ]
+}

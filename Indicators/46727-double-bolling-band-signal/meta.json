@@ -1,0 +1,18 @@
+{
+  "id": "46727",
+  "title": "Double Bolling Band Signal",
+  "short_description": "Let follow previous EA by this link https://www.mql5.com/en/code/46630",
+  "author": "Lo Thi Mai Loan",
+  "author_url": "https://www.mql5.com/en/users/lothimailoan",
+  "published": "2023-10-06T07:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/46727",
+  "files": [
+    "/en/code/download/46727/Double_Bolling_Band.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/46727-double-bolling-band-signal",
+  "saved_files": [
+    "Double_Bolling_Band.mq5"
+  ]
+}

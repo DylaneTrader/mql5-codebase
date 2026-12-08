@@ -1,0 +1,18 @@
+{
+  "id": "25229",
+  "title": "Pan PrizMA No leverage 72",
+  "short_description": "Construct a moving line with a polynomial of 4 degrees. Extrapolates the sinusoidal and its axial. The constructed lines remove one value at each bar and a sliding line of extrapolated values is constructed which is not redrawn.",
+  "author": "Aleksey Panfilov",
+  "author_url": "https://www.mql5.com/en/users/filpan",
+  "published": "2025-04-04T10:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25229",
+  "files": [
+    "/en/code/download/25229/PanPrizMA_Sin_leverage_72.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/25229-pan-prizma-no-leverage-72",
+  "saved_files": [
+    "PanPrizMA_Sin_leverage_72.mq5"
+  ]
+}

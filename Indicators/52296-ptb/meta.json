@@ -1,0 +1,18 @@
+{
+  "id": "52296",
+  "title": "PTB",
+  "short_description": "Indicator Description: PTB.mq5 Overview: The PTB.mq5 indicator for MetaTrader 5 calculates short-term and long-term high and low prices, along with Fibonacci retracement levels based on these extremes. Features: Short-Term High and Low: Identifies immediate support and resistance over a user-defined short length. Long-Term High and Low: Analyzes broader market trends over a longer period. Fibonacci Levels: Plots key retracement levels (23.6%, 38.2%, 50%, 61.8%, 78.6%) for potential reversal points. Input Parameters: shortLength: Number of candles for short-term calculation. longLength: Number of candles for long-term calculation. Visual Representation: Distinct colors and widths for each line to differentiate between high/low and Fibonacci levels. Usage: Helps traders identify entry/exit points and monitor market trends based on historical price levels.",
+  "author": "Phan Thanh Binh",
+  "author_url": "https://www.mql5.com/en/users/binhphan651457",
+  "published": "2024-09-22T12:01Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52296",
+  "files": [
+    "/en/code/download/52296/PTB.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/52296-ptb",
+  "saved_files": [
+    "PTB.mq5"
+  ]
+}

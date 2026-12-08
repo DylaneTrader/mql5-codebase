@@ -1,0 +1,18 @@
+{
+  "id": "80729",
+  "title": "Session Range Breakout with Daily Realized Loss Cap",
+  "short_description": "A test Expert Advisor that trades a breakout of the session range and has an optional daily realized-loss cap. It shows whether stopping for the day after losses changes the result of a strategy, or only the number of trades.",
+  "author": "Kenichiro Sakamoto",
+  "author_url": "https://www.mql5.com/en/users/app.develop.sk",
+  "published": "2026-12-08T07:55Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80729",
+  "files": [
+    "/en/code/download/80729/DailyLossCapTest.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80729-session-range-breakout-with-daily-realized-loss-cap",
+  "saved_files": [
+    "DailyLossCapTest.mq5"
+  ]
+}

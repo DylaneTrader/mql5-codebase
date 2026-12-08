@@ -1,0 +1,18 @@
+{
+  "id": "55457",
+  "title": "Keltner Channel MT5",
+  "short_description": "Keltner Channel (MetaTrader indicator) is a classical technical analysis indicator developed by Chester W. Keltner in 1960. The indicator is somewhat similar to the Bollinger Bands and Envelopes. It uses three plot lines: the middle line is the 10-day simple moving average applied to the typical price ((high + low + close) / 3), the upper and the lower bands are produced by adding and subtracting the moving average of the daily price range (High and Low difference) from the middle line. This way, a volatility-based channel is built. In this version of the indicator you can modify all the parameters of the MA. The indicator is available both for MT4 and MT5 versions of the platform.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-31T08:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55457",
+  "files": [
+    "/en/code/download/55457/Keltner_Channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55457-keltner-channel-mt5",
+  "saved_files": [
+    "Keltner_Channel.mq5"
+  ]
+}

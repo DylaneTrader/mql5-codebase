@@ -1,0 +1,18 @@
+{
+  "id": "49386",
+  "title": "A BETTER RSI",
+  "short_description": "Relative Strength Index that completely removes noise, works on all markets!",
+  "author": "Zoe Nsidibe Udokpan",
+  "author_url": "https://www.mql5.com/en/users/2100100473",
+  "published": "2024-04-22T13:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49386",
+  "files": [
+    "/en/code/download/49386/A_BETTER_RSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49386-a-better-rsi",
+  "saved_files": [
+    "A_BETTER_RSI.mq5"
+  ]
+}

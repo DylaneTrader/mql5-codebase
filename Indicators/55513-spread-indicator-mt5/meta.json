@@ -1,0 +1,18 @@
+{
+  "id": "55513",
+  "title": "Spread indicator MT5",
+  "short_description": "Spread MetaTrader indicator displays current spread in the main window of the chart. You can modify the font parameters, indicator's position and the normalization of the spread value. The spread is redrawn after each tick, ensuring the most current and active spread value. This can be useful for brokers with variable spreads or with spreads that are widened often. You can also enable a spread label to be shown near the current Bid line. The indicator is available for both MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-03T01:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55513",
+  "files": [
+    "/en/code/download/55513/Spread.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55513-spread-indicator-mt5",
+  "saved_files": [
+    "Spread.mq5"
+  ]
+}

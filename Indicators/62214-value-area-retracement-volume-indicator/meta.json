@@ -1,0 +1,18 @@
+{
+  "id": "62214",
+  "title": "Value Area Retracement Volume Indicator",
+  "short_description": "The Value Area Retracement indicator, is a powerful volume profile-based tool designed to identify key trading levelsPoint of Control (POC), Value Area High (VAH), Value Area Low (VAL), and Profile High/Lowacross different timeframes. It helps traders spot potential retracement opportunities to the POC, breakout zones, and value areas, making it useful for intraday, swing, and position trading.",
+  "author": "Richard",
+  "author_url": "https://www.mql5.com/en/users/blackboxlabs",
+  "published": "2025-08-03T13:03Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62214",
+  "files": [
+    "/en/code/download/62214/VAR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/62214-value-area-retracement-volume-indicator",
+  "saved_files": [
+    "VAR.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "56927",
+  "title": "T3 Moving Average",
+  "short_description": "The T3 Indicator is an advanced moving average that combines six exponential moving averages to provide smoother price action with reduced lag compared to traditional moving averages.",
+  "author": "Salman Soltaniyan",
+  "author_url": "https://www.mql5.com/en/users/salmansoltaniyan",
+  "published": "2025-03-11T11:16Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56927",
+  "files": [
+    "/en/code/download/56927/T3.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/56927-t3-moving-average",
+  "saved_files": [
+    "T3.mq5"
+  ]
+}

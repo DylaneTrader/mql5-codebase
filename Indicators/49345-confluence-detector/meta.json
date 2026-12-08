@@ -1,0 +1,18 @@
+{
+  "id": "49345",
+  "title": "Confluence Detector",
+  "short_description": "It will detect whether there's confluence between the current chart timeframe and two other timeframes.",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2024-04-19T21:13Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49345",
+  "files": [
+    "/en/code/download/49345/Timeframe_Confluence_Detector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49345-confluence-detector",
+  "saved_files": [
+    "Timeframe_Confluence_Detector.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "42414",
+  "title": "Wilder's Relative Strength Index",
+  "short_description": "An implementation of the Relative Strength Index indicator by John Welles Wilder Jr. as described in his bookNew Concepts in Technical Trading Systems [1978].",
+  "author": null,
+  "author_url": null,
+  "published": "2023-01-22T18:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/42414",
+  "files": [
+    "/en/code/download/42414/Wilderfs_Relative_Strength_Index.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/42414-wilder-s-relative-strength-index",
+  "saved_files": [
+    "Wilderfs_Relative_Strength_Index.mq5"
+  ]
+}

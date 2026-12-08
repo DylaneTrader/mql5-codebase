@@ -1,0 +1,18 @@
+{
+  "id": "80733",
+  "title": "Bitcoin Falling Knife Grid EA",
+  "short_description": "Bitcoin (BTCUSD) grid EA for crashes on MT5. Buys in rungs spaced by ATR after a drop from the recent high, same lot on every rung, closes the basket at the average price plus 1 ATR or at a loss limit in percent of the balance. Open source code.",
+  "author": "Cristhian Alexander Gaibor Cuasquer",
+  "author_url": "https://www.mql5.com/en/users/09151993a",
+  "published": "2026-12-08T08:56Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80733",
+  "files": [
+    "/en/code/download/80733/Bitcoin_Falling_Knife_Grid_EA_v1_00.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80733-bitcoin-falling-knife-grid-ea",
+  "saved_files": [
+    "Bitcoin_Falling_Knife_Grid_EA_v1_00.mq5"
+  ]
+}

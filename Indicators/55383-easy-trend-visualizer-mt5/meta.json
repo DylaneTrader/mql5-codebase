@@ -1,0 +1,18 @@
+{
+  "id": "55383",
+  "title": "Easy Trend Visualizer MT5",
+  "short_description": "Easy Trend Visualizer is a MetaTrader indicator that does exactly what its name says. It shows where the trend begins, where it ends, and where there is no trend at all. It is based on standard MetaTrader ADX (Average Direction Movement Index) indicators and works quite fast. Easy Trend Visualizer displays itself in the main chart window. It offers a range of alerts: horizontal line appears, horizontal line cross, arrow up, arrow down, previous horizontal line cross (PHLC). Available for MT4 and MT5 platforms",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T05:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55383",
+  "files": [
+    "/en/code/download/55383/EasyTrendVisualizer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55383-easy-trend-visualizer-mt5",
+  "saved_files": [
+    "EasyTrendVisualizer.mq5"
+  ]
+}

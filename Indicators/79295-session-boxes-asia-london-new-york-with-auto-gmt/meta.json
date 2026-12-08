@@ -1,0 +1,18 @@
+{
+  "id": "79295",
+  "title": "Session Boxes – Asia, London, New York with Auto GMT",
+  "short_description": "Plots the Asia, London and New York trading sessions as boxes showing their high and low prices. The brokers time zone is detected automatically, with an optional alert when the price breaks out of the Asia range.",
+  "author": "John John Gutierrez Vivas",
+  "author_url": "https://www.mql5.com/en/users/saintseiyarez-gmail",
+  "published": "2026-12-08T12:34Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79295",
+  "files": [
+    "/en/code/download/79295/SessionBoxes.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79295-session-boxes-asia-london-new-york-with-auto-gmt",
+  "saved_files": [
+    "SessionBoxes.mq5"
+  ]
+}

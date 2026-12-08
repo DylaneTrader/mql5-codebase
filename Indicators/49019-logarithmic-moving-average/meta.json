@@ -1,0 +1,18 @@
+{
+  "id": "49019",
+  "title": "Logarithmic Moving Average",
+  "short_description": "Logarithmic Moving Average continuously calculates the logarithmic mean of highest price and lowest price within a period.",
+  "author": "Sardion Maranatha",
+  "author_url": "https://www.mql5.com/en/users/roshjardine",
+  "published": "2024-04-04T19:04Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49019",
+  "files": [
+    "/en/code/download/49019/Logarithmic_Moving_Average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49019-logarithmic-moving-average",
+  "saved_files": [
+    "Logarithmic_Moving_Average.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "43864",
+  "title": "Exponential Commodity Channel Index",
+  "short_description": "Commodity Channel Index using exponential moving averages.",
+  "author": null,
+  "author_url": null,
+  "published": "2023-04-16T04:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/43864",
+  "files": [
+    "/en/code/download/43864/Exponential_Commodity_Channel_Index.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/43864-exponential-commodity-channel-index",
+  "saved_files": [
+    "Exponential_Commodity_Channel_Index.mq5"
+  ]
+}

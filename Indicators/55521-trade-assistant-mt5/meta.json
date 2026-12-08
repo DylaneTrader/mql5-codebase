@@ -1,0 +1,18 @@
+{
+  "id": "55521",
+  "title": "Trade Assistant MT5",
+  "short_description": "Trade Assistant MetaTrader indicator a multi-timeframe indicator that is based on three standard indicators: Stochastic oscillator, RSI (Relative Strength Index), and CCI (Commodity Channel Index). It displays current trend directions for M1, M5, M15, M30, H1, H4, D1, W1, and MN1 timeframes. When you follow such an indicator you have a clear picture of the trends across all important timeframes. It doesn't matter which timeframe you attach this indicator to. The indicator can be downloaded for MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-04T01:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55521",
+  "files": [
+    "/en/code/download/55521/Trade_Assistant.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55521-trade-assistant-mt5",
+  "saved_files": [
+    "Trade_Assistant.mq5"
+  ]
+}

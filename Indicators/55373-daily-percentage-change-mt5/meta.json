@@ -1,0 +1,18 @@
+{
+  "id": "55373",
+  "title": "Daily Percentage Change MT5",
+  "short_description": "Daily Percentage Change (MetaTrader indicator) calculates the change of currency rate related to the previous daily close and displays it in percentage points in the main chart window of the platform. Additionally, it can display the weekly and monthly percentage changes. Different colors can be set for positive or negative price increases. Also, a small customizable arrow helps to visualize the price change direction. If your broker uses an unconventional time zone, the indicator can use Time Shift parameter to adjust the hour it will use for the day's end. The indicator works equally well in MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T03:41Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55373",
+  "files": [
+    "/en/code/download/55373/DailyPercentageChange.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55373-daily-percentage-change-mt5",
+  "saved_files": [
+    "DailyPercentageChange.mq5"
+  ]
+}

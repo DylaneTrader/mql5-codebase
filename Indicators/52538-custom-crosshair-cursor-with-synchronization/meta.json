@@ -1,0 +1,18 @@
+{
+  "id": "52538",
+  "title": "Custom crosshair cursor with synchronization",
+  "short_description": "Synchronized custom crosshair indicator showing price and (server/local) time.",
+  "author": "Soewono Effendi",
+  "author_url": "https://www.mql5.com/en/users/seffx",
+  "published": "2024-10-04T09:18Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52538",
+  "files": [
+    "/en/code/download/52538/xhair.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/52538-custom-crosshair-cursor-with-synchronization",
+  "saved_files": [
+    "xhair.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "47330",
+  "title": "Wickless Breakout",
+  "short_description": "Wickless breakout",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2023-11-21T13:11Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47330",
+  "files": [
+    "/en/code/download/47330/NoWick.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47330-wickless-breakout",
+  "saved_files": [
+    "NoWick.mq5"
+  ]
+}

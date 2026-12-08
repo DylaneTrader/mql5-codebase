@@ -1,0 +1,18 @@
+{
+  "id": "47565",
+  "title": "Engulfing bar with rsi",
+  "short_description": "Alerts on engulfing bar below or above rsi levels",
+  "author": "traderonemax",
+  "author_url": "https://www.mql5.com/en/users/traderonemax",
+  "published": "2023-12-08T11:58Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47565",
+  "files": [
+    "/en/code/download/47565/Engulfing_RSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47565-engulfing-bar-with-rsi",
+  "saved_files": [
+    "Engulfing_RSI.mq5"
+  ]
+}

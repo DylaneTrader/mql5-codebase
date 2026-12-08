@@ -1,0 +1,19 @@
+{
+  "id": "79946",
+  "title": "Spread Percentile Monitor for MetaTrader 5",
+  "short_description": "A lightweight indicator that measures the current spread relative to recent historical spreads and displays the result as a percentile ranking.",
+  "author": "Joseph Sunday",
+  "author_url": "https://www.mql5.com/en/users/sunjoe890",
+  "published": "2026-12-07T18:36Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79946",
+  "files": [
+    "/en/code/download/79946/Screenshot_2026-11-23_122739_4Customy.png",
+    "/en/code/download/79946/spreadpercentilemonitor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79946-spread-percentile-monitor-for-metatrader-5",
+  "saved_files": [
+    "spreadpercentilemonitor.mq5"
+  ]
+}

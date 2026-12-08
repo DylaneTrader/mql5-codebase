@@ -1,0 +1,18 @@
+{
+  "id": "60194",
+  "title": "ATR Channels Indicator",
+  "short_description": "The indicator displaying multi level of ATR Channel.",
+  "author": "Muhammad Syamil Bin Abdullah",
+  "author_url": "https://www.mql5.com/en/users/matfx",
+  "published": "2025-06-07T05:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/60194",
+  "files": [
+    "/en/code/download/60194/ATR_Channels.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/60194-atr-channels-indicator",
+  "saved_files": [
+    "ATR_Channels.mq5"
+  ]
+}

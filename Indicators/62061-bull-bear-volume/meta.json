@@ -1,0 +1,18 @@
+{
+  "id": "62061",
+  "title": "Bull Bear Volume",
+  "short_description": "An indicator that provides a clear visualization of volume pressure on each side of the market",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-07-29T20:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/62061",
+  "files": [
+    "/en/code/download/62061/Bull_Bear_Volume.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/62061-bull-bear-volume",
+  "saved_files": [
+    "Bull_Bear_Volume.mq5"
+  ]
+}

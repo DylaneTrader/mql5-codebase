@@ -1,0 +1,18 @@
+{
+  "id": "55388",
+  "title": "Float MT5",
+  "short_description": "Float MetaTrader indicator a sophisticated indicator that analyzes the previous chart history for the given currency pair and then tries to analyze the trends in the current situation. It shows where trends start and end in a separate chart window and Fibonacci retracement levels combined with DiNapoli levels on the main chart. It also displays how long ago the local high and low were detected. This indicator is available for MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T05:48Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55388",
+  "files": [
+    "/en/code/download/55388/Float.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55388-float-mt5",
+  "saved_files": [
+    "Float.mq5"
+  ]
+}

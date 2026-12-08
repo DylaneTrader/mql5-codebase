@@ -1,0 +1,18 @@
+{
+  "id": "61729",
+  "title": "Crash Spike Trade Pattern",
+  "short_description": "This indicator detects a specific bearish spike formation over 3 candles",
+  "author": "Israr Hussain Shah",
+  "author_url": "https://www.mql5.com/en/users/searchmixed",
+  "published": "2025-07-20T21:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61729",
+  "files": [
+    "/en/code/download/61729/candels3.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/61729-crash-spike-trade-pattern",
+  "saved_files": [
+    "candels3.mq5"
+  ]
+}

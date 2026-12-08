@@ -1,0 +1,18 @@
+{
+  "id": "55380",
+  "title": "Dots Indi MT5",
+  "short_description": "Dots (MetaTrader indicator) is based on the 2006 indicator by TrendLaboratory. It displays the current trend direction by placing the dots on the main chart. The blue dots signal bullish trend and the red dots signal bearish trend. Although the indicator doesn't rely on any standard MetaTrader indicators, it uses a call to iMA() (moving average) to get the price values depending on the input price type used (Close, Open, High, Low, Typical, etc.) The calculation is based on the cosine of the angle of price change. Trader can modify several input parameters. The indicator is available both for MT4 and MT5 versions of the platform.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-30T03:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55380",
+  "files": [
+    "/en/code/download/55380/Dots.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55380-dots-indi-mt5",
+  "saved_files": [
+    "Dots.mq5"
+  ]
+}

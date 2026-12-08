@@ -1,0 +1,18 @@
+{
+  "id": "79296",
+  "title": "Position Size Calculator",
+  "short_description": "Drag the entry, stop-loss and take-profit lines to calculate the exact lot size for your risk, with risk/reward, money at risk, profit at target and required margin displayed in a modern panel.",
+  "author": "John John Gutierrez Vivas",
+  "author_url": "https://www.mql5.com/en/users/saintseiyarez-gmail",
+  "published": "2026-12-08T12:34Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/79296",
+  "files": [
+    "/en/code/download/79296/PositionSizeCalculator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/79296-position-size-calculator",
+  "saved_files": [
+    "PositionSizeCalculator.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "53468",
+  "title": "Volume weighted line chart with smoothing",
+  "short_description": "A smoother line chart which cuts out a lot of the market noise and uses volume in the formula",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2024-11-13T16:02Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/53468",
+  "files": [
+    "/en/code/download/53468/Volume-weighted_line_chart.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/53468-volume-weighted-line-chart-with-smoothing",
+  "saved_files": [
+    "Volume-weighted_line_chart.mq5"
+  ]
+}

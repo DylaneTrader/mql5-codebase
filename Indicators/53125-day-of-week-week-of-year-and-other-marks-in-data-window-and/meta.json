@@ -1,0 +1,22 @@
+{
+  "id": "53125",
+  "title": "Day Of Week, Week Of Year and other marks in Data Window and on chart",
+  "short_description": "WeekDays indicator displays Day Of Week, Week Of Year, Day Of Year or Bar Index in the Data Window, and optionally in labels on the chart.",
+  "author": "Stanislav Korotky",
+  "author_url": "https://www.mql5.com/en/users/marketeer",
+  "published": "2024-10-29T14:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/53125",
+  "files": [
+    "/en/code/download/53125/ArrayUtils.mqh",
+    "/en/code/download/53125/DateTime.mqh",
+    "/en/code/download/53125/WeekDays.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/53125-day-of-week-week-of-year-and-other-marks-in-data-window-and",
+  "saved_files": [
+    "ArrayUtils.mqh",
+    "DateTime.mqh",
+    "WeekDays.mq5"
+  ]
+}

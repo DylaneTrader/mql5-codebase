@@ -1,0 +1,18 @@
+{
+  "id": "49558",
+  "title": "Volatility Stop",
+  "short_description": "Volatility Stop - indicator of stop levels by volatility",
+  "author": "Artyom Trishkin",
+  "author_url": "https://www.mql5.com/en/users/artmedia70",
+  "published": "2025-04-17T08:44Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49558",
+  "files": [
+    "/en/code/download/49558/VolatilityStop.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49558-volatility-stop",
+  "saved_files": [
+    "VolatilityStop.mq5"
+  ]
+}

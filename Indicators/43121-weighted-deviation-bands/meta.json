@@ -1,0 +1,18 @@
+{
+  "id": "43121",
+  "title": "Weighted deviation bands",
+  "short_description": "Weighted deviation bands",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2023-03-04T11:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/43121",
+  "files": [
+    "/en/code/download/43121/Weighted_deviation_bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/43121-weighted-deviation-bands",
+  "saved_files": [
+    "Weighted_deviation_bands.mq5"
+  ]
+}

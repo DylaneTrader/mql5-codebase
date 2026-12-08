@@ -1,0 +1,21 @@
+{
+  "id": "47847",
+  "title": "wd.Multi_ClockPrice lite!",
+  "short_description": "The 'wd.Multi_ClockPrice lite!' is the lite version of 'wd.Multi_ClockPrice', providing a visual representation of server time and bid prices on the chart. It synchronizes with PC clock every seconds, allowing seamless updates even when MT5 is offline. Real-time bid prices are displayed, efficiently meeting the need for price information. Place informational labels in the specified sub-window, adjusting positions as needed.",
+  "author": "Widy Prasetyo",
+  "author_url": "https://www.mql5.com/en/users/widhie75",
+  "published": "2024-01-08T08:17Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47847",
+  "files": [
+    "/en/code/download/47847/wd_Multi_ClockPrice_litey.jpg",
+    "/en/code/download/47847/wd_Multi_ClockPrice_lite9.mq5",
+    "/en/code/download/47847/wd_Multi_SubWindow.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47847-wd-multi-clockprice-lite",
+  "saved_files": [
+    "wd_Multi_ClockPrice_lite9.mq5",
+    "wd_Multi_SubWindow.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "47278",
+  "title": "Six Soldiers",
+  "short_description": "Six bulls or six bear continuous candles",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2023-11-17T22:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47278",
+  "files": [
+    "/en/code/download/47278/Six_Continuation.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47278-six-soldiers",
+  "saved_files": [
+    "Six_Continuation.mq5"
+  ]
+}

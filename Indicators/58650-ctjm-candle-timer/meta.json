@@ -1,0 +1,18 @@
+{
+  "id": "58650",
+  "title": "CTJM Candle Timer",
+  "short_description": "This indicator will shows the time remaining until the end of the candle. You can choose colour and the font size.",
+  "author": "Jivarajah Tharamarajah",
+  "author_url": "https://www.mql5.com/en/users/jivarajah",
+  "published": "2025-04-25T02:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/58650",
+  "files": [
+    "/en/code/download/58650/CTJM-Candle_Timer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/58650-ctjm-candle-timer",
+  "saved_files": [
+    "CTJM-Candle_Timer.mq5"
+  ]
+}

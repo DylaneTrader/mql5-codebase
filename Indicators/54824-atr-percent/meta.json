@@ -1,0 +1,18 @@
+{
+  "id": "54824",
+  "title": "ATR Percent",
+  "short_description": "ATR %, ATR percentage, ATR percentage, ATR percentage, ATR percentage",
+  "author": "Aleksandr Slavskii",
+  "author_url": "https://www.mql5.com/en/users/s22aa",
+  "published": "2025-08-06T12:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/54824",
+  "files": [
+    "/en/code/download/54824/ATR_Percent.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/54824-atr-percent",
+  "saved_files": [
+    "ATR_Percent.mq5"
+  ]
+}

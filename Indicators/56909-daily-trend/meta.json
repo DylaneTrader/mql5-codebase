@@ -1,0 +1,18 @@
+{
+  "id": "56909",
+  "title": "Daily Trend",
+  "short_description": "Indicator that displays the day's trend at any chart time. You can customise the colours and position of the text on the screen.",
+  "author": "Emanuel Dal Pian Kowalczuk",
+  "author_url": "https://www.mql5.com/en/users/ekowalczuk",
+  "published": "2025-06-08T11:53Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56909",
+  "files": [
+    "/en/code/download/56909/Tend_ncia_Di_ria.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/56909-daily-trend",
+  "saved_files": [
+    "Tend_ncia_Di_ria.mq5"
+  ]
+}

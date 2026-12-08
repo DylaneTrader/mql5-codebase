@@ -1,0 +1,18 @@
+{
+  "id": "56678",
+  "title": "Better volume",
+  "short_description": "Better Volume is an advanced indicator designed to analyse the behaviour of volume on price charts. It combines volume information with metrics such as candlestick range and moving averages to identify important patterns in the market, such as buy/sell climaxes, churn and weak candles. With its dynamic visual interface and volume categorisation, the indicator offers valuable insights for traders who want to make informed decisions based on volume flow.",
+  "author": "Gustavo Franthesco Kerntopf",
+  "author_url": "https://www.mql5.com/en/users/virologustavo",
+  "published": "2025-04-17T08:44Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56678",
+  "files": [
+    "/en/code/download/56678/Better_Volume.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/56678-better-volume",
+  "saved_files": [
+    "Better_Volume.mq5"
+  ]
+}

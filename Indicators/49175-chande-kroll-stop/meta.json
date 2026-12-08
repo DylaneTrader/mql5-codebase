@@ -1,0 +1,18 @@
+{
+  "id": "49175",
+  "title": "Chande Kroll Stop",
+  "short_description": "Chande Kroll Stop indicator - stop levels for short and long positions.",
+  "author": "Artyom Trishkin",
+  "author_url": "https://www.mql5.com/en/users/artmedia70",
+  "published": "2025-04-10T09:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49175",
+  "files": [
+    "/en/code/download/49175/ChandeKrollStop.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49175-chande-kroll-stop",
+  "saved_files": [
+    "ChandeKrollStop.mq5"
+  ]
+}

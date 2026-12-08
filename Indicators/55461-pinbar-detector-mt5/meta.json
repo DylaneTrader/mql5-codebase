@@ -1,0 +1,18 @@
+{
+  "id": "55461",
+  "title": "Pinbar Detector MT5",
+  "short_description": "Pinbar Detector is a MetaTrader indicator that tries to detect Pinbars (also known as \"Pin-bar\" or \"Pin bar\") and marks them by placing a \"smiling face\" symbol below the bullish Pinbars and above the bearish Pinbars. It is a pure price action indicator, which is not using any standard technical indicators in its code. The configuration of Pinbar detection can be done via the indicator's input parameters. Pinbar Detector can issue platform alerts and email alerts on detection. The indicator is available both for MT4 and MT5 versions of the trading platform.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-31T11:26Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55461",
+  "files": [
+    "/en/code/download/55461/PinbarDetector.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55461-pinbar-detector-mt5",
+  "saved_files": [
+    "PinbarDetector.mq5"
+  ]
+}

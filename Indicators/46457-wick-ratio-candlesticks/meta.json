@@ -1,0 +1,18 @@
+{
+  "id": "46457",
+  "title": "Wick Ratio Candlesticks",
+  "short_description": "Wick Ratio Candlesticks are recognized by its upper and lower wick ratio instead of open and close properties.",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2023-09-18T10:27Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/46457",
+  "files": [
+    "/en/code/download/46457/Wick_Ratio_Candles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/46457-wick-ratio-candlesticks",
+  "saved_files": [
+    "Wick_Ratio_Candles.mq5"
+  ]
+}

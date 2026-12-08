@@ -1,0 +1,18 @@
+{
+  "id": "49712",
+  "title": "Click on the market chart to create a price alert",
+  "short_description": "This is a first for MetaTrader 5. Now you can click on the chart to create price alerts.",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2024-05-11T00:57Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49712",
+  "files": [
+    "/en/code/download/49712/Price_Alerts.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49712-click-on-the-market-chart-to-create-a-price-alert",
+  "saved_files": [
+    "Price_Alerts.mq5"
+  ]
+}

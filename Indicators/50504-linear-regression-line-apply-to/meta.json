@@ -1,0 +1,18 @@
+{
+  "id": "50504",
+  "title": "Linear Regression Line (apply to)",
+  "short_description": "Linear regression line with an option to be applied to another indicators",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2024-06-26T16:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50504",
+  "files": [
+    "/en/code/download/50504/Linear_regression_line_fapply_toi.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50504-linear-regression-line-apply-to",
+  "saved_files": [
+    "Linear_regression_line_fapply_toi.mq5"
+  ]
+}

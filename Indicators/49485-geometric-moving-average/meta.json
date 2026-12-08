@@ -1,0 +1,18 @@
+{
+  "id": "49485",
+  "title": "Geometric Moving Average",
+  "short_description": "MQL5 version of geometric moving average.",
+  "author": "Sardion Maranatha",
+  "author_url": "https://www.mql5.com/en/users/roshjardine",
+  "published": "2024-04-28T13:19Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49485",
+  "files": [
+    "/en/code/download/49485/Geometric_Moving_Average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49485-geometric-moving-average",
+  "saved_files": [
+    "Geometric_Moving_Average.mq5"
+  ]
+}

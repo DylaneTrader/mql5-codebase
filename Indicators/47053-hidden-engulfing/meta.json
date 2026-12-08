@@ -1,0 +1,18 @@
+{
+  "id": "47053",
+  "title": "Hidden Engulfing",
+  "short_description": "Hidden Engulfing Candlestick Pattern",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2023-10-31T03:28Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47053",
+  "files": [
+    "/en/code/download/47053/Hidden_Engulf.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47053-hidden-engulfing",
+  "saved_files": [
+    "Hidden_Engulf.mq5"
+  ]
+}

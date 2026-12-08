@@ -1,0 +1,18 @@
+{
+  "id": "46561",
+  "title": "Marubozu",
+  "short_description": "A Marubozo is a long-bodied candlestick with no shadow, from the Japanese word meaning \"close-cropped\". Candlestick charts look at the opening and closing price on a single day and are used by technical traders.",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2023-09-24T15:53Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/46561",
+  "files": [
+    "/en/code/download/46561/Marubozu.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/46561-marubozu",
+  "saved_files": [
+    "Marubozu.mq5"
+  ]
+}

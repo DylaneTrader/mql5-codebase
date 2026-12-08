@@ -1,0 +1,18 @@
+{
+  "id": "56281",
+  "title": "Candle size",
+  "short_description": "The \"Candle_size.mq5\" indicator was developed to display the size of candles on the chart, providing a clear and detailed visual analysis of price movements. It calculates the difference between the high and low prices of each candle and displays the formatted value as text next to the corresponding candle. This feature is especially useful for traders who want to assess volatility or identify specific patterns of price behaviour.",
+  "author": "Gustavo Franthesco Kerntopf",
+  "author_url": "https://www.mql5.com/en/users/virologustavo",
+  "published": "2025-06-21T12:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56281",
+  "files": [
+    "/en/code/download/56281/Candle_size.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/56281-candle-size",
+  "saved_files": [
+    "Candle_size.mq5"
+  ]
+}

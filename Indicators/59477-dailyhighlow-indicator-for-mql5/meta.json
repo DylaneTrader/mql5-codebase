@@ -1,0 +1,18 @@
+{
+  "id": "59477",
+  "title": "DailyHighLow Indicator for MQL5",
+  "short_description": "The DailyHighLow indicator is a versatile tool designed for MetaTrader 5 (MQL5) to display high and low price levels on a chart based on a specified timeframe. This indicator is particularly useful for traders who rely on key price levels for decision-making, offering flexibility through customizable timeframes and price calculation methods.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2025-05-17T03:08Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59477",
+  "files": [
+    "/en/code/download/59477/DailyHighLow_Indicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/59477-dailyhighlow-indicator-for-mql5",
+  "saved_files": [
+    "DailyHighLow_Indicator.mq5"
+  ]
+}

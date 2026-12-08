@@ -1,0 +1,18 @@
+{
+  "id": "55322",
+  "title": "Breakeven Line Indicator for MT5",
+  "short_description": "Breakeven Line Indicator is a MetaTrader indicator that calculates breakeven level based on all open positions and displays it on your chart as a horizontal line. Additionally, it will calculate the total number trades, the total number of lots, and the distance to the breakeven line in points and profit/loss. The indicator is available for both MT4 and MT5.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-29T14:59Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/55322",
+  "files": [
+    "/en/code/download/55322/breakevenline.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55322-breakeven-line-indicator-for-mt5",
+  "saved_files": [
+    "breakevenline.mq5"
+  ]
+}

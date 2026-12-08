@@ -1,0 +1,18 @@
+{
+  "id": "61205",
+  "title": "GARCH Indicator - Industrial Level Volatility Estimator",
+  "short_description": "Volatility indicator with a threshold line based on the Generalized AutoRegressive Conditional Heteroskedasticiticy (GARCH) statistical model used for time series analysis and forecasting.",
+  "author": "Serhad Yildirim",
+  "author_url": "https://www.mql5.com/en/users/mr_schmidt",
+  "published": "2025-07-07T16:51Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61205",
+  "files": [
+    "/en/code/download/61205/GARCH_vol_threshold.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/61205-garch-indicator-industrial-level-volatility-estimator",
+  "saved_files": [
+    "GARCH_vol_threshold.mq5"
+  ]
+}

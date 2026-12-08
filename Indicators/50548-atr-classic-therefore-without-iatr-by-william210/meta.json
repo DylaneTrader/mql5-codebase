@@ -1,0 +1,18 @@
+{
+  "id": "50548",
+  "title": "ATR classic therefore without iATR by William210",
+  "short_description": "This code does not trace the iatr() because the iatr() or this code is a more modern version. This code uses original smoothing, a kind of SMA and not wilder smoothing. The analysis of the two smoothings can suggest opportunities elsewhere",
+  "author": "Gerard William G J B M Dinh Sy",
+  "author_url": "https://www.mql5.com/en/users/william210",
+  "published": "2024-06-29T10:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50548",
+  "files": [
+    "/en/code/download/50548/ATR_classic_therefore_without_IATR_by_William210.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50548-atr-classic-therefore-without-iatr-by-william210",
+  "saved_files": [
+    "ATR_classic_therefore_without_IATR_by_William210.mq5"
+  ]
+}

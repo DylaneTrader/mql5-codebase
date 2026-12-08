@@ -1,0 +1,18 @@
+{
+  "id": "57302",
+  "title": "Trend Zigzag (on ma cross)",
+  "short_description": "A static zigzag which connects the intersections of a moving average crossover",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-03-20T15:08Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/57302",
+  "files": [
+    "/en/code/download/57302/Zigzag_on_macross.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/57302-trend-zigzag-on-ma-cross",
+  "saved_files": [
+    "Zigzag_on_macross.mq5"
+  ]
+}

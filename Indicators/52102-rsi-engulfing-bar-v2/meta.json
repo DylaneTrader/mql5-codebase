@@ -1,0 +1,18 @@
+{
+  "id": "52102",
+  "title": "Rsi Engulfing Bar V2",
+  "short_description": "Rsi Indicator",
+  "author": "Paul Conrad Carlson",
+  "author_url": "https://www.mql5.com/en/users/paultraderone",
+  "published": "2024-09-13T07:00Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52102",
+  "files": [
+    "/en/code/download/52102/Rsi_Engulfing_Alert_v2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/52102-rsi-engulfing-bar-v2",
+  "saved_files": [
+    "Rsi_Engulfing_Alert_v2.mq5"
+  ]
+}

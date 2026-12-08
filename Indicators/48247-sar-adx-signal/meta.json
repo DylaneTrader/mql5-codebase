@@ -1,0 +1,18 @@
+{
+  "id": "48247",
+  "title": "SAR ADX Signal",
+  "short_description": "SAR ADX Signal with mobile notification, rewritten from MT4 version (source no longer found). This is a repaintable indicator, please be careful when using it.",
+  "author": "Le Minh Duc",
+  "author_url": "https://www.mql5.com/en/users/nocpinmylf",
+  "published": "2024-02-19T11:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48247",
+  "files": [
+    "/en/code/download/48247/SAR_ADX_Signal.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/48247-sar-adx-signal",
+  "saved_files": [
+    "SAR_ADX_Signal.mq5"
+  ]
+}

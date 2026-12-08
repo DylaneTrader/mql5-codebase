@@ -1,0 +1,18 @@
+{
+  "id": "55519",
+  "title": "Total Power Indicator MT5",
+  "short_description": "Total Power Indicator (MetaTrader indicator) is based on the two standard indicators Bear Power and Bull Power. The indicator calculates how many bullish and bearish bars were there during a given look-back period and then calculates the proportional index for bears, bulls, and total (calculated as the absolute difference between bulls and bears) for the current bar. This way, we get continuous lines of the relative average bear and bull power over a period, removing the main disadvantage of the original Bear/Bull Power indicators the lack of a long-term perspective. The original MetaTrader 4 version of Total Power Indicator was created by Daniel Fernandez of Asirikuy.com in 2011. The version for MT5 is now also available.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-03T14:16Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55519",
+  "files": [
+    "/en/code/download/55519/TotalPowerIndicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55519-total-power-indicator-mt5",
+  "saved_files": [
+    "TotalPowerIndicator.mq5"
+  ]
+}

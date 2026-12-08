@@ -1,0 +1,18 @@
+{
+  "id": "61994",
+  "title": "ServerTime",
+  "short_description": "A lightweight, customizable tool that displays server time on your chart for precise trading decisions.",
+  "author": "Duy Van Nguy",
+  "author_url": "https://www.mql5.com/en/users/wazatrader",
+  "published": "2025-07-28T09:18Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61994",
+  "files": [
+    "/en/code/download/61994/ServerTimeIndicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/61994-servertime",
+  "saved_files": [
+    "ServerTimeIndicator.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "58516",
+  "title": "Candle Filter",
+  "short_description": "The Candle Filter indicator is a customisable tool designed to filter and highlight candles on the chart based on specific criteria. It allows the trader to visualise only the candles of interest, such as bullish candles, bearish candles, Doji candles or all candles simultaneously. In addition, the indicator offers full control over the colours of the candles and the chart background, providing a clear and adaptable visual experience.",
+  "author": "Gustavo Franthesco Kerntopf",
+  "author_url": "https://www.mql5.com/en/users/virologustavo",
+  "published": "2025-05-22T11:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/58516",
+  "files": [
+    "/en/code/download/58516/Candle_Filter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/58516-candle-filter",
+  "saved_files": [
+    "Candle_Filter.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "55115",
+  "title": "Candle Range",
+  "short_description": "Candle Range MetaTrader indicator is a very simple and lightweight indicator that displays the candle's range in pips on mouseover. In addition, to the High/Low range, it can optionally display the body size (Open/Close) for candles. Multiple display parameters are available to control how the indicator looks. This indicator is available for both MT4 and MT5 versions of the trading platform.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-22T06:21Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55115",
+  "files": [
+    "/en/code/download/55115/CandleRange.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55115-candle-range",
+  "saved_files": [
+    "CandleRange.mq5"
+  ]
+}

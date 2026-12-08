@@ -1,0 +1,19 @@
+{
+  "id": "50652",
+  "title": "ZigZag auto Fibo",
+  "short_description": "This indicator is designed to draw a Fibonacci retracement, using as a basis the ZigZag indicator.",
+  "author": "Livio Alves",
+  "author_url": "https://www.mql5.com/en/users/livioalves",
+  "published": "2024-07-05T02:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50652",
+  "files": [
+    "/en/code/download/50652/FiboZigZag.mq5",
+    "/en/code/download/50652/ZigZagAutoFibo.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50652-zigzag-auto-fibo",
+  "saved_files": [
+    "FiboZigZag.mq5"
+  ]
+}

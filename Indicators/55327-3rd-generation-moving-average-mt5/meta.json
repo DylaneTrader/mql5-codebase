@@ -1,0 +1,18 @@
+{
+  "id": "55327",
+  "title": "3rd Generation Moving Average MT5",
+  "short_description": "3rd Generation Moving Average is an advanced version of the standard moving average (MA) indicator for MetaTrader. It implements a rather simple lag-reducing procedure based on the longer MA period. The method was first described by M. Duerschner in his article Gleitende Durchschnitte 3.0 (in German). The presented version uses λ = 2, which provides the best possible lag-reducing. Higher λ increases similarity with the classic moving average. The indicator is available for both MT4 and MT5. It does not require using any DLL",
+  "author": null,
+  "author_url": null,
+  "published": "2025-01-29T15:23Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55327",
+  "files": [
+    "/en/code/download/55327/3rdGenMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55327-3rd-generation-moving-average-mt5",
+  "saved_files": [
+    "3rdGenMA.mq5"
+  ]
+}

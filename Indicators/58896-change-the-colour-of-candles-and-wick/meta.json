@@ -1,0 +1,18 @@
+{
+  "id": "58896",
+  "title": "Change the colour of candles and wick",
+  "short_description": "Draw the wicks (thin lines): Draw a vertical line from the lowest price to the highest price of each candle (this is called a \"wick\")",
+  "author": null,
+  "author_url": null,
+  "published": "2025-05-31T11:51Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/58896",
+  "files": [
+    "/en/code/download/58896/cambiar_el_color_de_velas_y_mecha.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/58896-change-the-colour-of-candles-and-wick",
+  "saved_files": [
+    "cambiar_el_color_de_velas_y_mecha.mq5"
+  ]
+}

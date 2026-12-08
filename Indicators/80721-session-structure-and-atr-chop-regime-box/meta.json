@@ -1,0 +1,21 @@
+{
+  "id": "80721",
+  "title": "Session Structure and ATR Chop Regime Box",
+  "short_description": "Lightweight, non-repainting MetaTrader 5 chart indicator plotting Asia, London, and New York session high/low range boxes alongside a real-time H1 ATR(6)/ATR(48) volatility compression and ADX(14) chop regime HUD.",
+  "author": "Ngoc Bich Dao",
+  "author_url": "https://www.mql5.com/en/users/jinsimple",
+  "published": "2026-12-08T01:38Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80721",
+  "files": [
+    "/en/code/download/80721/HarvesterSessionATRBox.mq5",
+    "/en/code/download/80721/SessionATRBox_01_XAUUSD_ExpansionReady.png",
+    "/en/code/download/80721/SessionATRBox_02_XAUUSD_ChopCompressed.png",
+    "/en/code/download/80721/SessionATRBox_03_USDJPY_MultiSession_Boxes.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80721-session-structure-and-atr-chop-regime-box",
+  "saved_files": [
+    "HarvesterSessionATRBox.mq5"
+  ]
+}

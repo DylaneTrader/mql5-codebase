@@ -1,0 +1,18 @@
+{
+  "id": "56289",
+  "title": "Self Optimized SMA",
+  "short_description": "The indicator plots two lines. The lower line is calculated based on the latest SMA period that caused a bounce up. The upper line is calculated based on the latest SMA period that caused a bounce down.",
+  "author": null,
+  "author_url": null,
+  "published": "2025-02-21T09:07Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/56289",
+  "files": [
+    "/en/code/download/56289/AMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/56289-self-optimized-sma",
+  "saved_files": [
+    "AMA.mq5"
+  ]
+}

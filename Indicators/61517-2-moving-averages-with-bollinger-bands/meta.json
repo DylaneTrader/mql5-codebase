@@ -1,0 +1,18 @@
+{
+  "id": "61517",
+  "title": "2 Moving Averages with Bollinger Bands",
+  "short_description": "\"2 Moving Averages with Bollinger Bands\" is a custom MT5 indicator that combines two configurable moving averages and optional Bollinger Bands. It generates real-time Buy and Sell arrows when crossovers occur, with optional alerts, sound, and email notifications. Suitable for all timeframes and symbols",
+  "author": "Mir Mostofa Kamal",
+  "author_url": "https://www.mql5.com/en/users/bokul",
+  "published": "2025-07-15T15:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/61517",
+  "files": [
+    "/en/code/download/61517/2_Averages_with_BollingerBands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/61517-2-moving-averages-with-bollinger-bands",
+  "saved_files": [
+    "2_Averages_with_BollingerBands.mq5"
+  ]
+}

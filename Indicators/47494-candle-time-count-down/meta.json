@@ -1,0 +1,18 @@
+{
+  "id": "47494",
+  "title": "Candle Time Count Down",
+  "short_description": "Current Candle To Close in x Time",
+  "author": "Chioma Obunadike",
+  "author_url": "https://www.mql5.com/en/users/chiomaobunadike",
+  "published": "2023-12-03T13:08Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/47494",
+  "files": [
+    "/en/code/download/47494/Candle_Close.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/47494-candle-time-count-down",
+  "saved_files": [
+    "Candle_Close.mq5"
+  ]
+}

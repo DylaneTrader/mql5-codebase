@@ -1,0 +1,21 @@
+{
+  "id": "45552",
+  "title": "Moving Average with alerts on price crossovers",
+  "short_description": "I wanted to build a moving average which would create an alert when the price moves over the line by a user defined amount of points. It creates both bullish and bearish signals depending on the direction of market price moving through the MA. It is designed for slow length moving averages (default is 200-day MA). EDIT: I now added a second version of the indicator which uses Arrow buffers instead of ObjectCreate.",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2023-07-30T15:19Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/45552",
+  "files": [
+    "/en/code/download/45552/AlertMA_816.png",
+    "/en/code/download/45552/MACrossAlerter.mq5",
+    "/en/code/download/45552/MACrossAlerterV2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/45552-moving-average-with-alerts-on-price-crossovers",
+  "saved_files": [
+    "MACrossAlerter.mq5",
+    "MACrossAlerterV2.mq5"
+  ]
+}

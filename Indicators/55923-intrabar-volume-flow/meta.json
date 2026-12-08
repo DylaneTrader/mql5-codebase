@@ -1,0 +1,18 @@
+{
+  "id": "55923",
+  "title": "Intrabar Volume Flow",
+  "short_description": "An indicator which visualizes how volume changes over time within each bar. It shows tick volume in a rolling histogram format.",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-02-11T12:19Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55923",
+  "files": [
+    "/en/code/download/55923/Intrabar_Volume.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55923-intrabar-volume-flow",
+  "saved_files": [
+    "Intrabar_Volume.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "53154",
+  "title": "Hammer Indicator",
+  "short_description": "The code above is a \"Hammer\" indicator that detects candlestick hammer formations (bullish and bearish) and inverted hammer formations (bullish and bearish) on a MetaTrader 5 chart. This indicator identifies price reversal patterns by calculating the size and ratio of the candlestick wicks based on adjustable parameters: MaxRatioShortWick, MinRatioLongWick, and MinCandleSize. When a pattern is detected, the indicator displays a colored arrow near the candles lowest or highest price according to the patterns direction. The code also includes functions to create and delete objects automatically when the indicator is initialized or stopped.",
+  "author": "Rama Destrian Hartadi",
+  "author_url": "https://www.mql5.com/en/users/vilraxq",
+  "published": "2024-10-31T01:49Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/53154",
+  "files": [
+    "/en/code/download/53154/Hammer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/53154-hammer-indicator",
+  "saved_files": [
+    "Hammer.mq5"
+  ]
+}

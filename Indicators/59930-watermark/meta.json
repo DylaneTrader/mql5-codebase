@@ -1,0 +1,18 @@
+{
+  "id": "59930",
+  "title": "Watermark",
+  "short_description": "The Watermark indicator is lightweight and efficient, designed to display an informative watermark over the main MetaTrader 5 chart. It automatically shows the current symbol, chart time and asset description, allowing traders to customise their interface with style and convenience.",
+  "author": "Gustavo Franthesco Kerntopf",
+  "author_url": "https://www.mql5.com/en/users/virologustavo",
+  "published": "2025-06-30T12:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/59930",
+  "files": [
+    "/en/code/download/59930/Watermark.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/59930-watermark",
+  "saved_files": [
+    "Watermark.mq5"
+  ]
+}

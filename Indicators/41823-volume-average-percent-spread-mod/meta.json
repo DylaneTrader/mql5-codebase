@@ -1,0 +1,18 @@
+{
+  "id": "41823",
+  "title": "Volume Average percent spread mod",
+  "short_description": "Volume Average percent spread mod",
+  "author": null,
+  "author_url": null,
+  "published": "2022-12-20T04:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/41823",
+  "files": [
+    "/en/code/download/41823/Volume_Average_percent_spread_mod.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/41823-volume-average-percent-spread-mod",
+  "saved_files": [
+    "Volume_Average_percent_spread_mod.mq5"
+  ]
+}

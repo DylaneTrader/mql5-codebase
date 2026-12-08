@@ -1,0 +1,18 @@
+{
+  "id": "58845",
+  "title": "Customised bmap chart",
+  "short_description": "This is a custom indicator for MetaTrader 5 whose sole purpose is to display a BMP image on the chart, centred on the screen",
+  "author": null,
+  "author_url": null,
+  "published": "2025-05-30T11:50Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/58845",
+  "files": [
+    "/en/code/download/58845/bmap.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/58845-customised-bmap-chart",
+  "saved_files": [
+    "bmap.mq5"
+  ]
+}

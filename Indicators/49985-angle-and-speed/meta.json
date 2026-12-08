@@ -1,0 +1,18 @@
+{
+  "id": "49985",
+  "title": "Angle and Speed",
+  "short_description": "The indicator shows the angle or average speed of price change.",
+  "author": "Aleksandr Slavskii",
+  "author_url": "https://www.mql5.com/en/users/s22aa",
+  "published": "2025-04-04T10:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/49985",
+  "files": [
+    "/en/code/download/49985/AnglelSpeed.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/49985-angle-and-speed",
+  "saved_files": [
+    "AnglelSpeed.mq5"
+  ]
+}

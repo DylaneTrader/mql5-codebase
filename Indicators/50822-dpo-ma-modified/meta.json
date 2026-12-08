@@ -1,0 +1,18 @@
+{
+  "id": "50822",
+  "title": "DPO - MA modified",
+  "short_description": "main point is changing of MA curve to horizontal line and DPO curve shall represent to distance from close price to zero level or MA curve",
+  "author": "Mohamed Hassan Mohamed Hassan Alsherbiny",
+  "author_url": "https://www.mql5.com/en/users/darsherb",
+  "published": "2024-07-12T14:42Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/50822",
+  "files": [
+    "/en/code/download/50822/DPO_modified.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/50822-dpo-ma-modified",
+  "saved_files": [
+    "DPO_modified.mq5"
+  ]
+}

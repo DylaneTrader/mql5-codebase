@@ -1,0 +1,18 @@
+{
+  "id": "52000",
+  "title": "Swing High Low and Fibonacci Retracement Indicator",
+  "short_description": "This is an indicator that combines swing high/low and Fibonacci Retracement to identify potential buying zones.",
+  "author": "Minh Hieu Hoang",
+  "author_url": "https://www.mql5.com/en/users/hmhieu",
+  "published": "2024-09-09T16:12Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/52000",
+  "files": [
+    "/en/code/download/52000/SwingHighLow_and_Fibonacci.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/52000-swing-high-low-and-fibonacci-retracement-indicator",
+  "saved_files": [
+    "SwingHighLow_and_Fibonacci.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "48071",
+  "title": "Candle Fitness",
+  "short_description": "Candlestick Fitness concept is used in coding HFT Algos based on population optimization algorithms.",
+  "author": "Rajesh Kumar Nait",
+  "author_url": "https://www.mql5.com/en/users/rajeshnait",
+  "published": "2024-02-01T07:35Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/48071",
+  "files": [
+    "/en/code/download/48071/Candle_Fitness.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/48071-candle-fitness",
+  "saved_files": [
+    "Candle_Fitness.mq5"
+  ]
+}

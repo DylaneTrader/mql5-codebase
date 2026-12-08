@@ -1,0 +1,20 @@
+{
+  "id": "55622",
+  "title": "Portable Moving Average",
+  "short_description": "Calculate a moving average in one function call. Code that can easily be transported between different projects.",
+  "author": "Conor Mcnamara",
+  "author_url": "https://www.mql5.com/en/users/phade",
+  "published": "2025-02-03T14:35Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/55622",
+  "files": [
+    "/en/code/download/55622/Portable_Moving_Average.mq5",
+    "/en/code/download/55622/Portable_Moving_Average_bSeries_versione.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/55622-portable-moving-average",
+  "saved_files": [
+    "Portable_Moving_Average.mq5",
+    "Portable_Moving_Average_bSeries_versione.mq5"
+  ]
+}

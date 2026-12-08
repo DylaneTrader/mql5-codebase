@@ -1,0 +1,18 @@
+{
+  "id": "44136",
+  "title": "Equity and Balance as an indicator for MT5",
+  "short_description": "This is a very easy-to-use indicator that displays the changes in Equity and balance of the trading account as it dynamically moves. Particularly useful on the back tester and good for beginners to read this very easy MQL5 code.",
+  "author": null,
+  "author_url": null,
+  "published": "2023-04-29T06:15Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/44136",
+  "files": [
+    "/en/code/download/44136/Equity_and_Balance.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/44136-equity-and-balance-as-an-indicator-for-mt5",
+  "saved_files": [
+    "Equity_and_Balance.mq5"
+  ]
+}
