@@ -1,0 +1,18 @@
+{
+  "id": "40534",
+  "title": "TradePlotter",
+  "short_description": "Show trade history",
+  "author": "Agianto Simanullang",
+  "author_url": "https://www.mql5.com/en/users/agieos",
+  "published": "2022-09-05T06:10Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/40534",
+  "files": [
+    "/en/code/download/40534/TradePlotter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/40534-tradeplotter",
+  "saved_files": [
+    "TradePlotter.mq5"
+  ]
+}

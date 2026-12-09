@@ -1,0 +1,32 @@
+{
+  "id": "30105",
+  "title": "Identify potential entries",
+  "short_description": "I want to share with you this story. When I started trading, I learnt the scalping strategy in a volatile market. I really loved scalping especially when I see the price is moving fast. However, scalping for a long period of time is exhausting to me especially in a volatile market; volatile market requires fast analysis, actions and reactions; that is why I always reach a point that I loss concentration, focus and I start making those really stupid mistakes. That is why I created this indicator that helped me to automatically identify these potential entries (based on the formation of candlesticks) instead of doing all the work myself. I know there are plenty of Metatraders who also suffer from this and that is why I would like to share this indicator with you, hopefully it will be beneficial. Do not forget to send you comments as well as rate these scripts. Happy trading!",
+  "author": null,
+  "author_url": null,
+  "published": "2020-07-12T00:26Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30105",
+  "files": [
+    "/en/code/download/30105/IND_PotentialEntries.mq5",
+    "/en/code/download/30105/IND_PotentialEntriesWithAlerts.mq5",
+    "/en/code/download/30105/Candlestick.mqh",
+    "/en/code/download/30105/Define.mqh",
+    "/en/code/download/30105/Enum.mqh",
+    "/en/code/download/30105/functions.mqh",
+    "/en/code/download/30105/libcisnewbar.mqh",
+    "/en/code/download/30105/onnewbarcalculate.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/30105-identify-potential-entries",
+  "saved_files": [
+    "IND_PotentialEntries.mq5",
+    "IND_PotentialEntriesWithAlerts.mq5",
+    "Candlestick.mqh",
+    "Define.mqh",
+    "Enum.mqh",
+    "functions.mqh",
+    "libcisnewbar.mqh",
+    "onnewbarcalculate.mqh"
+  ]
+}

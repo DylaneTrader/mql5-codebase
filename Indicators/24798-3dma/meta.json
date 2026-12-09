@@ -1,0 +1,20 @@
+{
+  "id": "24798",
+  "title": "3DMa",
+  "short_description": "Buffer-free indicator implemented on iCanvas",
+  "author": "BeeXXI Corporation",
+  "author_url": "https://www.mql5.com/en/users/nikolay7ko",
+  "published": "2019-02-26T14:45Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24798",
+  "files": [
+    "/en/code/download/24798/3DMa.mq5",
+    "/en/code/download/24798/iCanvas.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24798-3dma",
+  "saved_files": [
+    "3DMa.mq5",
+    "iCanvas.mqh"
+  ]
+}

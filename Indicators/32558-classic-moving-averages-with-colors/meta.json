@@ -1,0 +1,18 @@
+{
+  "id": "32558",
+  "title": "Classic Moving Averages with colors",
+  "short_description": "The indicator displays a colored moving average.",
+  "author": "Mike Pascal Plavonil",
+  "author_url": "https://www.mql5.com/en/users/mike94",
+  "published": "2020-12-19T17:24Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32558",
+  "files": [
+    "/en/code/download/32558/ma_colored.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/32558-classic-moving-averages-with-colors",
+  "saved_files": [
+    "ma_colored.mq5"
+  ]
+}

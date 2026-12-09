@@ -1,0 +1,18 @@
+{
+  "id": "28143",
+  "title": "TrendFlex",
+  "short_description": "TrendFlex indicator based on February 2020 TASC article published by John Ehlers",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-03-03T14:21Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/28143",
+  "files": [
+    "/en/code/download/28143/TrendFlex.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/28143-trendflex",
+  "saved_files": [
+    "TrendFlex.mq5"
+  ]
+}

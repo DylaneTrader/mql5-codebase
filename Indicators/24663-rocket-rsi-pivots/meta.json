@@ -1,0 +1,18 @@
+{
+  "id": "24663",
+  "title": "Rocket RSI pivots",
+  "short_description": "Rocket RSI pivots",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-15T16:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24663",
+  "files": [
+    "/en/code/download/24663/Rocket_RSI_9pivotsh.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24663-rocket-rsi-pivots",
+  "saved_files": [
+    "Rocket_RSI_9pivotsh.mq5"
+  ]
+}

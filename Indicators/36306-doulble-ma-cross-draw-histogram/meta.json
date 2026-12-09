@@ -1,0 +1,18 @@
+{
+  "id": "36306",
+  "title": "Doulble MA Cross Draw Histogram",
+  "short_description": "Use the intersection of two moving average lines to draw a vertical line.Then You can simply read the current market pattern",
+  "author": "Hung Wen Lin",
+  "author_url": "https://www.mql5.com/en/users/carllin000",
+  "published": "2021-09-03T08:40Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36306",
+  "files": [
+    "/en/code/download/36306/Double_MA_Cross.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36306-doulble-ma-cross-draw-histogram",
+  "saved_files": [
+    "Double_MA_Cross.mq5"
+  ]
+}

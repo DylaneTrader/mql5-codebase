@@ -1,0 +1,19 @@
+{
+  "id": "24878",
+  "title": "Daily Percent Change",
+  "short_description": "This indicator uses the open price for the day, and computes the percent change for that day. Use on any chart TF up to and including D1.",
+  "author": "Robert Rice",
+  "author_url": "https://www.mql5.com/en/users/blueruby",
+  "published": "2019-03-04T14:01Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24878",
+  "files": [
+    "/en/code/download/24878/Daily_Percent_Change__1_0.png",
+    "/en/code/download/24878/Daily_Percent_Change_1_0.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24878-daily-percent-change",
+  "saved_files": [
+    "Daily_Percent_Change_1_0.mq5"
+  ]
+}

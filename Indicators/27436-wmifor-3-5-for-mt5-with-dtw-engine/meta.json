@@ -1,0 +1,26 @@
+{
+  "id": "27436",
+  "title": "WmiFor 3.5 for MT5 (with DTW engine)",
+  "short_description": "This indicator predicts future price movements by searching for similar candle patterns in the rate history.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-12-23T18:02Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27436",
+  "files": [
+    "/en/code/download/27436/ind4to5.mqh",
+    "/en/code/download/27436/MT4MarketInfo.mqh",
+    "/en/code/download/27436/MT4Mode.mqh",
+    "/en/code/download/27436/MT4Time.mqh",
+    "/en/code/download/27436/WmiFor35.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/27436-wmifor-3-5-for-mt5-with-dtw-engine",
+  "saved_files": [
+    "ind4to5.mqh",
+    "MT4MarketInfo.mqh",
+    "MT4Mode.mqh",
+    "MT4Time.mqh",
+    "WmiFor35.mq5"
+  ]
+}

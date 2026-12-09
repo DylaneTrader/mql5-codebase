@@ -1,0 +1,18 @@
+{
+  "id": "24825",
+  "title": "RSI of parabolic SAR",
+  "short_description": "RSI of parabolic SAR",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-27T17:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24825",
+  "files": [
+    "/en/code/download/24825/RSI_1sar3.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24825-rsi-of-parabolic-sar",
+  "saved_files": [
+    "RSI_1sar3.mq5"
+  ]
+}

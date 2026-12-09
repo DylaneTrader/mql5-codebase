@@ -1,0 +1,18 @@
+{
+  "id": "39446",
+  "title": "Half Trend New Alert",
+  "short_description": "Trend indicator. Added alerts (Sound, Alert, email, push)",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-22T06:04Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39446",
+  "files": [
+    "/en/code/download/39446/Half_Trend_New_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39446-half-trend-new-alert",
+  "saved_files": [
+    "Half_Trend_New_Alert.mq5"
+  ]
+}

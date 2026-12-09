@@ -1,0 +1,18 @@
+{
+  "id": "39209",
+  "title": "Simple bar spread indicator as reported by the OnCalculate data",
+  "short_description": "Very simple indicator to plot the values of the spread[] data as reported by the OnCalculate event handler.",
+  "author": null,
+  "author_url": null,
+  "published": "2022-05-01T14:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39209",
+  "files": [
+    "/en/code/download/39209/BarSpread.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39209-simple-bar-spread-indicator-as-reported-by-the-oncalculate-d",
+  "saved_files": [
+    "BarSpread.mq5"
+  ]
+}

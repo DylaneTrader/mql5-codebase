@@ -1,0 +1,18 @@
+{
+  "id": "35524",
+  "title": "ATR adaptive Laguerre RSI 2",
+  "short_description": "Optimized ATR adaptive Laguerre RSI",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-07-04T11:14Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35524",
+  "files": [
+    "/en/code/download/35524/ATR_adaptive_Laguerre_RSI_2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/35524-atr-adaptive-laguerre-rsi-2",
+  "saved_files": [
+    "ATR_adaptive_Laguerre_RSI_2.mq5"
+  ]
+}

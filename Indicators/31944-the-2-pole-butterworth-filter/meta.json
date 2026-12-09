@@ -1,0 +1,18 @@
+{
+  "id": "31944",
+  "title": "The 2 Pole Butterworth Filter",
+  "short_description": "Indicator \"The 2 Pole Butterworth Filter\". was created by John Ehlers (\"Cybernetic Analysis For Stocks And Futures\", p. 192)",
+  "author": null,
+  "author_url": null,
+  "published": "2020-11-13T13:37Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/31944",
+  "files": [
+    "/en/code/download/31944/Ehlers2PoleButterworthFilter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/31944-the-2-pole-butterworth-filter",
+  "saved_files": [
+    "Ehlers2PoleButterworthFilter.mq5"
+  ]
+}

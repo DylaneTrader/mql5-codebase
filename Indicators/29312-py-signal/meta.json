@@ -1,0 +1,18 @@
+{
+  "id": "29312",
+  "title": "PY_Signal",
+  "short_description": "Multi time frame signal",
+  "author": "Purnama Yasa",
+  "author_url": "https://www.mql5.com/en/users/purnamayasa",
+  "published": "2020-05-20T19:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29312",
+  "files": [
+    "/en/code/download/29312/PY_Signal.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/29312-py-signal",
+  "saved_files": [
+    "PY_Signal.mq5"
+  ]
+}

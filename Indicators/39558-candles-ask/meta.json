@@ -1,0 +1,18 @@
+{
+  "id": "39558",
+  "title": "Candles Ask",
+  "short_description": "The indicator displays the 'Ask' line -> a spread is added to the 'Close' price",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-30T19:51Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39558",
+  "files": [
+    "/en/code/download/39558/Candles_Ask.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39558-candles-ask",
+  "saved_files": [
+    "Candles_Ask.mq5"
+  ]
+}

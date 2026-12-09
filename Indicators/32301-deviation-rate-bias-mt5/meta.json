@@ -1,0 +1,18 @@
+{
+  "id": "32301",
+  "title": "Deviation Rate BIAS MT5",
+  "short_description": "Stock trading indicators. BIAS.",
+  "author": "Hung Wen Lin",
+  "author_url": "https://www.mql5.com/en/users/carllin000",
+  "published": "2020-12-04T05:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32301",
+  "files": [
+    "/en/code/download/32301/BIAS.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/32301-deviation-rate-bias-mt5",
+  "saved_files": [
+    "BIAS.mq5"
+  ]
+}

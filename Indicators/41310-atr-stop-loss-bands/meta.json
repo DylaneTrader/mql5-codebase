@@ -1,0 +1,18 @@
+{
+  "id": "41310",
+  "title": "ATR Stop Loss bands",
+  "short_description": "Money-managing stop loss baseline indicator for MT5.",
+  "author": "Serhad Yildirim",
+  "author_url": "https://www.mql5.com/en/users/mr_schmidt",
+  "published": "2022-11-07T00:48Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/41310",
+  "files": [
+    "/en/code/download/41310/stoploss_factor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/41310-atr-stop-loss-bands",
+  "saved_files": [
+    "stoploss_factor.mq5"
+  ]
+}

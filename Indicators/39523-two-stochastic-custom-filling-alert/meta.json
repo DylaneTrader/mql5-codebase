@@ -1,0 +1,18 @@
+{
+  "id": "39523",
+  "title": "Two Stochastic Custom Filling Alert",
+  "short_description": "Two 'Main' lines from two iStochastic (Stochastic Oscillator, STO) indicators with filled areas between the lines. Line crossing notifications (Sound, Alert, mail, push)",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-28T07:06Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39523",
+  "files": [
+    "/en/code/download/39523/Two_Stochastic_Custom_Filling_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39523-two-stochastic-custom-filling-alert",
+  "saved_files": [
+    "Two_Stochastic_Custom_Filling_Alert.mq5"
+  ]
+}

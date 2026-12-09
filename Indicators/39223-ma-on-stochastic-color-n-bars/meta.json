@@ -1,0 +1,18 @@
+{
+  "id": "39223",
+  "title": "MA On Stochastic Color N Bars",
+  "short_description": "Colored Stochastic smoothed with iMA (Moving Average, MA)",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-02T18:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39223",
+  "files": [
+    "/en/code/download/39223/MA_On_Stochastic_Color_N_Bars.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39223-ma-on-stochastic-color-n-bars",
+  "saved_files": [
+    "MA_On_Stochastic_Color_N_Bars.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "24683",
+  "title": "Kalman filter - generalized version",
+  "short_description": "Kalman filter - generalized version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-17T18:17Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24683",
+  "files": [
+    "/en/code/download/24683/Kalman_filter_7generalizedf.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24683-kalman-filter-generalized-version",
+  "saved_files": [
+    "Kalman_filter_7generalizedf.mq5"
+  ]
+}

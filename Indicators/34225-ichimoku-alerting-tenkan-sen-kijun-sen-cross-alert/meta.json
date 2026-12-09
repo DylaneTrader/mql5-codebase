@@ -1,0 +1,18 @@
+{
+  "id": "34225",
+  "title": "Ichimoku Alerting , Tenkan-sen Kijun-sen Cross Alert",
+  "short_description": "Ichimoku is one of the excellent indicator which can work lonely or with other indicators. With Alerting indicator which send notification to your cell phone whenever Tenkan-sen Cross Kijun-sen you can have an opportunity to enter or exit market at right time .",
+  "author": "Saket Kashani Mohammad",
+  "author_url": "https://www.mql5.com/en/users/msaket",
+  "published": "2021-04-02T12:05Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34225",
+  "files": [
+    "/en/code/download/34225/IchimokuAlert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34225-ichimoku-alerting-tenkan-sen-kijun-sen-cross-alert",
+  "saved_files": [
+    "IchimokuAlert.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "39022",
+  "title": "ADXm (experiment)",
+  "short_description": "ADXm (experiment)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2022-04-17T10:55Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39022",
+  "files": [
+    "/en/code/download/39022/ADXm_dexperimentr.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39022-adxm-experiment",
+  "saved_files": [
+    "ADXm_dexperimentr.mq5"
+  ]
+}

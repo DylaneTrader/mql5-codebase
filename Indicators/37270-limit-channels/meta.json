@@ -1,0 +1,18 @@
+{
+  "id": "37270",
+  "title": "Limit channels",
+  "short_description": "ATR based limit channels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-11-24T16:13Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37270",
+  "files": [
+    "/en/code/download/37270/Limit_channels.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37270-limit-channels",
+  "saved_files": [
+    "Limit_channels.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "34283",
+  "title": "SubScaler",
+  "short_description": "This is a helper indicator which allows you to adjust vertical scale of a subwindow manually, which is useful for zooming in and zooming out graphs of your favourite indicator placed in the same subwindow.",
+  "author": "Stanislav Korotky",
+  "author_url": "https://www.mql5.com/en/users/marketeer",
+  "published": "2021-04-06T23:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34283",
+  "files": [
+    "/en/code/download/34283/SubScaler.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34283-subscaler",
+  "saved_files": [
+    "SubScaler.mq5"
+  ]
+}

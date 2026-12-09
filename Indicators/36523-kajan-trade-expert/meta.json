@@ -1,0 +1,18 @@
+{
+  "id": "36523",
+  "title": "Kajan trade expert",
+  "short_description": "You can identify buy trend and sell trend with this indicator",
+  "author": "kajan1",
+  "author_url": "https://www.mql5.com/en/users/kajan1",
+  "published": "2021-09-21T10:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36523",
+  "files": [
+    "/en/code/download/36523/kajan_trade_expert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36523-kajan-trade-expert",
+  "saved_files": [
+    "kajan_trade_expert.mq5"
+  ]
+}

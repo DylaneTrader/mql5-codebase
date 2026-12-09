@@ -1,0 +1,18 @@
+{
+  "id": "29488",
+  "title": "EMA on RSI",
+  "short_description": "Calculates a Exponential Moving Average based on RSI Data, instead of the regular Pricing data. Simple and and to the point.",
+  "author": null,
+  "author_url": null,
+  "published": "2020-06-02T14:51Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29488",
+  "files": [
+    "/en/code/download/29488/EMA_on_RSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/29488-ema-on-rsi",
+  "saved_files": [
+    "EMA_on_RSI.mq5"
+  ]
+}

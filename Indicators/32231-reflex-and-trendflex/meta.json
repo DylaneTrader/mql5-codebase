@@ -1,0 +1,18 @@
+{
+  "id": "32231",
+  "title": "Reflex and Trendflex",
+  "short_description": "Reflex and Trendflex was created by John Ehlers (\"Stocks & Commodities Feb. 2020 (6-8)\").",
+  "author": null,
+  "author_url": null,
+  "published": "2020-11-30T15:25Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32231",
+  "files": [
+    "/en/code/download/32231/ExlersTrendReflex.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/32231-reflex-and-trendflex",
+  "saved_files": [
+    "ExlersTrendReflex.mq5"
+  ]
+}

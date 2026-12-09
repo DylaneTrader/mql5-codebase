@@ -1,0 +1,18 @@
+{
+  "id": "24690",
+  "title": "Kalman filter - with candles or bars",
+  "short_description": "Kalman filter - with candles or bars, multi time frame version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-17T21:23Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24690",
+  "files": [
+    "/en/code/download/24690/Kalman_filter_bcandlesq0mtfk.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24690-kalman-filter-with-candles-or-bars",
+  "saved_files": [
+    "Kalman_filter_bcandlesq0mtfk.mq5"
+  ]
+}

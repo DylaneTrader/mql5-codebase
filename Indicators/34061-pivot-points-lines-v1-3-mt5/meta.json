@@ -1,0 +1,18 @@
+{
+  "id": "34061",
+  "title": "Pivot_Points_Lines_v1.3 MT5",
+  "short_description": "Draws Pivot Points formulas",
+  "author": "NickBixy",
+  "author_url": "https://www.mql5.com/en/users/nickbixy",
+  "published": "2021-03-22T18:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34061",
+  "files": [
+    "/en/code/download/34061/Pivot_Points_Lines_v1_3.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34061-pivot-points-lines-v1-3-mt5",
+  "saved_files": [
+    "Pivot_Points_Lines_v1_3.mq5"
+  ]
+}

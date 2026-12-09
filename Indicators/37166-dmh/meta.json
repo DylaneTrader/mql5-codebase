@@ -1,0 +1,18 @@
+{
+  "id": "37166",
+  "title": "DMH",
+  "short_description": "Directional Movement using Hann windowing",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-11-17T11:06Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37166",
+  "files": [
+    "/en/code/download/37166/DMH.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37166-dmh",
+  "saved_files": [
+    "DMH.mq5"
+  ]
+}

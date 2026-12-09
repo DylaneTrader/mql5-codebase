@@ -1,0 +1,18 @@
+{
+  "id": "24754",
+  "title": "Normalized MACD - of averages",
+  "short_description": "Normalized MACD of averages",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-21T14:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24754",
+  "files": [
+    "/en/code/download/24754/Normalized_MACD_2of_averagesp.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24754-normalized-macd-of-averages",
+  "saved_files": [
+    "Normalized_MACD_2of_averagesp.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "36999",
+  "title": "MyRsi with NET",
+  "short_description": "MyRsi with Noise Elimination Technology - by John Ehlers",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-11-02T17:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36999",
+  "files": [
+    "/en/code/download/36999/MyRsi_with_NET.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36999-myrsi-with-net",
+  "saved_files": [
+    "MyRsi_with_NET.mq5"
+  ]
+}

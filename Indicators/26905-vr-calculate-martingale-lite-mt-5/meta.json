@@ -1,0 +1,18 @@
+{
+  "id": "26905",
+  "title": "VR Calculate Martingale Lite MT 5",
+  "short_description": "Indicator calculate the average price",
+  "author": "Vladimir Pastushak",
+  "author_url": "https://www.mql5.com/en/users/voldemar",
+  "published": "2019-10-16T15:23Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26905",
+  "files": [
+    "/en/code/download/26905/VR_Calculate_Martingale_Lite.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/26905-vr-calculate-martingale-lite-mt-5",
+  "saved_files": [
+    "VR_Calculate_Martingale_Lite.mq5"
+  ]
+}

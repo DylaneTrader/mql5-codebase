@@ -1,0 +1,18 @@
+{
+  "id": "25384",
+  "title": "BB stops 2 - MACD",
+  "short_description": "BB stops of MACD with multiple stops",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-04-28T21:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25384",
+  "files": [
+    "/en/code/download/25384/BB_stops_2_-_MACD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/25384-bb-stops-2-macd",
+  "saved_files": [
+    "BB_stops_2_-_MACD.mq5"
+  ]
+}

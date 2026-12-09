@@ -1,0 +1,18 @@
+{
+  "id": "36465",
+  "title": "MACD Candles Alert",
+  "short_description": "MACD zero line cross color candles with alerts for Metatrader 5",
+  "author": "Andrew Ingosi Likare",
+  "author_url": "https://www.mql5.com/en/users/likare",
+  "published": "2021-09-18T19:50Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36465",
+  "files": [
+    "/en/code/download/36465/MACD_Candles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36465-macd-candles-alert",
+  "saved_files": [
+    "MACD_Candles.mq5"
+  ]
+}

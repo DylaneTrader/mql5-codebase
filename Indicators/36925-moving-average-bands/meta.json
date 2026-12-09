@@ -1,0 +1,18 @@
+{
+  "id": "36925",
+  "title": "Moving Average Bands",
+  "short_description": "Moving Average Bands",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-10-25T18:01Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36925",
+  "files": [
+    "/en/code/download/36925/Moving_Average_Bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36925-moving-average-bands",
+  "saved_files": [
+    "Moving_Average_Bands.mq5"
+  ]
+}

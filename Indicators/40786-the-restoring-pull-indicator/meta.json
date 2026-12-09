@@ -1,0 +1,18 @@
+{
+  "id": "40786",
+  "title": "The Restoring Pull Indicator",
+  "short_description": "The Restoring Pull Indicator was created by John Ehlers (Stocks & Commodities V.11:10 (395-400))",
+  "author": null,
+  "author_url": null,
+  "published": "2022-09-22T11:05Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/40786",
+  "files": [
+    "/en/code/download/40786/EhlersRestoringPullIndicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/40786-the-restoring-pull-indicator",
+  "saved_files": [
+    "EhlersRestoringPullIndicator.mq5"
+  ]
+}

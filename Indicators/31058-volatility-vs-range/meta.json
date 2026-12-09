@@ -1,0 +1,18 @@
+{
+  "id": "31058",
+  "title": "Volatility vs Range",
+  "short_description": "This indicator shows the amount of price movement within a certain time, compared to the actual price movement range. Good to detect consolidation areas, as well as new trends being formed",
+  "author": null,
+  "author_url": null,
+  "published": "2020-09-16T08:19Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/31058",
+  "files": [
+    "/en/code/download/31058/Volatility_x_Range.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/31058-volatility-vs-range",
+  "saved_files": [
+    "Volatility_x_Range.mq5"
+  ]
+}

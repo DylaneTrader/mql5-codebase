@@ -1,0 +1,18 @@
+{
+  "id": "28577",
+  "title": "Non Lag Relative Strength Index for MT5",
+  "short_description": "Non Lag Relative Strength Index for MT5 Eliminates unnecessary preliminary calculations on the built-in RSI.",
+  "author": null,
+  "author_url": null,
+  "published": "2020-04-04T10:14Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/28577",
+  "files": [
+    "/en/code/download/28577/NonLagRSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/28577-non-lag-relative-strength-index-for-mt5",
+  "saved_files": [
+    "NonLagRSI.mq5"
+  ]
+}

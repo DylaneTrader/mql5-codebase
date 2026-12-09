@@ -1,0 +1,18 @@
+{
+  "id": "32204",
+  "title": "PivotPointsLines _v1.1",
+  "short_description": "Draws Pivot Points Level Lines for formula's Floor,Fibonacci,Camarilla,Woodie",
+  "author": "NickBixy",
+  "author_url": "https://www.mql5.com/en/users/nickbixy",
+  "published": "2020-11-29T00:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32204",
+  "files": [
+    "/en/code/download/32204/PivotPointsLines_v1_1.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/32204-pivotpointslines-v1-1",
+  "saved_files": [
+    "PivotPointsLines_v1_1.mq5"
+  ]
+}

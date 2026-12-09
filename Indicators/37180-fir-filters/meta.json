@@ -1,0 +1,18 @@
+{
+  "id": "37180",
+  "title": "Fir filters",
+  "short_description": "Fir filters",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-11-18T18:19Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37180",
+  "files": [
+    "/en/code/download/37180/Fir_filters.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37180-fir-filters",
+  "saved_files": [
+    "Fir_filters.mq5"
+  ]
+}

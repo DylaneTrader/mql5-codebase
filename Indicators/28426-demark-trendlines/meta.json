@@ -1,0 +1,19 @@
+{
+  "id": "28426",
+  "title": "Demark Trendlines",
+  "short_description": "Demark Trendlines from Demark Lines for Mt5",
+  "author": null,
+  "author_url": null,
+  "published": "2020-03-28T00:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/28426",
+  "files": [
+    "/en/code/download/28426/DeMark_Trend_Lines.mq5",
+    "/en/code/download/28426/Demark_Trendline.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/28426-demark-trendlines",
+  "saved_files": [
+    "DeMark_Trend_Lines.mq5"
+  ]
+}

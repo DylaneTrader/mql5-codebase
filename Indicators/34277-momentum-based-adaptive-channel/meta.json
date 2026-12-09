@@ -1,0 +1,18 @@
+{
+  "id": "34277",
+  "title": "Momentum-based Adaptive Channel",
+  "short_description": "The Momentum-based Adaptive Channel is a version of the adaptive channel based on the Euclidean distance. It is designed to adapt according to the dynamic market as needed.",
+  "author": "Yoshihiro Nakata",
+  "author_url": "https://www.mql5.com/en/users/yossy_nkt",
+  "published": "2021-06-28T14:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34277",
+  "files": [
+    "/en/code/download/34277/mba_channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34277-momentum-based-adaptive-channel",
+  "saved_files": [
+    "mba_channel.mq5"
+  ]
+}

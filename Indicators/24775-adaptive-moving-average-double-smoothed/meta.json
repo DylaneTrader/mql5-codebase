@@ -1,0 +1,18 @@
+{
+  "id": "24775",
+  "title": "Adaptive moving average - double smoothed",
+  "short_description": "Adaptive moving average - double smoothed",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-23T15:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24775",
+  "files": [
+    "/en/code/download/24775/AMA_0dst.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24775-adaptive-moving-average-double-smoothed",
+  "saved_files": [
+    "AMA_0dst.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "25195",
+  "title": "Pan PrizMA Sin leverage 72",
+  "short_description": "Builds a sliding line with a polynomial of 4 degrees. Extrapolates as a section of a given function with a sinusoid and its axial one. One value is taken from the constructed lines on each bar and a line of extrapolated values is plotted, which does not redraw.",
+  "author": "Aleksey Panfilov",
+  "author_url": "https://www.mql5.com/en/users/filpan",
+  "published": "2019-04-06T06:32Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25195",
+  "files": [
+    "/en/code/download/25195/PanPrizMA_Sin_leverage_72.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/25195-pan-prizma-sin-leverage-72",
+  "saved_files": [
+    "PanPrizMA_Sin_leverage_72.mq5"
+  ]
+}

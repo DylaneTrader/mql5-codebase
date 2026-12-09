@@ -1,0 +1,18 @@
+{
+  "id": "38963",
+  "title": "CHO Smoothed Arrow",
+  "short_description": "Signals (Arrow objects) of iCHO indicator (Chaikin Oscillator, CHO) and smoothed iCHO intersections",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-04-11T16:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/38963",
+  "files": [
+    "/en/code/download/38963/CHO_Smoothed_Arrow.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/38963-cho-smoothed-arrow",
+  "saved_files": [
+    "CHO_Smoothed_Arrow.mq5"
+  ]
+}

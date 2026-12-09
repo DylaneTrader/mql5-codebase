@@ -1,0 +1,18 @@
+{
+  "id": "24662",
+  "title": "SSM RSI pivots",
+  "short_description": "Ssm RSI pivots",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-15T16:06Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24662",
+  "files": [
+    "/en/code/download/24662/Ssm_RSI_wpivotsg.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24662-ssm-rsi-pivots",
+  "saved_files": [
+    "Ssm_RSI_wpivotsg.mq5"
+  ]
+}

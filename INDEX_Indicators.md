@@ -1,7 +1,8 @@
-# Indicators MT5 (973)
+# Indicators MT5 (1271)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
+| 2026-12-09 | [Candlestick Volume Profile Indicator](Indicators/80695-candlestick-volume-profile-indicator/README.md) | Johan Gerard W Martens | 1 |
 | 2026-12-08 | [Bitcoin Panic Candle Detector](Indicators/80740-bitcoin-panic-candle-detector/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
 | 2026-12-08 | [Demetra Expert Overlap Map - which of your EAs trade against each other](Indicators/80738-demetra-expert-overlap-map-which-of-your-eas-trade-against-e/README.md) | Francesca Draoli | 1 |
 | 2026-12-08 | [Session Boxes – Asia, London, New York with Auto GMT](Indicators/79295-session-boxes-asia-london-new-york-with-auto-gmt/README.md) | John John Gutierrez Vivas | 1 |
@@ -748,24 +749,24 @@
 | 2025-04-28 | [Custom MA Cross with RSI Indicator for MT5](Indicators/58636-custom-ma-cross-with-rsi-indicator-for-mt5/README.md) | Mduduzi Gift Ngcebo Langa | 1 |
 | 2025-04-25 | [CTJM Candle Timer](Indicators/58650-ctjm-candle-timer/README.md) | Jivarajah Tharamarajah | 1 |
 | 2025-04-22 | [Volume MA with candle color tracking](Indicators/58562-volume-ma-with-candle-color-tracking/README.md) |  | 1 |
-| 2025-04-17 | [Countdown 2.0](Indicators/57731-countdown-2-0/README.md) | Gustavo Franthesco Kerntopf | 1 |
-| 2025-04-17 | [MACD Divergence](Indicators/57644-macd-divergence/README.md) | Francisco Gomes Da Silva | 1 |
 | 2025-04-17 | [Spreads](Indicators/57620-spreads/README.md) | Roman Shiredchenko | 1 |
-| 2025-04-17 | [AveragePrice](Indicators/57320-averageprice/README.md) | Francisco Gomes Da Silva | 1 |
-| 2025-04-17 | [Better volume](Indicators/56678-better-volume/README.md) | Gustavo Franthesco Kerntopf | 1 |
+| 2025-04-17 | [MACD Divergence](Indicators/57644-macd-divergence/README.md) | Francisco Gomes Da Silva | 1 |
+| 2025-04-17 | [Countdown 2.0](Indicators/57731-countdown-2-0/README.md) | Gustavo Franthesco Kerntopf | 1 |
 | 2025-04-17 | [Volatility Stop](Indicators/49558-volatility-stop/README.md) | Artyom Trishkin | 1 |
-| 2025-04-17 | [SMI Ergodic Oscillator](Indicators/49404-smi-ergodic-oscillator/README.md) | Artyom Trishkin | 1 |
-| 2025-04-17 | [Net Volume](Indicators/49334-net-volume/README.md) | Artyom Trishkin | 1 |
-| 2025-04-17 | [Know Sure Thing](Indicators/49265-know-sure-thing/README.md) | Artyom Trishkin | 1 |
-| 2025-04-17 | [Correlation Coefficient](Indicators/49182-correlation-coefficient/README.md) | Artyom Trishkin | 1 |
+| 2025-04-17 | [Better volume](Indicators/56678-better-volume/README.md) | Gustavo Franthesco Kerntopf | 1 |
+| 2025-04-17 | [AveragePrice](Indicators/57320-averageprice/README.md) | Francisco Gomes Da Silva | 1 |
 | 2025-04-17 | [Chaikin Money Flow](Indicators/49029-chaikin-money-flow/README.md) | Artyom Trishkin | 1 |
+| 2025-04-17 | [Correlation Coefficient](Indicators/49182-correlation-coefficient/README.md) | Artyom Trishkin | 1 |
+| 2025-04-17 | [Know Sure Thing](Indicators/49265-know-sure-thing/README.md) | Artyom Trishkin | 1 |
+| 2025-04-17 | [Net Volume](Indicators/49334-net-volume/README.md) | Artyom Trishkin | 1 |
+| 2025-04-17 | [SMI Ergodic Oscillator](Indicators/49404-smi-ergodic-oscillator/README.md) | Artyom Trishkin | 1 |
 | 2025-04-14 | [ColorXMA_Ishimoku_StDev - indicator for MetaTrader 5](Indicators/58257-colorxma-ishimoku-stdev-indicator-for-metatrader-5/README.md) |  | 1 |
 | 2025-04-14 | [Volume Oscillator](Indicators/49459-volume-oscillator/README.md) | Artyom Trishkin | 1 |
 | 2025-04-14 | [EquiPeak Drawdown Tracker](Indicators/58231-equipeak-drawdown-tracker/README.md) | Enrique Enguix | 1 |
 | 2025-04-14 | [Kuskus Starlight](Indicators/54894-kuskus-starlight/README.md) | Marteo Gonzales Cosme | 1 |
 | 2025-04-10 | [Chande Kroll Stop](Indicators/49175-chande-kroll-stop/README.md) | Artyom Trishkin | 1 |
-| 2025-04-10 | [PriceChanges](Indicators/49132-pricechanges/README.md) | fxsaber | 6 |
 | 2025-04-10 | [Second Bars](Indicators/48962-second-bars/README.md) | Aleksandr Slavskii | 1 |
+| 2025-04-10 | [PriceChanges](Indicators/49132-pricechanges/README.md) | fxsaber | 6 |
 | 2025-04-07 | [Uniformity Factor Indicator](Indicators/57975-uniformity-factor-indicator/README.md) | Stanislav Korotky | 1 |
 | 2025-04-04 | [Angle and Speed](Indicators/49985-angle-and-speed/README.md) | Aleksandr Slavskii | 1 |
 | 2025-04-04 | [Pan PrizMA No leverage 72](Indicators/25229-pan-prizma-no-leverage-72/README.md) | Aleksey Panfilov | 1 |
@@ -796,8 +797,8 @@
 | 2025-02-01 | [Range Expansion Index (REI) MT5](Indicators/55502-range-expansion-index-rei-mt5/README.md) |  | 1 |
 | 2025-02-01 | [Rainbow Multiple Moving Average (RMMA) MT5](Indicators/55500-rainbow-multiple-moving-average-rmma-mt5/README.md) |  | 1 |
 | 2025-02-01 | [QQE Quantitative Qualitative Estimation MT5](Indicators/55498-qqe-quantitative-qualitative-estimation-mt5/README.md) |  | 1 |
-| 2025-02-01 | [Price Alert MT5](Indicators/55465-price-alert-mt5/README.md) |  | 1 |
 | 2025-02-01 | [Point and Figure](Indicators/55463-point-and-figure/README.md) |  | 1 |
+| 2025-02-01 | [Price Alert MT5](Indicators/55465-price-alert-mt5/README.md) |  | 1 |
 | 2025-01-31 | [Pinbar Detector MT4](Indicators/55460-pinbar-detector-mt4/README.md) |  | 1 |
 | 2025-01-31 | [Pinbar Detector MT5](Indicators/55461-pinbar-detector-mt5/README.md) |  | 1 |
 | 2025-01-31 | [Keltner Channel MT5](Indicators/55457-keltner-channel-mt5/README.md) |  | 1 |
@@ -851,8 +852,8 @@
 | 2024-09-15 | [CounterTrend Ema V1](Indicators/52138-countertrend-ema-v1/README.md) | Paul Conrad Carlson | 1 |
 | 2024-09-13 | [Rsi Ema Engulfing Bar V3](Indicators/52103-rsi-ema-engulfing-bar-v3/README.md) | Paul Conrad Carlson | 1 |
 | 2024-09-13 | [Rsi Engulfing Bar V2](Indicators/52102-rsi-engulfing-bar-v2/README.md) | Paul Conrad Carlson | 1 |
-| 2024-09-09 | [Swing High Low and Fibonacci Retracement Indicator](Indicators/52000-swing-high-low-and-fibonacci-retracement-indicator/README.md) | Minh Hieu Hoang | 1 |
 | 2024-09-09 | [Engulfing Indicator](Indicators/51974-engulfing-indicator/README.md) | Minh Hieu Hoang | 1 |
+| 2024-09-09 | [Swing High Low and Fibonacci Retracement Indicator](Indicators/52000-swing-high-low-and-fibonacci-retracement-indicator/README.md) | Minh Hieu Hoang | 1 |
 | 2024-09-09 | [Fair Value Gap (FVG) Indicator](Indicators/51977-fair-value-gap-fvg-indicator/README.md) | Minh Hieu Hoang | 1 |
 | 2024-08-23 | [HiLo](Indicators/51643-hilo/README.md) |  | 1 |
 | 2024-08-11 | [Custom Bid Ask lines](Indicators/51374-custom-bid-ask-lines/README.md) | Conor Mcnamara | 1 |
@@ -869,8 +870,8 @@
 | 2024-06-29 | [Bollinger Bands with pre outer band smoothing](Indicators/50541-bollinger-bands-with-pre-outer-band-smoothing/README.md) | Conor Mcnamara | 1 |
 | 2024-06-29 | [ATR classic therefore without iATR by William210](Indicators/50548-atr-classic-therefore-without-iatr-by-william210/README.md) | Gerard William G J B M Dinh Sy | 1 |
 | 2024-06-26 | [Linear Regression Line (apply to)](Indicators/50504-linear-regression-line-apply-to/README.md) | Mladen Rakic | 1 |
-| 2024-06-25 | [Linear Regression Line](Indicators/50496-linear-regression-line/README.md) | Mladen Rakic | 1 |
 | 2024-06-25 | [Linear Regression Slope](Indicators/50495-linear-regression-slope/README.md) | Mladen Rakic | 1 |
+| 2024-06-25 | [Linear Regression Line](Indicators/50496-linear-regression-line/README.md) | Mladen Rakic | 1 |
 | 2024-06-25 | [Linear Regression Value](Indicators/50492-linear-regression-value/README.md) | Mladen Rakic | 1 |
 | 2024-06-22 | [Tick RSI Adaptive](Indicators/50435-tick-rsi-adaptive/README.md) |  | 2 |
 | 2024-06-22 | [MovingAverages.mqh Part II](Indicators/50427-movingaverages-mqh-part-ii/README.md) | Gerard William G J B M Dinh Sy | 1 |
@@ -975,3 +976,300 @@
 | 2022-12-20 | [Volume Average percent spread mod](Indicators/41823-volume-average-percent-spread-mod/README.md) |  | 1 |
 | 2022-11-23 | [The Roofing Filter](Indicators/41494-the-roofing-filter/README.md) |  | 1 |
 | 2022-11-22 | [BSI Trend and Channel](Indicators/41461-bsi-trend-and-channel/README.md) | Livio Alves | 1 |
+| 2022-11-07 | [daily drawdown](Indicators/41316-daily-drawdown/README.md) |  | 1 |
+| 2022-11-07 | [HLC Trend confirmation indicator](Indicators/41312-hlc-trend-confirmation-indicator/README.md) | Serhad Yildirim | 1 |
+| 2022-11-07 | [ATR Stop Loss bands](Indicators/41310-atr-stop-loss-bands/README.md) | Serhad Yildirim | 1 |
+| 2022-11-05 | [Nadaraya Watson Envelope](Indicators/41292-nadaraya-watson-envelope/README.md) |  | 1 |
+| 2022-11-03 | [Chart Window MACD](Indicators/41270-chart-window-macd/README.md) | saeed mashhadi | 1 |
+| 2022-09-22 | [The Restoring Pull Indicator](Indicators/40786-the-restoring-pull-indicator/README.md) |  | 1 |
+| 2022-09-08 | [Price Horizontal Line Notifications](Indicators/40573-price-horizontal-line-notifications/README.md) | Agianto Simanullang | 1 |
+| 2022-09-05 | [TradePlotter](Indicators/40534-tradeplotter/README.md) | Agianto Simanullang | 1 |
+| 2022-08-15 | [All Pivot Points MT5](Indicators/40325-all-pivot-points-mt5/README.md) |  | 1 |
+| 2022-07-21 | [The Predictive Moving Average](Indicators/40064-the-predictive-moving-average/README.md) |  | 1 |
+| 2022-06-27 | [MACD Four Colors Arrow](Indicators/39821-macd-four-colors-arrow/README.md) | Vladimir Karputov | 1 |
+| 2022-06-25 | [Exponential Range Average & Deviation Offset](Indicators/39802-exponential-range-average-deviation-offset/README.md) |  | 1 |
+| 2022-06-25 | [Super trend - simple Alert](Indicators/39798-super-trend-simple-alert/README.md) | Vladimir Karputov | 1 |
+| 2022-06-24 | [Candles without shadows](Indicators/39790-candles-without-shadows/README.md) | Vladimir Karputov | 1 |
+| 2022-06-21 | [RSI adaptive EMA Alert](Indicators/39754-rsi-adaptive-ema-alert/README.md) | Vladimir Karputov | 1 |
+| 2022-06-20 | [SAR Color Alert](Indicators/39749-sar-color-alert/README.md) | Vladimir Karputov | 1 |
+| 2022-06-18 | [Three daily rectangles](Indicators/39727-three-daily-rectangles/README.md) | Vladimir Karputov | 1 |
+| 2022-06-16 | [MA AO Arrow](Indicators/39697-ma-ao-arrow/README.md) | Vladimir Karputov | 1 |
+| 2022-06-13 | [Three Candles Other TimeFrame](Indicators/39683-three-candles-other-timeframe/README.md) | Vladimir Karputov | 1 |
+| 2022-06-11 | [MA on RMI](Indicators/39667-ma-on-rmi/README.md) | Vladimir Karputov | 2 |
+| 2022-06-09 | [Two MA Color N Bars Square](Indicators/39652-two-ma-color-n-bars-square/README.md) | Vladimir Karputov | 1 |
+| 2022-06-09 | [Directional volatility & volume oscillator](Indicators/39648-directional-volatility-volume-oscillator/README.md) | Navdeep Singh | 1 |
+| 2022-06-07 | [Triangle Day](Indicators/39631-triangle-day/README.md) | Vladimir Karputov | 1 |
+| 2022-06-07 | [Chicken Knife](Indicators/39621-chicken-knife/README.md) | Marco Marconi | 1 |
+| 2022-06-06 | [MACD Stochastic Square](Indicators/39620-macd-stochastic-square/README.md) | Vladimir Karputov | 1 |
+| 2022-06-01 | [VIDYA N Bars Borders](Indicators/39574-vidya-n-bars-borders/README.md) | Vladimir Karputov | 1 |
+| 2022-05-30 | [Candles Ask](Indicators/39558-candles-ask/README.md) | Vladimir Karputov | 1 |
+| 2022-05-28 | [Two Stochastic Custom Filling Alert](Indicators/39523-two-stochastic-custom-filling-alert/README.md) | Vladimir Karputov | 1 |
+| 2022-05-25 | [RSI Dual Cloud](Indicators/39488-rsi-dual-cloud/README.md) | Vladimir Karputov | 1 |
+| 2022-05-24 | [Cumulative candle subwindow](Indicators/39472-cumulative-candle-subwindow/README.md) | Vladimir Karputov | 1 |
+| 2022-05-23 | [Channel N Bars](Indicators/39459-channel-n-bars/README.md) | Vladimir Karputov | 1 |
+| 2022-05-22 | [Half Trend New Alert](Indicators/39446-half-trend-new-alert/README.md) | Vladimir Karputov | 1 |
+| 2022-05-18 | [High Low Сluster](Indicators/39399-high-low-luster/README.md) | Vladimir Karputov | 1 |
+| 2022-05-16 | [MA or Price Histogram](Indicators/39372-ma-or-price-histogram/README.md) | Vladimir Karputov | 1 |
+| 2022-05-12 | [Equal garden Arrow](Indicators/39337-equal-garden-arrow/README.md) | Vladimir Karputov | 1 |
+| 2022-05-11 | [Constant Range Channel](Indicators/39311-constant-range-channel/README.md) |  | 1 |
+| 2022-05-07 | [Rectangle in interval](Indicators/39270-rectangle-in-interval/README.md) | Vladimir Karputov | 1 |
+| 2022-05-04 | [Fractals On OBV](Indicators/39243-fractals-on-obv/README.md) | Vladimir Karputov | 1 |
+| 2022-05-02 | [MA On Stochastic Color N Bars](Indicators/39223-ma-on-stochastic-color-n-bars/README.md) | Vladimir Karputov | 1 |
+| 2022-05-01 | [Simple bar spread indicator as reported by the OnCalculate data](Indicators/39209-simple-bar-spread-indicator-as-reported-by-the-oncalculate-d/README.md) |  | 1 |
+| 2022-05-01 | [Percentage of CLose and iMA prices](Indicators/39203-percentage-of-close-and-ima-prices/README.md) | Vladimir Karputov | 1 |
+| 2022-04-29 | [Crossover on the current bar](Indicators/39189-crossover-on-the-current-bar/README.md) | Vladimir Karputov | 1 |
+| 2022-04-26 | [MA on Momentum](Indicators/39142-ma-on-momentum/README.md) | Vladimir Karputov | 1 |
+| 2022-04-25 | [MA on DeMarker Arrow](Indicators/39134-ma-on-demarker-arrow/README.md) | Vladimir Karputov | 1 |
+| 2022-04-24 | [SmoothStep (generalized)](Indicators/39119-smoothstep-generalized/README.md) | Mladen Rakic | 1 |
+| 2022-04-24 | [SmoothStep](Indicators/39118-smoothstep/README.md) | Mladen Rakic | 1 |
+| 2022-04-24 | [Custom Fractals](Indicators/39117-custom-fractals/README.md) |  | 1 |
+| 2022-04-24 | [Trading Volume Line](Indicators/39107-trading-volume-line/README.md) | Vladimir Karputov | 1 |
+| 2022-04-21 | [Trend Two Lines](Indicators/39075-trend-two-lines/README.md) | Vladimir Karputov | 1 |
+| 2022-04-19 | [Engulfing Pattern Plus One](Indicators/39036-engulfing-pattern-plus-one/README.md) | Vladimir Karputov | 1 |
+| 2022-04-18 | [CHO Smoothed Arrow 2](Indicators/39032-cho-smoothed-arrow-2/README.md) | Vladimir Karputov | 1 |
+| 2022-04-17 | [ADXm (experiment)](Indicators/39022-adxm-experiment/README.md) | Mladen Rakic | 1 |
+| 2022-04-14 | [CCI Color](Indicators/39003-cci-color/README.md) | Vladimir Karputov | 1 |
+| 2022-04-12 | [Two iMA Formula](Indicators/38978-two-ima-formula/README.md) | Vladimir Karputov | 1 |
+| 2022-04-11 | [CHO Smoothed Arrow](Indicators/38963-cho-smoothed-arrow/README.md) | Vladimir Karputov | 1 |
+| 2022-04-10 | [Extending the Rectangle](Indicators/38944-extending-the-rectangle/README.md) | Vladimir Karputov | 1 |
+| 2022-04-08 | [MA plus](Indicators/38916-ma-plus/README.md) | Alexandr Sokolov | 1 |
+| 2022-04-07 | [Bollinger and Envelope candle extremes](Indicators/38905-bollinger-and-envelope-candle-extremes/README.md) | Paul Conrad Carlson | 1 |
+| 2022-04-06 | [RSI_MAonRSI_Dual](Indicators/38890-rsi-maonrsi-dual/README.md) | Vladimir Karputov | 1 |
+| 2022-04-04 | [SAR Color Filling Right zone](Indicators/38881-sar-color-filling-right-zone/README.md) | Vladimir Karputov | 1 |
+| 2022-04-01 | [Daily Change Text Alert](Indicators/38838-daily-change-text-alert/README.md) | Vladimir Karputov | 1 |
+| 2022-03-31 | [MACD AO Colors](Indicators/38819-macd-ao-colors/README.md) | Vladimir Karputov | 1 |
+| 2022-03-29 | [RSI_MAonRSI_Filling](Indicators/38791-rsi-maonrsi-filling/README.md) | Vladimir Karputov | 1 |
+| 2022-03-28 | [Alert Crossing Three MAs](Indicators/38783-alert-crossing-three-mas/README.md) | Vladimir Karputov | 1 |
+| 2022-03-25 | [Percentage of price movement per candle - Simple and Crucial](Indicators/38715-percentage-of-price-movement-per-candle-simple-and-crucial/README.md) |  | 1 |
+| 2022-03-20 | [Currency Strength Meter MT5](Indicators/38650-currency-strength-meter-mt5/README.md) | Andrew Ingosi Likare | 1 |
+| 2022-03-20 | [Trend Rider Alert](Indicators/38648-trend-rider-alert/README.md) | Andrew Ingosi Likare | 1 |
+| 2022-03-20 | [Trend Direction And Force Index Alert](Indicators/38643-trend-direction-and-force-index-alert/README.md) |  | 1 |
+| 2022-03-18 | [AO Rsi](Indicators/38617-ao-rsi/README.md) | traderonemax | 1 |
+| 2022-03-17 | [Rsi alert plus](Indicators/38613-rsi-alert-plus/README.md) | traderonemax | 1 |
+| 2022-03-16 | [The Leading Indicator](Indicators/38594-the-leading-indicator/README.md) |  | 1 |
+| 2022-03-16 | [Recursive Moving Average](Indicators/38582-recursive-moving-average/README.md) | Carlos Albert Barbero Marcos | 1 |
+| 2022-02-28 | [VPS Monitor - Metatrader 5](Indicators/38394-vps-monitor-metatrader-5/README.md) | Stefanus Wardoyo | 1 |
+| 2022-02-20 | [Toggleable Moving Average](Indicators/38284-toggleable-moving-average/README.md) |  | 1 |
+| 2022-02-19 | [Simple Average Volumes](Indicators/37237-simple-average-volumes/README.md) |  | 1 |
+| 2022-02-15 | [Price Line 2](Indicators/38230-price-line-2/README.md) | Dark Ryd3r | 1 |
+| 2022-02-13 | [SMA(no loop)](Indicators/38211-sma-no-loop/README.md) | Navdeep Singh | 1 |
+| 2022-01-29 | [High Low Lines](Indicators/38010-high-low-lines/README.md) | Dark Ryd3r | 1 |
+| 2022-01-28 | [Support Resistance Line Alert](Indicators/38000-support-resistance-line-alert/README.md) | Dark Ryd3r | 1 |
+| 2022-01-23 | [The Laguerre Filter Indicator](Indicators/37939-the-laguerre-filter-indicator/README.md) |  | 1 |
+| 2022-01-20 | [Level Indicator](Indicators/37907-level-indicator/README.md) | Mihail Matkovskij | 1 |
+| 2022-01-19 | [Hotkeys_CycleTimeFrames_v1.0](Indicators/37899-hotkeys-cycletimeframes-v1-0/README.md) | NickBixy | 1 |
+| 2022-01-14 | [Elegant oscillator](Indicators/37829-elegant-oscillator/README.md) | Mladen Rakic | 1 |
+| 2021-12-31 | [Didi Index (Cleaned/Reversed)](Indicators/37703-didi-index-cleaned-reversed/README.md) |  | 1 |
+| 2021-12-29 | [Deviation Ratio](Indicators/37687-deviation-ratio/README.md) |  | 1 |
+| 2021-12-28 | [On chart stochastic (like)](Indicators/37680-on-chart-stochastic-like/README.md) | Mladen Rakic | 1 |
+| 2021-12-21 | [Sma with NET](Indicators/37605-sma-with-net/README.md) | Mladen Rakic | 1 |
+| 2021-12-19 | [ZigZag NK Sound Alerts on Bar Change](Indicators/37566-zigzag-nk-sound-alerts-on-bar-change/README.md) |  | 1 |
+| 2021-12-16 | [Hotkeys_CycleMarketWatchSymbols_v1.0](Indicators/37526-hotkeys-cyclemarketwatchsymbols-v1-0/README.md) | NickBixy | 1 |
+| 2021-12-16 | [Hotkeys_TimeFrames_v1.0](Indicators/37524-hotkeys-timeframes-v1-0/README.md) | NickBixy | 1 |
+| 2021-12-15 | [Rsi with Hann windowing](Indicators/37503-rsi-with-hann-windowing/README.md) | Mladen Rakic | 1 |
+| 2021-12-13 | [ZigZag Color for Line Chart](Indicators/37477-zigzag-color-for-line-chart/README.md) |  | 1 |
+| 2021-12-09 | [Momentum deviation bands](Indicators/37435-momentum-deviation-bands/README.md) | Mladen Rakic | 1 |
+| 2021-12-09 | [Momentum deviation](Indicators/37434-momentum-deviation/README.md) | Mladen Rakic | 1 |
+| 2021-12-08 | [Bobokus Fibonacci](Indicators/37424-bobokus-fibonacci/README.md) | Dark Ryd3r | 1 |
+| 2021-12-07 | [Consolidation Detector](Indicators/37415-consolidation-detector/README.md) |  | 1 |
+| 2021-12-02 | [Price period SMA](Indicators/37360-price-period-sma/README.md) | Lilita Bogachkova | 1 |
+| 2021-12-01 | [Convert iExposure.mq4 From MetaQuotes](Indicators/37341-convert-iexposure-mq4-from-metaquotes/README.md) |  | 1 |
+| 2021-11-30 | [Pair Or Symbol And Time Frame With Watermark](Indicators/37330-pair-or-symbol-and-time-frame-with-watermark/README.md) |  | 1 |
+| 2021-11-29 | [Dynamic pivots - any time frame](Indicators/37318-dynamic-pivots-any-time-frame/README.md) | Mladen Rakic | 1 |
+| 2021-11-25 | [Limit channels - with states](Indicators/37281-limit-channels-with-states/README.md) | Mladen Rakic | 1 |
+| 2021-11-24 | [The Hurst Coefficient Indicator](Indicators/37273-the-hurst-coefficient-indicator/README.md) |  | 1 |
+| 2021-11-24 | [Limit channels](Indicators/37270-limit-channels/README.md) | Mladen Rakic | 1 |
+| 2021-11-23 | [OBV (extended)](Indicators/37249-obv-extended/README.md) | Mladen Rakic | 1 |
+| 2021-11-18 | [Hann filter](Indicators/37184-hann-filter/README.md) | Mladen Rakic | 1 |
+| 2021-11-18 | [Fir filters](Indicators/37180-fir-filters/README.md) | Mladen Rakic | 1 |
+| 2021-11-17 | [DMH](Indicators/37166-dmh/README.md) | Mladen Rakic | 1 |
+| 2021-11-11 | [CCI (mimic)](Indicators/37102-cci-mimic/README.md) | Mladen Rakic | 1 |
+| 2021-11-09 | [Position Size Calculator](Indicators/37075-position-size-calculator/README.md) | Eranga Thilina Dhanushka Gallage | 1 |
+| 2021-11-06 | [Rex (extended)](Indicators/37042-rex-extended/README.md) | Mladen Rakic | 1 |
+| 2021-11-02 | [MyRsi with NET](Indicators/36999-myrsi-with-net/README.md) | Mladen Rakic | 1 |
+| 2021-11-02 | [MyRsi](Indicators/36998-myrsi/README.md) | Mladen Rakic | 1 |
+| 2021-10-28 | [The Hilbert Oscillator Indicator](Indicators/36952-the-hilbert-oscillator-indicator/README.md) |  | 2 |
+| 2021-10-28 | [Moving Average Bands Width](Indicators/36962-moving-average-bands-width/README.md) | Mladen Rakic | 1 |
+| 2021-10-26 | [Moving Average Bands - extended](Indicators/36934-moving-average-bands-extended/README.md) | Mladen Rakic | 1 |
+| 2021-10-25 | [Moving Average Bands](Indicators/36925-moving-average-bands/README.md) | Mladen Rakic | 1 |
+| 2021-10-20 | [Nadaraya-Watson estimator](Indicators/36865-nadaraya-watson-estimator/README.md) | Mladen Rakic | 1 |
+| 2021-10-13 | [SpeeD Oscillator v2.3](Indicators/36758-speed-oscillator-v2-3/README.md) | Panteleimon Mar Andreadis | 1 |
+| 2021-09-25 | [Shved Supply and Demand - Multi Timeframe Version](Indicators/36571-shved-supply-and-demand-multi-timeframe-version/README.md) |  | 1 |
+| 2021-09-21 | [Kajan trade expert](Indicators/36523-kajan-trade-expert/README.md) | kajan1 | 1 |
+| 2021-09-18 | [MACD Candles Alert](Indicators/36465-macd-candles-alert/README.md) | Andrew Ingosi Likare | 1 |
+| 2021-09-16 | [The HighPass - LowPass Roofing Filter](Indicators/36469-the-highpass-lowpass-roofing-filter/README.md) |  | 1 |
+| 2021-09-03 | [Doulble MA Cross Draw Histogram](Indicators/36306-doulble-ma-cross-draw-histogram/README.md) | Hung Wen Lin | 1 |
+| 2021-09-03 | [Tri MA Cross Draw Histogram](Indicators/36305-tri-ma-cross-draw-histogram/README.md) | Hung Wen Lin | 1 |
+| 2021-08-29 | [IND - RiskPerTrade - MT5](Indicators/36241-ind-riskpertrade-mt5/README.md) |  | 4 |
+| 2021-08-27 | [Quartile Trend Channel](Indicators/36205-quartile-trend-channel/README.md) | Dark Ryd3r | 1 |
+| 2021-08-21 | [The Fisher Transform Indicator](Indicators/36133-the-fisher-transform-indicator/README.md) |  | 1 |
+| 2021-08-15 | [Price Line](Indicators/36052-price-line/README.md) | Dark Ryd3r | 1 |
+| 2021-07-28 | [The Fisher Stochastic Center Of Gravity](Indicators/35827-the-fisher-stochastic-center-of-gravity/README.md) |  | 1 |
+| 2021-07-08 | [Bar or Volume Colored Candlesticks](Indicators/35576-bar-or-volume-colored-candlesticks/README.md) | Mateus Matucuma Teixeira | 1 |
+| 2021-07-05 | [Cercós Chaos vs Movement](Indicators/35532-cercos-chaos-vs-movement/README.md) | Manuel Alejandro Cercos Perez | 1 |
+| 2021-07-04 | [ATR adaptive smoothed Laguerre RSI (no built in functions)](Indicators/35526-atr-adaptive-smoothed-laguerre-rsi-no-built-in-functions/README.md) | Mladen Rakic | 1 |
+| 2021-07-04 | [ATR adaptive smoothed Laguerre RSI 2 (extended)](Indicators/35527-atr-adaptive-smoothed-laguerre-rsi-2-extended/README.md) | Mladen Rakic | 1 |
+| 2021-07-04 | [ATR adaptive Laguerre RSI 2](Indicators/35524-atr-adaptive-laguerre-rsi-2/README.md) | Mladen Rakic | 1 |
+| 2021-06-30 | [The Enhanced Signal To Noise Ratio](Indicators/35472-the-enhanced-signal-to-noise-ratio/README.md) |  | 1 |
+| 2021-06-28 | [Momentum-based Adaptive Channel](Indicators/34277-momentum-based-adaptive-channel/README.md) | Yoshihiro Nakata | 1 |
+| 2021-06-24 | [Barebone Gradient Candles](Indicators/35362-barebone-gradient-candles/README.md) | Mateus Matucuma Teixeira | 1 |
+| 2021-06-20 | [Speed Oscillator](Indicators/35277-speed-oscillator/README.md) | Panteleimon Mar Andreadis | 1 |
+| 2021-06-18 | [Speed Indicator](Indicators/35255-speed-indicator/README.md) | Panteleimon Mar Andreadis | 1 |
+| 2021-06-17 | [Candle Closing Time Notify Alarm](Indicators/35224-candle-closing-time-notify-alarm/README.md) | Dark Ryd3r | 1 |
+| 2021-06-15 | [Symbol Percentage Change & Time](Indicators/35187-symbol-percentage-change-time/README.md) | Dark Ryd3r | 1 |
+| 2021-06-08 | [Custom Angle Trendline](Indicators/35115-custom-angle-trendline/README.md) | Dark Ryd3r | 1 |
+| 2021-06-02 | [Amplitude (Minimum Maximum) Indicator](Indicators/35029-amplitude-minimum-maximum-indicator/README.md) | Mateus Matucuma Teixeira | 1 |
+| 2021-05-28 | [Pips Volatility Alarm](Indicators/34953-pips-volatility-alarm/README.md) | DADALI ARWALY | 1 |
+| 2021-05-23 | [Dslu RSI of average](Indicators/34881-dslu-rsi-of-average/README.md) | Mladen Rakic | 1 |
+| 2021-05-23 | [Dsl RSI of average](Indicators/34879-dsl-rsi-of-average/README.md) | Mladen Rakic | 1 |
+| 2021-05-22 | [Dsl CCI of averages](Indicators/34869-dsl-cci-of-averages/README.md) | Mladen Rakic | 1 |
+| 2021-05-21 | [Dsl MACD 2](Indicators/34855-dsl-macd-2/README.md) | Mladen Rakic | 1 |
+| 2021-05-18 | [Solar Wind Indicator for MQ5](Indicators/34815-solar-wind-indicator-for-mq5/README.md) |  | 1 |
+| 2021-05-14 | [Simple label indicator that shows Amplitude, Spread and Clock (time)](Indicators/34777-simple-label-indicator-that-shows-amplitude-spread-and-clock/README.md) | Mateus Matucuma Teixeira | 1 |
+| 2021-05-14 | [IND - The Overall Percent Risk - MT5](Indicators/34768-ind-the-overall-percent-risk-mt5/README.md) |  | 1 |
+| 2021-05-10 | [The Decycler Oscillator](Indicators/34727-the-decycler-oscillator/README.md) |  | 1 |
+| 2021-05-10 | [multi-scale volatility](Indicators/34229-multi-scale-volatility/README.md) | Yoshihiro Nakata | 1 |
+| 2021-05-01 | [Ehlers Quotient Transform](Indicators/34612-ehlers-quotient-transform/README.md) | Mladen Rakic | 1 |
+| 2021-04-28 | [T3 floating levels (2)](Indicators/34583-t3-floating-levels-2/README.md) | Mladen Rakic | 1 |
+| 2021-04-23 | [Extended Heikin Ashi Indicator](Indicators/34505-extended-heikin-ashi-indicator/README.md) | Dominik Egert | 1 |
+| 2021-04-19 | [Intraday Range Analyzer](Indicators/22746-intraday-range-analyzer/README.md) | Vinicius Pereira De Oliveira | 1 |
+| 2021-04-06 | [SubScaler](Indicators/34283-subscaler/README.md) | Stanislav Korotky | 1 |
+| 2021-04-04 | [The Decycler II](Indicators/34256-the-decycler-ii/README.md) |  | 1 |
+| 2021-04-02 | [Ichimoku Alerting , Tenkan-sen Kijun-sen Cross Alert](Indicators/34225-ichimoku-alerting-tenkan-sen-kijun-sen-cross-alert/README.md) | Saket Kashani Mohammad | 1 |
+| 2021-03-22 | [Pivot_Points_Lines_v1.3 MT5](Indicators/34061-pivot-points-lines-v1-3-mt5/README.md) | NickBixy | 1 |
+| 2021-03-17 | [The Decycler](Indicators/33983-the-decycler/README.md) |  | 1 |
+| 2021-03-06 | [DR Caco Maia](Indicators/33842-dr-caco-maia/README.md) | Ronei Toporcov | 1 |
+| 2021-02-23 | [Stable Damiani Volatmeter](Indicators/33677-stable-damiani-volatmeter/README.md) |  | 1 |
+| 2021-02-17 | [INDICATOR Currency Strength Meter - MT5](Indicators/33584-indicator-currency-strength-meter-mt5/README.md) |  | 1 |
+| 2021-02-11 | [The Cyber Cycle](Indicators/33528-the-cyber-cycle/README.md) |  | 1 |
+| 2021-02-02 | [INDICATOR Breakout Strength Meter - MT5](Indicators/33364-indicator-breakout-strength-meter-mt5/README.md) |  | 1 |
+| 2021-01-18 | [NoiseEliminationTechnology](Indicators/33093-noiseeliminationtechnology/README.md) |  | 1 |
+| 2020-12-19 | [Classic Moving Averages with colors](Indicators/32558-classic-moving-averages-with-colors/README.md) | Mike Pascal Plavonil | 1 |
+| 2020-12-04 | [Deviation Rate BIAS MT5](Indicators/32301-deviation-rate-bias-mt5/README.md) | Hung Wen Lin | 1 |
+| 2020-12-03 | [AverageRangeLines_v1.6](Indicators/32286-averagerangelines-v1-6/README.md) | NickBixy | 1 |
+| 2020-11-30 | [Reflex and Trendflex](Indicators/32231-reflex-and-trendflex/README.md) |  | 1 |
+| 2020-11-30 | [Swing trading 3 EMA Crossover MQL5](Indicators/32228-swing-trading-3-ema-crossover-mql5/README.md) | Hassane Zibara | 1 |
+| 2020-11-29 | [PivotPointsLines _v1.1](Indicators/32204-pivotpointslines-v1-1/README.md) | NickBixy | 1 |
+| 2020-11-27 | [Stoch RSI MT5](Indicators/32185-stoch-rsi-mt5/README.md) | Hossein Nouri | 1 |
+| 2020-11-24 | [Doulble MA Cross Draw Histogram MT5](Indicators/32111-doulble-ma-cross-draw-histogram-mt5/README.md) | Hung Wen Lin | 1 |
+| 2020-11-21 | [Camarilla Points](Indicators/32073-camarilla-points/README.md) |  | 1 |
+| 2020-11-13 | [The 2 Pole Butterworth Filter](Indicators/31944-the-2-pole-butterworth-filter/README.md) |  | 1 |
+| 2020-11-10 | [Keltner channel](Indicators/31882-keltner-channel/README.md) |  | 1 |
+| 2020-11-08 | [SSL Channel Chart](Indicators/31833-ssl-channel-chart/README.md) | Manuel Alejandro Cercos Perez | 1 |
+| 2020-11-03 | [McGinley dynamic (official)](Indicators/31753-mcginley-dynamic-official/README.md) | Mladen Rakic | 1 |
+| 2020-10-31 | [Minimum / maximum support resistance zones](Indicators/31718-minimum-maximum-support-resistance-zones/README.md) | Mladen Rakic | 1 |
+| 2020-10-16 | [DayPivotPoint MT5](Indicators/31510-daypivotpoint-mt5/README.md) | Roberto Jacobs | 1 |
+| 2020-10-12 | [Gann high/low activator (oscillator)](Indicators/31440-gann-high-low-activator-oscillator/README.md) | Mladen Rakic | 1 |
+| 2020-10-12 | [Gann high/low activator (simple)](Indicators/31439-gann-high-low-activator-simple/README.md) | Mladen Rakic | 1 |
+| 2020-09-16 | [Volatility vs Range](Indicators/31058-volatility-vs-range/README.md) |  | 1 |
+| 2020-08-31 | [ATR Stop Loss](Indicators/30852-atr-stop-loss/README.md) | Sardion Maranatha | 1 |
+| 2020-08-30 | [ATR adaptive SMA](Indicators/30844-atr-adaptive-sma/README.md) | Mladen Rakic | 1 |
+| 2020-08-21 | [SimSim (Simple Simulator v1.0)](Indicators/27047-simsim-simple-simulator-v1-0/README.md) | Boris | 1 |
+| 2020-08-09 | [Price momentum oscillator](Indicators/30551-price-momentum-oscillator/README.md) | Mladen Rakic | 1 |
+| 2020-08-09 | [Correlation trend indicator](Indicators/30546-correlation-trend-indicator/README.md) | Mladen Rakic | 2 |
+| 2020-08-06 | [Account Watch - Control entries](Indicators/30495-account-watch-control-entries/README.md) |  | 5 |
+| 2020-07-26 | [Ocean theory - natural market slope](Indicators/30331-ocean-theory-natural-market-slope/README.md) | Mladen Rakic | 1 |
+| 2020-07-25 | [Identify potential Trends/Range (Pivot Points) + Entry points](Indicators/30322-identify-potential-trends-range-pivot-points-entry-points/README.md) |  | 7 |
+| 2020-07-25 | [Random walk index](Indicators/30320-random-walk-index/README.md) | Mladen Rakic | 1 |
+| 2020-07-21 | [Step chart](Indicators/30265-step-chart/README.md) | Mladen Rakic | 1 |
+| 2020-07-12 | [Identify potential entries](Indicators/30105-identify-potential-entries/README.md) |  | 8 |
+| 2020-06-22 | [Pan PrizMA CD Phase Sin leverage 72](Indicators/29819-pan-prizma-cd-phase-sin-leverage-72/README.md) | Aleksey Panfilov | 1 |
+| 2020-06-13 | [M1MA indicator](Indicators/29673-m1ma-indicator/README.md) | Stanislav Korotky | 2 |
+| 2020-06-12 | [Bar Time Count Down](Indicators/29647-bar-time-count-down/README.md) | Ziheng Zhuang | 1 |
+| 2020-06-10 | [WaveMTF MT5](Indicators/29614-wavemtf-mt5/README.md) | Roberto Jacobs | 1 |
+| 2020-06-03 | [Correlation market state](Indicators/29526-correlation-market-state/README.md) | Mladen Rakic | 1 |
+| 2020-06-03 | [Correlation phasor](Indicators/29525-correlation-phasor/README.md) | Mladen Rakic | 1 |
+| 2020-06-03 | [Correlation angle](Indicators/29524-correlation-angle/README.md) | Mladen Rakic | 1 |
+| 2020-06-02 | [EMA on RSI](Indicators/29488-ema-on-rsi/README.md) |  | 1 |
+| 2020-05-26 | [Shved Supply and Demand](Indicators/29395-shved-supply-and-demand/README.md) | Behzad Movaghar | 2 |
+| 2020-05-20 | [PY_Signal](Indicators/29312-py-signal/README.md) | Purnama Yasa | 1 |
+| 2020-05-13 | [PYHighLow](Indicators/29174-pyhighlow/README.md) | Purnama Yasa | 1 |
+| 2020-05-08 | [VR Sync Chart Lite MT 5](Indicators/29106-vr-sync-chart-lite-mt-5/README.md) | Vladimir Pastushak | 1 |
+| 2020-04-10 | [FiboPivotCandleBarMT5](Indicators/28689-fibopivotcandlebarmt5/README.md) | Roberto Jacobs | 1 |
+| 2020-04-04 | [Non Lag Relative Strength Index for MT5](Indicators/28577-non-lag-relative-strength-index-for-mt5/README.md) |  | 1 |
+| 2020-04-01 | [Volume Profile + Range v6.0 - indicator for MetaTrader 5 (Fixed iBarShift Issue)](Indicators/28523-volume-profile-range-v6-0-indicator-for-metatrader-5-fixed-i/README.md) |  | 2 |
+| 2020-03-28 | [RSI with BB](Indicators/28473-rsi-with-bb/README.md) | Fabio Cavalloni | 1 |
+| 2020-03-28 | [Demark Trendlines](Indicators/28426-demark-trendlines/README.md) |  | 1 |
+| 2020-03-22 | [Regression Channel with variable polynomial degree](Indicators/28375-regression-channel-with-variable-polynomial-degree/README.md) |  | 3 |
+| 2020-03-17 | [Stochastic MACD](Indicators/28305-stochastic-macd/README.md) | Mladen Rakic | 1 |
+| 2020-03-04 | [TrendFlex x 2](Indicators/28154-trendflex-x-2/README.md) | Mladen Rakic | 1 |
+| 2020-03-03 | [TrendFlex](Indicators/28143-trendflex/README.md) | Mladen Rakic | 1 |
+| 2020-03-03 | [Reflex](Indicators/28142-reflex/README.md) | Mladen Rakic | 1 |
+| 2020-02-26 | [Trade Statistics Report Real Time](Indicators/28074-trade-statistics-report-real-time/README.md) | jaffer wilson | 3 |
+| 2020-02-17 | [Smart Lines](Indicators/27963-smart-lines/README.md) | XYZ | 1 |
+| 2020-02-15 | [Currency Strength Index (CSI)](Indicators/27950-currency-strength-index-csi/README.md) | amrali | 2 |
+| 2020-02-15 | [Bermaui Bands LCS lite](Indicators/27948-bermaui-bands-lcs-lite/README.md) | Firmin Leutloff | 1 |
+| 2020-02-14 | [Forex_Spread_Meter](Indicators/27931-forex-spread-meter/README.md) | amrali | 2 |
+| 2020-01-30 | [Forex_Market_Hours_GMT_v4.0](Indicators/27771-forex-market-hours-gmt-v4-0/README.md) |  | 2 |
+| 2020-01-26 | [3D Moving Average](Indicators/27733-3d-moving-average/README.md) | BeeXXI Corporation | 2 |
+| 2020-01-18 | [3D Spiral Quotes](Indicators/27662-3d-spiral-quotes/README.md) | BeeXXI Corporation | 2 |
+| 2020-01-16 | [Pseudo-Indicator with Asynchronous Multi-Threaded Calculations Demo](Indicators/27644-pseudo-indicator-with-asynchronous-multi-threaded-calculatio/README.md) | Stanislav Korotky | 9 |
+| 2020-01-16 | [Price in polar coordinate system](Indicators/27641-price-in-polar-coordinate-system/README.md) | BeeXXI Corporation | 2 |
+| 2020-01-01 | [Perfect Trend Line 2](Indicators/27510-perfect-trend-line-2/README.md) | Mladen Rakic | 1 |
+| 2019-12-28 | [Normalized Price Indicator](Indicators/27484-normalized-price-indicator/README.md) | Farhad Kia | 1 |
+| 2019-12-26 | [iWPR+](Indicators/27458-iwpr/README.md) |  | 1 |
+| 2019-12-23 | [WmiFor 3.5 for MT5 (with DTW engine)](Indicators/27436-wmifor-3-5-for-mt5-with-dtw-engine/README.md) |  | 5 |
+| 2019-12-18 | [BPNN MQL Predictor Demo with library](Indicators/27396-bpnn-mql-predictor-demo-with-library/README.md) | Stanislav Korotky | 5 |
+| 2019-10-16 | [VR Calculate Martingale Lite MT 5](Indicators/26905-vr-calculate-martingale-lite-mt-5/README.md) | Vladimir Pastushak | 1 |
+| 2019-10-14 | [Multi Pair Pivot Point Scanner Alerts 2.8](Indicators/26881-multi-pair-pivot-point-scanner-alerts-2-8/README.md) | NickBixy | 1 |
+| 2019-09-28 | [Rma MACD](Indicators/26749-rma-macd/README.md) | Mladen Rakic | 1 |
+| 2019-09-11 | [Trading the trend](Indicators/26597-trading-the-trend/README.md) | Mladen Rakic | 1 |
+| 2019-09-03 | [Pip Chart](Indicators/26525-pip-chart/README.md) | Ernst Van Der Merwe | 1 |
+| 2019-08-30 | [Unity Pro](Indicators/26489-unity-pro/README.md) | Stanislav Korotky | 3 |
+| 2019-08-15 | [Adaptive deviation](Indicators/26384-adaptive-deviation/README.md) | Mladen Rakic | 1 |
+| 2019-08-11 | [SeriesIntegerInfo and Rates Bar Information Utility, displays how many bars there are in all timeframes for any user selected symbol, and shows the 'CopyRates' information availablity for any bar](Indicators/26330-seriesintegerinfo-and-rates-bar-information-utility-displays/README.md) | LukeB | 1 |
+| 2019-08-09 | [Bars and Rates Information Utility, displays how many bars there are in all timeframes for any user selected symbol, and shows the 'CopyRates' information availablity for any bar](Indicators/26316-bars-and-rates-information-utility-displays-how-many-bars-th/README.md) | LukeB | 1 |
+| 2019-07-30 | [dTrends](Indicators/26214-dtrends/README.md) | Roberto Jacobs | 1 |
+| 2019-07-28 | [Utility to view the statistics for a Single Bar of any time frame](Indicators/26195-utility-to-view-the-statistics-for-a-single-bar-of-any-time/README.md) | LukeB | 1 |
+| 2019-07-26 | [Basket Viewer-View Statistics on groups of Long and Short Pairs](Indicators/26118-basket-viewer-view-statistics-on-groups-of-long-and-short-pa/README.md) | LukeB | 1 |
+| 2019-07-24 | [BearsBullsPower](Indicators/26164-bearsbullspower/README.md) |  | 1 |
+| 2019-07-20 | [CamarillaFlatandClear](Indicators/26135-camarillaflatandclear/README.md) | Erdem Bozyel | 1 |
+| 2019-07-19 | [MAxCD](Indicators/26123-maxcd/README.md) | Roberto Jacobs | 1 |
+| 2019-07-17 | [Unity](Indicators/26112-unity/README.md) | Stanislav Korotky | 3 |
+| 2019-07-07 | [PriceSpeed](Indicators/26025-pricespeed/README.md) | Stanislav Korotky | 1 |
+| 2019-06-27 | [RSI candles - lite ressource](Indicators/25939-rsi-candles-lite-ressource/README.md) | Soewono Effendi | 1 |
+| 2019-06-23 | [Smoothed CCI](Indicators/25907-smoothed-cci/README.md) | Mladen Rakic | 1 |
+| 2019-05-30 | [Variance](Indicators/25687-variance/README.md) | Mladen Rakic | 1 |
+| 2019-05-02 | [Sell Relative Strengt Index](Indicators/25418-sell-relative-strengt-index/README.md) | Mladen Rakic | 1 |
+| 2019-05-01 | [ATR](Indicators/25402-atr/README.md) | Mladen Rakic | 1 |
+| 2019-04-28 | [BB stops 2 - MACD](Indicators/25384-bb-stops-2-macd/README.md) | Mladen Rakic | 1 |
+| 2019-04-23 | [XO](Indicators/25343-xo/README.md) | Mladen Rakic | 1 |
+| 2019-04-13 | [Hull moving average](Indicators/25257-hull-moving-average/README.md) | Mladen Rakic | 1 |
+| 2019-04-06 | [Pan PrizMA Sin leverage 72](Indicators/25195-pan-prizma-sin-leverage-72/README.md) | Aleksey Panfilov | 1 |
+| 2019-03-22 | [Exponential moving average](Indicators/25047-exponential-moving-average/README.md) | Mladen Rakic | 1 |
+| 2019-03-20 | [Linear Weighted Moving Average](Indicators/25026-linear-weighted-moving-average/README.md) | Mladen Rakic | 1 |
+| 2019-03-17 | [Simple moving average](Indicators/24984-simple-moving-average/README.md) | Mladen Rakic | 1 |
+| 2019-03-15 | [Vortex 2](Indicators/24964-vortex-2/README.md) | Mladen Rakic | 1 |
+| 2019-03-04 | [Daily Percent Change](Indicators/24878-daily-percent-change/README.md) | Robert Rice | 1 |
+| 2019-02-28 | [Average trend - multi time frame](Indicators/24843-average-trend-multi-time-frame/README.md) | Mladen Rakic | 1 |
+| 2019-02-28 | [Average trend](Indicators/24841-average-trend/README.md) | Mladen Rakic | 1 |
+| 2019-02-27 | [RSI of parabolic SAR](Indicators/24825-rsi-of-parabolic-sar/README.md) | Mladen Rakic | 1 |
+| 2019-02-27 | [RSI + CCI](Indicators/24820-rsi-cci/README.md) | Mladen Rakic | 1 |
+| 2019-02-27 | [Corrected AMA](Indicators/24819-corrected-ama/README.md) | Mladen Rakic | 1 |
+| 2019-02-26 | [Parabolic SAR of average](Indicators/24813-parabolic-sar-of-average/README.md) | Mladen Rakic | 1 |
+| 2019-02-26 | [3DMa](Indicators/24798-3dma/README.md) | BeeXXI Corporation | 2 |
+| 2019-02-24 | [Intra-day Keltner channel extended](Indicators/24790-intra-day-keltner-channel-extended/README.md) | Mladen Rakic | 1 |
+| 2019-02-24 | [Intra-day Keltner channel](Indicators/24789-intra-day-keltner-channel/README.md) | Mladen Rakic | 1 |
+| 2019-02-24 | [Intra-day ATR](Indicators/24788-intra-day-atr/README.md) | Mladen Rakic | 1 |
+| 2019-02-23 | [Adaptive moving average - double smoothed](Indicators/24775-adaptive-moving-average-double-smoothed/README.md) | Mladen Rakic | 1 |
+| 2019-02-21 | [Normalized MACD - of averages](Indicators/24754-normalized-macd-of-averages/README.md) | Mladen Rakic | 1 |
+| 2019-02-21 | [RSI Summed](Indicators/24751-rsi-summed/README.md) | Mladen Rakic | 1 |
+| 2019-02-20 | [Bollinger bands - squeeze](Indicators/24735-bollinger-bands-squeeze/README.md) | Mladen Rakic | 1 |
+| 2019-02-20 | [Squeeze - on chart](Indicators/24732-squeeze-on-chart/README.md) | Mladen Rakic | 1 |
+| 2019-02-20 | [Squeeze](Indicators/24731-squeeze/README.md) | Mladen Rakic | 1 |
+| 2019-02-19 | [RSI swings](Indicators/24717-rsi-swings/README.md) | Mladen Rakic | 1 |
+| 2019-02-18 | [Aroon oscillator - multi time frame version](Indicators/24708-aroon-oscillator-multi-time-frame-version/README.md) | Mladen Rakic | 1 |
+| 2019-02-18 | [Aroon - multi time frame version](Indicators/24705-aroon-multi-time-frame-version/README.md) | Mladen Rakic | 1 |
+| 2019-02-18 | [ConsecutiveRSI](Indicators/24703-consecutiversi/README.md) | John Davis | 1 |
+| 2019-02-17 | [Kalman filter - with candles or bars](Indicators/24690-kalman-filter-with-candles-or-bars/README.md) | Mladen Rakic | 1 |
+| 2019-02-17 | [Kalman velocity - multi time frame version](Indicators/24685-kalman-velocity-multi-time-frame-version/README.md) | Mladen Rakic | 1 |
+| 2019-02-17 | [Kalman filter - multi time frame version](Indicators/24684-kalman-filter-multi-time-frame-version/README.md) | Mladen Rakic | 1 |
+| 2019-02-17 | [Kalman filter - generalized version](Indicators/24683-kalman-filter-generalized-version/README.md) | Mladen Rakic | 1 |
+| 2019-02-16 | [Trix pivots](Indicators/24674-trix-pivots/README.md) | Mladen Rakic | 1 |
+| 2019-02-15 | [Rocket RSI pivots](Indicators/24663-rocket-rsi-pivots/README.md) | Mladen Rakic | 1 |
+| 2019-02-15 | [SSM RSI pivots](Indicators/24662-ssm-rsi-pivots/README.md) | Mladen Rakic | 1 |
+| 2019-02-14 | [Simple support resistance](Indicators/24650-simple-support-resistance/README.md) | Mladen Rakic | 1 |
+| 2019-02-14 | [Simple intraday support resistance](Indicators/24649-simple-intraday-support-resistance/README.md) | Mladen Rakic | 1 |
+| 2019-02-14 | [T3 veocity tape](Indicators/24648-t3-veocity-tape/README.md) | Mladen Rakic | 1 |
+| 2019-02-14 | [Engulfing Stochastic](Indicators/24645-engulfing-stochastic/README.md) | John Davis | 1 |
+| 2019-02-13 | [CCI - double smoothed Wilder's EMA filtered with floating levels](Indicators/24630-cci-double-smoothed-wilder-s-ema-filtered-with-floating-leve/README.md) | Mladen Rakic | 1 |

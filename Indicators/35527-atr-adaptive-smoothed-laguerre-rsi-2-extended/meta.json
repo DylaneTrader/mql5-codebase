@@ -1,0 +1,18 @@
+{
+  "id": "35527",
+  "title": "ATR adaptive smoothed Laguerre RSI 2 (extended)",
+  "short_description": "ATR adaptive smoothed Laguerre RSI 2 (extended)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-07-04T11:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35527",
+  "files": [
+    "/en/code/download/35527/ATR_adaptive_smoothed_Laguerre_RSI_2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/35527-atr-adaptive-smoothed-laguerre-rsi-2-extended",
+  "saved_files": [
+    "ATR_adaptive_smoothed_Laguerre_RSI_2.mq5"
+  ]
+}

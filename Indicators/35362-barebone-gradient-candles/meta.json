@@ -1,0 +1,18 @@
+{
+  "id": "35362",
+  "title": "Barebone Gradient Candles",
+  "short_description": "Colored Candlestick exemplifying a gradient. It was somewhat hard to find a good working example of DRAW_COLOR_CANDLES that was understandable, most of the comments were useless, and the documentation lacks to even specify the plot limitations (PLOT_COLOR_INDEXES being limited to 64 in length, [0; 63]) or which order the functions should be called.",
+  "author": "Mateus Matucuma Teixeira",
+  "author_url": "https://www.mql5.com/en/users/brmateus2",
+  "published": "2021-06-24T22:39Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35362",
+  "files": [
+    "/en/code/download/35362/Barebone_Gradient_Candles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/35362-barebone-gradient-candles",
+  "saved_files": [
+    "Barebone_Gradient_Candles.mq5"
+  ]
+}

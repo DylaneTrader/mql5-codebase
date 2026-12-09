@@ -1,0 +1,18 @@
+{
+  "id": "36305",
+  "title": "Tri MA Cross Draw Histogram",
+  "short_description": "After the three average lines are arranged completely according to high and low, it can be regarded as a trend formation. After the pattern is destroyed, the hatching is no longer drawn Under the condition of no hatching, it is regarded as an indeterminate period",
+  "author": "Hung Wen Lin",
+  "author_url": "https://www.mql5.com/en/users/carllin000",
+  "published": "2021-09-03T08:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36305",
+  "files": [
+    "/en/code/download/36305/Tree_MA_Cross.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36305-tri-ma-cross-draw-histogram",
+  "saved_files": [
+    "Tree_MA_Cross.mq5"
+  ]
+}

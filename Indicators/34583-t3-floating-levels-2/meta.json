@@ -1,0 +1,18 @@
+{
+  "id": "34583",
+  "title": "T3 floating levels (2)",
+  "short_description": "Updated T3 floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-04-28T17:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34583",
+  "files": [
+    "/en/code/download/34583/T3_floating_levels_42n.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34583-t3-floating-levels-2",
+  "saved_files": [
+    "T3_floating_levels_42n.mq5"
+  ]
+}

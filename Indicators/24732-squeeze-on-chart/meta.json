@@ -1,0 +1,18 @@
+{
+  "id": "24732",
+  "title": "Squeeze - on chart",
+  "short_description": "Squeeze - on chart candles or bars",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-20T10:37Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24732",
+  "files": [
+    "/en/code/download/24732/Squeeze_8candles2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24732-squeeze-on-chart",
+  "saved_files": [
+    "Squeeze_8candles2.mq5"
+  ]
+}

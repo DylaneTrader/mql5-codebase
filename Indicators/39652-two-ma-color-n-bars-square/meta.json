@@ -1,0 +1,18 @@
+{
+  "id": "39652",
+  "title": "Two MA Color N Bars Square",
+  "short_description": "Two indicator series ('Two MA Color N Bars' and 'Square') in one code",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-09T19:20Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39652",
+  "files": [
+    "/en/code/download/39652/Two_MA_Color_N_Bars_Square.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39652-two-ma-color-n-bars-square",
+  "saved_files": [
+    "Two_MA_Color_N_Bars_Square.mq5"
+  ]
+}

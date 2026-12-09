@@ -1,0 +1,18 @@
+{
+  "id": "31718",
+  "title": "Minimum / maximum support resistance zones",
+  "short_description": "Minimum / maximum support resistance zones",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-10-31T16:23Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/31718",
+  "files": [
+    "/en/code/download/31718/MinMax_SR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/31718-minimum-maximum-support-resistance-zones",
+  "saved_files": [
+    "MinMax_SR.mq5"
+  ]
+}

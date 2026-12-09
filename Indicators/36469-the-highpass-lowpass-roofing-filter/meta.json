@@ -1,0 +1,18 @@
+{
+  "id": "36469",
+  "title": "The HighPass - LowPass Roofing Filter",
+  "short_description": "The HighPass - LowPass Roofing Filter was created by John Ehlers (Cycle Analytics For Traders pg.78)",
+  "author": null,
+  "author_url": null,
+  "published": "2021-09-16T17:45Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36469",
+  "files": [
+    "/en/code/download/36469/EhlersHighPassLowPassRoofingFilter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36469-the-highpass-lowpass-roofing-filter",
+  "saved_files": [
+    "EhlersHighPassLowPassRoofingFilter.mq5"
+  ]
+}

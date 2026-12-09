@@ -1,0 +1,18 @@
+{
+  "id": "38944",
+  "title": "Extending the Rectangle",
+  "short_description": "An indicator to monitor the appearance (or change) of a rectangle whose name starts with ...",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-04-10T06:37Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/38944",
+  "files": [
+    "/en/code/download/38944/Extending_the_Rectangle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/38944-extending-the-rectangle",
+  "saved_files": [
+    "Extending_the_Rectangle.mq5"
+  ]
+}

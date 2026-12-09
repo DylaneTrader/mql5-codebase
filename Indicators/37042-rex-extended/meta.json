@@ -1,0 +1,18 @@
+{
+  "id": "37042",
+  "title": "Rex (extended)",
+  "short_description": "Rex indicator extended version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-11-06T16:03Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37042",
+  "files": [
+    "/en/code/download/37042/Rex_bextendedi.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37042-rex-extended",
+  "saved_files": [
+    "Rex_bextendedi.mq5"
+  ]
+}

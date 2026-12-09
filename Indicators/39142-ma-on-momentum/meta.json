@@ -1,0 +1,18 @@
+{
+  "id": "39142",
+  "title": "MA on Momentum",
+  "short_description": "'Momentum' indicator and 'Momentum' indicator smoothed with 'Moving Average",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-04-26T17:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39142",
+  "files": [
+    "/en/code/download/39142/MA_on_Momentum.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39142-ma-on-momentum",
+  "saved_files": [
+    "MA_on_Momentum.mq5"
+  ]
+}

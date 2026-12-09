@@ -1,0 +1,22 @@
+{
+  "id": "26112",
+  "title": "Unity",
+  "short_description": "Multi-asset cluster indicator taking all currencies as a sum of squares forming market unity (1.0)",
+  "author": "Stanislav Korotky",
+  "author_url": "https://www.mql5.com/en/users/marketeer",
+  "published": "2019-07-17T16:38Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26112",
+  "files": [
+    "/en/code/download/26112/HashMapTemplate.mqh",
+    "/en/code/download/26112/IndArray.mqh",
+    "/en/code/download/26112/Unity.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/26112-unity",
+  "saved_files": [
+    "HashMapTemplate.mqh",
+    "IndArray.mqh",
+    "Unity.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "24813",
+  "title": "Parabolic SAR of average",
+  "short_description": "Parabolic SAR of average",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-26T15:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24813",
+  "files": [
+    "/en/code/download/24813/Parabolic_SAR_vomak.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24813-parabolic-sar-of-average",
+  "saved_files": [
+    "Parabolic_SAR_vomak.mq5"
+  ]
+}

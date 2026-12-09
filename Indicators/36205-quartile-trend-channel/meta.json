@@ -1,0 +1,18 @@
+{
+  "id": "36205",
+  "title": "Quartile Trend Channel",
+  "short_description": "Fibonacci Channel with Quartile Trendline Levels",
+  "author": "Dark Ryd3r",
+  "author_url": "https://www.mql5.com/en/users/darkryd3r",
+  "published": "2021-08-27T11:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36205",
+  "files": [
+    "/en/code/download/36205/Fibonacci_Channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36205-quartile-trend-channel",
+  "saved_files": [
+    "Fibonacci_Channel.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "35277",
+  "title": "Speed Oscillator",
+  "short_description": "This oscillator can be used as a handle to judge a Moving Average's trend speed, based on this specific product's past trend history.",
+  "author": "Panteleimon Mar Andreadis",
+  "author_url": "https://www.mql5.com/en/users/marco2030",
+  "published": "2021-06-20T13:50Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35277",
+  "files": [
+    "/en/code/download/35277/SpeedOscillatorv2_2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/35277-speed-oscillator",
+  "saved_files": [
+    "SpeedOscillatorv2_2.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "32286",
+  "title": "AverageRangeLines_v1.6",
+  "short_description": "ADR,AWR,AMR,Draws Average Range Lines",
+  "author": "NickBixy",
+  "author_url": "https://www.mql5.com/en/users/nickbixy",
+  "published": "2020-12-03T14:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32286",
+  "files": [
+    "/en/code/download/32286/AverageRangeLines_v1_6.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/32286-averagerangelines-v1-6",
+  "saved_files": [
+    "AverageRangeLines_v1_6.mq5"
+  ]
+}

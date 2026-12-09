@@ -1,0 +1,18 @@
+{
+  "id": "35029",
+  "title": "Amplitude (Minimum Maximum) Indicator",
+  "short_description": "This Indicator will show the Amplitude [Minimum; Maximum] of a given period and can act as a substitute of the ATR indicator. The indicator can be used to observe volatility and the force of past swings, useful to determine excesses that will possibly be reversed or repeated, given that the user has knowledge to complement with volume or standard-deviation strategies. It is suggested a period of 55200 at M1 or 2400 at H1 (meaning 40 sessions of 23hs each), or any period that complements your strategy.",
+  "author": "Mateus Matucuma Teixeira",
+  "author_url": "https://www.mql5.com/en/users/brmateus2",
+  "published": "2021-06-02T05:56Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35029",
+  "files": [
+    "/en/code/download/35029/Amplitude.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/35029-amplitude-minimum-maximum-indicator",
+  "saved_files": [
+    "Amplitude.mq5"
+  ]
+}

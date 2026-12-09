@@ -1,0 +1,18 @@
+{
+  "id": "35532",
+  "title": "Cercós Chaos vs Movement",
+  "short_description": "Volatility indicator",
+  "author": "Manuel Alejandro Cercos Perez",
+  "author_url": "https://www.mql5.com/en/users/alexcercos",
+  "published": "2021-07-05T01:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35532",
+  "files": [
+    "/en/code/download/35532/Cercos_Chaos_vs_Movement.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/35532-cercos-chaos-vs-movement",
+  "saved_files": [
+    "Cercos_Chaos_vs_Movement.mq5"
+  ]
+}

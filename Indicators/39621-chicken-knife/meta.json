@@ -1,0 +1,18 @@
+{
+  "id": "39621",
+  "title": "Chicken Knife",
+  "short_description": "A simple indicator that tries to assess autocorrelation in price series.",
+  "author": "Marco Marconi",
+  "author_url": "https://www.mql5.com/en/users/marco.marconi",
+  "published": "2022-06-07T14:25Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39621",
+  "files": [
+    "/en/code/download/39621/ChickenKnife.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39621-chicken-knife",
+  "saved_files": [
+    "ChickenKnife.mq5"
+  ]
+}

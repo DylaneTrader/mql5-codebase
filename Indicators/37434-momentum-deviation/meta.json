@@ -1,0 +1,18 @@
+{
+  "id": "37434",
+  "title": "Momentum deviation",
+  "short_description": "Momentum deviation",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-12-09T11:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37434",
+  "files": [
+    "/en/code/download/37434/Momentum_deviation.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37434-momentum-deviation",
+  "saved_files": [
+    "Momentum_deviation.mq5"
+  ]
+}

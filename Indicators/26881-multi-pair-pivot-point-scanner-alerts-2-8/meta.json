@@ -1,0 +1,18 @@
+{
+  "id": "26881",
+  "title": "Multi Pair Pivot Point Scanner Alerts 2.8",
+  "short_description": "Scans multiple symbols looking for when the price crosses a pivot point or when xxPoints Near or bounce off pivot then it alerts the trader.",
+  "author": "NickBixy",
+  "author_url": "https://www.mql5.com/en/users/nickbixy",
+  "published": "2019-10-14T20:09Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26881",
+  "files": [
+    "/en/code/download/26881/Multi_Pair_Pivot_Point_Scanner_Alerts_v2_8.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/26881-multi-pair-pivot-point-scanner-alerts-2-8",
+  "saved_files": [
+    "Multi_Pair_Pivot_Point_Scanner_Alerts_v2_8.mq5"
+  ]
+}

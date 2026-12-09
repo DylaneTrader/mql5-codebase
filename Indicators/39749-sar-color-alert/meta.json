@@ -1,0 +1,18 @@
+{
+  "id": "39749",
+  "title": "SAR Color Alert",
+  "short_description": "Colored SAR indicator. Alerts on color change",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-20T17:31Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39749",
+  "files": [
+    "/en/code/download/39749/SAR_Color_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39749-sar-color-alert",
+  "saved_files": [
+    "SAR_Color_Alert.mq5"
+  ]
+}

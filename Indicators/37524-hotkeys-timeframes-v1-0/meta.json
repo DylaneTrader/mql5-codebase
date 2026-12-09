@@ -1,0 +1,18 @@
+{
+  "id": "37524",
+  "title": "Hotkeys_TimeFrames_v1.0",
+  "short_description": "hotkeys 1-9 numbers on keyboard but not on number-pad to change timeframes 1=m1 2=m5 3=m15 4=m30 5=h1 6=h4 7=d1 8=w1 9=mn",
+  "author": "NickBixy",
+  "author_url": "https://www.mql5.com/en/users/nickbixy",
+  "published": "2021-12-16T23:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37524",
+  "files": [
+    "/en/code/download/37524/Hotkeys_TimeFrames_v1_0.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37524-hotkeys-timeframes-v1-0",
+  "saved_files": [
+    "Hotkeys_TimeFrames_v1_0.mq5"
+  ]
+}

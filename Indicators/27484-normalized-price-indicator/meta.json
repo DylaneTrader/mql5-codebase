@@ -1,0 +1,18 @@
+{
+  "id": "27484",
+  "title": "Normalized Price Indicator",
+  "short_description": "By using this indicator you can see the normalized price of any chart! You can use this indicator to find the divergence in the market!",
+  "author": "Farhad Kia",
+  "author_url": "https://www.mql5.com/en/users/gioteen",
+  "published": "2019-12-28T11:05Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27484",
+  "files": [
+    "/en/code/download/27484/GioteenNorm.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/27484-normalized-price-indicator",
+  "saved_files": [
+    "GioteenNorm.mq5"
+  ]
+}

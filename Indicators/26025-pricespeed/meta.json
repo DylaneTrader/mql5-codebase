@@ -1,0 +1,18 @@
+{
+  "id": "26025",
+  "title": "PriceSpeed",
+  "short_description": "This indicator shows average and peak speeds of price changes per minute.",
+  "author": "Stanislav Korotky",
+  "author_url": "https://www.mql5.com/en/users/marketeer",
+  "published": "2019-07-07T22:25Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26025",
+  "files": [
+    "/en/code/download/26025/PriceSpeed.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/26025-pricespeed",
+  "saved_files": [
+    "PriceSpeed.mq5"
+  ]
+}

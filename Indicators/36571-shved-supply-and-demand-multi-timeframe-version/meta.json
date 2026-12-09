@@ -1,0 +1,18 @@
+{
+  "id": "36571",
+  "title": "Shved Supply and Demand - Multi Timeframe Version",
+  "short_description": "This is MQL5 version of Shved Supply and Demand indicator written by Shved and upgraded by eevviill7 from this link. Subsequently Mr. Behzad Movaghar added other functionalities to this link. This version of the Indicator contains the Code with an option to select the time frame of the Indicator other than that of the chart. For example if the chart is in 5M and the user want to see the support and Resistance levels of a particular chart pair at 15 M, is possible with this.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-09-25T19:55Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36571",
+  "files": [
+    "/en/code/download/36571/Shved_supply_and_demand_v1_4_9mtfz.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36571-shved-supply-and-demand-multi-timeframe-version",
+  "saved_files": [
+    "Shved_supply_and_demand_v1_4_9mtfz.mq5"
+  ]
+}

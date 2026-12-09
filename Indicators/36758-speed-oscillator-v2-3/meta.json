@@ -1,0 +1,18 @@
+{
+  "id": "36758",
+  "title": "SpeeD Oscillator v2.3",
+  "short_description": "This indicator provides handles for 2 properties, MA Speed (scaled) & Price-to-MA Distance (%)",
+  "author": "Panteleimon Mar Andreadis",
+  "author_url": "https://www.mql5.com/en/users/marco2030",
+  "published": "2021-10-13T03:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36758",
+  "files": [
+    "/en/code/download/36758/SO.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36758-speed-oscillator-v2-3",
+  "saved_files": [
+    "SO.mq5"
+  ]
+}

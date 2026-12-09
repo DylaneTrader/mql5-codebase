@@ -1,0 +1,18 @@
+{
+  "id": "33528",
+  "title": "The Cyber Cycle",
+  "short_description": "The Cyber Cycle: John Ehlers, \"Cybernetic Analysis For Stocks And Futures\", pg.34",
+  "author": null,
+  "author_url": null,
+  "published": "2021-02-11T19:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33528",
+  "files": [
+    "/en/code/download/33528/EhlersCyberCycle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/33528-the-cyber-cycle",
+  "saved_files": [
+    "EhlersCyberCycle.mq5"
+  ]
+}

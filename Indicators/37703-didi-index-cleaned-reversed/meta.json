@@ -1,0 +1,18 @@
+{
+  "id": "37703",
+  "title": "Didi Index (Cleaned/Reversed)",
+  "short_description": "Slow Line of the original Didi Index",
+  "author": null,
+  "author_url": null,
+  "published": "2021-12-31T02:36Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/37703",
+  "files": [
+    "/en/code/download/37703/Didi_Index_CR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37703-didi-index-cleaned-reversed",
+  "saved_files": [
+    "Didi_Index_CR.mq5"
+  ]
+}

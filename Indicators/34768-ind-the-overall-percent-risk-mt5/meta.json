@@ -1,0 +1,18 @@
+{
+  "id": "34768",
+  "title": "IND - The Overall Percent Risk - MT5",
+  "short_description": "Building good trading habits by seeing things in terms of percentage not in terms of money.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-05-14T13:38Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34768",
+  "files": [
+    "/en/code/download/34768/IND_RiskOverall.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34768-ind-the-overall-percent-risk-mt5",
+  "saved_files": [
+    "IND_RiskOverall.mq5"
+  ]
+}

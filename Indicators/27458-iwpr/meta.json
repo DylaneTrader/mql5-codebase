@@ -1,0 +1,19 @@
+{
+  "id": "27458",
+  "title": "iWPR+",
+  "short_description": "iWPR+ is an iWPR %Range function with a positive value.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-12-26T07:32Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27458",
+  "files": [
+    "/en/code/download/27458/iWPR5.mq5",
+    "/en/code/download/27458/iWPRn_USDJPYH1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/27458-iwpr",
+  "saved_files": [
+    "iWPR5.mq5"
+  ]
+}

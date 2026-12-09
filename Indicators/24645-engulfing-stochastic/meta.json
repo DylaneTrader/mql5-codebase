@@ -1,0 +1,18 @@
+{
+  "id": "24645",
+  "title": "Engulfing Stochastic",
+  "short_description": "Detect bullish and bearish engulfing candles when entering the overbought or oversold territory. We have all seen a currency pair enter the overbought or oversold territory and stay there for long periods of time. What this indicator does is gives you the emphasis. So if you are looking for reversals then you may want to take notice when oversold territory is entered into with a bullish engulfing candle or if the trend is your thing then check for bearish engulfing candles while entering oversold.",
+  "author": "John Davis",
+  "author_url": "https://www.mql5.com/en/users/johnthe",
+  "published": "2019-02-14T16:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24645",
+  "files": [
+    "/en/code/download/24645/EngulfingStochastic.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24645-engulfing-stochastic",
+  "saved_files": [
+    "EngulfingStochastic.mq5"
+  ]
+}

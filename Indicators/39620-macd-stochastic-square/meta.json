@@ -1,0 +1,18 @@
+{
+  "id": "39620",
+  "title": "MACD Stochastic Square",
+  "short_description": "A series of indicators 'Square' - shows the state of the indicators in the form of lines of squares. Displays two indicators: MACD and Stochactic",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-06T18:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39620",
+  "files": [
+    "/en/code/download/39620/MACD_Stochastic_Square.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39620-macd-stochastic-square",
+  "saved_files": [
+    "MACD_Stochastic_Square.mq5"
+  ]
+}

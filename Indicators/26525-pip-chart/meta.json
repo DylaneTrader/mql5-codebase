@@ -1,0 +1,18 @@
+{
+  "id": "26525",
+  "title": "Pip Chart",
+  "short_description": "Prices truncated to pips.",
+  "author": "Ernst Van Der Merwe",
+  "author_url": "https://www.mql5.com/en/users/pippod",
+  "published": "2019-09-03T13:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26525",
+  "files": [
+    "/en/code/download/26525/Pip_Chart.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/26525-pip-chart",
+  "saved_files": [
+    "Pip_Chart.mq5"
+  ]
+}

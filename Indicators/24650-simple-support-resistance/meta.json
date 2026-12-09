@@ -1,0 +1,18 @@
+{
+  "id": "24650",
+  "title": "Simple support resistance",
+  "short_description": "Simple support resistance",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-14T21:06Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24650",
+  "files": [
+    "/en/code/download/24650/Simple_support_resistance.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24650-simple-support-resistance",
+  "saved_files": [
+    "Simple_support_resistance.mq5"
+  ]
+}

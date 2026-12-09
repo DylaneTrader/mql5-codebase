@@ -1,0 +1,18 @@
+{
+  "id": "29647",
+  "title": "Bar Time Count Down",
+  "short_description": "This MT5 indicator is to count down the remaining time of the current bar as the format HH:MM:SS",
+  "author": "Ziheng Zhuang",
+  "author_url": "https://www.mql5.com/en/users/fxmeter",
+  "published": "2020-06-12T08:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29647",
+  "files": [
+    "/en/code/download/29647/BarTimeCountDown.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/29647-bar-time-count-down",
+  "saved_files": [
+    "BarTimeCountDown.mq5"
+  ]
+}

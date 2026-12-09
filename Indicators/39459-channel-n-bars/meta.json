@@ -1,0 +1,18 @@
+{
+  "id": "39459",
+  "title": "Channel N Bars",
+  "short_description": "Channel of 'N' bars at 'Low' and 'High' prices",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-23T14:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39459",
+  "files": [
+    "/en/code/download/39459/Channel_N_Bars.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39459-channel-n-bars",
+  "saved_files": [
+    "Channel_N_Bars.mq5"
+  ]
+}

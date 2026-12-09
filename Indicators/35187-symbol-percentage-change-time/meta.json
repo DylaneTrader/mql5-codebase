@@ -1,0 +1,18 @@
+{
+  "id": "35187",
+  "title": "Symbol Percentage Change & Time",
+  "short_description": "Shows Symbol name, percentage change of price from last day, and Time Time has input options, You can select GMT, LocalTime or TradeServerTime",
+  "author": "Dark Ryd3r",
+  "author_url": "https://www.mql5.com/en/users/darkryd3r",
+  "published": "2021-06-15T06:23Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35187",
+  "files": [
+    "/en/code/download/35187/Symbol_Percentage_Change.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/35187-symbol-percentage-change-time",
+  "saved_files": [
+    "Symbol_Percentage_Change.mq5"
+  ]
+}

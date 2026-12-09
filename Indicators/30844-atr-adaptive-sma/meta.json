@@ -1,0 +1,18 @@
+{
+  "id": "30844",
+  "title": "ATR adaptive SMA",
+  "short_description": "ATR adaptive SMA (simple moving average)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-08-30T20:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30844",
+  "files": [
+    "/en/code/download/30844/ATR_adaptive_SMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/30844-atr-adaptive-sma",
+  "saved_files": [
+    "ATR_adaptive_SMA.mq5"
+  ]
+}

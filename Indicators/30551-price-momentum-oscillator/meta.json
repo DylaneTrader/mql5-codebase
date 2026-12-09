@@ -1,0 +1,18 @@
+{
+  "id": "30551",
+  "title": "Price momentum oscillator",
+  "short_description": "Price momentum oscillator",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-08-09T17:40Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30551",
+  "files": [
+    "/en/code/download/30551/Price_Momentum_Oscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/30551-price-momentum-oscillator",
+  "saved_files": [
+    "Price_Momentum_Oscillator.mq5"
+  ]
+}

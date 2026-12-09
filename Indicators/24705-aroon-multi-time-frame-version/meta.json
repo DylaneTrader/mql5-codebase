@@ -1,0 +1,18 @@
+{
+  "id": "24705",
+  "title": "Aroon - multi time frame version",
+  "short_description": "Aroon - multi time frame version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-18T18:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24705",
+  "files": [
+    "/en/code/download/24705/Aroon_9mtfe.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24705-aroon-multi-time-frame-version",
+  "saved_files": [
+    "Aroon_9mtfe.mq5"
+  ]
+}

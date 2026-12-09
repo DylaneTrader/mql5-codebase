@@ -1,0 +1,18 @@
+{
+  "id": "39372",
+  "title": "MA or Price Histogram",
+  "short_description": "Histogram between price and indicator or between two indicators",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-16T05:25Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39372",
+  "files": [
+    "/en/code/download/39372/MA_or_Price_Histogram.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39372-ma-or-price-histogram",
+  "saved_files": [
+    "MA_or_Price_Histogram.mq5"
+  ]
+}

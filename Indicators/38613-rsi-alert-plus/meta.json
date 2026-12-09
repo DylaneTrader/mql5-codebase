@@ -1,0 +1,18 @@
+{
+  "id": "38613",
+  "title": "Rsi alert plus",
+  "short_description": "Rsi oversold bought , Moving average",
+  "author": "traderonemax",
+  "author_url": "https://www.mql5.com/en/users/traderonemax",
+  "published": "2022-03-17T21:42Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/38613",
+  "files": [
+    "/en/code/download/38613/Rsi_ma_ind_mt5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/38613-rsi-alert-plus",
+  "saved_files": [
+    "Rsi_ma_ind_mt5.mq5"
+  ]
+}

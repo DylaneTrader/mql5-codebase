@@ -1,0 +1,18 @@
+{
+  "id": "39683",
+  "title": "Three Candles Other TimeFrame",
+  "short_description": "Three candles from another timeframe are drawn using graphical objects",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-13T20:09Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39683",
+  "files": [
+    "/en/code/download/39683/Three_Candles_Other_TimeFrame.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39683-three-candles-other-timeframe",
+  "saved_files": [
+    "Three_Candles_Other_TimeFrame.mq5"
+  ]
+}

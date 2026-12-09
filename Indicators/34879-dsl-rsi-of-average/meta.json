@@ -1,0 +1,18 @@
+{
+  "id": "34879",
+  "title": "Dsl RSI of average",
+  "short_description": "Discontinued signal line version RSI of averages",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-05-23T15:39Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34879",
+  "files": [
+    "/en/code/download/34879/Dsl_RSI_of_average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34879-dsl-rsi-of-average",
+  "saved_files": [
+    "Dsl_RSI_of_average.mq5"
+  ]
+}

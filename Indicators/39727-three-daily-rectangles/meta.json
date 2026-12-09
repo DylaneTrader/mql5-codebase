@@ -1,0 +1,18 @@
+{
+  "id": "39727",
+  "title": "Three daily rectangles",
+  "short_description": "The indicator draws three daily rectangles",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-18T07:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39727",
+  "files": [
+    "/en/code/download/39727/Three_daily_rectangles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39727-three-daily-rectangles",
+  "saved_files": [
+    "Three_daily_rectangles.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "34777",
+  "title": "Simple label indicator that shows Amplitude, Spread and Clock (time)",
+  "short_description": "This simple indicator is just a statistical label showing Last and Current Candle Amplitude (MinMax), Last and Current Day Amplitude, Current Tick Amplitude and Time Remaining for next Candle. It also shows Server Time (Market Watch) and Local PC Time so you can focus more on the graph and adapt to market hours.",
+  "author": "Mateus Matucuma Teixeira",
+  "author_url": "https://www.mql5.com/en/users/brmateus2",
+  "published": "2021-05-14T20:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34777",
+  "files": [
+    "/en/code/download/34777/Stats_on_Amplitudeg_Spread_and_Clock.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34777-simple-label-indicator-that-shows-amplitude-spread-and-clock",
+  "saved_files": [
+    "Stats_on_Amplitudeg_Spread_and_Clock.mq5"
+  ]
+}

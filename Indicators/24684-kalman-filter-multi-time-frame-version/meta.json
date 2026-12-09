@@ -1,0 +1,18 @@
+{
+  "id": "24684",
+  "title": "Kalman filter - multi time frame version",
+  "short_description": "Short description.",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-17T18:46Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24684",
+  "files": [
+    "/en/code/download/24684/Kalman_filter_1mtf7.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24684-kalman-filter-multi-time-frame-version",
+  "saved_files": [
+    "Kalman_filter_1mtf7.mq5"
+  ]
+}

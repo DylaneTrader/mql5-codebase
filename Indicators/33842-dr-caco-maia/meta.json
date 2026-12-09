@@ -1,0 +1,18 @@
+{
+  "id": "33842",
+  "title": "DR Caco Maia",
+  "short_description": "Double breakage of MA8 and MA20 means with stochastic and trix filters, as described by Caco Maia.",
+  "author": "Ronei Toporcov",
+  "author_url": "https://www.mql5.com/en/users/roneit",
+  "published": "2021-03-06T17:04Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33842",
+  "files": [
+    "/en/code/download/33842/DRCacoMaia.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/33842-dr-caco-maia",
+  "saved_files": [
+    "DRCacoMaia.mq5"
+  ]
+}

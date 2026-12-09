@@ -1,0 +1,18 @@
+{
+  "id": "24788",
+  "title": "Intra-day ATR",
+  "short_description": "Intra-day average true range",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-24T14:24Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24788",
+  "files": [
+    "/en/code/download/24788/Intraday_ATR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24788-intra-day-atr",
+  "saved_files": [
+    "Intraday_ATR.mq5"
+  ]
+}

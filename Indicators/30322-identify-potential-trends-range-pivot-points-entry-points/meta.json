@@ -1,0 +1,30 @@
+{
+  "id": "30322",
+  "title": "Identify potential Trends/Range (Pivot Points) + Entry points",
+  "short_description": "The story behind this indicator is really interesting. I've published last week a script called \"Identify potential Trends/Range (Pivot Points)\" and a huge number of MQL5(ers) contacted me to ask if it is possible to have it as an indicator. So I was glad that lot of people actually like my scripts and indicators so that is why I've decided to convert the script to this indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2020-07-25T23:22Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30322",
+  "files": [
+    "/en/code/download/30322/IND_PivotPoints.mq5",
+    "/en/code/download/30322/Candlestick.mqh",
+    "/en/code/download/30322/Define.mqh",
+    "/en/code/download/30322/Enum.mqh",
+    "/en/code/download/30322/functions.mqh",
+    "/en/code/download/30322/libcisnewbar.mqh",
+    "/en/code/download/30322/onnewbarcalculate.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/30322-identify-potential-trends-range-pivot-points-entry-points",
+  "saved_files": [
+    "IND_PivotPoints.mq5",
+    "Candlestick.mqh",
+    "Define.mqh",
+    "Enum.mqh",
+    "functions.mqh",
+    "libcisnewbar.mqh",
+    "onnewbarcalculate.mqh"
+  ]
+}

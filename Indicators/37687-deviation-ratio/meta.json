@@ -1,0 +1,18 @@
+{
+  "id": "37687",
+  "title": "Deviation Ratio",
+  "short_description": "Volatility/volume indicator based on price deviations anomaly.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-12-29T14:07Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/37687",
+  "files": [
+    "/en/code/download/37687/Deviation_Ratio.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37687-deviation-ratio",
+  "saved_files": [
+    "Deviation_Ratio.mq5"
+  ]
+}

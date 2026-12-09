@@ -1,0 +1,18 @@
+{
+  "id": "24984",
+  "title": "Simple moving average",
+  "short_description": "Simple moving average",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-03-17T20:01Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24984",
+  "files": [
+    "/en/code/download/24984/sma.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24984-simple-moving-average",
+  "saved_files": [
+    "sma.mq5"
+  ]
+}

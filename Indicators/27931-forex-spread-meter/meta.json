@@ -1,0 +1,20 @@
+{
+  "id": "27931",
+  "title": "Forex_Spread_Meter",
+  "short_description": "MetaTrader 5 indicator that displays the spread meter on the chart.",
+  "author": "amrali",
+  "author_url": "https://www.mql5.com/en/users/amrali",
+  "published": "2020-02-14T07:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27931",
+  "files": [
+    "/en/code/download/27931/dummy.mq5",
+    "/en/code/download/27931/Forex_Spread_Meter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/27931-forex-spread-meter",
+  "saved_files": [
+    "dummy.mq5",
+    "Forex_Spread_Meter.mq5"
+  ]
+}

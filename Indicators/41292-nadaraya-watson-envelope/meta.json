@@ -1,0 +1,18 @@
+{
+  "id": "41292",
+  "title": "Nadaraya Watson Envelope",
+  "short_description": "This tool outlines extremes made by the prices within the selected window size. This is achieved by estimating the underlying trend in the price using kernel smoothing, calculating the mean absolute deviations from it, and adding/subtracting it from the estimated underlying trend. Originally Made By LuxAlgo. Coded in MT5 format.",
+  "author": null,
+  "author_url": null,
+  "published": "2022-11-05T16:13Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/41292",
+  "files": [
+    "/en/code/download/41292/Nadaraya_Watson_Envelope.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/41292-nadaraya-watson-envelope",
+  "saved_files": [
+    "Nadaraya_Watson_Envelope.mq5"
+  ]
+}

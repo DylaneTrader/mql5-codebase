@@ -1,0 +1,20 @@
+{
+  "id": "28523",
+  "title": "Volume Profile + Range v6.0 - indicator for MetaTrader 5 (Fixed iBarShift Issue)",
+  "short_description": "Volume Profile + Range v6.0 (former TPO). Distribution of deals by price levels at a given time interval. Displayed as a histogram. The width of the histogram at the level means the number of transactions carried out on it. All Credits of this Amazing indicator to Olexiy Polyakov. I have just fixed the iBarShift and iTime issues, since this is such a great indicator for traders ! Now it is working fine with this files.",
+  "author": null,
+  "author_url": null,
+  "published": "2020-04-01T03:57Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/28523",
+  "files": [
+    "/en/code/download/28523/VP-Range-v6.mq5",
+    "/en/code/download/28523/VP-v6.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/28523-volume-profile-range-v6-0-indicator-for-metatrader-5-fixed-i",
+  "saved_files": [
+    "VP-Range-v6.mq5",
+    "VP-v6.mq5"
+  ]
+}

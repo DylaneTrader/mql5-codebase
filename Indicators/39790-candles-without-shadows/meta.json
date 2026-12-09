@@ -1,0 +1,18 @@
+{
+  "id": "39790",
+  "title": "Candles without shadows",
+  "short_description": "Candlestick chart without shadows",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-24T06:52Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39790",
+  "files": [
+    "/en/code/download/39790/Candles_without_shadows.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39790-candles-without-shadows",
+  "saved_files": [
+    "Candles_without_shadows.mq5"
+  ]
+}

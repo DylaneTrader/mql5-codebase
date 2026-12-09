@@ -1,11 +1,13 @@
-# Experts MT5 (1798)
+# Experts MT5 (1800)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
+| 2026-12-09 | [MATRIX SESSION ANALYZER LITE](Experts/80776-matrix-session-analyzer-lite/README.md) | Asaad Mahdi Hadi Almayyahi | 1 |
+| 2026-12-09 | [Stop Loss Keeper - break-even and trailing stop for manual and EA trades](Experts/80526-stop-loss-keeper-break-even-and-trailing-stop-for-manual-and/README.md) | Taiki Tsuruta | 1 |
 | 2026-12-08 | [Execution Cost Inspector — Broker Cost and Slippage Forensics](Experts/80580-execution-cost-inspector-broker-cost-and-slippage-forensics/README.md) | Maksim Agarkov | 1 |
 | 2026-12-08 | [Bitcoin Falling Knife Grid EA](Experts/80733-bitcoin-falling-knife-grid-ea/README.md) | Cristhian Alexander Gaibor Cuasquer | 1 |
-| 2026-12-08 | [EMA Cross Break-Even Trigger Study with Trade Journal](Experts/80731-ema-cross-break-even-trigger-study-with-trade-journal/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-12-08 | [Session Range Breakout with Daily Realized Loss Cap](Experts/80729-session-range-breakout-with-daily-realized-loss-cap/README.md) | Kenichiro Sakamoto | 1 |
+| 2026-12-08 | [EMA Cross Break-Even Trigger Study with Trade Journal](Experts/80731-ema-cross-break-even-trigger-study-with-trade-journal/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-12-08 | [Volatility Squeeze Release Test with Control Mode](Experts/80726-volatility-squeeze-release-test-with-control-mode/README.md) | Kenichiro Sakamoto | 1 |
 | 2026-12-08 | [RepaintCheck: does an indicator change its values after the bar closes?](Experts/80718-repaintcheck-does-an-indicator-change-its-values-after-the-b/README.md) | Allan Aparece Ninal | 1 |
 | 2026-12-07 | [GER40 Quiet Bid: a free DAX EA that buys quiet buying pressure](Experts/80705-ger40-quiet-bid-a-free-dax-ea-that-buys-quiet-buying-pressur/README.md) | Tomasz Wojciech Forszpaniak | 1 |

@@ -1,0 +1,18 @@
+{
+  "id": "31440",
+  "title": "Gann high/low activator (oscillator)",
+  "short_description": "Gann high/low activator (oscillator)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-10-12T13:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/31440",
+  "files": [
+    "/en/code/download/31440/Gann_high_low_activator_woscillatorb.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/31440-gann-high-low-activator-oscillator",
+  "saved_files": [
+    "Gann_high_low_activator_woscillatorb.mq5"
+  ]
+}

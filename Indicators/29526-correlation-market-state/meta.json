@@ -1,0 +1,18 @@
+{
+  "id": "29526",
+  "title": "Correlation market state",
+  "short_description": "Correlation market state",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-06-03T16:31Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29526",
+  "files": [
+    "/en/code/download/29526/Correlation_market_state.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/29526-correlation-market-state",
+  "saved_files": [
+    "Correlation_market_state.mq5"
+  ]
+}

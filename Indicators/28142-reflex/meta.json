@@ -1,0 +1,18 @@
+{
+  "id": "28142",
+  "title": "Reflex",
+  "short_description": "Reflex indicator (based on February 2020 TASC article by John Ehlers)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-03-03T14:10Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/28142",
+  "files": [
+    "/en/code/download/28142/Reflex.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/28142-reflex",
+  "saved_files": [
+    "Reflex.mq5"
+  ]
+}

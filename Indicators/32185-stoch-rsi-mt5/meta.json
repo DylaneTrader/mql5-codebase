@@ -1,0 +1,18 @@
+{
+  "id": "32185",
+  "title": "Stoch RSI MT5",
+  "short_description": "The Stochastic RSI indicator (Stoch RSI) is essentially an indicator of an indicator. It is used in technical analysis to provide a stochastic calculation to the RSI indicator. This means that it is a measure of RSI relative to its own high/low range over a user defined period of time. The Stochastic RSI is an oscillator that calculates a value between 0 and 1 which is then plotted as a line. This indicator is primarily used for identifying overbought and oversold conditions.",
+  "author": "Hossein Nouri",
+  "author_url": "https://www.mql5.com/en/users/hsnnouri",
+  "published": "2020-11-27T19:08Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/32185",
+  "files": [
+    "/en/code/download/32185/Stoch_RSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/32185-stoch-rsi-mt5",
+  "saved_files": [
+    "Stoch_RSI.mq5"
+  ]
+}

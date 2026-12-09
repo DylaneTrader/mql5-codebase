@@ -1,0 +1,18 @@
+{
+  "id": "39203",
+  "title": "Percentage of CLose and iMA prices",
+  "short_description": "The indicator shows the percentage of the 'Close' price above and below the 'iMA' indicator",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-01T06:54Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39203",
+  "files": [
+    "/en/code/download/39203/Percentage_of_CLose_and_iMA_prices.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39203-percentage-of-close-and-ima-prices",
+  "saved_files": [
+    "Percentage_of_CLose_and_iMA_prices.mq5"
+  ]
+}

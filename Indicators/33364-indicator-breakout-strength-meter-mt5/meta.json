@@ -1,0 +1,18 @@
+{
+  "id": "33364",
+  "title": "INDICATOR Breakout Strength Meter - MT5",
+  "short_description": "The breakout strength meter is a trading tool that is used to identify which currencies are the strongest to breakout, and which currencies are the weakest to breakout",
+  "author": null,
+  "author_url": null,
+  "published": "2021-02-02T17:44Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33364",
+  "files": [
+    "/en/code/download/33364/IND_BreakoutStrengthMeter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/33364-indicator-breakout-strength-meter-mt5",
+  "saved_files": [
+    "IND_BreakoutStrengthMeter.mq5"
+  ]
+}

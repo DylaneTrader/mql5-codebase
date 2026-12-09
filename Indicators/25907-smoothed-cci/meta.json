@@ -1,0 +1,18 @@
+{
+  "id": "25907",
+  "title": "Smoothed CCI",
+  "short_description": "Smoothed CCI",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-06-23T13:40Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25907",
+  "files": [
+    "/en/code/download/25907/CCI_kdouble_smoothed_Wilders_EMAzszl7.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/25907-smoothed-cci",
+  "saved_files": [
+    "CCI_kdouble_smoothed_Wilders_EMAzszl7.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "26118",
+  "title": "Basket Viewer-View Statistics on groups of Long and Short Pairs",
+  "short_description": "This utility allows monitoring of multiple symbols and positions on one chart with one-click switching of the chart symbol.",
+  "author": "LukeB",
+  "author_url": "https://www.mql5.com/en/users/lukeb",
+  "published": "2019-07-26T04:08Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26118",
+  "files": [
+    "/en/code/download/26118/Basket_Viewer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/26118-basket-viewer-view-statistics-on-groups-of-long-and-short-pa",
+  "saved_files": [
+    "Basket_Viewer.mq5"
+  ]
+}

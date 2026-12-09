@@ -1,0 +1,18 @@
+{
+  "id": "24731",
+  "title": "Squeeze",
+  "short_description": "Squeeze indicator",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-20T10:13Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24731",
+  "files": [
+    "/en/code/download/24731/Squeeze.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24731-squeeze",
+  "saved_files": [
+    "Squeeze.mq5"
+  ]
+}

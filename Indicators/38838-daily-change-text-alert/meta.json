@@ -1,0 +1,18 @@
+{
+  "id": "38838",
+  "title": "Daily Change Text Alert",
+  "short_description": "The indicator shows 'Daily Change' on the daily timeframe. When the specified limit is reached, plays sounds",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-04-01T17:30Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/38838",
+  "files": [
+    "/en/code/download/38838/Daily_Change_Text_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/38838-daily-change-text-alert",
+  "saved_files": [
+    "Daily_Change_Text_Alert.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "29525",
+  "title": "Correlation phasor",
+  "short_description": "Correlation phasor",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-06-03T16:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29525",
+  "files": [
+    "/en/code/download/29525/Correlation_phasor.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/29525-correlation-phasor",
+  "saved_files": [
+    "Correlation_phasor.mq5"
+  ]
+}

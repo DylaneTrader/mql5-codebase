@@ -1,0 +1,18 @@
+{
+  "id": "31882",
+  "title": "Keltner channel",
+  "short_description": "Keltner channel with standard averaging and averaged over the ATR indicator.",
+  "author": null,
+  "author_url": null,
+  "published": "2020-11-10T18:39Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/31882",
+  "files": [
+    "/en/code/download/31882/KeltnerChannel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/31882-keltner-channel",
+  "saved_files": [
+    "KeltnerChannel.mq5"
+  ]
+}

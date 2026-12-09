@@ -1,0 +1,18 @@
+{
+  "id": "24630",
+  "title": "CCI - double smoothed Wilder's EMA filtered with floating levels",
+  "short_description": "CCI - double smoothed Wilder's EMA filtered with floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-13T22:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24630",
+  "files": [
+    "/en/code/download/24630/CCI_bdouble_smoothed_Wilders_EMAljfly.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24630-cci-double-smoothed-wilder-s-ema-filtered-with-floating-leve",
+  "saved_files": [
+    "CCI_bdouble_smoothed_Wilders_EMAljfly.mq5"
+  ]
+}

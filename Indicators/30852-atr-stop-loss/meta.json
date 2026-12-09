@@ -1,0 +1,18 @@
+{
+  "id": "30852",
+  "title": "ATR Stop Loss",
+  "short_description": "ATR Stop Loss indicator",
+  "author": "Sardion Maranatha",
+  "author_url": "https://www.mql5.com/en/users/roshjardine",
+  "published": "2020-08-31T06:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30852",
+  "files": [
+    "/en/code/download/30852/ATRStopLoss_Ind.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/30852-atr-stop-loss",
+  "saved_files": [
+    "ATRStopLoss_Ind.mq5"
+  ]
+}

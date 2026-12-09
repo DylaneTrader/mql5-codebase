@@ -1,0 +1,18 @@
+{
+  "id": "33093",
+  "title": "NoiseEliminationTechnology",
+  "short_description": "Published by John Ehlers in \"Stocks & Commodities Dec. 2020\" (16-18).",
+  "author": null,
+  "author_url": null,
+  "published": "2021-01-18T19:06Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33093",
+  "files": [
+    "/en/code/download/33093/EhlersNoiseEliminationTechnology.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/33093-noiseeliminationtechnology",
+  "saved_files": [
+    "EhlersNoiseEliminationTechnology.mq5"
+  ]
+}

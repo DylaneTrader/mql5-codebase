@@ -1,0 +1,18 @@
+{
+  "id": "34612",
+  "title": "Ehlers Quotient Transform",
+  "short_description": "Ehler´s Quotient Transform",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-05-01T16:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34612",
+  "files": [
+    "/en/code/download/34612/Ehlers_Quotient_Transform.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34612-ehlers-quotient-transform",
+  "saved_files": [
+    "Ehlers_Quotient_Transform.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "28473",
+  "title": "RSI with BB",
+  "short_description": "RSI with Bollinger Bands calculated on it",
+  "author": "Fabio Cavalloni",
+  "author_url": "https://www.mql5.com/en/users/kava93",
+  "published": "2020-03-28T18:57Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/28473",
+  "files": [
+    "/en/code/download/28473/RSI_Bands_v1.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/28473-rsi-with-bb",
+  "saved_files": [
+    "RSI_Bands_v1.mq5"
+  ]
+}

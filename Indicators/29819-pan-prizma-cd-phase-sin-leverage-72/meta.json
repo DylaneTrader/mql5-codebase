@@ -1,0 +1,18 @@
+{
+  "id": "29819",
+  "title": "Pan PrizMA CD Phase Sin leverage 72",
+  "short_description": "Calculates the phase and amplitude of the expected wave",
+  "author": "Aleksey Panfilov",
+  "author_url": "https://www.mql5.com/en/users/filpan",
+  "published": "2020-06-22T12:19Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29819",
+  "files": [
+    "/en/code/download/29819/PanPrizMA_CD_Phase_Sin_leverage_72.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/29819-pan-prizma-cd-phase-sin-leverage-72",
+  "saved_files": [
+    "PanPrizMA_CD_Phase_Sin_leverage_72.mq5"
+  ]
+}

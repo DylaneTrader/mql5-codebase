@@ -1,0 +1,18 @@
+{
+  "id": "27948",
+  "title": "Bermaui Bands LCS lite",
+  "short_description": "Have a look here: https://www.mql5.com/en/market/product/16251",
+  "author": "Firmin Leutloff",
+  "author_url": "https://www.mql5.com/en/users/firmin",
+  "published": "2020-02-15T18:44Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27948",
+  "files": [
+    "/en/code/download/27948/Bermaui_Bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/27948-bermaui-bands-lcs-lite",
+  "saved_files": [
+    "Bermaui_Bands.mq5"
+  ]
+}

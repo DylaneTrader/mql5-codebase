@@ -1,0 +1,18 @@
+{
+  "id": "37102",
+  "title": "CCI (mimic)",
+  "short_description": "CCI (mimic)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-11-11T09:55Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37102",
+  "files": [
+    "/en/code/download/37102/Cci_smimicn.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37102-cci-mimic",
+  "saved_files": [
+    "Cci_smimicn.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "24820",
+  "title": "RSI + CCI",
+  "short_description": "RSI with CCI for confitrmation",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-27T10:50Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24820",
+  "files": [
+    "/en/code/download/24820/RSI_n_CCI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24820-rsi-cci",
+  "saved_files": [
+    "RSI_n_CCI.mq5"
+  ]
+}

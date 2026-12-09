@@ -1,0 +1,18 @@
+{
+  "id": "24819",
+  "title": "Corrected AMA",
+  "short_description": "Corrected AMA",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-27T10:02Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24819",
+  "files": [
+    "/en/code/download/24819/Corr_AMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24819-corrected-ama",
+  "saved_files": [
+    "Corr_AMA.mq5"
+  ]
+}

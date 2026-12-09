@@ -1,0 +1,18 @@
+{
+  "id": "41316",
+  "title": "daily drawdown",
+  "short_description": "Example of daily loss calculation tool You can update it as you want.",
+  "author": null,
+  "author_url": null,
+  "published": "2022-11-07T07:26Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/41316",
+  "files": [
+    "/en/code/download/41316/Daily_Drawdown.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/41316-daily-drawdown",
+  "saved_files": [
+    "Daily_Drawdown.mq5"
+  ]
+}

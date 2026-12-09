@@ -1,0 +1,18 @@
+{
+  "id": "39270",
+  "title": "Rectangle in interval",
+  "short_description": "In a given time interval, a rectangle is constructed.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-07T05:47Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39270",
+  "files": [
+    "/en/code/download/39270/Rectangle_in_interval.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39270-rectangle-in-interval",
+  "saved_files": [
+    "Rectangle_in_interval.mq5"
+  ]
+}

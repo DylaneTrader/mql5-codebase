@@ -1,0 +1,19 @@
+{
+  "id": "80526",
+  "title": "Stop Loss Keeper - break-even and trailing stop for manual and EA trades",
+  "short_description": "Utility Expert Advisor that moves the stop loss of open positions to break-even and then trails it, by a fixed distance in points or by a multiple of ATR. It manages manual trades and trades of other EAs, filtered by symbol and magic number, respects the broker's stops and freeze levels, and never opens trades on real or demo accounts.",
+  "author": "Taiki Tsuruta",
+  "author_url": "https://www.mql5.com/en/users/fiddich",
+  "published": "2026-12-09T03:18Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80526",
+  "files": [
+    "/en/code/download/80526/stop_loss_keeper_trailing.png",
+    "/en/code/download/80526/StopLossKeeper.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80526-stop-loss-keeper-break-even-and-trailing-stop-for-manual-and",
+  "saved_files": [
+    "StopLossKeeper.mq5"
+  ]
+}

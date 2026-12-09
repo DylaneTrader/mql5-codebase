@@ -1,0 +1,18 @@
+{
+  "id": "35224",
+  "title": "Candle Closing Time Notify Alarm",
+  "short_description": "Notifies you at your specified Chart Time Indicator can be used to set alarm at a specified time on the chart.",
+  "author": "Dark Ryd3r",
+  "author_url": "https://www.mql5.com/en/users/darkryd3r",
+  "published": "2021-06-17T09:23Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35224",
+  "files": [
+    "/en/code/download/35224/NotifyTime.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/35224-candle-closing-time-notify-alarm",
+  "saved_files": [
+    "NotifyTime.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "25047",
+  "title": "Exponential moving average",
+  "short_description": "Exponential moving average",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-03-22T16:40Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25047",
+  "files": [
+    "/en/code/download/25047/ema.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/25047-exponential-moving-average",
+  "saved_files": [
+    "ema.mq5"
+  ]
+}

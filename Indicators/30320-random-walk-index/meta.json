@@ -1,0 +1,18 @@
+{
+  "id": "30320",
+  "title": "Random walk index",
+  "short_description": "Random walk index (optimized version)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-07-25T19:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30320",
+  "files": [
+    "/en/code/download/30320/Random_walk_index_toptz.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/30320-random-walk-index",
+  "saved_files": [
+    "Random_walk_index_toptz.mq5"
+  ]
+}

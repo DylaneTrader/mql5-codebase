@@ -1,0 +1,18 @@
+{
+  "id": "37415",
+  "title": "Consolidation Detector",
+  "short_description": "Draws an equidistant channel to detect rectangular consolidation pattern on chart",
+  "author": null,
+  "author_url": null,
+  "published": "2021-12-07T11:19Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37415",
+  "files": [
+    "/en/code/download/37415/BreakOutBox.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37415-consolidation-detector",
+  "saved_files": [
+    "BreakOutBox.mq5"
+  ]
+}

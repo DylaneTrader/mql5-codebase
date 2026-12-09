@@ -1,0 +1,18 @@
+{
+  "id": "37075",
+  "title": "Position Size Calculator",
+  "short_description": "MT5 Indicator for Position Size Calculation",
+  "author": "Eranga Thilina Dhanushka Gallage",
+  "author_url": "https://www.mql5.com/en/users/12408729",
+  "published": "2021-11-09T17:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37075",
+  "files": [
+    "/en/code/download/37075/EG-Money-Management-Indicator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37075-position-size-calculator",
+  "saved_files": [
+    "EG-Money-Management-Indicator.mq5"
+  ]
+}

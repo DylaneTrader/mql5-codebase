@@ -1,0 +1,18 @@
+{
+  "id": "80695",
+  "title": "Candlestick Volume Profile Indicator",
+  "short_description": "For every closed candle it builds a volume profile from the M1 bars inside that candle and paints it ON the candle itself: the overlay has exactly the shape of the candle (body and wicks), coloured pixel row by pixel row according to the tick volume traded at that price.",
+  "author": "Johan Gerard W Martens",
+  "author_url": "https://www.mql5.com/en/users/raisorbladejoe",
+  "published": "2026-12-09T14:34Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80695",
+  "files": [
+    "/en/code/download/80695/CandleOverlay.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80695-candlestick-volume-profile-indicator",
+  "saved_files": [
+    "CandleOverlay.mq5"
+  ]
+}

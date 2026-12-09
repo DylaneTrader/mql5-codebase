@@ -1,0 +1,18 @@
+{
+  "id": "25026",
+  "title": "Linear Weighted Moving Average",
+  "short_description": "Linear Weighted Moving Average",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-03-20T16:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25026",
+  "files": [
+    "/en/code/download/25026/lwma.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/25026-linear-weighted-moving-average",
+  "saved_files": [
+    "lwma.mq5"
+  ]
+}

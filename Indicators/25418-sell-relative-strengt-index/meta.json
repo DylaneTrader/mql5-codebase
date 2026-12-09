@@ -1,0 +1,18 @@
+{
+  "id": "25418",
+  "title": "Sell Relative Strengt Index",
+  "short_description": "Sell Relative Strengt Index (SRSI)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-05-02T16:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25418",
+  "files": [
+    "/en/code/download/25418/SRsi.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/25418-sell-relative-strengt-index",
+  "saved_files": [
+    "SRsi.mq5"
+  ]
+}

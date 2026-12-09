@@ -1,0 +1,20 @@
+{
+  "id": "39667",
+  "title": "MA on RMI",
+  "short_description": "Smoothing the custom indicator 'Relative Momentum Index' using iMA",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-11T18:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39667",
+  "files": [
+    "/en/code/download/39667/MA_on_RMI.mq5",
+    "/en/code/download/39667/rmi.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39667-ma-on-rmi",
+  "saved_files": [
+    "MA_on_RMI.mq5",
+    "rmi.mq5"
+  ]
+}

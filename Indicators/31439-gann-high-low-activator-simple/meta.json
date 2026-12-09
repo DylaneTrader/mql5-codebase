@@ -1,0 +1,18 @@
+{
+  "id": "31439",
+  "title": "Gann high/low activator (simple)",
+  "short_description": "The Gann High Low Activator Indicator was described by Robert Krausz in a 1998 issue of Stocks & Commodities Magazine. It is a simple moving average SMA of the previous n period's highs or lows.",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-10-12T12:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/31439",
+  "files": [
+    "/en/code/download/31439/Gann_high_low_activator_usimple6.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/31439-gann-high-low-activator-simple",
+  "saved_files": [
+    "Gann_high_low_activator_usimple6.mq5"
+  ]
+}

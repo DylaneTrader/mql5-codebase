@@ -1,0 +1,18 @@
+{
+  "id": "28689",
+  "title": "FiboPivotCandleBarMT5",
+  "short_description": "FiboPivotCandleBar MetaTrader 5 is a composite of several forex indicators, Fibonacci, Pivot Point, ZigZag, MACD and Moving Average which are combined in this indicator.",
+  "author": "Roberto Jacobs",
+  "author_url": "https://www.mql5.com/en/users/3rjfx",
+  "published": "2020-04-10T11:03Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/28689",
+  "files": [
+    "/en/code/download/28689/FiboPivotCandleBarMT5.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/28689-fibopivotcandlebarmt5",
+  "saved_files": [
+    "FiboPivotCandleBarMT5.mq5"
+  ]
+}

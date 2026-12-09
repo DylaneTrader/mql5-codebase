@@ -1,0 +1,18 @@
+{
+  "id": "39754",
+  "title": "RSI adaptive EMA Alert",
+  "short_description": "Added alerts to custom indicator",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-21T08:32Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39754",
+  "files": [
+    "/en/code/download/39754/RSI_adaptive_EMA_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39754-rsi-adaptive-ema-alert",
+  "saved_files": [
+    "RSI_adaptive_EMA_Alert.mq5"
+  ]
+}

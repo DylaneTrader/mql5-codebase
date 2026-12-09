@@ -1,0 +1,18 @@
+{
+  "id": "36962",
+  "title": "Moving Average Bands Width",
+  "short_description": "Moving Average Bands Width",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-10-28T10:45Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36962",
+  "files": [
+    "/en/code/download/36962/Moving_Average_Bands_Width.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36962-moving-average-bands-width",
+  "saved_files": [
+    "Moving_Average_Bands_Width.mq5"
+  ]
+}

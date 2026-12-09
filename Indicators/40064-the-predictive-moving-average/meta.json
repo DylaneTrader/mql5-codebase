@@ -1,0 +1,18 @@
+{
+  "id": "40064",
+  "title": "The Predictive Moving Average",
+  "short_description": "The Predictive Moving Average was created by John Ehlers (Rocket Science For Traders, pg.212).",
+  "author": null,
+  "author_url": null,
+  "published": "2022-07-21T15:26Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/40064",
+  "files": [
+    "/en/code/download/40064/EhlersPredictiveMovingAverage.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/40064-the-predictive-moving-average",
+  "saved_files": [
+    "EhlersPredictiveMovingAverage.mq5"
+  ]
+}

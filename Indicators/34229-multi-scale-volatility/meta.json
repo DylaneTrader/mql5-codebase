@@ -1,0 +1,18 @@
+{
+  "id": "34229",
+  "title": "multi-scale volatility",
+  "short_description": "This indicator summarizes the volatility of multiple periods.",
+  "author": "Yoshihiro Nakata",
+  "author_url": "https://www.mql5.com/en/users/yossy_nkt",
+  "published": "2021-05-10T12:39Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34229",
+  "files": [
+    "/en/code/download/34229/multiscale_volat.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34229-multi-scale-volatility",
+  "saved_files": [
+    "multiscale_volat.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "27047",
+  "title": "SimSim (Simple Simulator v1.0)",
+  "short_description": "Simple Simulator is designed to practice manual trading on historical data.",
+  "author": "Boris",
+  "author_url": "https://www.mql5.com/en/users/mokara",
+  "published": "2020-08-21T15:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27047",
+  "files": [
+    "/en/code/download/27047/SimSim.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/27047-simsim-simple-simulator-v1-0",
+  "saved_files": [
+    "SimSim.mq5"
+  ]
+}

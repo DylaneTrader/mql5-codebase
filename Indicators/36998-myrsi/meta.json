@@ -1,0 +1,18 @@
+{
+  "id": "36998",
+  "title": "MyRsi",
+  "short_description": "MyRsi - by John Ehlers",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-11-02T17:26Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36998",
+  "files": [
+    "/en/code/download/36998/MyRsi.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36998-myrsi",
+  "saved_files": [
+    "MyRsi.mq5"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "36241",
+  "title": "IND - RiskPerTrade - MT5",
+  "short_description": "Building good trading habits by seeing things in terms of percentage not in terms of money.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-08-29T22:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36241",
+  "files": [
+    "/en/code/download/36241/IND_RiskPerTrade.mq5",
+    "/en/code/download/36241/createObjects.mqh",
+    "/en/code/download/36241/functionsMQL4.mqh",
+    "/en/code/download/36241/pipValue.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36241-ind-riskpertrade-mt5",
+  "saved_files": [
+    "IND_RiskPerTrade.mq5",
+    "createObjects.mqh",
+    "functionsMQL4.mqh",
+    "pipValue.mqh"
+  ]
+}

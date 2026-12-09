@@ -1,0 +1,18 @@
+{
+  "id": "39337",
+  "title": "Equal garden Arrow",
+  "short_description": "The indicator shows the position of two indicators (iMA and iStochastic)",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-12T18:24Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39337",
+  "files": [
+    "/en/code/download/39337/Equal_garden_Arrow.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39337-equal-garden-arrow",
+  "saved_files": [
+    "Equal_garden_Arrow.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "26316",
+  "title": "Bars and Rates Information Utility, displays how many bars there are in all timeframes for any user selected symbol, and shows the 'CopyRates' information availablity for any bar",
+  "short_description": "This utility is not a trading or market information utility. This will likely only interest those writing (or debugging) indicators using multiple timeframes and collecting information using Bars (or iBars) and CopyRates. The utility creates a list showing the number of Bars reported by the \"Bars\" function and shows the success of CopyRates for any selected bar by displaying that bar's time from the collected data (or, it shows the error).",
+  "author": "LukeB",
+  "author_url": "https://www.mql5.com/en/users/lukeb",
+  "published": "2019-08-09T17:43Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26316",
+  "files": [
+    "/en/code/download/26316/Bars_and_MqlRates_TF_Status.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/26316-bars-and-rates-information-utility-displays-how-many-bars-th",
+  "saved_files": [
+    "Bars_and_MqlRates_TF_Status.mq5"
+  ]
+}

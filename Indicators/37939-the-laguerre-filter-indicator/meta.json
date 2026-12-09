@@ -1,0 +1,18 @@
+{
+  "id": "37939",
+  "title": "The Laguerre Filter Indicator",
+  "short_description": "The Laguerre Filter was created by John Ehlers (\"Cybernetic Analysis For Stocks And Futures\", pg 216)",
+  "author": null,
+  "author_url": null,
+  "published": "2022-01-23T18:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/37939",
+  "files": [
+    "/en/code/download/37939/EhlersLaguerreFilter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37939-the-laguerre-filter-indicator",
+  "saved_files": [
+    "EhlersLaguerreFilter.mq5"
+  ]
+}

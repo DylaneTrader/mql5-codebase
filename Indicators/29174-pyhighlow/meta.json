@@ -1,0 +1,18 @@
+{
+  "id": "29174",
+  "title": "PYHighLow",
+  "short_description": "Detect lenght of candlestick",
+  "author": "Purnama Yasa",
+  "author_url": "https://www.mql5.com/en/users/purnamayasa",
+  "published": "2020-05-13T03:51Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29174",
+  "files": [
+    "/en/code/download/29174/PYHighLow.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/29174-pyhighlow",
+  "saved_files": [
+    "PYHighLow.mq5"
+  ]
+}

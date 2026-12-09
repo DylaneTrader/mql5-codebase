@@ -1,0 +1,18 @@
+{
+  "id": "24685",
+  "title": "Kalman velocity - multi time frame version",
+  "short_description": "Kalman velocity - multi time frame version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-17T18:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24685",
+  "files": [
+    "/en/code/download/24685/Kalman_velocity_7mtfd.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24685-kalman-velocity-multi-time-frame-version",
+  "saved_files": [
+    "Kalman_velocity_7mtfd.mq5"
+  ]
+}

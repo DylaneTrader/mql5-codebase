@@ -1,0 +1,18 @@
+{
+  "id": "39243",
+  "title": "Fractals On OBV",
+  "short_description": "Fractals based on the iOBV indicator (On Balance Volume, OBV)",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-05-04T15:46Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39243",
+  "files": [
+    "/en/code/download/39243/Fractals_On_OBV.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39243-fractals-on-obv",
+  "saved_files": [
+    "Fractals_On_OBV.mq5"
+  ]
+}

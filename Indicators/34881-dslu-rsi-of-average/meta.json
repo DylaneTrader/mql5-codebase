@@ -1,0 +1,18 @@
+{
+  "id": "34881",
+  "title": "Dslu RSI of average",
+  "short_description": "Non-anchored discontinued signal line RSI of average",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-05-23T15:56Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34881",
+  "files": [
+    "/en/code/download/34881/Dslu_RSI_of_average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34881-dslu-rsi-of-average",
+  "saved_files": [
+    "Dslu_RSI_of_average.mq5"
+  ]
+}

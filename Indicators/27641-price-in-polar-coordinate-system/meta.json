@@ -1,0 +1,20 @@
+{
+  "id": "27641",
+  "title": "Price in polar coordinate system",
+  "short_description": "Just for experiment and to demonstrate the possibilities of Canvas. The price is drawn in the polar coordinate system by winding circles.",
+  "author": "BeeXXI Corporation",
+  "author_url": "https://www.mql5.com/en/users/nikolay7ko",
+  "published": "2020-01-16T04:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27641",
+  "files": [
+    "/en/code/download/27641/iCanvas.mqh",
+    "/en/code/download/27641/PolarCoordinateSystem.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/27641-price-in-polar-coordinate-system",
+  "saved_files": [
+    "iCanvas.mqh",
+    "PolarCoordinateSystem.mq5"
+  ]
+}

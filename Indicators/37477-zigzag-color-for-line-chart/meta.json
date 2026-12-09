@@ -1,0 +1,18 @@
+{
+  "id": "37477",
+  "title": "ZigZag Color for Line Chart",
+  "short_description": "ZigZag Color Indicator for Line Charts which works on Close prices rather than High low This indicator has only one input parameter which is ExtDepth and its optimized for performance",
+  "author": null,
+  "author_url": null,
+  "published": "2021-12-13T07:04Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37477",
+  "files": [
+    "/en/code/download/37477/ZZ_Close.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37477-zigzag-color-for-line-chart",
+  "saved_files": [
+    "ZZ_Close.mq5"
+  ]
+}

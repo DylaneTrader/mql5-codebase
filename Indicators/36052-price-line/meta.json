@@ -1,0 +1,18 @@
+{
+  "id": "36052",
+  "title": "Price Line",
+  "short_description": "Shows Last Price, Daily percentage change and Time based on Input selection to the Price Line",
+  "author": "Dark Ryd3r",
+  "author_url": "https://www.mql5.com/en/users/darkryd3r",
+  "published": "2021-08-15T02:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36052",
+  "files": [
+    "/en/code/download/36052/Price_Line.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36052-price-line",
+  "saved_files": [
+    "Price_Line.mq5"
+  ]
+}

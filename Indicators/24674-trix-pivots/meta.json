@@ -1,0 +1,18 @@
+{
+  "id": "24674",
+  "title": "Trix pivots",
+  "short_description": "Trix pivots",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-16T18:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24674",
+  "files": [
+    "/en/code/download/24674/Trix_6pivots4.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24674-trix-pivots",
+  "saved_files": [
+    "Trix_6pivots4.mq5"
+  ]
+}

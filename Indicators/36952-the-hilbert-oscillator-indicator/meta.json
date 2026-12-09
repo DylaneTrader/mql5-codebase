@@ -1,0 +1,20 @@
+{
+  "id": "36952",
+  "title": "The Hilbert Oscillator Indicator",
+  "short_description": "The Hilbert Oscillator Indicator was created John Ehlers in \"Rocket Science For Traders\", pg.90-91",
+  "author": null,
+  "author_url": null,
+  "published": "2021-10-28T17:44Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/36952",
+  "files": [
+    "/en/code/download/36952/EhlersHilbertOscillator.mq5",
+    "/en/code/download/36952/EhlersHilbertTransform.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/36952-the-hilbert-oscillator-indicator",
+  "saved_files": [
+    "EhlersHilbertOscillator.mq5",
+    "EhlersHilbertTransform.mq5"
+  ]
+}

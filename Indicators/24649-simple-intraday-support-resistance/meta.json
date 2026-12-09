@@ -1,0 +1,18 @@
+{
+  "id": "24649",
+  "title": "Simple intraday support resistance",
+  "short_description": "Simple intraday support resistance",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-14T21:02Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24649",
+  "files": [
+    "/en/code/download/24649/Simple_intraday_support_resistance.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24649-simple-intraday-support-resistance",
+  "saved_files": [
+    "Simple_intraday_support_resistance.mq5"
+  ]
+}

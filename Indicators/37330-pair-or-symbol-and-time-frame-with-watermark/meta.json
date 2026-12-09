@@ -1,0 +1,18 @@
+{
+  "id": "37330",
+  "title": "Pair Or Symbol And Time Frame With Watermark",
+  "short_description": "Displays the current timeframe and symbol name in large font on the chart background. Useful when hopping between several charts with different symbols at the same time.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-11-30T08:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37330",
+  "files": [
+    "/en/code/download/37330/Pair_Or_Symbol_And_Time_Frame_With_Watermark.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37330-pair-or-symbol-and-time-frame-with-watermark",
+  "saved_files": [
+    "Pair_Or_Symbol_And_Time_Frame_With_Watermark.mq5"
+  ]
+}

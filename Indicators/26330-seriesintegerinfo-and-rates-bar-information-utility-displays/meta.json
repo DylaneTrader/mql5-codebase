@@ -1,0 +1,18 @@
+{
+  "id": "26330",
+  "title": "SeriesIntegerInfo and Rates Bar Information Utility, displays how many bars there are in all timeframes for any user selected symbol, and shows the 'CopyRates' information availablity for any bar",
+  "short_description": "This utility is not a trading information utility. It will only have value for those getting information on the Number of Bars that have terminal data. This utility uses the functions SeriesIntegerInfo and CopyRates to obtain and display information about the availability of bar information from the terminal.",
+  "author": "LukeB",
+  "author_url": "https://www.mql5.com/en/users/lukeb",
+  "published": "2019-08-11T19:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26330",
+  "files": [
+    "/en/code/download/26330/SeriesIntegerInfo_and_MqlRates_TF_Status.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/26330-seriesintegerinfo-and-rates-bar-information-utility-displays",
+  "saved_files": [
+    "SeriesIntegerInfo_and_MqlRates_TF_Status.mq5"
+  ]
+}

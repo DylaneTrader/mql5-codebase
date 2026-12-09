@@ -1,0 +1,18 @@
+{
+  "id": "40325",
+  "title": "All Pivot Points MT5",
+  "short_description": "An indicator for drawing all important Pivot Points including: \"Classic\", \"Camarilla\", \"Woodie\", \"Floor\", \"Fibonacci\", \"Fibonacci_Retracement\".",
+  "author": null,
+  "author_url": null,
+  "published": "2022-08-15T22:40Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/40325",
+  "files": [
+    "/en/code/download/40325/All_Pivot_Points.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/40325-all-pivot-points-mt5",
+  "saved_files": [
+    "All_Pivot_Points.mq5"
+  ]
+}

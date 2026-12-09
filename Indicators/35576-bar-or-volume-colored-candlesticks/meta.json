@@ -1,0 +1,18 @@
+{
+  "id": "35576",
+  "title": "Bar or Volume Colored Candlesticks",
+  "short_description": "Volume Colored Candlestick with Bollinger Bands as the Standard Deviation",
+  "author": "Mateus Matucuma Teixeira",
+  "author_url": "https://www.mql5.com/en/users/brmateus2",
+  "published": "2021-07-08T20:55Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35576",
+  "files": [
+    "/en/code/download/35576/Volume_Candles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/35576-bar-or-volume-colored-candlesticks",
+  "saved_files": [
+    "Volume_Candles.mq5"
+  ]
+}

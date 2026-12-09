@@ -1,0 +1,18 @@
+{
+  "id": "31753",
+  "title": "McGinley dynamic (official)",
+  "short_description": "McGinley dynamic (official version - as described by John R. McGinley)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-11-03T14:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/31753",
+  "files": [
+    "/en/code/download/31753/McGinley_dynamic_average_rofficial1.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/31753-mcginley-dynamic-official",
+  "saved_files": [
+    "McGinley_dynamic_average_rofficial1.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "35115",
+  "title": "Custom Angle Trendline",
+  "short_description": "Sometime we have to work with Custom Angles based trendline for price action analysis e.g. 45 degree angle is considered more important for up or down trend. This indicator will help you by drawing a trendline which will match your custom angle on last input number of bars",
+  "author": "Dark Ryd3r",
+  "author_url": "https://www.mql5.com/en/users/darkryd3r",
+  "published": "2021-06-08T22:23Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/35115",
+  "files": [
+    "/en/code/download/35115/TrendlinebyAngle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/35115-custom-angle-trendline",
+  "saved_files": [
+    "TrendlinebyAngle.mq5"
+  ]
+}

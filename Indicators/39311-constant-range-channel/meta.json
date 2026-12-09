@@ -1,0 +1,18 @@
+{
+  "id": "39311",
+  "title": "Constant Range Channel",
+  "short_description": "A simple indicator plotting a channel with a constant range",
+  "author": null,
+  "author_url": null,
+  "published": "2022-05-11T13:13Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39311",
+  "files": [
+    "/en/code/download/39311/Constant_Range_Channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39311-constant-range-channel",
+  "saved_files": [
+    "Constant_Range_Channel.mq5"
+  ]
+}

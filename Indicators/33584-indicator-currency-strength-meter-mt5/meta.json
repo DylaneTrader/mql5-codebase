@@ -1,0 +1,18 @@
+{
+  "id": "33584",
+  "title": "INDICATOR Currency Strength Meter - MT5",
+  "short_description": "The currency strength meter is a trading tool that is used to identify trending and consolidating markets based on the percentage rate of change in price from one period to the next.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-02-17T18:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33584",
+  "files": [
+    "/en/code/download/33584/IND_CurrencyStrengthMeter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/33584-indicator-currency-strength-meter-mt5",
+  "saved_files": [
+    "IND_CurrencyStrengthMeter.mq5"
+  ]
+}

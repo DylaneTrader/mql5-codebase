@@ -1,0 +1,18 @@
+{
+  "id": "34727",
+  "title": "The Decycler Oscillator",
+  "short_description": "The Decycler: John Ehlers, \"Cycle Analytics For Traders\" by John Ehlers, pp. 43 - 44.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-05-10T15:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34727",
+  "files": [
+    "/en/code/download/34727/EhlersDecyclerOscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34727-the-decycler-oscillator",
+  "saved_files": [
+    "EhlersDecyclerOscillator.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "37424",
+  "title": "Bobokus Fibonacci",
+  "short_description": "Select Timeframe to draw Bobokus Fibonacci and add any custom fibonacci levels you want",
+  "author": "Dark Ryd3r",
+  "author_url": "https://www.mql5.com/en/users/darkryd3r",
+  "published": "2021-12-08T03:37Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37424",
+  "files": [
+    "/en/code/download/37424/Bobokus_Fibonacci.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37424-bobokus-fibonacci",
+  "saved_files": [
+    "Bobokus_Fibonacci.mq5"
+  ]
+}

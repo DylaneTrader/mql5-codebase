@@ -1,0 +1,18 @@
+{
+  "id": "29614",
+  "title": "WaveMTF MT5",
+  "short_description": "Indicator WaveMTF Bull and Bear System with Signal and Alert for MetaTrader 5 with options to display signal on the chart.",
+  "author": "Roberto Jacobs",
+  "author_url": "https://www.mql5.com/en/users/3rjfx",
+  "published": "2020-06-10T12:23Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/29614",
+  "files": [
+    "/en/code/download/29614/WaveMTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/29614-wavemtf-mt5",
+  "saved_files": [
+    "WaveMTF.mq5"
+  ]
+}

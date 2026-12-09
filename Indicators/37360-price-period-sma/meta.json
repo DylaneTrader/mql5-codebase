@@ -1,0 +1,18 @@
+{
+  "id": "37360",
+  "title": "Price period SMA",
+  "short_description": "The indicator calculates the average price for the specified period.",
+  "author": "Lilita Bogachkova",
+  "author_url": "https://www.mql5.com/en/users/forexmen2013",
+  "published": "2021-12-02T14:24Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37360",
+  "files": [
+    "/en/code/download/37360/Price_period_SMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37360-price-period-sma",
+  "saved_files": [
+    "Price_period_SMA.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "30331",
+  "title": "Ocean theory - natural market slope",
+  "short_description": "Ocean theory - natural market slope",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2020-07-26T17:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/30331",
+  "files": [
+    "/en/code/download/30331/ocn_-_nms.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/30331-ocean-theory-natural-market-slope",
+  "saved_files": [
+    "ocn_-_nms.mq5"
+  ]
+}

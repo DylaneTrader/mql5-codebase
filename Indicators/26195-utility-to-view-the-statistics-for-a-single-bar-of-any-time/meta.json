@@ -1,0 +1,18 @@
+{
+  "id": "26195",
+  "title": "Utility to view the statistics for a Single Bar of any time frame",
+  "short_description": "The utility will display the high, low, open, close and time statistics for any user selected bar of any timeframe for the symbol of the chart the utility resides on.",
+  "author": "LukeB",
+  "author_url": "https://www.mql5.com/en/users/lukeb",
+  "published": "2019-07-28T19:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/26195",
+  "files": [
+    "/en/code/download/26195/SingleBarValues.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/26195-utility-to-view-the-statistics-for-a-single-bar-of-any-time",
+  "saved_files": [
+    "SingleBarValues.mq5"
+  ]
+}

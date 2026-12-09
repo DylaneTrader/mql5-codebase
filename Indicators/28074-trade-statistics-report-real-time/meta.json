@@ -1,0 +1,22 @@
+{
+  "id": "28074",
+  "title": "Trade Statistics Report Real Time",
+  "short_description": "This will display the Account Trading Report for real trade.",
+  "author": "jaffer wilson",
+  "author_url": "https://www.mql5.com/en/users/jafferwilson",
+  "published": "2020-02-26T11:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/28074",
+  "files": [
+    "/en/code/download/28074/ctradestatistics.mqh",
+    "/en/code/download/28074/tradestatisticspanel.mqh",
+    "/en/code/download/28074/tradestatisticspanel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/28074-trade-statistics-report-real-time",
+  "saved_files": [
+    "ctradestatistics.mqh",
+    "tradestatisticspanel.mqh",
+    "tradestatisticspanel.mq5"
+  ]
+}

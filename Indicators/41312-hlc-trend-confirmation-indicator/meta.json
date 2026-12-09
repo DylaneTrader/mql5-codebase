@@ -1,0 +1,18 @@
+{
+  "id": "41312",
+  "title": "HLC Trend confirmation indicator",
+  "short_description": "Confirmation (trend) indicator used for lower timeframes",
+  "author": "Serhad Yildirim",
+  "author_url": "https://www.mql5.com/en/users/mr_schmidt",
+  "published": "2022-11-07T03:35Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/41312",
+  "files": [
+    "/en/code/download/41312/CF_HLCTrend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/41312-hlc-trend-confirmation-indicator",
+  "saved_files": [
+    "CF_HLCTrend.mq5"
+  ]
+}

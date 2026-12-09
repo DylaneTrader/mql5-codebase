@@ -1,0 +1,18 @@
+{
+  "id": "37605",
+  "title": "Sma with NET",
+  "short_description": "Sma (Simple Moving Average) with NET (Noise Elimination Technology)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-12-21T14:19Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/37605",
+  "files": [
+    "/en/code/download/37605/Sma_with_NET.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/37605-sma-with-net",
+  "saved_files": [
+    "Sma_with_NET.mq5"
+  ]
+}

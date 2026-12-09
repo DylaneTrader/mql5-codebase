@@ -1,0 +1,18 @@
+{
+  "id": "25687",
+  "title": "Variance",
+  "short_description": "Variance (Welfords method for computing)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-05-30T15:04Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25687",
+  "files": [
+    "/en/code/download/25687/Variance_aWelfordz.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/25687-variance",
+  "saved_files": [
+    "Variance_aWelfordz.mq5"
+  ]
+}

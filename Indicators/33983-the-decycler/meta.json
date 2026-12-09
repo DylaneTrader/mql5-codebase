@@ -1,0 +1,18 @@
+{
+  "id": "33983",
+  "title": "The Decycler",
+  "short_description": "The Decycler: John Ehlers, \"Cycle Analytics For Traders\" by John Ehlers, pp. 40 - 41.",
+  "author": null,
+  "author_url": null,
+  "published": "2021-03-17T14:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/33983",
+  "files": [
+    "/en/code/download/33983/EhlersDecycler.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/33983-the-decycler",
+  "saved_files": [
+    "EhlersDecycler.mq5"
+  ]
+}

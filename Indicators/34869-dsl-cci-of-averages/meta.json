@@ -1,0 +1,18 @@
+{
+  "id": "34869",
+  "title": "Dsl CCI of averages",
+  "short_description": "Discontinued signal line CCI using average of price for filtering signals",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2021-05-22T21:14Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/34869",
+  "files": [
+    "/en/code/download/34869/Dsl_CCI_of_average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/34869-dsl-cci-of-averages",
+  "saved_files": [
+    "Dsl_CCI_of_average.mq5"
+  ]
+}

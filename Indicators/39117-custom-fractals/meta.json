@@ -1,0 +1,18 @@
+{
+  "id": "39117",
+  "title": "Custom Fractals",
+  "short_description": "Have you ever asked yourself why it is not possible to customize fractals more? ... now it is.",
+  "author": null,
+  "author_url": null,
+  "published": "2022-04-24T19:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39117",
+  "files": [
+    "/en/code/download/39117/CustomFractals.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39117-custom-fractals",
+  "saved_files": [
+    "CustomFractals.mq5"
+  ]
+}

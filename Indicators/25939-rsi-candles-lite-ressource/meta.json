@@ -1,0 +1,18 @@
+{
+  "id": "25939",
+  "title": "RSI candles - lite ressource",
+  "short_description": "Improved version based on RSI_candles by © mladen 2018 https://www.mql5.com/en/code/20968",
+  "author": "Soewono Effendi",
+  "author_url": "https://www.mql5.com/en/users/seffx",
+  "published": "2019-06-27T07:05Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25939",
+  "files": [
+    "/en/code/download/25939/RSI_candles_lite.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/25939-rsi-candles-lite-ressource",
+  "saved_files": [
+    "RSI_candles_lite.mq5"
+  ]
+}

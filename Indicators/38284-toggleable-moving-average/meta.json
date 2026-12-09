@@ -1,0 +1,18 @@
+{
+  "id": "38284",
+  "title": "Toggleable Moving Average",
+  "short_description": "I search Moving Average that can be hide and shown with button, just like in Trading View, but I cannot found it. Then I try to modify example of Moving Average code from MQL5 Metaeditor Help, and do some add for button and logic for toggleable the button to show or hide Moving Average. Just like in Trading View. For those who need this, please feel free to use or modify for your own requirement.",
+  "author": null,
+  "author_url": null,
+  "published": "2022-02-20T02:07Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/38284",
+  "files": [
+    "/en/code/download/38284/Custom_Moving_Average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/38284-toggleable-moving-average",
+  "saved_files": [
+    "Custom_Moving_Average.mq5"
+  ]
+}

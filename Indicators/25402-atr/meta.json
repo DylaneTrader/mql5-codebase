@@ -1,0 +1,18 @@
+{
+  "id": "25402",
+  "title": "ATR",
+  "short_description": "Average true range",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-05-01T11:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/25402",
+  "files": [
+    "/en/code/download/25402/ATR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/25402-atr",
+  "saved_files": [
+    "ATR.mq5"
+  ]
+}

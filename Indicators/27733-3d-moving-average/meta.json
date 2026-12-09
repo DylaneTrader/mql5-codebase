@@ -1,0 +1,20 @@
+{
+  "id": "27733",
+  "title": "3D Moving Average",
+  "short_description": "The first really 3D indicator \"Moving Average\".",
+  "author": "BeeXXI Corporation",
+  "author_url": "https://www.mql5.com/en/users/nikolay7ko",
+  "published": "2020-01-26T05:57Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/27733",
+  "files": [
+    "/en/code/download/27733/3D_Moving_Avarage.mq5",
+    "/en/code/download/27733/iCanvas.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/27733-3d-moving-average",
+  "saved_files": [
+    "3D_Moving_Avarage.mq5",
+    "iCanvas.mqh"
+  ]
+}

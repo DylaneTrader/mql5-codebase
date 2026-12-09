@@ -1,0 +1,18 @@
+{
+  "id": "39574",
+  "title": "VIDYA N Bars Borders",
+  "short_description": "iVIDYA (Variable Index Dynamic Average) indicator with levels for N bars",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2022-06-01T12:29Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/39574",
+  "files": [
+    "/en/code/download/39574/VIDYA_N_Bars_Borders.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/39574-vidya-n-bars-borders",
+  "saved_files": [
+    "VIDYA_N_Bars_Borders.mq5"
+  ]
+}

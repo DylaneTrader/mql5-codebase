@@ -1,0 +1,18 @@
+{
+  "id": "40573",
+  "title": "Price Horizontal Line Notifications",
+  "short_description": "Get notifications when hit price level",
+  "author": "Agianto Simanullang",
+  "author_url": "https://www.mql5.com/en/users/agieos",
+  "published": "2022-09-08T07:39Z",
+  "updated": "2026-09-15T12:58Z",
+  "url": "https://www.mql5.com/en/code/40573",
+  "files": [
+    "/en/code/download/40573/HorizontalLineNotif.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/40573-price-horizontal-line-notifications",
+  "saved_files": [
+    "HorizontalLineNotif.mq5"
+  ]
+}
