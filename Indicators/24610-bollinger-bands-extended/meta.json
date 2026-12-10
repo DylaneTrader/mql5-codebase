@@ -1,0 +1,18 @@
+{
+  "id": "24610",
+  "title": "Bollinger bands extended",
+  "short_description": "Bollinger bands - extended",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-12T11:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24610",
+  "files": [
+    "/en/code/download/24610/Bollinger_bands_vextendedu.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24610-bollinger-bands-extended",
+  "saved_files": [
+    "Bollinger_bands_vextendedu.mq5"
+  ]
+}

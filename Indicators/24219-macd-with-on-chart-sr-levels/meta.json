@@ -1,0 +1,18 @@
+{
+  "id": "24219",
+  "title": "MACD with on-chart SR levels",
+  "short_description": "MACD with on-chart SR levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-19T10:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24219",
+  "files": [
+    "/en/code/download/24219/MACD_6srn.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24219-macd-with-on-chart-sr-levels",
+  "saved_files": [
+    "MACD_6srn.mq5"
+  ]
+}

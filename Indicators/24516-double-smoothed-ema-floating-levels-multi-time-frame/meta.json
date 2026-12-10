@@ -1,0 +1,18 @@
+{
+  "id": "24516",
+  "title": "Double smoothed EMA - floating levels (multi time frame)",
+  "short_description": "Double smoothed EMA - floating levels (multi time frame)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-07T15:50Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24516",
+  "files": [
+    "/en/code/download/24516/Double_smoothed_EMA_tmtfm2flp.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24516-double-smoothed-ema-floating-levels-multi-time-frame",
+  "saved_files": [
+    "Double_smoothed_EMA_tmtfm2flp.mq5"
+  ]
+}

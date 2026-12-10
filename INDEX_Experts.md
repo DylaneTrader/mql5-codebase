@@ -1,7 +1,10 @@
-# Experts MT5 (1800)
+# Experts MT5 (1803)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
+| 2026-12-10 | [Daily Loss and Drawdown Guard for prop-firm rules](Experts/80594-daily-loss-and-drawdown-guard-for-prop-firm-rules/README.md) | Dhashan Naidoo | 2 |
+| 2026-12-09 | [DAX RSI Level](Experts/80802-dax-rsi-level/README.md) | Augusto Martin D'anna | 1 |
+| 2026-12-09 | [Donchian Channel Breakout and ATR Volatility Expert Advisor with Live HUD](Experts/80792-donchian-channel-breakout-and-atr-volatility-expert-advisor/README.md) | Shahzaib Muhammad Munir | 1 |
 | 2026-12-09 | [MATRIX SESSION ANALYZER LITE](Experts/80776-matrix-session-analyzer-lite/README.md) | Asaad Mahdi Hadi Almayyahi | 1 |
 | 2026-12-09 | [Stop Loss Keeper - break-even and trailing stop for manual and EA trades](Experts/80526-stop-loss-keeper-break-even-and-trailing-stop-for-manual-and/README.md) | Taiki Tsuruta | 1 |
 | 2026-12-08 | [Execution Cost Inspector — Broker Cost and Slippage Forensics](Experts/80580-execution-cost-inspector-broker-cost-and-slippage-forensics/README.md) | Maksim Agarkov | 1 |

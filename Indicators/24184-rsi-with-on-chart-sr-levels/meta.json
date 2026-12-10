@@ -1,0 +1,18 @@
+{
+  "id": "24184",
+  "title": "RSI with on chart SR levels",
+  "short_description": "RSI with on chart SR levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-16T21:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24184",
+  "files": [
+    "/en/code/download/24184/RSI_dsr9.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24184-rsi-with-on-chart-sr-levels",
+  "saved_files": [
+    "RSI_dsr9.mq5"
+  ]
+}

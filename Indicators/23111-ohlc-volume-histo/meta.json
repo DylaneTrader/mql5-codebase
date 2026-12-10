@@ -1,0 +1,18 @@
+{
+  "id": "23111",
+  "title": "OHLC_Volume_Histo",
+  "short_description": "The OHLC Volume Histogram indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:30Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23111",
+  "files": [
+    "/en/code/download/23111/OHLC_Volume_Histo.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23111-ohlc-volume-histo",
+  "saved_files": [
+    "OHLC_Volume_Histo.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "24123",
+  "title": "RSI of average using double smoothed Wilder's EMA",
+  "short_description": "RSI of average using double smoothed Wilder's EMA",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-11T15:02Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24123",
+  "files": [
+    "/en/code/download/24123/RSI3omaj_qdsi.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24123-rsi-of-average-using-double-smoothed-wilder-s-ema",
+  "saved_files": [
+    "RSI3omaj_qdsi.mq5"
+  ]
+}

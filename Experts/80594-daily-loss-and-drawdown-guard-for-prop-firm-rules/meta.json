@@ -1,0 +1,20 @@
+{
+  "id": "80594",
+  "title": "Daily Loss and Drawdown Guard for prop-firm rules",
+  "short_description": "A guard class for prop-firm rules. It measures daily, weekly and total drawdown from equity and stops new trades when a limit is reached. State is stored in GlobalVariables, so a restart or VPS reboot does not reset the day. Optional one-time close of the EA's positions by magic number. Usage: include DrawdownGuard.mqh, call Init() in OnInit and Refresh() at the start of OnTick; false means a limit is hit. Limits are percentages and 0 disables a check. Drawdown is equity-based and the day and week follow server time; deposits shift the baseline. The demo EA prints a status line on the chart. Compiled with 0 errors and 0 warnings.",
+  "author": "Dhashan Naidoo",
+  "author_url": "https://www.mql5.com/en/users/dhashan",
+  "published": "2026-12-10T09:58Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80594",
+  "files": [
+    "/en/code/download/80594/DrawdownGuardDemo.mq5",
+    "/en/code/download/80594/DrawdownGuard.mqh"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80594-daily-loss-and-drawdown-guard-for-prop-firm-rules",
+  "saved_files": [
+    "DrawdownGuardDemo.mq5",
+    "DrawdownGuard.mqh"
+  ]
+}

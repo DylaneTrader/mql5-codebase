@@ -1,0 +1,18 @@
+{
+  "id": "80799",
+  "title": "RM Candle Timer and Spread",
+  "short_description": "Shows the current spread and the time left until the bar closes in a corner of the chart, with a warning color when the spread is too wide.",
+  "author": "Mohammadreza Mahdi Mavaddat",
+  "author_url": "https://www.mql5.com/en/users/rmtradinglab",
+  "published": "2026-12-09T17:41Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80799",
+  "files": [
+    "/en/code/download/80799/RM_Spread_Candle_Timer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80799-rm-candle-timer-and-spread",
+  "saved_files": [
+    "RM_Spread_Candle_Timer.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "24183",
+  "title": "CCI with on chart SR levels",
+  "short_description": "CCI with on chart support and resistance levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-16T21:10Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24183",
+  "files": [
+    "/en/code/download/24183/CCI_nsrj.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24183-cci-with-on-chart-sr-levels",
+  "saved_files": [
+    "CCI_nsrj.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "24048",
+  "title": "Phase accumulation adaptive market mode - discontinues signal lines",
+  "short_description": "Phase accumulation adaptive market mode - discontinues signal lines",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-08T15:51Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24048",
+  "files": [
+    "/en/code/download/24048/Market_mode_2dslpfpao.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24048-phase-accumulation-adaptive-market-mode-discontinues-signal",
+  "saved_files": [
+    "Market_mode_2dslpfpao.mq5"
+  ]
+}

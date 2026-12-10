@@ -1,0 +1,18 @@
+{
+  "id": "23121",
+  "title": "Intraday_Intensity_Open_Form",
+  "short_description": "The Intraday Intensity Open Form indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:30Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23121",
+  "files": [
+    "/en/code/download/23121/Intraday_Intensity_Open_Form.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23121-intraday-intensity-open-form",
+  "saved_files": [
+    "Intraday_Intensity_Open_Form.mq5"
+  ]
+}

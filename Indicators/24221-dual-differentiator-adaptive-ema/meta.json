@@ -1,0 +1,18 @@
+{
+  "id": "24221",
+  "title": "Dual differentiator adaptive EMA",
+  "short_description": "Dual differentiator adaptive EMA",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-19T12:25Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24221",
+  "files": [
+    "/en/code/download/24221/DD_adaptive_EMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24221-dual-differentiator-adaptive-ema",
+  "saved_files": [
+    "DD_adaptive_EMA.mq5"
+  ]
+}

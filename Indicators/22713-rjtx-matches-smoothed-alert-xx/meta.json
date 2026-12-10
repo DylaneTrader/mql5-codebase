@@ -1,0 +1,20 @@
+{
+  "id": "22713",
+  "title": "RJTX_Matches_Smoothed_Alert_xx",
+  "short_description": "Indicator RJTX_Matches_Smoothed_Alert featuring alerts, emails and push notifications for smartphones. The input variables allow replacing the displayed indicator symbols",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T13:09Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22713",
+  "files": [
+    "/en/code/download/22713/SmoothAlgorithms.mqh",
+    "/en/code/download/22713/RJTX_Matches_Smoothed_Alert_xx.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22713-rjtx-matches-smoothed-alert-xx",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "RJTX_Matches_Smoothed_Alert_xx.mq5"
+  ]
+}

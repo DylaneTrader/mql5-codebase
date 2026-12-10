@@ -1,0 +1,18 @@
+{
+  "id": "23179",
+  "title": "Dolly_Graphics_v11-GMTShift",
+  "short_description": "An indicator of support and resistance channels.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23179",
+  "files": [
+    "/en/code/download/23179/Dolly_Graphics_v11-GMTShift.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23179-dolly-graphics-v11-gmtshift",
+  "saved_files": [
+    "Dolly_Graphics_v11-GMTShift.mq5"
+  ]
+}

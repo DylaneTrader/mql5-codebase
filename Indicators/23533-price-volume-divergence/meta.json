@@ -1,0 +1,18 @@
+{
+  "id": "23533",
+  "title": "Price_Volume_Divergence",
+  "short_description": "Indicator Price volume divergence",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T09:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23533",
+  "files": [
+    "/en/code/download/23533/Price_Volume_Divergence.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23533-price-volume-divergence",
+  "saved_files": [
+    "Price_Volume_Divergence.mq5"
+  ]
+}

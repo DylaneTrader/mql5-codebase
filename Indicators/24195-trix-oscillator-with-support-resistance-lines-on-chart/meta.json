@@ -1,0 +1,18 @@
+{
+  "id": "24195",
+  "title": "Trix oscillator with support / resistance lines on chart",
+  "short_description": "Trix oscillator with support / resistance lines on chart",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-17T13:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24195",
+  "files": [
+    "/en/code/download/24195/TRiX_6srx.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24195-trix-oscillator-with-support-resistance-lines-on-chart",
+  "saved_files": [
+    "TRiX_6srx.mq5"
+  ]
+}

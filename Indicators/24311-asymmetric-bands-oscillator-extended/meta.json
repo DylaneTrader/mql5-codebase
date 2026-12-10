@@ -1,0 +1,18 @@
+{
+  "id": "24311",
+  "title": "Asymmetric bands oscillator - extended",
+  "short_description": "Asymmetric bands oscillator - extended version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-24T16:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24311",
+  "files": [
+    "/en/code/download/24311/Asymmetric_bands_oscillator_5extendedk.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24311-asymmetric-bands-oscillator-extended",
+  "saved_files": [
+    "Asymmetric_bands_oscillator_5extendedk.mq5"
+  ]
+}

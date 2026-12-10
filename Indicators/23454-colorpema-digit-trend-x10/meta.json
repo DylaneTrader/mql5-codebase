@@ -1,0 +1,24 @@
+{
+  "id": "23454",
+  "title": "ColorPEMA_Digit_Trend_x10",
+  "short_description": "Indicator ColorPEMA_Digit_Trend_x10 displays the directions of the ColorPEMA_Digit indicator signals from ten different timeframes from the bar specified in the indicator inputs",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T08:56Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23454",
+  "files": [
+    "/en/code/download/23454/ColorPEMA_Digit_Trend_x10.mq5",
+    "/en/code/download/23454/GetFontName.mqh",
+    "/en/code/download/23454/SmoothAlgorithms.mqh",
+    "/en/code/download/23454/ColorPEMA_Digit.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23454-colorpema-digit-trend-x10",
+  "saved_files": [
+    "ColorPEMA_Digit_Trend_x10.mq5",
+    "GetFontName.mqh",
+    "SmoothAlgorithms.mqh",
+    "ColorPEMA_Digit.mq5"
+  ]
+}

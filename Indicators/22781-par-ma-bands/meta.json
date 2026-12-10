@@ -1,0 +1,18 @@
+{
+  "id": "22781",
+  "title": "Par_MA_Bands",
+  "short_description": "Parabolic MA with Bands indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-28T13:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22781",
+  "files": [
+    "/en/code/download/22781/Par_MA_Bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22781-par-ma-bands",
+  "saved_files": [
+    "Par_MA_Bands.mq5"
+  ]
+}

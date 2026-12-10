@@ -1,0 +1,24 @@
+{
+  "id": "23181",
+  "title": "X2MA_3HTF",
+  "short_description": "Three X2MA indicators from different timeframes in a single window",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23181",
+  "files": [
+    "/en/code/download/23181/SmoothAlgorithms.mqh",
+    "/en/code/download/23181/X2MA.mq5",
+    "/en/code/download/23181/X2MA_3HTF.mq5",
+    "/en/code/download/23181/X2MA_3HTF_main.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23181-x2ma-3htf",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "X2MA.mq5",
+    "X2MA_3HTF.mq5",
+    "X2MA_3HTF_main.mq5"
+  ]
+}

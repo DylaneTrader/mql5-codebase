@@ -1,0 +1,20 @@
+{
+  "id": "23289",
+  "title": "ColorMFI_X20_HTF",
+  "short_description": "The ColorMFI_X20 indicator with the possibility to change the calculation timeframe using the indicator input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23289",
+  "files": [
+    "/en/code/download/23289/ColorMFI_X20_HTF.mq5",
+    "/en/code/download/23289/ColorMFI_X20.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23289-colormfi-x20-htf",
+  "saved_files": [
+    "ColorMFI_X20_HTF.mq5",
+    "ColorMFI_X20.mq5"
+  ]
+}

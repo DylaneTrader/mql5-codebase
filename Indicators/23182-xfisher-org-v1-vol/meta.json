@@ -1,0 +1,20 @@
+{
+  "id": "23182",
+  "title": "XFisher_org_v1_Vol",
+  "short_description": "The XFisher_org_v1 oscillator implemented as a color histogram, using volumes",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23182",
+  "files": [
+    "/en/code/download/23182/SmoothAlgorithms.mqh",
+    "/en/code/download/23182/XFisher_org_v1_Vol.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23182-xfisher-org-v1-vol",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XFisher_org_v1_Vol.mq5"
+  ]
+}

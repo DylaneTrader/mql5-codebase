@@ -1,0 +1,18 @@
+{
+  "id": "23280",
+  "title": "ColorMFI_X20",
+  "short_description": "Twenty MFI indicators displayed in one window. Each line can be colored depending on its position relative to overbought and oversold areas",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:40Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23280",
+  "files": [
+    "/en/code/download/23280/ColorMFI_X20.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23280-colormfi-x20",
+  "saved_files": [
+    "ColorMFI_X20.mq5"
+  ]
+}

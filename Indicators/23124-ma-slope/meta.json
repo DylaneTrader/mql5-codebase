@@ -1,0 +1,18 @@
+{
+  "id": "23124",
+  "title": "MA_Slope",
+  "short_description": "The MA Slope indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:30Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23124",
+  "files": [
+    "/en/code/download/23124/MA_Slope.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23124-ma-slope",
+  "saved_files": [
+    "MA_Slope.mq5"
+  ]
+}

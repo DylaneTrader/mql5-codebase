@@ -1,0 +1,18 @@
+{
+  "id": "22753",
+  "title": "iCrossAD",
+  "short_description": "Signal indicator iCrossAD. It shows possible reversals or price roll-backs.",
+  "author": "Artyom Trishkin",
+  "author_url": "https://www.mql5.com/en/users/artmedia70",
+  "published": "2018-12-28T13:04Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22753",
+  "files": [
+    "/en/code/download/22753/iCrossAD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22753-icrossad",
+  "saved_files": [
+    "iCrossAD.mq5"
+  ]
+}

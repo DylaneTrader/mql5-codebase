@@ -1,0 +1,22 @@
+{
+  "id": "23168",
+  "title": "X2MA_2HTF",
+  "short_description": "Two X2MA moving averages from different timeframes, drawn in a single window as a color cloud colored according to the trend direction",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:31Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23168",
+  "files": [
+    "/en/code/download/23168/SmoothAlgorithms.mqh",
+    "/en/code/download/23168/X2MA.mq5",
+    "/en/code/download/23168/X2MA_2HTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23168-x2ma-2htf",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "X2MA.mq5",
+    "X2MA_2HTF.mq5"
+  ]
+}

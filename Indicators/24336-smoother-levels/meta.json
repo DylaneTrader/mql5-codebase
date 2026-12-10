@@ -1,0 +1,18 @@
+{
+  "id": "24336",
+  "title": "Smoother levels",
+  "short_description": "Smoother with self adjusting levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-26T11:40Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24336",
+  "files": [
+    "/en/code/download/24336/Smoother_5lvlw.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24336-smoother-levels",
+  "saved_files": [
+    "Smoother_5lvlw.mq5"
+  ]
+}

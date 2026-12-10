@@ -1,0 +1,18 @@
+{
+  "id": "24448",
+  "title": "Accumulated volume pressure",
+  "short_description": "Accumulated volume pressure",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-01T17:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24448",
+  "files": [
+    "/en/code/download/24448/Volume_pressure.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24448-accumulated-volume-pressure",
+  "saved_files": [
+    "Volume_pressure.mq5"
+  ]
+}

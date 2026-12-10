@@ -1,0 +1,22 @@
+{
+  "id": "22760",
+  "title": "i-KlPrice_Vol_Direct_HTF",
+  "short_description": "i-KlPrice_Vol_Direct indicator with the timeframe selection option available in input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T13:01Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22760",
+  "files": [
+    "/en/code/download/22760/i-KlPrice_Vol_Direct_HTF.mq5",
+    "/en/code/download/22760/SmoothAlgorithms.mqh",
+    "/en/code/download/22760/i-KlPrice_Vol_Direct.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22760-i-klprice-vol-direct-htf",
+  "saved_files": [
+    "i-KlPrice_Vol_Direct_HTF.mq5",
+    "SmoothAlgorithms.mqh",
+    "i-KlPrice_Vol_Direct.mq5"
+  ]
+}

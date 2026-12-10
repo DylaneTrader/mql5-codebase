@@ -1,0 +1,18 @@
+{
+  "id": "24214",
+  "title": "Smoothed WPR",
+  "short_description": "Smoothed Williams percent range",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-18T20:39Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24214",
+  "files": [
+    "/en/code/download/24214/Smoothed_WPR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24214-smoothed-wpr",
+  "saved_files": [
+    "Smoothed_WPR.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22717",
+  "title": "VZO",
+  "short_description": "Indicator VZO",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-28T13:09Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22717",
+  "files": [
+    "/en/code/download/22717/VZO.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22717-vzo",
+  "saved_files": [
+    "VZO.mq5"
+  ]
+}

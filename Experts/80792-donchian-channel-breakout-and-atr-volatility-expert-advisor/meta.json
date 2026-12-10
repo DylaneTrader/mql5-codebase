@@ -1,0 +1,18 @@
+{
+  "id": "80792",
+  "title": "Donchian Channel Breakout and ATR Volatility Expert Advisor with Live HUD",
+  "short_description": "Closed-bar Donchian Channel Breakout EA with EMA trend filter, ATR stop-loss/take-profit, OrderCalcProfit() dynamic % risk sizing, auto Break-Even, ATR trailing stop, daily loss guard, and DPI-aware HUD.",
+  "author": "Shahzaib Muhammad Munir",
+  "author_url": "https://www.mql5.com/en/users/172472103",
+  "published": "2026-12-09T16:08Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80792",
+  "files": [
+    "/en/code/download/80792/SQ_Donchian_ATR_Breakout_EA.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80792-donchian-channel-breakout-and-atr-volatility-expert-advisor",
+  "saved_files": [
+    "SQ_Donchian_ATR_Breakout_EA.mq5"
+  ]
+}

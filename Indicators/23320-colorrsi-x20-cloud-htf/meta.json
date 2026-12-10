@@ -1,0 +1,20 @@
+{
+  "id": "23320",
+  "title": "ColorRSI_X20_Cloud_HTF",
+  "short_description": "The ColorRSI_X20_Cloud indicator with the possibility to change the indicator timeframe using input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23320",
+  "files": [
+    "/en/code/download/23320/ColorRSI_X20_Cloud_HTF.mq5",
+    "/en/code/download/23320/ColorRSI_X20_Cloud.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23320-colorrsi-x20-cloud-htf",
+  "saved_files": [
+    "ColorRSI_X20_Cloud_HTF.mq5",
+    "ColorRSI_X20_Cloud.mq5"
+  ]
+}

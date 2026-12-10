@@ -1,0 +1,18 @@
+{
+  "id": "23116",
+  "title": "Ultimate_Oscillator",
+  "short_description": "The Ultimate Oscillator indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:30Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23116",
+  "files": [
+    "/en/code/download/23116/Ultimate_Oscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23116-ultimate-oscillator",
+  "saved_files": [
+    "Ultimate_Oscillator.mq5"
+  ]
+}

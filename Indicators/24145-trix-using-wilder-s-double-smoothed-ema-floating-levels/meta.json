@@ -1,0 +1,18 @@
+{
+  "id": "24145",
+  "title": "TRIX using Wilder's double smoothed EMA - floating levels",
+  "short_description": "TRIX using Wilder's double smoothed EMA - with an addition of floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-13T20:04Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24145",
+  "files": [
+    "/en/code/download/24145/Trix_9ds_Wilder_emabkfli.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24145-trix-using-wilder-s-double-smoothed-ema-floating-levels",
+  "saved_files": [
+    "Trix_9ds_Wilder_emabkfli.mq5"
+  ]
+}

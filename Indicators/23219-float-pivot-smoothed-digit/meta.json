@@ -1,0 +1,20 @@
+{
+  "id": "23219",
+  "title": "Float_Pivot_Smoothed_Digit",
+  "short_description": "The Float_Pivot_Digit indicator with the smoothing of input timeseries used in calculations. The timeseries smoothing parameters are determined by the indicator input variables",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23219",
+  "files": [
+    "/en/code/download/23219/Float_Pivot_Smoothed_Digit.mq5",
+    "/en/code/download/23219/SmoothAlgorithms.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23219-float-pivot-smoothed-digit",
+  "saved_files": [
+    "Float_Pivot_Smoothed_Digit.mq5",
+    "SmoothAlgorithms.mqh"
+  ]
+}

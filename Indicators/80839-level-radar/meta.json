@@ -1,0 +1,18 @@
+{
+  "id": "80839",
+  "title": "Level Radar",
+  "short_description": "Intraday session levels and estimated touch probabilities before the session ends, for M1H1 charts.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-10T16:24Z",
+  "updated": "2026-12-10T16:59Z",
+  "url": "https://www.mql5.com/en/code/80839",
+  "files": [
+    "/en/code/download/80839/LevelRadar.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80839-level-radar",
+  "saved_files": [
+    "LevelRadar.mq5"
+  ]
+}

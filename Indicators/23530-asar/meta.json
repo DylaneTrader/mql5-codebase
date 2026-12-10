@@ -1,0 +1,18 @@
+{
+  "id": "23530",
+  "title": "ASAR",
+  "short_description": "Advance Parabolic Time/Price System",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T09:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23530",
+  "files": [
+    "/en/code/download/23530/ASAR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23530-asar",
+  "saved_files": [
+    "ASAR.mq5"
+  ]
+}

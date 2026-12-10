@@ -1,0 +1,18 @@
+{
+  "id": "24575",
+  "title": "RMA - multi time frame",
+  "short_description": "RMA - multi time frame version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-10T19:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24575",
+  "files": [
+    "/en/code/download/24575/RMA_umtff.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24575-rma-multi-time-frame",
+  "saved_files": [
+    "RMA_umtff.mq5"
+  ]
+}

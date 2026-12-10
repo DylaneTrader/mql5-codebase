@@ -1,0 +1,18 @@
+{
+  "id": "23313",
+  "title": "Tymen_STARC_Bands",
+  "short_description": "The Tymen STARC Bands indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:26Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23313",
+  "files": [
+    "/en/code/download/23313/Tymen_STARC_Bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23313-tymen-starc-bands",
+  "saved_files": [
+    "Tymen_STARC_Bands.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "22773",
+  "title": "FractalChannel_Cloud_HTF",
+  "short_description": "Indicator FractalChannel_Cloud with the timeframe selection option available in its input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T13:01Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22773",
+  "files": [
+    "/en/code/download/22773/FractalChannel_Cloud_HTF.mq5",
+    "/en/code/download/22773/FractalChannel_Cloud.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22773-fractalchannel-cloud-htf",
+  "saved_files": [
+    "FractalChannel_Cloud_HTF.mq5",
+    "FractalChannel_Cloud.mq5"
+  ]
+}

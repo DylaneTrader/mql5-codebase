@@ -1,0 +1,18 @@
+{
+  "id": "23107",
+  "title": "Fibo_Average2",
+  "short_description": "The Fibo Average2 indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23107",
+  "files": [
+    "/en/code/download/23107/Fibo_Average2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23107-fibo-average2",
+  "saved_files": [
+    "Fibo_Average2.mq5"
+  ]
+}

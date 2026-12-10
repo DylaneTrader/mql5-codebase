@@ -1,0 +1,20 @@
+{
+  "id": "23333",
+  "title": "Stalin_NRTR_HTF",
+  "short_description": "Indicator Stalin_NRTR with the timeframe selection option in its input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23333",
+  "files": [
+    "/en/code/download/23333/Stalin_NRTR.mq5",
+    "/en/code/download/23333/Stalin_NRTR_HTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23333-stalin-nrtr-htf",
+  "saved_files": [
+    "Stalin_NRTR.mq5",
+    "Stalin_NRTR_HTF.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23432",
+  "title": "BB_Cloud",
+  "short_description": "Indicator Double-deviation Bollinger Band with cloud",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T08:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23432",
+  "files": [
+    "/en/code/download/23432/BB_Cloud.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23432-bb-cloud",
+  "saved_files": [
+    "BB_Cloud.mq5"
+  ]
+}

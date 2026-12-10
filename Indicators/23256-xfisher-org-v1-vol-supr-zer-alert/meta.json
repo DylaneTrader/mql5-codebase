@@ -1,0 +1,20 @@
+{
+  "id": "23256",
+  "title": "XFisher_org_v1_Vol_Supr_Zer_Alert",
+  "short_description": "Brief Description",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:39Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23256",
+  "files": [
+    "/en/code/download/23256/SmoothAlgorithms.mqh",
+    "/en/code/download/23256/XFisher_org_v1_Vol_Supr_Zer_Alerts.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23256-xfisher-org-v1-vol-supr-zer-alert",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XFisher_org_v1_Vol_Supr_Zer_Alerts.mq5"
+  ]
+}

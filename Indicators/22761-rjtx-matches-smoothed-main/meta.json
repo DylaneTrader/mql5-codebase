@@ -1,0 +1,20 @@
+{
+  "id": "22761",
+  "title": "RJTX_Matches_Smoothed_main",
+  "short_description": "Indicator RJTX_Matches_Smoothed in the main chart window",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T13:01Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22761",
+  "files": [
+    "/en/code/download/22761/SmoothAlgorithms.mqh",
+    "/en/code/download/22761/RJTX_Matches_Smoothed_main.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22761-rjtx-matches-smoothed-main",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "RJTX_Matches_Smoothed_main.mq5"
+  ]
+}

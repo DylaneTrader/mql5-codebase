@@ -1,0 +1,20 @@
+{
+  "id": "23382",
+  "title": "Stalin_HTF_Signal",
+  "short_description": "Summary of the Expert Advisor",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T08:46Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23382",
+  "files": [
+    "/en/code/download/23382/Stalin.mq5",
+    "/en/code/download/23382/Stalin_HTF_Signal.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23382-stalin-htf-signal",
+  "saved_files": [
+    "Stalin.mq5",
+    "Stalin_HTF_Signal.mq5"
+  ]
+}

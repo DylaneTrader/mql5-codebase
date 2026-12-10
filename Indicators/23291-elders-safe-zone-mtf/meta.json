@@ -1,0 +1,18 @@
+{
+  "id": "23291",
+  "title": "Elders_Safe_Zone_MTF",
+  "short_description": "The Multi timeframe Elder's Safe Zone indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23291",
+  "files": [
+    "/en/code/download/23291/Elders_Safe_Zone_MTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23291-elders-safe-zone-mtf",
+  "saved_files": [
+    "Elders_Safe_Zone_MTF.mq5"
+  ]
+}

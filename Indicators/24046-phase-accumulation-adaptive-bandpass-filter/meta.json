@@ -1,0 +1,18 @@
+{
+  "id": "24046",
+  "title": "Phase accumulation adaptive bandpass filter",
+  "short_description": "Phase accumulation adaptive bandpass filter",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-08T15:37Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24046",
+  "files": [
+    "/en/code/download/24046/Bandpass_filter_hpah.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24046-phase-accumulation-adaptive-bandpass-filter",
+  "saved_files": [
+    "Bandpass_filter_hpah.mq5"
+  ]
+}

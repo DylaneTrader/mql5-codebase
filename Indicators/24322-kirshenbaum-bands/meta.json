@@ -1,0 +1,18 @@
+{
+  "id": "24322",
+  "title": "Kirshenbaum bands",
+  "short_description": "Kirshenbaum bands",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-25T14:13Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24322",
+  "files": [
+    "/en/code/download/24322/Kirshenbaum_bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24322-kirshenbaum-bands",
+  "saved_files": [
+    "Kirshenbaum_bands.mq5"
+  ]
+}

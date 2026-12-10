@@ -1,0 +1,18 @@
+{
+  "id": "24319",
+  "title": "Donchian channel - extended",
+  "short_description": "Donchian channel - extended",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-25T11:04Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24319",
+  "files": [
+    "/en/code/download/24319/Donchian_channel_4sl8.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24319-donchian-channel-extended",
+  "saved_files": [
+    "Donchian_channel_4sl8.mq5"
+  ]
+}

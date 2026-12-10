@@ -1,0 +1,18 @@
+{
+  "id": "24514",
+  "title": "Double smoothed EMA - multi time frame version",
+  "short_description": "Double smoothed EMA - multi time frame version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-07T15:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24514",
+  "files": [
+    "/en/code/download/24514/Double_smoothed_EMA_zmtft.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24514-double-smoothed-ema-multi-time-frame-version",
+  "saved_files": [
+    "Double_smoothed_EMA_zmtft.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23943",
+  "title": "Extended normalized RSI",
+  "short_description": "Extended normalized RSI",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-29T19:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23943",
+  "files": [
+    "/en/code/download/23943/Rsi_6normalizedy_8extendedr.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23943-extended-normalized-rsi",
+  "saved_files": [
+    "Rsi_6normalizedy_8extendedr.mq5"
+  ]
+}

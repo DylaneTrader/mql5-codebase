@@ -1,0 +1,18 @@
+{
+  "id": "23112",
+  "title": "ROC_with_Signal_MA",
+  "short_description": "The ROC indicator with signal Moving Average",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:30Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23112",
+  "files": [
+    "/en/code/download/23112/ROC_with_Signal_MA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23112-roc-with-signal-ma",
+  "saved_files": [
+    "ROC_with_Signal_MA.mq5"
+  ]
+}

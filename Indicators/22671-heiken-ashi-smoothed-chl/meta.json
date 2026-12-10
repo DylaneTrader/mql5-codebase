@@ -1,0 +1,20 @@
+{
+  "id": "22671",
+  "title": "Heiken_Ashi_Smoothed_Chl",
+  "short_description": "Indicator Heiken_Ashi_Smoothed with two color-filled channels built on mean-square deviations from the High and the Low of the indicator candles",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T13:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22671",
+  "files": [
+    "/en/code/download/22671/Heiken_Ashi_Smoothed_Chl.mq5",
+    "/en/code/download/22671/SmoothAlgorithms.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22671-heiken-ashi-smoothed-chl",
+  "saved_files": [
+    "Heiken_Ashi_Smoothed_Chl.mq5",
+    "SmoothAlgorithms.mqh"
+  ]
+}

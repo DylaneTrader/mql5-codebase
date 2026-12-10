@@ -1,0 +1,18 @@
+{
+  "id": "23173",
+  "title": "Super_Signals_Channel_V2",
+  "short_description": "A redrawing Super_Signals_Channel indicator",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23173",
+  "files": [
+    "/en/code/download/23173/Super_Signals_Channel_V2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23173-super-signals-channel-v2",
+  "saved_files": [
+    "Super_Signals_Channel_V2.mq5"
+  ]
+}

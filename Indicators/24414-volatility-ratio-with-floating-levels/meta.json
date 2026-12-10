@@ -1,0 +1,18 @@
+{
+  "id": "24414",
+  "title": "Volatility ratio - with floating levels",
+  "short_description": "Volatility ratio - standard deviations based with floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-30T10:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24414",
+  "files": [
+    "/en/code/download/24414/Volatility_ratio_8fl9.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24414-volatility-ratio-with-floating-levels",
+  "saved_files": [
+    "Volatility_ratio_8fl9.mq5"
+  ]
+}

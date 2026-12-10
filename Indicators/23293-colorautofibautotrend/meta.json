@@ -1,0 +1,20 @@
+{
+  "id": "23293",
+  "title": "ColorAutoFibAutoTrend",
+  "short_description": "The AutoFibAutoTrend indicator, in which you can change colors and the values of horizontal Fibo levels.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23293",
+  "files": [
+    "/en/code/download/23293/ColorAutoFibAutoTrend.mq5",
+    "/en/code/download/23293/ZigZag_NK_Color.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23293-colorautofibautotrend",
+  "saved_files": [
+    "ColorAutoFibAutoTrend.mq5",
+    "ZigZag_NK_Color.mq5"
+  ]
+}

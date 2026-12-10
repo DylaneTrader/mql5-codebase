@@ -1,0 +1,18 @@
+{
+  "id": "23524",
+  "title": "Acceleration_Deceleration_AC_MTF",
+  "short_description": "Indicator Multi timeframes Bill Williams Accelerator Oscillator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T08:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23524",
+  "files": [
+    "/en/code/download/23524/Acceleration_Deceleration_AC_MTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23524-acceleration-deceleration-ac-mtf",
+  "saved_files": [
+    "Acceleration_Deceleration_AC_MTF.mq5"
+  ]
+}

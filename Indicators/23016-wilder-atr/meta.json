@@ -1,0 +1,18 @@
+{
+  "id": "23016",
+  "title": "Wilder_ATR",
+  "short_description": "Indicator Wilder ATR",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23016",
+  "files": [
+    "/en/code/download/23016/Wilder_ATR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23016-wilder-atr",
+  "saved_files": [
+    "Wilder_ATR.mq5"
+  ]
+}

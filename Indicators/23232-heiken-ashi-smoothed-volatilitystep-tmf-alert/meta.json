@@ -1,0 +1,20 @@
+{
+  "id": "23232",
+  "title": "Heiken_Ashi_Smoothed_VolatilityStep_tmf_Alert",
+  "short_description": "The Heiken_Ashi_Smoothed_VolatilityStep_Alert indicator with the ability to highlight trading time zones, selected in the indicator input parameters. Such zones are shown in a different histogram color",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:38Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23232",
+  "files": [
+    "/en/code/download/23232/Heiken_Ashi_Smoothed_VolatilityStep_tmf_Alert.mq5",
+    "/en/code/download/23232/SmoothAlgorithms.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23232-heiken-ashi-smoothed-volatilitystep-tmf-alert",
+  "saved_files": [
+    "Heiken_Ashi_Smoothed_VolatilityStep_tmf_Alert.mq5",
+    "SmoothAlgorithms.mqh"
+  ]
+}

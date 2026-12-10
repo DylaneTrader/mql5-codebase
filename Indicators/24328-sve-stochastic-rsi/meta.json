@@ -1,0 +1,18 @@
+{
+  "id": "24328",
+  "title": "SVE Stochastic RSI",
+  "short_description": "SVE Stochastic RSI",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-26T02:13Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24328",
+  "files": [
+    "/en/code/download/24328/SVE_Stochastic_RSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24328-sve-stochastic-rsi",
+  "saved_files": [
+    "SVE_Stochastic_RSI.mq5"
+  ]
+}

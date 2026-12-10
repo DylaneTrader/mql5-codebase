@@ -1,0 +1,18 @@
+{
+  "id": "23552",
+  "title": "HLCrossSigForDeMarker",
+  "short_description": "The HLCrossSigForDeMarker is considered as a trend indicator since it is intended for \"catching\" trends. However, it's a pretty complex and informative indicator that allows excluding the psychological and emotional effects from trading.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T09:01Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23552",
+  "files": [
+    "/en/code/download/23552/HLCrossSigForDeMarker.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23552-hlcrosssigfordemarker",
+  "saved_files": [
+    "HLCrossSigForDeMarker.mq5"
+  ]
+}

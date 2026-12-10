@@ -1,0 +1,18 @@
+{
+  "id": "23941",
+  "title": "Normalized RSI",
+  "short_description": "Normalized RSI",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-29T15:10Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23941",
+  "files": [
+    "/en/code/download/23941/RSI_qnormalized0.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23941-normalized-rsi",
+  "saved_files": [
+    "RSI_qnormalized0.mq5"
+  ]
+}

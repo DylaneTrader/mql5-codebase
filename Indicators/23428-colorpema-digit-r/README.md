@@ -1,0 +1,32 @@
+# ColorPEMA_Digit_r
+
+- **Catégorie** : Indicators
+- **Auteur** : [Nikolay Kositsin](https://www.mql5.com/en/users/godzilla)
+- **Publié** : 2019-02-07T08:48Z
+- **Mis à jour** : 2026-09-15T12:57Z
+- **Source** : https://www.mql5.com/en/code/23428
+- **Fichiers** : `ColorPEMA_Digit_r.mq5`, `SmoothAlgorithms.mqh`
+
+> A moving ColorPEMA_Digit with the limitation of the computer resources used for its calculations on the entire chart and on the current bar
+
+## Description
+
+A moving [ColorPEMA\_Digit](/en/code/23426) with the limitation of the computer resources used for its calculations on the entire chart and on the current bar New variables have been added into the indicator's inputs block to optimize the calculations:
+
+```
+input ENUM_RECOUNT_MODE RecountMode=FULL_RECOUNT;    // A method to limit the indicator calculations
+input uint CountBars=500;                            // number of bars to calculate the indicator
+input uint ReCountTime=60;                           // time in seconds between the indicator's calculations
+```
+
+Three options are available to limit the calculations:
+
+1. Limiting only the number of bars, on which the indicator is calculated;
+2. Limiting in time only the number of recalculations of the indicator's value on the current bar; or
+3. Both limitations simultaneously.
+
+The indicator uses the classes of library SmoothAlgorithms.mqh (to be copied to <terminal\_data\_folder>\MQL5\Include). The use of the classes is described in details in article [Averaging Price Series for Intermediate Calculations without Using Additional Buffers](/en/articles/180).
+
+![Fig. 1. Indicator ColorPEMA_Digit_r](https://c.mql5.com/18/290/picture__112.png "Fig. 1. Indicator ColorPEMA_Digit_r")
+
+Fig. 1. Indicator ColorPEMA\_Digit\_r

@@ -1,0 +1,20 @@
+{
+  "id": "22774",
+  "title": "FineTuningMACandle_Chl",
+  "short_description": "Indicator FineTuningMACandle with two colored channels based on standard deviations from the High and Low of the indicator candles",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T13:01Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22774",
+  "files": [
+    "/en/code/download/22774/FineTuningMACandle_Chl.mq5",
+    "/en/code/download/22774/SmoothAlgorithms.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22774-finetuningmacandle-chl",
+  "saved_files": [
+    "FineTuningMACandle_Chl.mq5",
+    "SmoothAlgorithms.mqh"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "23426",
+  "title": "ColorPEMA_Digit",
+  "short_description": "A five-fold exponential moving average that displays the most recent value as a price label with the possibility to round the indicator levels to the required number of orders",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T08:48Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23426",
+  "files": [
+    "/en/code/download/23426/ColorPEMA_Digit.mq5",
+    "/en/code/download/23426/SmoothAlgorithms.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23426-colorpema-digit",
+  "saved_files": [
+    "ColorPEMA_Digit.mq5",
+    "SmoothAlgorithms.mqh"
+  ]
+}

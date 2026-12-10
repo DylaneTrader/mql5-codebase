@@ -1,0 +1,19 @@
+{
+  "id": "80802",
+  "title": "DAX RSI Level",
+  "short_description": "Long-only DAX H1 Expert Advisor: buys when RSI(10) is above 70 and price is above the SMA(100), entries 17:00-19:59 Madrid time, target and stop 1.5 x ATR(14), time exit after 12 hours. Experimental: the edge in our backtests is small and not statistically significant.",
+  "author": "Augusto Martin D'anna",
+  "author_url": "https://www.mql5.com/en/users/augustodanna",
+  "published": "2026-12-09T21:21Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80802",
+  "files": [
+    "/en/code/download/80802/DaxRsiLevel.mq5",
+    "/en/code/download/80802/dax_rsi_level_equity.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80802-dax-rsi-level",
+  "saved_files": [
+    "DaxRsiLevel.mq5"
+  ]
+}

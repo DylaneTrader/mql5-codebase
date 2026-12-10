@@ -1,0 +1,18 @@
+{
+  "id": "23217",
+  "title": "Float_Pivot_Digit",
+  "short_description": "An alternative to Bollinger Bands® with the color filling inside the channel, drawn as a cloud, with the display of the last values as price labels and the possibility to round the channel levels up to a required number of digits",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23217",
+  "files": [
+    "/en/code/download/23217/Float_Pivot_Digit.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23217-float-pivot-digit",
+  "saved_files": [
+    "Float_Pivot_Digit.mq5"
+  ]
+}

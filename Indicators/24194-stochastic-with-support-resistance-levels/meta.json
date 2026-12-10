@@ -1,0 +1,18 @@
+{
+  "id": "24194",
+  "title": "Stochastic with support / resistance levels",
+  "short_description": "Stochastic with support / resistance levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-17T13:25Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24194",
+  "files": [
+    "/en/code/download/24194/Stochastic_wsrr.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24194-stochastic-with-support-resistance-levels",
+  "saved_files": [
+    "Stochastic_wsrr.mq5"
+  ]
+}

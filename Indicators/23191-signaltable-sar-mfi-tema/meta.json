@@ -1,0 +1,20 @@
+{
+  "id": "23191",
+  "title": "SignalTable_Sar_MFI_TEMA",
+  "short_description": "The indicator shows Buy and Sell signals of three indicators (iSAR, iMFI и iTEMA) located in nine timeframes, with full settings",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23191",
+  "files": [
+    "/en/code/download/23191/GetFontName.mqh",
+    "/en/code/download/23191/SignalTable_Sar_MFI_TEMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23191-signaltable-sar-mfi-tema",
+  "saved_files": [
+    "GetFontName.mqh",
+    "SignalTable_Sar_MFI_TEMA.mq5"
+  ]
+}

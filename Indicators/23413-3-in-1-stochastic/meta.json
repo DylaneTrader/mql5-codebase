@@ -1,0 +1,18 @@
+{
+  "id": "23413",
+  "title": "3_in_1_Stochastic",
+  "short_description": "Indicator 3 in 1 MTF Stochastic with MA Smoothing options",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T08:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23413",
+  "files": [
+    "/en/code/download/23413/3_in_1_Stochastic.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23413-3-in-1-stochastic",
+  "saved_files": [
+    "3_in_1_Stochastic.mq5"
+  ]
+}

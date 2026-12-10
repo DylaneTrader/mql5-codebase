@@ -1,0 +1,18 @@
+{
+  "id": "23526",
+  "title": "Spread_Oscillator",
+  "short_description": "Indicator Spread Oscillator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T08:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23526",
+  "files": [
+    "/en/code/download/23526/Spread_Oscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23526-spread-oscillator",
+  "saved_files": [
+    "Spread_Oscillator.mq5"
+  ]
+}

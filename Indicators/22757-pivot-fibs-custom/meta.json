@@ -1,0 +1,18 @@
+{
+  "id": "22757",
+  "title": "Pivot_Fibs_Custom",
+  "short_description": "A set of Fibo levels (pivot points) built on candles of the timeframe specified in the inputs",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T13:04Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22757",
+  "files": [
+    "/en/code/download/22757/Pivot_Fibs_Custom.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22757-pivot-fibs-custom",
+  "saved_files": [
+    "Pivot_Fibs_Custom.mq5"
+  ]
+}

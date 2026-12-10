@@ -1,0 +1,18 @@
+{
+  "id": "24431",
+  "title": "Volatility ratio adaptive double smoothed Wilders EMA",
+  "short_description": "Short description.",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-31T12:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24431",
+  "files": [
+    "/en/code/download/24431/Double_smoothed_Wilders_EMA_9vra9.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24431-volatility-ratio-adaptive-double-smoothed-wilders-ema",
+  "saved_files": [
+    "Double_smoothed_Wilders_EMA_9vra9.mq5"
+  ]
+}

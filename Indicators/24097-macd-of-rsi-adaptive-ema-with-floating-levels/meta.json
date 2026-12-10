@@ -1,0 +1,18 @@
+{
+  "id": "24097",
+  "title": "MACD of RSI adaptive EMA - with floating levels",
+  "short_description": "MACD of RSI adaptive EMA - with floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-10T14:06Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24097",
+  "files": [
+    "/en/code/download/24097/MACD_of_RSI_adaptive_EMA_hflv.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24097-macd-of-rsi-adaptive-ema-with-floating-levels",
+  "saved_files": [
+    "MACD_of_RSI_adaptive_EMA_hflv.mq5"
+  ]
+}

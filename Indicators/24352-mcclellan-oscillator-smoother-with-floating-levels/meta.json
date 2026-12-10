@@ -1,0 +1,18 @@
+{
+  "id": "24352",
+  "title": "McClellan Oscillator - smoother with floating levels",
+  "short_description": "McClellan Oscillator - smoother with floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-27T16:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24352",
+  "files": [
+    "/en/code/download/24352/McClellan_Oscillator_wsmoothervfflj.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24352-mcclellan-oscillator-smoother-with-floating-levels",
+  "saved_files": [
+    "McClellan_Oscillator_wsmoothervfflj.mq5"
+  ]
+}

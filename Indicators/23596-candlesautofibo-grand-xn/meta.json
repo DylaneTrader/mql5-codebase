@@ -1,0 +1,18 @@
+{
+  "id": "23596",
+  "title": "CandlesAutoFibo_Grand_xN",
+  "short_description": "Indicator CandlesAutoFibo_Grand with the option of changing the number of segments in the graphical object of Fibo levels using one input parameter",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T09:08Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23596",
+  "files": [
+    "/en/code/download/23596/CandlesAutoFibo_Grand_xN.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23596-candlesautofibo-grand-xn",
+  "saved_files": [
+    "CandlesAutoFibo_Grand_xN.mq5"
+  ]
+}

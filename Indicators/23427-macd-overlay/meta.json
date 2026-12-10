@@ -1,0 +1,18 @@
+{
+  "id": "23427",
+  "title": "MACD_Overlay",
+  "short_description": "Indicator MACD Overlay",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T08:48Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23427",
+  "files": [
+    "/en/code/download/23427/MACD_Overlay.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23427-macd-overlay",
+  "saved_files": [
+    "MACD_Overlay.mq5"
+  ]
+}

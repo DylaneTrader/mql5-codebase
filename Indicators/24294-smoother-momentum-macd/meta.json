@@ -1,0 +1,18 @@
+{
+  "id": "24294",
+  "title": "Smoother momentum MACD",
+  "short_description": "Smoother momentum MACD",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-23T21:09Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24294",
+  "files": [
+    "/en/code/download/24294/Smoother_momentum_MACD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24294-smoother-momentum-macd",
+  "saved_files": [
+    "Smoother_momentum_MACD.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "24446",
+  "title": "McGinley dynamic average",
+  "short_description": "McGinley dynamic average - using one of 4 types of averages",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-01T13:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24446",
+  "files": [
+    "/en/code/download/24446/McGinley_dynamic_average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24446-mcginley-dynamic-average",
+  "saved_files": [
+    "McGinley_dynamic_average.mq5"
+  ]
+}

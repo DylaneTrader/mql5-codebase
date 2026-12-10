@@ -1,0 +1,18 @@
+{
+  "id": "80743",
+  "title": "Previous Day and Weekly Key Levels (PDH/PDL/PWH/PWL) with Live Distance HUD",
+  "short_description": "Plots Previous Day High/Low/Midpoint (PDH/PDL/PDM), Daily Open (DO), and Previous Week High/Low (PWH/PWL) with non-repainting closed-bar breakout arrows and a DPI-aware live HUD.",
+  "author": "Shahzaib Muhammad Munir",
+  "author_url": "https://www.mql5.com/en/users/172472103",
+  "published": "2026-12-09T16:09Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80743",
+  "files": [
+    "/en/code/download/80743/SQ_Key_Levels_PDH_PDL_HUD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80743-previous-day-and-weekly-key-levels-pdh-pdl-pwh-pwl-with-live",
+  "saved_files": [
+    "SQ_Key_Levels_PDH_PDL_HUD.mq5"
+  ]
+}

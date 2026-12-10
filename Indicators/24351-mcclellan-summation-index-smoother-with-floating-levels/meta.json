@@ -1,0 +1,18 @@
+{
+  "id": "24351",
+  "title": "McClellan Summation Index - smoother with floating levels",
+  "short_description": "McClellan Summation Index - smoother with floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-27T16:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24351",
+  "files": [
+    "/en/code/download/24351/McClellan_Summation_Index_psmootherxifl8.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24351-mcclellan-summation-index-smoother-with-floating-levels",
+  "saved_files": [
+    "McClellan_Summation_Index_psmootherxifl8.mq5"
+  ]
+}

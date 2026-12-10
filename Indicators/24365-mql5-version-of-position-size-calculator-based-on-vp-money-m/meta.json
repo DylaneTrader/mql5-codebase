@@ -1,0 +1,18 @@
+{
+  "id": "24365",
+  "title": "MQL5 Version of Position Size Calculator - Based on VP Money Management rules",
+  "short_description": "MT5 (MQL5) Version of Position Size Calculator - Based on VP Money Management rules This version has been tested and works in both versions; in MT4 (MQL4) as well as in MT5 (MQL5). See the original MT4(MQL4) only version here: https://www.mql5.com/en/code/23886 NOTE: I'm aware there appears to be an issue with the volume calculation and cross currency exchange rates. I'm working on fixing these issues.",
+  "author": null,
+  "author_url": null,
+  "published": "2019-01-28T15:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24365",
+  "files": [
+    "/en/code/download/24365/pos_size.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24365-mql5-version-of-position-size-calculator-based-on-vp-money-m",
+  "saved_files": [
+    "pos_size.mq5"
+  ]
+}

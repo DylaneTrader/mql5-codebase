@@ -1,0 +1,18 @@
+{
+  "id": "23303",
+  "title": "Donchian_Oscillator",
+  "short_description": "The Donchian Oscillator indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23303",
+  "files": [
+    "/en/code/download/23303/Donchian_Oscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23303-donchian-oscillator",
+  "saved_files": [
+    "Donchian_Oscillator.mq5"
+  ]
+}

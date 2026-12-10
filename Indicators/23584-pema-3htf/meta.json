@@ -1,0 +1,22 @@
+{
+  "id": "23584",
+  "title": "PEMA_3HTF",
+  "short_description": "Three PEMAs from three different timeframes on a single chart",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T09:02Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23584",
+  "files": [
+    "/en/code/download/23584/SmoothAlgorithms.mqh",
+    "/en/code/download/23584/PEMA.mq5",
+    "/en/code/download/23584/PEMA_3HTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23584-pema-3htf",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "PEMA.mq5",
+    "PEMA_3HTF.mq5"
+  ]
+}

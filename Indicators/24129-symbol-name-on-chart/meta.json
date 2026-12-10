@@ -1,0 +1,18 @@
+{
+  "id": "24129",
+  "title": "Symbol Name On Chart",
+  "short_description": "Pretty simple. Seems Stupid. But yes, You need this...",
+  "author": "Flavio Javier Jarabeck",
+  "author_url": "https://www.mql5.com/en/users/fjarabeck",
+  "published": "2019-01-12T02:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24129",
+  "files": [
+    "/en/code/download/24129/Minions_SymbolBackground.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24129-symbol-name-on-chart",
+  "saved_files": [
+    "Minions_SymbolBackground.mq5"
+  ]
+}

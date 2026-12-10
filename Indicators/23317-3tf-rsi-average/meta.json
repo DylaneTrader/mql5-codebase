@@ -1,0 +1,18 @@
+{
+  "id": "23317",
+  "title": "3TF_RSI_Average",
+  "short_description": "Three timeframes RSI Average",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:26Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23317",
+  "files": [
+    "/en/code/download/23317/3TF_RSI_Average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23317-3tf-rsi-average",
+  "saved_files": [
+    "3TF_RSI_Average.mq5"
+  ]
+}

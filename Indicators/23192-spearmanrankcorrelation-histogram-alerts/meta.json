@@ -1,0 +1,20 @@
+{
+  "id": "23192",
+  "title": "SpearmanRankCorrelation_Histogram_Alerts",
+  "short_description": "The SpearmanRankCorrelation_Histogram indicator with the ability to send alerts, emails and push notifications when trading signals emerge",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23192",
+  "files": [
+    "/en/code/download/23192/SmoothAlgorithms.mqh",
+    "/en/code/download/23192/SpearmanRankCorrelation_Histogram_Alerts.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23192-spearmanrankcorrelation-histogram-alerts",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "SpearmanRankCorrelation_Histogram_Alerts.mq5"
+  ]
+}

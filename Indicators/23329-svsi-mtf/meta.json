@@ -1,0 +1,18 @@
+{
+  "id": "23329",
+  "title": "SVSI_MTF",
+  "short_description": "Multi timeframe Slow Volume Strength Index",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23329",
+  "files": [
+    "/en/code/download/23329/SVSI_MTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23329-svsi-mtf",
+  "saved_files": [
+    "SVSI_MTF.mq5"
+  ]
+}

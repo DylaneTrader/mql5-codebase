@@ -1,0 +1,18 @@
+{
+  "id": "22795",
+  "title": "Rubicons_CCI_Cross",
+  "short_description": "Indicator Rubicons CCI Cross",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-28T12:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22795",
+  "files": [
+    "/en/code/download/22795/Rubicons_CCI_Cross.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22795-rubicons-cci-cross",
+  "saved_files": [
+    "Rubicons_CCI_Cross.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "24144",
+  "title": "TRIX (using double smoothed Wilder's EMA)",
+  "short_description": "TRIX (using double smoothed Wilder's EMA)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-13T19:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24144",
+  "files": [
+    "/en/code/download/24144/TRIX_2ds_Wilder_ema1.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24144-trix-using-double-smoothed-wilder-s-ema",
+  "saved_files": [
+    "TRIX_2ds_Wilder_ema1.mq5"
+  ]
+}

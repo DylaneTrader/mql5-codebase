@@ -1,0 +1,18 @@
+{
+  "id": "23429",
+  "title": "RSI_Overlay",
+  "short_description": "Indicator RSI Overlay",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T08:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23429",
+  "files": [
+    "/en/code/download/23429/RSI_Overlay.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23429-rsi-overlay",
+  "saved_files": [
+    "RSI_Overlay.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "24495",
+  "title": "Chande's DMI - volatility ratio adaptive",
+  "short_description": "Chande's DMI - volatility ratio adaptive",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-05T23:36Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24495",
+  "files": [
+    "/en/code/download/24495/Chandes_dmi_hdsli6vrax.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24495-chande-s-dmi-volatility-ratio-adaptive",
+  "saved_files": [
+    "Chandes_dmi_hdsli6vrax.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22994",
+  "title": "Fx_Snipers_Ergodic_CCI_Trigger",
+  "short_description": "Indicator Fx Sniper's Ergodic CCI Trigger",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22994",
+  "files": [
+    "/en/code/download/22994/Fx_Snipers_Ergodic_CCI_Trigger.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22994-fx-snipers-ergodic-cci-trigger",
+  "saved_files": [
+    "Fx_Snipers_Ergodic_CCI_Trigger.mq5"
+  ]
+}

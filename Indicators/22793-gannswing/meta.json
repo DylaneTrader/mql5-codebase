@@ -1,0 +1,18 @@
+{
+  "id": "22793",
+  "title": "GannSwing",
+  "short_description": "Indicator Gann Swing",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-28T12:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22793",
+  "files": [
+    "/en/code/download/22793/GannSwing.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22793-gannswing",
+  "saved_files": [
+    "GannSwing.mq5"
+  ]
+}

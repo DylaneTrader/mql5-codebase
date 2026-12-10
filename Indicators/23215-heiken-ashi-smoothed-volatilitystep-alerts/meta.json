@@ -1,0 +1,20 @@
+{
+  "id": "23215",
+  "title": "Heiken_Ashi_Smoothed_VolatilityStep_Alerts",
+  "short_description": "The Heiken_Ashi_Smoothed_VolatilityStep indicator with the ability to send alerts, emails and push notifications when the indicator breaks through the trigger level specified in the inputs.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23215",
+  "files": [
+    "/en/code/download/23215/Heiken_Ashi_Smoothed_VolatilityStep_Alerts.mq5",
+    "/en/code/download/23215/SmoothAlgorithms.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23215-heiken-ashi-smoothed-volatilitystep-alerts",
+  "saved_files": [
+    "Heiken_Ashi_Smoothed_VolatilityStep_Alerts.mq5",
+    "SmoothAlgorithms.mqh"
+  ]
+}

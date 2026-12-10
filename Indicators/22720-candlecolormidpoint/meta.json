@@ -1,0 +1,18 @@
+{
+  "id": "22720",
+  "title": "CandleColorMidPoint",
+  "short_description": "Indicator Colored Middle Point of Candles",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-28T13:05Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22720",
+  "files": [
+    "/en/code/download/22720/CandleColorMidPoint.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22720-candlecolormidpoint",
+  "saved_files": [
+    "CandleColorMidPoint.mq5"
+  ]
+}

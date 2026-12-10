@@ -1,0 +1,18 @@
+{
+  "id": "23425",
+  "title": "Advanced_Fractal_Envelopes",
+  "short_description": "Indicator Advanced Fractal Envelopes",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T08:48Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23425",
+  "files": [
+    "/en/code/download/23425/Advanced_Fractal_Envelopes.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23425-advanced-fractal-envelopes",
+  "saved_files": [
+    "Advanced_Fractal_Envelopes.mq5"
+  ]
+}

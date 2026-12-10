@@ -1,0 +1,18 @@
+{
+  "id": "23312",
+  "title": "Tymen_STARC_Bands_MTF",
+  "short_description": "The Multi timeframe Tymen STARC Bands indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:26Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23312",
+  "files": [
+    "/en/code/download/23312/Tymen_STARCBands_MTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23312-tymen-starc-bands-mtf",
+  "saved_files": [
+    "Tymen_STARCBands_MTF.mq5"
+  ]
+}

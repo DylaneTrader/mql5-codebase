@@ -1,0 +1,18 @@
+{
+  "id": "23521",
+  "title": "Stochastic_Convergence_Divergence",
+  "short_description": "Indicator Two Stochastics with MA Smoothing and Convergence Divergence line",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T08:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23521",
+  "files": [
+    "/en/code/download/23521/Stochastic_Convergence_Divergence.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23521-stochastic-convergence-divergence",
+  "saved_files": [
+    "Stochastic_Convergence_Divergence.mq5"
+  ]
+}

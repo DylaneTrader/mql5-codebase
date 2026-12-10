@@ -1,0 +1,18 @@
+{
+  "id": "24483",
+  "title": "Corrected Wilder's double smoothed ema - multi time frame version",
+  "short_description": "Corrected Wilder's double smoothed ema - multi time frame version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-04T19:56Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24483",
+  "files": [
+    "/en/code/download/24483/Corr_Wilder_EMA_pflk0mtft.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24483-corrected-wilder-s-double-smoothed-ema-multi-time-frame-vers",
+  "saved_files": [
+    "Corr_Wilder_EMA_pflk0mtft.mq5"
+  ]
+}

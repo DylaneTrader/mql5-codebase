@@ -1,0 +1,18 @@
+{
+  "id": "24133",
+  "title": "Time Based Moving Averages",
+  "short_description": "Very handy Multiple Moving Averages for those who like to look at Price Action using several time periods...",
+  "author": "Flavio Javier Jarabeck",
+  "author_url": "https://www.mql5.com/en/users/fjarabeck",
+  "published": "2019-01-12T23:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24133",
+  "files": [
+    "/en/code/download/24133/Minions_TimedMAs.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24133-time-based-moving-averages",
+  "saved_files": [
+    "Minions_TimedMAs.mq5"
+  ]
+}

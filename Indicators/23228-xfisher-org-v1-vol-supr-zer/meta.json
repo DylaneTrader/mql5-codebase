@@ -1,0 +1,20 @@
+{
+  "id": "23228",
+  "title": "XFisher_org_v1_Vol_Supr_Zer",
+  "short_description": "The XFisher_org_v1_Vol_Supr indicator with additional signals displayed as round dots, which indicate zero line breakout by the indicator line",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:38Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23228",
+  "files": [
+    "/en/code/download/23228/SmoothAlgorithms.mqh",
+    "/en/code/download/23228/XFisher_org_v1_Vol_Supr_Zer.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23228-xfisher-org-v1-vol-supr-zer",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XFisher_org_v1_Vol_Supr_Zer.mq5"
+  ]
+}

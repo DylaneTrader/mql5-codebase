@@ -1,0 +1,18 @@
+{
+  "id": "24108",
+  "title": "Double smoothed Wilders EMA",
+  "short_description": "Double smoothed Wilders EMA",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-10T19:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24108",
+  "files": [
+    "/en/code/download/24108/Double_smoothed_Wilders_EMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24108-double-smoothed-wilders-ema",
+  "saved_files": [
+    "Double_smoothed_Wilders_EMA.mq5"
+  ]
+}

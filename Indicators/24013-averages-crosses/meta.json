@@ -1,0 +1,18 @@
+{
+  "id": "24013",
+  "title": "Averages crosses",
+  "short_description": "Averages crosses",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-05T14:21Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24013",
+  "files": [
+    "/en/code/download/24013/Crosses_of_averages.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24013-averages-crosses",
+  "saved_files": [
+    "Crosses_of_averages.mq5"
+  ]
+}

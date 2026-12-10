@@ -1,0 +1,18 @@
+{
+  "id": "22800",
+  "title": "Normalized_Intraday_Intensity_Oscillator",
+  "short_description": "Indicator Normalized Intraday Intensity Oscillator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-28T12:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22800",
+  "files": [
+    "/en/code/download/22800/Normalized_Intraday_Intensity_Oscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22800-normalized-intraday-intensity-oscillator",
+  "saved_files": [
+    "Normalized_Intraday_Intensity_Oscillator.mq5"
+  ]
+}

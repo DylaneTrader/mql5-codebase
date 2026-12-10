@@ -1,0 +1,18 @@
+{
+  "id": "24540",
+  "title": "Kalman filter velocity",
+  "short_description": "Kalman filter velocity",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-08T17:03Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24540",
+  "files": [
+    "/en/code/download/24540/kalman_filter_velocity.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24540-kalman-filter-velocity",
+  "saved_files": [
+    "kalman_filter_velocity.mq5"
+  ]
+}

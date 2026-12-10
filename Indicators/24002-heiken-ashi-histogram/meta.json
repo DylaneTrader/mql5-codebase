@@ -1,0 +1,18 @@
+{
+  "id": "24002",
+  "title": "Heiken ashi - histogram",
+  "short_description": "Heiken ashi - histogram",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-04T19:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24002",
+  "files": [
+    "/en/code/download/24002/Heiken_ashi_histogram.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24002-heiken-ashi-histogram",
+  "saved_files": [
+    "Heiken_ashi_histogram.mq5"
+  ]
+}

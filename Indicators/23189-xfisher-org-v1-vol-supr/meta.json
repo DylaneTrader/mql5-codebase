@@ -1,0 +1,20 @@
+{
+  "id": "23189",
+  "title": "XFisher_org_v1_Vol_Supr",
+  "short_description": "The XFisher_org_v1_Vol oscillator with additional indication in the form of colored squares at the zero level, when entering the overbought and oversold zones in the trend direction",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23189",
+  "files": [
+    "/en/code/download/23189/SmoothAlgorithms.mqh",
+    "/en/code/download/23189/XFisher_org_v1_Vol_Supr.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23189-xfisher-org-v1-vol-supr",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XFisher_org_v1_Vol_Supr.mq5"
+  ]
+}

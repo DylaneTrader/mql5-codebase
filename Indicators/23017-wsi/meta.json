@@ -1,0 +1,18 @@
+{
+  "id": "23017",
+  "title": "WSI",
+  "short_description": "Indicator WSI",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23017",
+  "files": [
+    "/en/code/download/23017/WSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23017-wsi",
+  "saved_files": [
+    "WSI.mq5"
+  ]
+}

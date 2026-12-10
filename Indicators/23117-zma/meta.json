@@ -1,0 +1,18 @@
+{
+  "id": "23117",
+  "title": "ZMA",
+  "short_description": "The ZMA indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:30Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23117",
+  "files": [
+    "/en/code/download/23117/ZMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23117-zma",
+  "saved_files": [
+    "ZMA.mq5"
+  ]
+}

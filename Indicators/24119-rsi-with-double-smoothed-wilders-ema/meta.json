@@ -1,0 +1,18 @@
+{
+  "id": "24119",
+  "title": "RSI with double smoothed Wilders EMA",
+  "short_description": "RSI with double smoothed Wilders EMA",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-11T14:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24119",
+  "files": [
+    "/en/code/download/24119/RSI_5dsw.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24119-rsi-with-double-smoothed-wilders-ema",
+  "saved_files": [
+    "RSI_5dsw.mq5"
+  ]
+}

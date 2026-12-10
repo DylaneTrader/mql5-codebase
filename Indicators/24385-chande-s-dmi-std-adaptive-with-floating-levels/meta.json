@@ -1,0 +1,18 @@
+{
+  "id": "24385",
+  "title": "Chande's DMI - std adaptive with floating levels",
+  "short_description": "Chande's DMI - std adaptive with floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-29T12:22Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24385",
+  "files": [
+    "/en/code/download/24385/Chandes_dmi_afl1.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24385-chande-s-dmi-std-adaptive-with-floating-levels",
+  "saved_files": [
+    "Chandes_dmi_afl1.mq5"
+  ]
+}

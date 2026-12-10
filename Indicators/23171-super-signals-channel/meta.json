@@ -1,0 +1,18 @@
+{
+  "id": "23171",
+  "title": "Super_Signals_Channel",
+  "short_description": "A redrawing channel, which looks into the future by a certain amount of bars specified in the appropriate input parameter",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:32Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23171",
+  "files": [
+    "/en/code/download/23171/Super_Signals_Channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23171-super-signals-channel",
+  "saved_files": [
+    "Super_Signals_Channel.mq5"
+  ]
+}

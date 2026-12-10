@@ -1,0 +1,18 @@
+{
+  "id": "80794",
+  "title": "Reversal Candle Statistics Analyzer",
+  "short_description": "Analyses historical Engulfing, Pin Bar and Outside Bar patterns by target-hit rate, MFE/MAE, session, hour and weekday.",
+  "author": "Luke John Smith",
+  "author_url": "https://www.mql5.com/en/users/market-",
+  "published": "2026-12-09T16:15Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80794",
+  "files": [
+    "/en/code/download/80794/MQLXpert_Reversal_Candle_Statistics_Analyzer_v1_01.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80794-reversal-candle-statistics-analyzer",
+  "saved_files": [
+    "MQLXpert_Reversal_Candle_Statistics_Analyzer_v1_01.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23582",
+  "title": "BollingerBands_Box",
+  "short_description": "Displaying the latest closed values of indicator Bollinger Bands® with colored rectangles and background filling",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T09:02Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23582",
+  "files": [
+    "/en/code/download/23582/BollingerBands_Box.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23582-bollingerbands-box",
+  "saved_files": [
+    "BollingerBands_Box.mq5"
+  ]
+}

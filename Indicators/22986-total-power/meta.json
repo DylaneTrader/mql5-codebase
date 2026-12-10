@@ -1,0 +1,18 @@
+{
+  "id": "22986",
+  "title": "Total_Power",
+  "short_description": "Indicator Total Power",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22986",
+  "files": [
+    "/en/code/download/22986/Total_Power.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22986-total-power",
+  "saved_files": [
+    "Total_Power.mq5"
+  ]
+}

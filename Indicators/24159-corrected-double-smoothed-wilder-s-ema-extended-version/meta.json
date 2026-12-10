@@ -1,0 +1,18 @@
+{
+  "id": "24159",
+  "title": "Corrected double smoothed Wilder's EMA (extended version)",
+  "short_description": "Corrected double smoothed Wilder's EMA (extended version)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-14T15:07Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24159",
+  "files": [
+    "/en/code/download/24159/Corr_Wilder_EMA_pfl7.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24159-corrected-double-smoothed-wilder-s-ema-extended-version",
+  "saved_files": [
+    "Corr_Wilder_EMA_pfl7.mq5"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "23401",
+  "title": "Murrey_Math_Lv",
+  "short_description": "Indicator of Murrey levels in indicator buffers with the added visual text information on those levels",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T08:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23401",
+  "files": [
+    "/en/code/download/23401/GetFontName.mqh",
+    "/en/code/download/23401/Murrey_Math_Lv.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23401-murrey-math-lv",
+  "saved_files": [
+    "GetFontName.mqh",
+    "Murrey_Math_Lv.mq5"
+  ]
+}

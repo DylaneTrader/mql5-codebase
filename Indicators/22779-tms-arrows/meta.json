@@ -1,0 +1,18 @@
+{
+  "id": "22779",
+  "title": "TMS_Arrows",
+  "short_description": "TMS Arrows indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-28T13:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22779",
+  "files": [
+    "/en/code/download/22779/TMS_Arrows.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22779-tms-arrows",
+  "saved_files": [
+    "TMS_Arrows.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22801",
+  "title": "RSI_Oscillator_Histo",
+  "short_description": "RSI Histogram Oscillator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-28T12:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22801",
+  "files": [
+    "/en/code/download/22801/RSI_Oscillator_Histo.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22801-rsi-oscillator-histo",
+  "saved_files": [
+    "RSI_Oscillator_Histo.mq5"
+  ]
+}

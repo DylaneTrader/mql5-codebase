@@ -1,0 +1,20 @@
+{
+  "id": "23274",
+  "title": "VTS_Float_Pivot_Smoothed",
+  "short_description": "A trend indicator VTS using the Float_Pivot_Smoothed channel.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:39Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23274",
+  "files": [
+    "/en/code/download/23274/SmoothAlgorithms.mqh",
+    "/en/code/download/23274/VTS_Float_Pivot_Smoothed.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23274-vts-float-pivot-smoothed",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "VTS_Float_Pivot_Smoothed.mq5"
+  ]
+}

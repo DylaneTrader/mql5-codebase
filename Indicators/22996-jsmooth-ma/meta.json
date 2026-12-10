@@ -1,0 +1,18 @@
+{
+  "id": "22996",
+  "title": "JSmooth_MA",
+  "short_description": "Indicator JSmooth MA",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22996",
+  "files": [
+    "/en/code/download/22996/JSmooth_MA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22996-jsmooth-ma",
+  "saved_files": [
+    "JSmooth_MA.mq5"
+  ]
+}

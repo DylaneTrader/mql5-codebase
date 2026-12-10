@@ -1,0 +1,20 @@
+{
+  "id": "24232",
+  "title": "ms-Candle-Index. Indicator of the strength of the direction of the candle.",
+  "short_description": "The indicator determines the index of the direction of the bar prices and the Gap/breaks in them. It is a logical continuation of the ms-Candle indicator.",
+  "author": "Sergey Tselikov",
+  "author_url": "https://www.mql5.com/en/users/cinc2003",
+  "published": "2019-01-20T14:25Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24232",
+  "files": [
+    "/en/code/download/24232/SmoothAlgorithms45.mqh",
+    "/en/code/download/24232/ms-candle-index.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24232-ms-candle-index-indicator-of-the-strength-of-the-direction-o",
+  "saved_files": [
+    "SmoothAlgorithms45.mqh",
+    "ms-candle-index.mq5"
+  ]
+}

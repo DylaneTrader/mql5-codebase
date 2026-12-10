@@ -1,0 +1,22 @@
+{
+  "id": "23403",
+  "title": "MurreyMathFixPeriod_Lv",
+  "short_description": "Indicator of Murrey levels in indicator buffers with the added visual text information on those levels, calculating the levels on a timeframe specified in the inputs",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T08:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23403",
+  "files": [
+    "/en/code/download/23403/GetFontName.mqh",
+    "/en/code/download/23403/Murrey_Math_Lv.mq5",
+    "/en/code/download/23403/MurreyMathFixPeriod_Lv.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23403-murreymathfixperiod-lv",
+  "saved_files": [
+    "GetFontName.mqh",
+    "Murrey_Math_Lv.mq5",
+    "MurreyMathFixPeriod_Lv.mq5"
+  ]
+}

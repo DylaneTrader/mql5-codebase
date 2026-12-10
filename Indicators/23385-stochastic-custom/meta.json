@@ -1,0 +1,18 @@
+{
+  "id": "23385",
+  "title": "Stochastic Custom",
+  "short_description": "A modification of standard indicator iStochastic (Stochastic Oscillator, STO) - now you can manage levels #1 and #2 from your EA.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2019-02-07T08:46Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23385",
+  "files": [
+    "/en/code/download/23385/Stochastic_Custom.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23385-stochastic-custom",
+  "saved_files": [
+    "Stochastic_Custom.mq5"
+  ]
+}

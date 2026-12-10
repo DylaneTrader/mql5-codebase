@@ -1,0 +1,18 @@
+{
+  "id": "24482",
+  "title": "TRiX slope divergence",
+  "short_description": "TRiX slope divergence",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-04T17:02Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24482",
+  "files": [
+    "/en/code/download/24482/TRiX_slope_divergence_bmtfo.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24482-trix-slope-divergence",
+  "saved_files": [
+    "TRiX_slope_divergence_bmtfo.mq5"
+  ]
+}

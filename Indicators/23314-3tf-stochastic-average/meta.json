@@ -1,0 +1,18 @@
+{
+  "id": "23314",
+  "title": "3TF_Stochastic_Average",
+  "short_description": "The Three timeframes Stochastic Average indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:26Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23314",
+  "files": [
+    "/en/code/download/23314/3TF_Stochastic_Average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23314-3tf-stochastic-average",
+  "saved_files": [
+    "3TF_Stochastic_Average.mq5"
+  ]
+}

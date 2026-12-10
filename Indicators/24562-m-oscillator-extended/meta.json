@@ -1,0 +1,18 @@
+{
+  "id": "24562",
+  "title": "M-oscillator - extended",
+  "short_description": "M-oscillator extended",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-09T19:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24562",
+  "files": [
+    "/en/code/download/24562/M-oscillator_zextendedy.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24562-m-oscillator-extended",
+  "saved_files": [
+    "M-oscillator_zextendedy.mq5"
+  ]
+}

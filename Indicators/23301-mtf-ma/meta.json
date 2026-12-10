@@ -1,0 +1,18 @@
+{
+  "id": "23301",
+  "title": "MTF_MA",
+  "short_description": "The Multi-timeframe Moving Average indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23301",
+  "files": [
+    "/en/code/download/23301/MTF_MA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23301-mtf-ma",
+  "saved_files": [
+    "MTF_MA.mq5"
+  ]
+}

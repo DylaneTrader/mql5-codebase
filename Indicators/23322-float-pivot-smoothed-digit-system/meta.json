@@ -1,0 +1,20 @@
+{
+  "id": "23322",
+  "title": "Float_Pivot_Smoothed_Digit_System",
+  "short_description": "The indicator implements a breakthrough system using the Float_Pivot_Smoothed_Digit channel.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23322",
+  "files": [
+    "/en/code/download/23322/Float_Pivot_Smoothed_Digit_System.mq5",
+    "/en/code/download/23322/SmoothAlgorithms.mqh"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23322-float-pivot-smoothed-digit-system",
+  "saved_files": [
+    "Float_Pivot_Smoothed_Digit_System.mq5",
+    "SmoothAlgorithms.mqh"
+  ]
+}

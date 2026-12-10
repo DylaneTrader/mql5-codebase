@@ -1,0 +1,18 @@
+{
+  "id": "22685",
+  "title": "FineTuningMACandle",
+  "short_description": "Indicator FineTuningMA represented as candles",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T13:10Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22685",
+  "files": [
+    "/en/code/download/22685/FineTuningMACandle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22685-finetuningmacandle",
+  "saved_files": [
+    "FineTuningMACandle.mq5"
+  ]
+}

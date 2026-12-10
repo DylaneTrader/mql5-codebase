@@ -1,0 +1,18 @@
+{
+  "id": "23590",
+  "title": "CandlesAutoFibo_Grand",
+  "short_description": "Indicator CandlesAutoFibo with a wider range of settings to display Fibo levels.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T09:06Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23590",
+  "files": [
+    "/en/code/download/23590/CandlesAutoFibo_Grand.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23590-candlesautofibo-grand",
+  "saved_files": [
+    "CandlesAutoFibo_Grand.mq5"
+  ]
+}

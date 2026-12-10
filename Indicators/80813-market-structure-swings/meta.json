@@ -1,0 +1,21 @@
+{
+  "id": "80813",
+  "title": "Market Structure Swings",
+  "short_description": "Confirmed swing highs/lows labelled HH, HL, LH, LL with an optional ATR size filter, BOS and CHoCH marks, a structure-state panel and closed-bar alerts.",
+  "author": "Winston Teddy Meyn",
+  "author_url": "https://www.mql5.com/en/users/teddymeyn",
+  "published": "2026-12-10T04:54Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80813",
+  "files": [
+    "/en/code/download/80813/Market_Structure_Swings.mq5",
+    "/en/code/download/80813/MSS_XAUUSD_M15.png",
+    "/en/code/download/80813/MSS_EURUSD_H1.png",
+    "/en/code/download/80813/MSS_XAUUSD_H1.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80813-market-structure-swings",
+  "saved_files": [
+    "Market_Structure_Swings.mq5"
+  ]
+}

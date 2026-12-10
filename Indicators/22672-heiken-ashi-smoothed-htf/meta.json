@@ -1,0 +1,22 @@
+{
+  "id": "22672",
+  "title": "Heiken_Ashi_Smoothed_HTF",
+  "short_description": "Indicator Heiken_Ashi_Smoothed with the possibility of changing its timeframe in its input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T13:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22672",
+  "files": [
+    "/en/code/download/22672/Heiken_Ashi_Smoothed_.mq5",
+    "/en/code/download/22672/SmoothAlgorithms.mqh",
+    "/en/code/download/22672/Heiken_Ashi_Smoothed.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22672-heiken-ashi-smoothed-htf",
+  "saved_files": [
+    "Heiken_Ashi_Smoothed_.mq5",
+    "SmoothAlgorithms.mqh",
+    "Heiken_Ashi_Smoothed.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "24595",
+  "title": "Wave period oscillator",
+  "short_description": "Wave period oscillator",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-11T18:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24595",
+  "files": [
+    "/en/code/download/24595/WPO.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24595-wave-period-oscillator",
+  "saved_files": [
+    "WPO.mq5"
+  ]
+}

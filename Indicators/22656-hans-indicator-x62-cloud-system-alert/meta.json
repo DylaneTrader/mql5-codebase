@@ -1,0 +1,18 @@
+{
+  "id": "22656",
+  "title": "Hans_Indicator_x62_Cloud_System_Alert",
+  "short_description": "An indicator of expanding time zone ranges with the background color filling and the midline of the Hans_Indicator range, capable of giving alerts and sending mail and Push messages at the time of breaking through the expanding of the range formed, with the number of price levels increased up to thirty-one",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T13:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22656",
+  "files": [
+    "/en/code/download/22656/Hans_Indicator_x62_Cloud_System_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22656-hans-indicator-x62-cloud-system-alert",
+  "saved_files": [
+    "Hans_Indicator_x62_Cloud_System_Alert.mq5"
+  ]
+}

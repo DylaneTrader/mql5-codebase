@@ -1,0 +1,18 @@
+{
+  "id": "24113",
+  "title": "Simple Server Clock",
+  "short_description": "A very simple, efficient and non-obtrusive clock for your Chart. KISS compliant! :)",
+  "author": "Flavio Javier Jarabeck",
+  "author_url": "https://www.mql5.com/en/users/fjarabeck",
+  "published": "2019-01-11T12:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24113",
+  "files": [
+    "/en/code/download/24113/Minions_ServerClock.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24113-simple-server-clock",
+  "saved_files": [
+    "Minions_ServerClock.mq5"
+  ]
+}

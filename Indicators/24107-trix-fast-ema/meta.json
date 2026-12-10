@@ -1,0 +1,18 @@
+{
+  "id": "24107",
+  "title": "TRIX (fast EMA)",
+  "short_description": "TRIX (using fast EMA for calculation)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-10T18:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24107",
+  "files": [
+    "/en/code/download/24107/TRIX_rfastq.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24107-trix-fast-ema",
+  "saved_files": [
+    "TRIX_rfastq.mq5"
+  ]
+}

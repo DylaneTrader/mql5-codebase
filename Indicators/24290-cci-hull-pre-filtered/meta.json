@@ -1,0 +1,18 @@
+{
+  "id": "24290",
+  "title": "CCI - Hull pre-filtered",
+  "short_description": "CCI - standard deviation based using Hull for prices pre-filtering",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-23T15:14Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24290",
+  "files": [
+    "/en/code/download/24290/CCI_fHullz.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24290-cci-hull-pre-filtered",
+  "saved_files": [
+    "CCI_fHullz.mq5"
+  ]
+}

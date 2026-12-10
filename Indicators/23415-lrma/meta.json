@@ -1,0 +1,18 @@
+{
+  "id": "23415",
+  "title": "LRMA",
+  "short_description": "Indicator Linear Regression MA",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T08:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23415",
+  "files": [
+    "/en/code/download/23415/LRMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23415-lrma",
+  "saved_files": [
+    "LRMA.mq5"
+  ]
+}

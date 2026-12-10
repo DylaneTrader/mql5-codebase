@@ -1,0 +1,18 @@
+{
+  "id": "24612",
+  "title": "Bollinger bands breakout",
+  "short_description": "Bollinger bands breakout",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-12T15:22Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24612",
+  "files": [
+    "/en/code/download/24612/Bollinger_bands_breakout.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24612-bollinger-bands-breakout",
+  "saved_files": [
+    "Bollinger_bands_breakout.mq5"
+  ]
+}

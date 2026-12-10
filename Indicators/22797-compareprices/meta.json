@@ -1,0 +1,18 @@
+{
+  "id": "22797",
+  "title": "ComparePrices",
+  "short_description": "Indicator Compare Prices",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-28T12:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22797",
+  "files": [
+    "/en/code/download/22797/ComparePrices.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22797-compareprices",
+  "saved_files": [
+    "ComparePrices.mq5"
+  ]
+}

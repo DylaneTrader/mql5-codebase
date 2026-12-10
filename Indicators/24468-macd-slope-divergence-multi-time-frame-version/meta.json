@@ -1,0 +1,18 @@
+{
+  "id": "24468",
+  "title": "MACD slope divergence - multi time frame version",
+  "short_description": "Short description.",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-02-03T19:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24468",
+  "files": [
+    "/en/code/download/24468/MACD_slope_divergence_tmtfw.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24468-macd-slope-divergence-multi-time-frame-version",
+  "saved_files": [
+    "MACD_slope_divergence_tmtfw.mq5"
+  ]
+}

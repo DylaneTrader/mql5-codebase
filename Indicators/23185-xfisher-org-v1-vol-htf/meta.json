@@ -1,0 +1,22 @@
+{
+  "id": "23185",
+  "title": "XFisher_org_v1_Vol_HTF",
+  "short_description": "The XFisher_org_v1_Vol indicator with the possibility to change the indicator timeframe using input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23185",
+  "files": [
+    "/en/code/download/23185/SmoothAlgorithms.mqh",
+    "/en/code/download/23185/XFisher_org_v1_Vol.mq5",
+    "/en/code/download/23185/XFisher_org_v1_Vol_HTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23185-xfisher-org-v1-vol-htf",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XFisher_org_v1_Vol.mq5",
+    "XFisher_org_v1_Vol_HTF.mq5"
+  ]
+}

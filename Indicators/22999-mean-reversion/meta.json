@@ -1,0 +1,18 @@
+{
+  "id": "22999",
+  "title": "Mean_Reversion",
+  "short_description": "Indicator Mean reversion",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:29Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22999",
+  "files": [
+    "/en/code/download/22999/Mean_Reversion.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22999-mean-reversion",
+  "saved_files": [
+    "Mean_Reversion.mq5"
+  ]
+}

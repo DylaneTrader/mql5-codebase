@@ -1,0 +1,18 @@
+{
+  "id": "23285",
+  "title": "MFI_normalized",
+  "short_description": "The MFI normalized indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-01-02T14:40Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23285",
+  "files": [
+    "/en/code/download/23285/MFI_normalized.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23285-mfi-normalized",
+  "saved_files": [
+    "MFI_normalized.mq5"
+  ]
+}

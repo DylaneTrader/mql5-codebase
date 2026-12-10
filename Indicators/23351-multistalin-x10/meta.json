@@ -1,0 +1,20 @@
+{
+  "id": "23351",
+  "title": "MultiStalin_x10",
+  "short_description": "Indicator MultiStalin_x10 displays information on the current trends, using the values of indicator Stalin from ten different timeframes",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-02-07T08:44Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23351",
+  "files": [
+    "/en/code/download/23351/Stalin.mq5",
+    "/en/code/download/23351/MultiStalin_x10.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23351-multistalin-x10",
+  "saved_files": [
+    "Stalin.mq5",
+    "MultiStalin_x10.mq5"
+  ]
+}

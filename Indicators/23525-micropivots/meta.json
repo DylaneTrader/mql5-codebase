@@ -1,0 +1,18 @@
+{
+  "id": "23525",
+  "title": "MicroPivots",
+  "short_description": "Indicator Micro Pivots",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T08:59Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23525",
+  "files": [
+    "/en/code/download/23525/MicroPivots.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23525-micropivots",
+  "saved_files": [
+    "MicroPivots.mq5"
+  ]
+}

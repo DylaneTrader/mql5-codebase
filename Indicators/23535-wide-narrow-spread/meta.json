@@ -1,0 +1,18 @@
+{
+  "id": "23535",
+  "title": "Wide_Narrow_Spread",
+  "short_description": "Indicator Wide/Narrow Spread bar",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2019-02-07T09:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23535",
+  "files": [
+    "/en/code/download/23535/Wide_Narrow_Spread.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23535-wide-narrow-spread",
+  "saved_files": [
+    "Wide_Narrow_Spread.mq5"
+  ]
+}

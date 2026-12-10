@@ -1,0 +1,18 @@
+{
+  "id": "24295",
+  "title": "Smoother momentum MACD with floating levels",
+  "short_description": "Smoother momentum MACD with floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2019-01-23T21:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/24295",
+  "files": [
+    "/en/code/download/24295/Smoother_momentum_MACD_cflw.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/24295-smoother-momentum-macd-with-floating-levels",
+  "saved_files": [
+    "Smoother_momentum_MACD_cflw.mq5"
+  ]
+}

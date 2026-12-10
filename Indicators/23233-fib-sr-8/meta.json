@@ -1,0 +1,18 @@
+{
+  "id": "23233",
+  "title": "Fib_SR_8",
+  "short_description": "The Fib_SR indicator with three additional support and resistance zones",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2019-01-02T14:38Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23233",
+  "files": [
+    "/en/code/download/23233/Fib_SR_8.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23233-fib-sr-8",
+  "saved_files": [
+    "Fib_SR_8.mq5"
+  ]
+}
