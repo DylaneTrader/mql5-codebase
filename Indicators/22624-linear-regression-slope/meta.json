@@ -1,0 +1,18 @@
+{
+  "id": "22624",
+  "title": "Linear_Regression_Slope",
+  "short_description": "Linear regression slope indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:08Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22624",
+  "files": [
+    "/en/code/download/22624/Linear_Regression_Slope.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22624-linear-regression-slope",
+  "saved_files": [
+    "Linear_Regression_Slope.mq5"
+  ]
+}

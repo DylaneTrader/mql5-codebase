@@ -1,0 +1,18 @@
+{
+  "id": "23298",
+  "title": "Trend trigger factor (averages pre-filtered)",
+  "short_description": "Trend trigger factor (averages pre-filtered)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-19T13:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23298",
+  "files": [
+    "/en/code/download/23298/Trend_trigger_factor_hof_averagesc.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23298-trend-trigger-factor-averages-pre-filtered",
+  "saved_files": [
+    "Trend_trigger_factor_hof_averagesc.mq5"
+  ]
+}

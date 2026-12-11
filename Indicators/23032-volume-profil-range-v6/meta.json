@@ -1,0 +1,20 @@
+{
+  "id": "23032",
+  "title": "Volume Profil & Range V6",
+  "short_description": "Volume Profile + Range v6.0 (former TPO).",
+  "author": null,
+  "author_url": null,
+  "published": "2018-11-01T16:21Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23032",
+  "files": [
+    "/en/code/download/23032/VP-Range-v6.mq5",
+    "/en/code/download/23032/VP-v6.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23032-volume-profil-range-v6",
+  "saved_files": [
+    "VP-Range-v6.mq5",
+    "VP-v6.mq5"
+  ]
+}

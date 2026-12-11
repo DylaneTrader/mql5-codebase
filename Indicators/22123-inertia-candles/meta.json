@@ -1,0 +1,18 @@
+{
+  "id": "22123",
+  "title": "Inertia_Candles",
+  "short_description": "The indicator paints candles whose body sizes exceed the indicator input parameter in points",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T18:40Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22123",
+  "files": [
+    "/en/code/download/22123/Inertia_Candles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22123-inertia-candles",
+  "saved_files": [
+    "Inertia_Candles.mq5"
+  ]
+}

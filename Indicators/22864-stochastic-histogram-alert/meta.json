@@ -1,0 +1,18 @@
+{
+  "id": "22864",
+  "title": "Stochastic_Histogram_Alert",
+  "short_description": "Indicator Stochastic_Histogram provides alerts and sends email and push notifications when the main and signal lines intersect, accompanied by a change in the color of the signal cloud",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:55Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22864",
+  "files": [
+    "/en/code/download/22864/Stochastic_Histogram_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22864-stochastic-histogram-alert",
+  "saved_files": [
+    "Stochastic_Histogram_Alert.mq5"
+  ]
+}

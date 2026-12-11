@@ -1,0 +1,20 @@
+{
+  "id": "22907",
+  "title": "XFisher_org_v2_Candle_Cloud_Alert",
+  "short_description": "XFisher_org_v2_Candle_Alert indicator with background filling for overbought/oversold areas, as well as for the channel between them",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:54Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22907",
+  "files": [
+    "/en/code/download/22907/SmoothAlgorithms.mqh",
+    "/en/code/download/22907/XFisher_org_v2_Candle_Cloud_Alerts.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22907-xfisher-org-v2-candle-cloud-alert",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XFisher_org_v2_Candle_Cloud_Alerts.mq5"
+  ]
+}

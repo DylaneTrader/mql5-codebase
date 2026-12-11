@@ -1,0 +1,18 @@
+{
+  "id": "22592",
+  "title": "ADX_Trend",
+  "short_description": "ADX Trend indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22592",
+  "files": [
+    "/en/code/download/22592/ADX_Trend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22592-adx-trend",
+  "saved_files": [
+    "ADX_Trend.mq5"
+  ]
+}

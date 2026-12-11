@@ -1,0 +1,19 @@
+{
+  "id": "80859",
+  "title": "EMA Crossover Alert",
+  "short_description": "Draws fast and slow EMAs (default 9/21), marks bullish/bearish crossovers with arrows, and sends popup or push alerts. Free indicator by Bassam Saeed MQL5 EA and Python automation developer.",
+  "author": "Bassam Saeed Al-saadawi Mubarak",
+  "author_url": "https://www.mql5.com/en/users/bassamsaeed85",
+  "published": "2026-12-11T07:41Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80859",
+  "files": [
+    "/en/code/download/80859/EMA_Crossover_Alert.mq5",
+    "/en/code/download/80859/ema-chart-small.jpg"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80859-ema-crossover-alert",
+  "saved_files": [
+    "EMA_Crossover_Alert.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23176",
+  "title": "Filtered averages",
+  "short_description": "Filtered averages",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-10T19:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23176",
+  "files": [
+    "/en/code/download/23176/Filtered_averages.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23176-filtered-averages",
+  "saved_files": [
+    "Filtered_averages.mq5"
+  ]
+}

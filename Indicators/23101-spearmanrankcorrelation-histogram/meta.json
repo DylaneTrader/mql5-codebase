@@ -1,0 +1,18 @@
+{
+  "id": "23101",
+  "title": "SpearmanRankCorrelation_Histogram",
+  "short_description": "SpearmanRankCorrelation indicator implemented in the form of a color histogram",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:45Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23101",
+  "files": [
+    "/en/code/download/23101/SpearmanRankCorrelation_Histogram.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23101-spearmanrankcorrelation-histogram",
+  "saved_files": [
+    "SpearmanRankCorrelation_Histogram.mq5"
+  ]
+}

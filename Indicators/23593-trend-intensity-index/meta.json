@@ -1,0 +1,18 @@
+{
+  "id": "23593",
+  "title": "Trend intensity index",
+  "short_description": "Trend intensity index",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-10T11:33Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23593",
+  "files": [
+    "/en/code/download/23593/Trend__intensity_index.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23593-trend-intensity-index",
+  "saved_files": [
+    "Trend__intensity_index.mq5"
+  ]
+}

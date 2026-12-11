@@ -1,0 +1,22 @@
+{
+  "id": "22568",
+  "title": "MultiJMACandleTrend_x10",
+  "short_description": "The indicator shows information on the current trends, using the colors of the JMACandleTrend indicator from ten different timeframes",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:13Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22568",
+  "files": [
+    "/en/code/download/22568/SmoothAlgorithms.mqh",
+    "/en/code/download/22568/JMACandleTrend.mq5",
+    "/en/code/download/22568/MultiJMACandleTrend_x10.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22568-multijmacandletrend-x10",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "JMACandleTrend.mq5",
+    "MultiJMACandleTrend_x10.mq5"
+  ]
+}

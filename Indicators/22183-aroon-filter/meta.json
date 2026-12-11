@@ -1,0 +1,18 @@
+{
+  "id": "22183",
+  "title": "Aroon_Filter",
+  "short_description": "Aroon Filter indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-10-25T18:35Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22183",
+  "files": [
+    "/en/code/download/22183/Aroon_Filter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22183-aroon-filter",
+  "saved_files": [
+    "Aroon_Filter.mq5"
+  ]
+}

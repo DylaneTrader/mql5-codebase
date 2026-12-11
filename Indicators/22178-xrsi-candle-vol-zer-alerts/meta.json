@@ -1,0 +1,20 @@
+{
+  "id": "22178",
+  "title": "XRSI_Candle_Vol_Zer_Alerts",
+  "short_description": "XRSI_Candle_Vol_Zer indicator provides alerts, sends email and push notifications at the incoming trading signals",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T18:36Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22178",
+  "files": [
+    "/en/code/download/22178/SmoothAlgorithms.mqh",
+    "/en/code/download/22178/XRSI_Candle_Vol_Zer_Alerts.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22178-xrsi-candle-vol-zer-alerts",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XRSI_Candle_Vol_Zer_Alerts.mq5"
+  ]
+}

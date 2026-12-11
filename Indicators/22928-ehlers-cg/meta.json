@@ -1,0 +1,18 @@
+{
+  "id": "22928",
+  "title": "Ehlers_CG",
+  "short_description": "Ehler's Center of Gravity indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22928",
+  "files": [
+    "/en/code/download/22928/Ehlers_CG.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22928-ehlers-cg",
+  "saved_files": [
+    "Ehlers_CG.mq5"
+  ]
+}

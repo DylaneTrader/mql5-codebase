@@ -1,0 +1,18 @@
+{
+  "id": "80891",
+  "title": "Local Time Axis - candle times and a crosshair in your own time zone",
+  "short_description": "Shows candle times in this computer's local time, on every timeframe, in a thin axis under the chart, and a crosshair that follows the mouse with the candle's local date and time and the price, as on TradingView. Past candles get the server offset of their own date.",
+  "author": "Dennis Muchiri Miano",
+  "author_url": "https://www.mql5.com/en/users/mt4egm",
+  "published": "2026-12-11T10:19Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80891",
+  "files": [
+    "/en/code/download/80891/LocalTime.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80891-local-time-axis-candle-times-and-a-crosshair-in-your-own-tim",
+  "saved_files": [
+    "LocalTime.mq5"
+  ]
+}

@@ -1,7 +1,21 @@
-# Indicators MT5 (1568)
+# Indicators MT5 (1866)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
+| 2026-12-11 | [RealSpread ECN Cost HUD](Indicators/80815-realspread-ecn-cost-hud/README.md) | Margarita Florencia Del Aguila | 1 |
+| 2026-12-11 | [Kito ATR Regime Classifier](Indicators/80895-kito-atr-regime-classifier/README.md) | Okechukwu Maxwell Okeke | 1 |
+| 2026-12-11 | [Local Time Axis - candle times and a crosshair in your own time zone](Indicators/80891-local-time-axis-candle-times-and-a-crosshair-in-your-own-tim/README.md) | Dennis Muchiri Miano | 1 |
+| 2026-12-11 | [Visible Range Volume Profile - up and down volume by price at the chart's right edge](Indicators/80892-visible-range-volume-profile-up-and-down-volume-by-price-at/README.md) | Dennis Muchiri Miano | 1 |
+| 2026-12-11 | [Bar Clock - bar-close countdown on the price line, with a server, local or UTC clock](Indicators/80893-bar-clock-bar-close-countdown-on-the-price-line-with-a-serve/README.md) | Dennis Muchiri Miano | 1 |
+| 2026-12-11 | [EMA Crossover Alert](Indicators/80859-ema-crossover-alert/README.md) | Bassam Saeed Al-saadawi Mubarak | 1 |
+| 2026-12-11 | [Scalping Alligator](Indicators/80613-scalping-alligator/README.md) |  | 1 |
+| 2026-12-11 | [Scalping Ichimoku](Indicators/80612-scalping-ichimoku/README.md) |  | 1 |
+| 2026-12-11 | [Scalping Entry Exit DiGet](Indicators/80611-scalping-entry-exit-diget/README.md) |  | 1 |
+| 2026-12-11 | [Ultimate Scalping Tool](Indicators/80610-ultimate-scalping-tool/README.md) |  | 1 |
+| 2026-12-11 | [Scalping WPR MACD SMA](Indicators/80609-scalping-wpr-macd-sma/README.md) |  | 1 |
+| 2026-12-11 | [Scalping Support Resistance](Indicators/80608-scalping-support-resistance/README.md) |  | 1 |
+| 2026-12-11 | [Scalping PullBack Tool](Indicators/80606-scalping-pullback-tool/README.md) |  | 1 |
+| 2026-12-11 | [Key Level Breakout And Retest Statistics Analyzer](Indicators/80876-key-level-breakout-and-retest-statistics-analyzer/README.md) | Luke John Smith | 1 |
 | 2026-12-10 | [Narrow Range Bars - NR7 and inside-bar compression marks](Indicators/80835-narrow-range-bars-nr7-and-inside-bar-compression-marks/README.md) | INFOTECH ACADEMY (PVT) LTD | 1 |
 | 2026-12-10 | [Level Radar](Indicators/80839-level-radar/README.md) |  | 1 |
 | 2026-12-10 | [Session High/Low boxes with a live spread meter](Indicators/80589-session-high-low-boxes-with-a-live-spread-meter/README.md) | Dhashan Naidoo | 1 |
@@ -1291,71 +1305,71 @@
 | 2019-02-09 | [M-oscillator](Indicators/24561-m-oscillator/README.md) | Mladen Rakic | 1 |
 | 2019-02-08 | [RMA](Indicators/24541-rma/README.md) | Mladen Rakic | 1 |
 | 2019-02-08 | [Kalman filter velocity](Indicators/24540-kalman-filter-velocity/README.md) | Mladen Rakic | 1 |
-| 2019-02-07 | [Double smoothed EMA - floating levels (multi time frame)](Indicators/24516-double-smoothed-ema-floating-levels-multi-time-frame/README.md) | Mladen Rakic | 1 |
 | 2019-02-07 | [Double smoothed EMA - floating levels](Indicators/24515-double-smoothed-ema-floating-levels/README.md) | Mladen Rakic | 1 |
+| 2019-02-07 | [Double smoothed EMA - floating levels (multi time frame)](Indicators/24516-double-smoothed-ema-floating-levels-multi-time-frame/README.md) | Mladen Rakic | 1 |
 | 2019-02-07 | [Double smoothed EMA - multi time frame version](Indicators/24514-double-smoothed-ema-multi-time-frame-version/README.md) | Mladen Rakic | 1 |
 | 2019-02-07 | [SupremAutoFibo](Indicators/23341-supremautofibo/README.md) | Nikolay Kositsin | 1 |
 | 2019-02-07 | [CandlesAutoFibo_Grand_xN](Indicators/23596-candlesautofibo-grand-xn/README.md) | Nikolay Kositsin | 1 |
 | 2019-02-07 | [CandlesAutoFibo_Grand](Indicators/23590-candlesautofibo-grand/README.md) | Nikolay Kositsin | 1 |
-| 2019-02-07 | [PEMA_3HTF](Indicators/23584-pema-3htf/README.md) | Nikolay Kositsin | 3 |
-| 2019-02-07 | [PEMA_2HTF](Indicators/23583-pema-2htf/README.md) | Nikolay Kositsin | 3 |
 | 2019-02-07 | [BollingerBands_Box](Indicators/23582-bollingerbands-box/README.md) | Nikolay Kositsin | 1 |
-| 2019-02-07 | [HLCrossSigForDeMarker](Indicators/23552-hlcrosssigfordemarker/README.md) | Nikolay Kositsin | 1 |
-| 2019-02-07 | [XXDPO_Candle_Alerts_HTF](Indicators/23551-xxdpo-candle-alerts-htf/README.md) | Nikolay Kositsin | 3 |
-| 2019-02-07 | [XXDPO_Candle_HTF](Indicators/23550-xxdpo-candle-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [PEMA_2HTF](Indicators/23583-pema-2htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [PEMA_3HTF](Indicators/23584-pema-3htf/README.md) | Nikolay Kositsin | 3 |
 | 2019-02-07 | [XXDPO_Candle_Alerts](Indicators/23549-xxdpo-candle-alerts/README.md) | Nikolay Kositsin | 2 |
-| 2019-02-07 | [RSI_Rendiment](Indicators/23539-rsi-rendiment/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Smoothed_ADX](Indicators/23537-smoothed-adx/README.md) | Scriptor | 1 |
-| 2019-02-07 | [MACD_Osmax](Indicators/23536-macd-osmax/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Wide_Narrow_Spread](Indicators/23535-wide-narrow-spread/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Price_Volume_Divergence](Indicators/23533-price-volume-divergence/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Thrust_Bar](Indicators/23532-thrust-bar/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Dynamic_Zone_RSI](Indicators/23531-dynamic-zone-rsi/README.md) | Scriptor | 1 |
+| 2019-02-07 | [XXDPO_Candle_HTF](Indicators/23550-xxdpo-candle-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [XXDPO_Candle_Alerts_HTF](Indicators/23551-xxdpo-candle-alerts-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [HLCrossSigForDeMarker](Indicators/23552-hlcrosssigfordemarker/README.md) | Nikolay Kositsin | 1 |
 | 2019-02-07 | [ASAR](Indicators/23530-asar/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Gann_Hi_Lo_Activator_MTF](Indicators/23529-gann-hi-lo-activator-mtf/README.md) | Scriptor | 1 |
-| 2019-02-07 | [NonLag_MACD](Indicators/23528-nonlag-macd/README.md) | Scriptor | 1 |
-| 2019-02-07 | [NonLag](Indicators/23527-nonlag/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Spread_Oscillator](Indicators/23526-spread-oscillator/README.md) | Scriptor | 1 |
-| 2019-02-07 | [MicroPivots](Indicators/23525-micropivots/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Dynamic_Zone_RSI](Indicators/23531-dynamic-zone-rsi/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Thrust_Bar](Indicators/23532-thrust-bar/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Price_Volume_Divergence](Indicators/23533-price-volume-divergence/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Wide_Narrow_Spread](Indicators/23535-wide-narrow-spread/README.md) | Scriptor | 1 |
+| 2019-02-07 | [MACD_Osmax](Indicators/23536-macd-osmax/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Smoothed_ADX](Indicators/23537-smoothed-adx/README.md) | Scriptor | 1 |
+| 2019-02-07 | [RSI_Rendiment](Indicators/23539-rsi-rendiment/README.md) | Scriptor | 1 |
 | 2019-02-07 | [Acceleration_Deceleration_AC_MTF](Indicators/23524-acceleration-deceleration-ac-mtf/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Market_Sessions](Indicators/23523-market-sessions/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Stochastic_Convergence_Divergence](Indicators/23521-stochastic-convergence-divergence/README.md) | Scriptor | 1 |
+| 2019-02-07 | [MicroPivots](Indicators/23525-micropivots/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Spread_Oscillator](Indicators/23526-spread-oscillator/README.md) | Scriptor | 1 |
+| 2019-02-07 | [NonLag](Indicators/23527-nonlag/README.md) | Scriptor | 1 |
+| 2019-02-07 | [NonLag_MACD](Indicators/23528-nonlag-macd/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Gann_Hi_Lo_Activator_MTF](Indicators/23529-gann-hi-lo-activator-mtf/README.md) | Scriptor | 1 |
 | 2019-02-07 | [XXDPO_Candle](Indicators/23490-xxdpo-candle/README.md) | Nikolay Kositsin | 2 |
+| 2019-02-07 | [Stochastic_Convergence_Divergence](Indicators/23521-stochastic-convergence-divergence/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Market_Sessions](Indicators/23523-market-sessions/README.md) | Scriptor | 1 |
 | 2019-02-07 | [MultiPEMA_Digit_Trend_x10](Indicators/23456-multipema-digit-trend-x10/README.md) | Nikolay Kositsin | 3 |
 | 2019-02-07 | [ColorPEMA_Digit_Trend_x10](Indicators/23454-colorpema-digit-trend-x10/README.md) | Nikolay Kositsin | 4 |
-| 2019-02-07 | [Murrey_Math_Lv_Arr_r](Indicators/23451-murrey-math-lv-arr-r/README.md) | Nikolay Kositsin | 2 |
 | 2019-02-07 | [Murrey_Math_Lv_Arr](Indicators/23444-murrey-math-lv-arr/README.md) | Nikolay Kositsin | 2 |
-| 2019-02-07 | [ColorPEMA_Digit_r_HTF](Indicators/23437-colorpema-digit-r-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [Murrey_Math_Lv_Arr_r](Indicators/23451-murrey-math-lv-arr-r/README.md) | Nikolay Kositsin | 2 |
 | 2019-02-07 | [ColorPEMA_Digit_HTF](Indicators/23436-colorpema-digit-htf/README.md) | Nikolay Kositsin | 3 |
-| 2019-02-07 | [3TF_MFI_Average](Indicators/23433-3tf-mfi-average/README.md) | Scriptor | 1 |
-| 2019-02-07 | [BB_Cloud](Indicators/23432-bb-cloud/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Stochastics_Overlay](Indicators/23430-stochastics-overlay/README.md) | Scriptor | 1 |
+| 2019-02-07 | [ColorPEMA_Digit_r_HTF](Indicators/23437-colorpema-digit-r-htf/README.md) | Nikolay Kositsin | 3 |
 | 2019-02-07 | [RSI_Overlay](Indicators/23429-rsi-overlay/README.md) | Scriptor | 1 |
-| 2019-02-07 | [ColorPEMA_Digit_r](Indicators/23428-colorpema-digit-r/README.md) | Nikolay Kositsin | 2 |
-| 2019-02-07 | [MACD_Overlay](Indicators/23427-macd-overlay/README.md) | Scriptor | 1 |
-| 2019-02-07 | [ColorPEMA_Digit](Indicators/23426-colorpema-digit/README.md) | Nikolay Kositsin | 2 |
-| 2019-02-07 | [Advanced_Fractal_Envelopes](Indicators/23425-advanced-fractal-envelopes/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Advanced_Fractal_Overlay](Indicators/23423-advanced-fractal-overlay/README.md) | Scriptor | 1 |
-| 2019-02-07 | [ZigZag_Oscillator](Indicators/23420-zigzag-oscillator/README.md) | Scriptor | 2 |
-| 2019-02-07 | [MTF_Stochastic_RSI](Indicators/23419-mtf-stochastic-rsi/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Stochastic_RSI](Indicators/23417-stochastic-rsi/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Stochastics_Overlay](Indicators/23430-stochastics-overlay/README.md) | Scriptor | 1 |
+| 2019-02-07 | [BB_Cloud](Indicators/23432-bb-cloud/README.md) | Scriptor | 1 |
+| 2019-02-07 | [3TF_MFI_Average](Indicators/23433-3tf-mfi-average/README.md) | Scriptor | 1 |
 | 2019-02-07 | [MTF_LRMA](Indicators/23416-mtf-lrma/README.md) | Scriptor | 1 |
-| 2019-02-07 | [LRMA](Indicators/23415-lrma/README.md) | Scriptor | 1 |
-| 2019-02-07 | [3_in_1_Stochastic](Indicators/23413-3-in-1-stochastic/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Dynamic_Trend_MTF](Indicators/23412-dynamic-trend-mtf/README.md) | Scriptor | 1 |
-| 2019-02-07 | [USDX_Slope](Indicators/23411-usdx-slope/README.md) | Scriptor | 1 |
-| 2019-02-07 | [Float_Pivot_Smoothed_Digit_System_HTF](Indicators/23407-float-pivot-smoothed-digit-system-htf/README.md) | Nikolay Kositsin | 3 |
-| 2019-02-07 | [Heiken_Ashi_Smoothed_Volatility_Volume_HTF](Indicators/23405-heiken-ashi-smoothed-volatility-volume-htf/README.md) | Nikolay Kositsin | 3 |
-| 2019-02-07 | [MurreyMathFixPeriod_Lv](Indicators/23403-murreymathfixperiod-lv/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [Stochastic_RSI](Indicators/23417-stochastic-rsi/README.md) | Scriptor | 1 |
+| 2019-02-07 | [MTF_Stochastic_RSI](Indicators/23419-mtf-stochastic-rsi/README.md) | Scriptor | 1 |
+| 2019-02-07 | [ZigZag_Oscillator](Indicators/23420-zigzag-oscillator/README.md) | Scriptor | 2 |
+| 2019-02-07 | [Advanced_Fractal_Overlay](Indicators/23423-advanced-fractal-overlay/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Advanced_Fractal_Envelopes](Indicators/23425-advanced-fractal-envelopes/README.md) | Scriptor | 1 |
+| 2019-02-07 | [ColorPEMA_Digit](Indicators/23426-colorpema-digit/README.md) | Nikolay Kositsin | 2 |
+| 2019-02-07 | [MACD_Overlay](Indicators/23427-macd-overlay/README.md) | Scriptor | 1 |
+| 2019-02-07 | [ColorPEMA_Digit_r](Indicators/23428-colorpema-digit-r/README.md) | Nikolay Kositsin | 2 |
 | 2019-02-07 | [Murrey_Math_Lv](Indicators/23401-murrey-math-lv/README.md) | Nikolay Kositsin | 2 |
-| 2019-02-07 | [Stalin_Signal](Indicators/23387-stalin-signal/README.md) | Nikolay Kositsin | 2 |
-| 2019-02-07 | [Stochastic Custom](Indicators/23385-stochastic-custom/README.md) | Vladimir Karputov | 1 |
-| 2019-02-07 | [Stalin_HTF_Signal](Indicators/23382-stalin-htf-signal/README.md) | Nikolay Kositsin | 2 |
-| 2019-02-07 | [Float_Pivot_Smoothed_Digit_HTF](Indicators/23381-float-pivot-smoothed-digit-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [MurreyMathFixPeriod_Lv](Indicators/23403-murreymathfixperiod-lv/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [Heiken_Ashi_Smoothed_Volatility_Volume_HTF](Indicators/23405-heiken-ashi-smoothed-volatility-volume-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [Float_Pivot_Smoothed_Digit_System_HTF](Indicators/23407-float-pivot-smoothed-digit-system-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [USDX_Slope](Indicators/23411-usdx-slope/README.md) | Scriptor | 1 |
+| 2019-02-07 | [Dynamic_Trend_MTF](Indicators/23412-dynamic-trend-mtf/README.md) | Scriptor | 1 |
+| 2019-02-07 | [3_in_1_Stochastic](Indicators/23413-3-in-1-stochastic/README.md) | Scriptor | 1 |
+| 2019-02-07 | [LRMA](Indicators/23415-lrma/README.md) | Scriptor | 1 |
 | 2019-02-07 | [Float_Pivot_Digit_Box](Indicators/23380-float-pivot-digit-box/README.md) | Nikolay Kositsin | 2 |
-| 2019-02-07 | [Float_Pivot_Digit_HTF](Indicators/23373-float-pivot-digit-htf/README.md) | Nikolay Kositsin | 2 |
-| 2019-02-07 | [Heiken_Ashi_Smoothed_Volatility_Volume](Indicators/23372-heiken-ashi-smoothed-volatility-volume/README.md) | Nikolay Kositsin | 2 |
+| 2019-02-07 | [Float_Pivot_Smoothed_Digit_HTF](Indicators/23381-float-pivot-smoothed-digit-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [Stalin_HTF_Signal](Indicators/23382-stalin-htf-signal/README.md) | Nikolay Kositsin | 2 |
+| 2019-02-07 | [Stochastic Custom](Indicators/23385-stochastic-custom/README.md) | Vladimir Karputov | 1 |
+| 2019-02-07 | [Stalin_Signal](Indicators/23387-stalin-signal/README.md) | Nikolay Kositsin | 2 |
 | 2019-02-07 | [Stalin_x10](Indicators/23352-stalin-x10/README.md) | Nikolay Kositsin | 3 |
+| 2019-02-07 | [Heiken_Ashi_Smoothed_Volatility_Volume](Indicators/23372-heiken-ashi-smoothed-volatility-volume/README.md) | Nikolay Kositsin | 2 |
+| 2019-02-07 | [Float_Pivot_Digit_HTF](Indicators/23373-float-pivot-digit-htf/README.md) | Nikolay Kositsin | 2 |
 | 2019-02-07 | [MultiStalin_x10](Indicators/23351-multistalin-x10/README.md) | Nikolay Kositsin | 2 |
 | 2019-02-06 | [QQE of Rsi(oma) - on chart](Indicators/24502-qqe-of-rsi-oma-on-chart/README.md) | Mladen Rakic | 1 |
 | 2019-02-06 | [QQE of Rsi(oma)](Indicators/24501-qqe-of-rsi-oma/README.md) | Mladen Rakic | 1 |
@@ -1432,88 +1446,88 @@
 | 2019-01-03 | [Market mode - discontinued signal lines](Indicators/23992-market-mode-discontinued-signal-lines/README.md) | Mladen Rakic | 1 |
 | 2019-01-03 | [Market mode](Indicators/23991-market-mode/README.md) | Mladen Rakic | 1 |
 | 2019-01-03 | [Bandpass filter](Indicators/23990-bandpass-filter/README.md) | Mladen Rakic | 1 |
-| 2019-01-02 | [BTF_BB](Indicators/23311-btf-bb/README.md) | Scriptor | 1 |
-| 2019-01-02 | [BTF_ATR](Indicators/23310-btf-atr/README.md) | Scriptor | 1 |
 | 2019-01-02 | [Multi_ATR_Bands](Indicators/23304-multi-atr-bands/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Donchian_Oscillator](Indicators/23303-donchian-oscillator/README.md) | Scriptor | 1 |
-| 2019-01-02 | [MTF_MA](Indicators/23301-mtf-ma/README.md) | Scriptor | 1 |
-| 2019-01-02 | [ColorAutoFibAutoTrend](Indicators/23293-colorautofibautotrend/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [Elders_Safe_Zone_MTF](Indicators/23291-elders-safe-zone-mtf/README.md) | Scriptor | 1 |
-| 2019-01-02 | [ColorRSI_X20_HTF](Indicators/23290-colorrsi-x20-htf/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [ColorMFI_X20_HTF](Indicators/23289-colormfi-x20-htf/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [BTF_ATR](Indicators/23310-btf-atr/README.md) | Scriptor | 1 |
+| 2019-01-02 | [BTF_BB](Indicators/23311-btf-bb/README.md) | Scriptor | 1 |
 | 2019-01-02 | [XFisher_org_v1_Vol_Supr_Zer_HTF](Indicators/23287-xfisher-org-v1-vol-supr-zer-htf/README.md) | Nikolay Kositsin | 3 |
-| 2019-01-02 | [CandlesAutoFibo](Indicators/23286-candlesautofibo/README.md) | Nikolay Kositsin | 1 |
-| 2019-01-02 | [MFI_normalized](Indicators/23285-mfi-normalized/README.md) | Scriptor | 1 |
-| 2019-01-02 | [ColorMFI_X20_Cloud](Indicators/23284-colormfi-x20-cloud/README.md) | Nikolay Kositsin | 1 |
-| 2019-01-02 | [ColorMFI_X20](Indicators/23280-colormfi-x20/README.md) | Nikolay Kositsin | 1 |
+| 2019-01-02 | [ColorMFI_X20_HTF](Indicators/23289-colormfi-x20-htf/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [ColorRSI_X20_HTF](Indicators/23290-colorrsi-x20-htf/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [Elders_Safe_Zone_MTF](Indicators/23291-elders-safe-zone-mtf/README.md) | Scriptor | 1 |
+| 2019-01-02 | [ColorAutoFibAutoTrend](Indicators/23293-colorautofibautotrend/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [MTF_MA](Indicators/23301-mtf-ma/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Donchian_Oscillator](Indicators/23303-donchian-oscillator/README.md) | Scriptor | 1 |
 | 2019-01-02 | [VTS_Float_Pivot_Smoothed_HTF](Indicators/23275-vts-float-pivot-smoothed-htf/README.md) | Nikolay Kositsin | 3 |
-| 2019-01-02 | [VTS_Float_Pivot_Smoothed](Indicators/23274-vts-float-pivot-smoothed/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [ColorMFI_X20](Indicators/23280-colormfi-x20/README.md) | Nikolay Kositsin | 1 |
+| 2019-01-02 | [ColorMFI_X20_Cloud](Indicators/23284-colormfi-x20-cloud/README.md) | Nikolay Kositsin | 1 |
+| 2019-01-02 | [MFI_normalized](Indicators/23285-mfi-normalized/README.md) | Scriptor | 1 |
+| 2019-01-02 | [CandlesAutoFibo](Indicators/23286-candlesautofibo/README.md) | Nikolay Kositsin | 1 |
 | 2019-01-02 | [XFisher_org_v1_Vol_Supr_Zer_Alert](Indicators/23256-xfisher-org-v1-vol-supr-zer-alert/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [Fib_SR_8](Indicators/23233-fib-sr-8/README.md) | Nikolay Kositsin | 1 |
-| 2019-01-02 | [Heiken_Ashi_Smoothed_VolatilityStep_tmf_Alert](Indicators/23232-heiken-ashi-smoothed-volatilitystep-tmf-alert/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [VTS_Float_Pivot_Smoothed](Indicators/23274-vts-float-pivot-smoothed/README.md) | Nikolay Kositsin | 2 |
 | 2019-01-02 | [XFisher_org_v1_Vol_Supr_Zer](Indicators/23228-xfisher-org-v1-vol-supr-zer/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [Float_Pivot_Smoothed_Digit](Indicators/23219-float-pivot-smoothed-digit/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [Float_Pivot_Digit](Indicators/23217-float-pivot-digit/README.md) | Nikolay Kositsin | 1 |
-| 2019-01-02 | [Heiken_Ashi_Smoothed_VolatilityStep_Alerts_HTF](Indicators/23216-heiken-ashi-smoothed-volatilitystep-alerts-htf/README.md) | Nikolay Kositsin | 3 |
-| 2019-01-02 | [Heiken_Ashi_Smoothed_VolatilityStep_Alerts](Indicators/23215-heiken-ashi-smoothed-volatilitystep-alerts/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [Heiken_Ashi_Smoothed_VolatilityStep_tmf_Alert](Indicators/23232-heiken-ashi-smoothed-volatilitystep-tmf-alert/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [Fib_SR_8](Indicators/23233-fib-sr-8/README.md) | Nikolay Kositsin | 1 |
 | 2019-01-02 | [Heiken_Ashi_Smoothed_VolatilityStep](Indicators/23205-heiken-ashi-smoothed-volatilitystep/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [Fib_SR_6](Indicators/23196-fib-sr-6/README.md) | Nikolay Kositsin | 1 |
-| 2019-01-02 | [Fib_SR](Indicators/23195-fib-sr/README.md) | Nikolay Kositsin | 1 |
-| 2019-01-02 | [SpearmanRankCorrelation_Histogram_Alerts](Indicators/23192-spearmanrankcorrelation-histogram-alerts/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [SignalTable_Sar_MFI_TEMA](Indicators/23191-signaltable-sar-mfi-tema/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [XFisher_org_v1_Vol_Supr_HTF](Indicators/23190-xfisher-org-v1-vol-supr-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-01-02 | [Heiken_Ashi_Smoothed_VolatilityStep_Alerts](Indicators/23215-heiken-ashi-smoothed-volatilitystep-alerts/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [Heiken_Ashi_Smoothed_VolatilityStep_Alerts_HTF](Indicators/23216-heiken-ashi-smoothed-volatilitystep-alerts-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-01-02 | [Float_Pivot_Digit](Indicators/23217-float-pivot-digit/README.md) | Nikolay Kositsin | 1 |
+| 2019-01-02 | [Float_Pivot_Smoothed_Digit](Indicators/23219-float-pivot-smoothed-digit/README.md) | Nikolay Kositsin | 2 |
 | 2019-01-02 | [XFisher_org_v1_Vol_Supr](Indicators/23189-xfisher-org-v1-vol-supr/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [XFisher_org_v1_Vol_HTF](Indicators/23185-xfisher-org-v1-vol-htf/README.md) | Nikolay Kositsin | 3 |
-| 2019-01-02 | [XFisher_org_v1_Vol](Indicators/23182-xfisher-org-v1-vol/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [X2MA_3HTF](Indicators/23181-x2ma-3htf/README.md) | Nikolay Kositsin | 4 |
-| 2019-01-02 | [Dolly_Graphics_v11-GMTShift](Indicators/23179-dolly-graphics-v11-gmtshift/README.md) | Nikolay Kositsin | 1 |
-| 2019-01-02 | [Super_Signals_Channel_V3](Indicators/23174-super-signals-channel-v3/README.md) | Nikolay Kositsin | 1 |
+| 2019-01-02 | [XFisher_org_v1_Vol_Supr_HTF](Indicators/23190-xfisher-org-v1-vol-supr-htf/README.md) | Nikolay Kositsin | 3 |
+| 2019-01-02 | [SignalTable_Sar_MFI_TEMA](Indicators/23191-signaltable-sar-mfi-tema/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [SpearmanRankCorrelation_Histogram_Alerts](Indicators/23192-spearmanrankcorrelation-histogram-alerts/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [Fib_SR](Indicators/23195-fib-sr/README.md) | Nikolay Kositsin | 1 |
+| 2019-01-02 | [Fib_SR_6](Indicators/23196-fib-sr-6/README.md) | Nikolay Kositsin | 1 |
 | 2019-01-02 | [Super_Signals_Channel_V2](Indicators/23173-super-signals-channel-v2/README.md) | Nikolay Kositsin | 1 |
+| 2019-01-02 | [Super_Signals_Channel_V3](Indicators/23174-super-signals-channel-v3/README.md) | Nikolay Kositsin | 1 |
+| 2019-01-02 | [Dolly_Graphics_v11-GMTShift](Indicators/23179-dolly-graphics-v11-gmtshift/README.md) | Nikolay Kositsin | 1 |
+| 2019-01-02 | [X2MA_3HTF](Indicators/23181-x2ma-3htf/README.md) | Nikolay Kositsin | 4 |
+| 2019-01-02 | [XFisher_org_v1_Vol](Indicators/23182-xfisher-org-v1-vol/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [XFisher_org_v1_Vol_HTF](Indicators/23185-xfisher-org-v1-vol-htf/README.md) | Nikolay Kositsin | 3 |
 | 2019-01-02 | [Super_Signals_Channel](Indicators/23171-super-signals-channel/README.md) | Nikolay Kositsin | 1 |
-| 2019-01-02 | [X2MA_2HTF](Indicators/23168-x2ma-2htf/README.md) | Nikolay Kositsin | 3 |
-| 2019-01-02 | [RSI Custom Smoothing](Indicators/23156-rsi-custom-smoothing/README.md) | Vladimir Karputov | 1 |
 | 2019-01-02 | [MACD_MFI](Indicators/23150-macd-mfi/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [Normalized_Volume](Indicators/23126-normalized-volume/README.md) | Scriptor | 1 |
-| 2019-01-02 | [MA_Trend](Indicators/23125-ma-trend/README.md) | Scriptor | 1 |
-| 2019-01-02 | [MA_Slope](Indicators/23124-ma-slope/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Intraday_Intensity_Open_Form](Indicators/23121-intraday-intensity-open-form/README.md) | Scriptor | 1 |
-| 2019-01-02 | [ZMA](Indicators/23117-zma/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Ultimate_Oscillator](Indicators/23116-ultimate-oscillator/README.md) | Scriptor | 1 |
-| 2019-01-02 | [ROC_with_Signal_MA](Indicators/23112-roc-with-signal-ma/README.md) | Scriptor | 1 |
-| 2019-01-02 | [OHLC_Volume_Histo](Indicators/23111-ohlc-volume-histo/README.md) | Scriptor | 1 |
-| 2019-01-02 | [OHLC_Volume](Indicators/23110-ohlc-volume/README.md) | Scriptor | 1 |
+| 2019-01-02 | [RSI Custom Smoothing](Indicators/23156-rsi-custom-smoothing/README.md) | Vladimir Karputov | 1 |
+| 2019-01-02 | [X2MA_2HTF](Indicators/23168-x2ma-2htf/README.md) | Nikolay Kositsin | 3 |
 | 2019-01-02 | [TriMAgen](Indicators/23109-trimagen/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Fibo_Average2](Indicators/23107-fibo-average2/README.md) | Scriptor | 1 |
-| 2019-01-02 | [WSI](Indicators/23017-wsi/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Wilder_ATR](Indicators/23016-wilder-atr/README.md) | Scriptor | 1 |
-| 2019-01-02 | [On_Screen_MACD](Indicators/23005-on-screen-macd/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Mean_Reversion](Indicators/22999-mean-reversion/README.md) | Scriptor | 1 |
-| 2019-01-02 | [JSmooth_MA](Indicators/22996-jsmooth-ma/README.md) | Scriptor | 1 |
+| 2019-01-02 | [OHLC_Volume](Indicators/23110-ohlc-volume/README.md) | Scriptor | 1 |
+| 2019-01-02 | [OHLC_Volume_Histo](Indicators/23111-ohlc-volume-histo/README.md) | Scriptor | 1 |
+| 2019-01-02 | [ROC_with_Signal_MA](Indicators/23112-roc-with-signal-ma/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Ultimate_Oscillator](Indicators/23116-ultimate-oscillator/README.md) | Scriptor | 1 |
+| 2019-01-02 | [ZMA](Indicators/23117-zma/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Intraday_Intensity_Open_Form](Indicators/23121-intraday-intensity-open-form/README.md) | Scriptor | 1 |
+| 2019-01-02 | [MA_Slope](Indicators/23124-ma-slope/README.md) | Scriptor | 1 |
+| 2019-01-02 | [MA_Trend](Indicators/23125-ma-trend/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Normalized_Volume](Indicators/23126-normalized-volume/README.md) | Scriptor | 1 |
 | 2019-01-02 | [Fx_Snipers_Ergodic_CCI_Trigger](Indicators/22994-fx-snipers-ergodic-cci-trigger/README.md) | Scriptor | 1 |
-| 2019-01-02 | [BB_ATR_Oscillator](Indicators/22990-bb-atr-oscillator/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Average_Change](Indicators/22989-average-change/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Total_Power](Indicators/22986-total-power/README.md) | Scriptor | 1 |
-| 2019-01-02 | [StepMVA](Indicators/22947-stepmva/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Pivot_Oscillator](Indicators/22943-pivot-oscillator/README.md) | Scriptor | 1 |
-| 2019-01-02 | [18AvgMA](Indicators/22935-18avgma/README.md) | Scriptor | 1 |
+| 2019-01-02 | [JSmooth_MA](Indicators/22996-jsmooth-ma/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Mean_Reversion](Indicators/22999-mean-reversion/README.md) | Scriptor | 1 |
+| 2019-01-02 | [On_Screen_MACD](Indicators/23005-on-screen-macd/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Wilder_ATR](Indicators/23016-wilder-atr/README.md) | Scriptor | 1 |
+| 2019-01-02 | [WSI](Indicators/23017-wsi/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Fibo_Average2](Indicators/23107-fibo-average2/README.md) | Scriptor | 1 |
 | 2019-01-02 | [TIA](Indicators/22922-tia/README.md) | Scriptor | 1 |
+| 2019-01-02 | [18AvgMA](Indicators/22935-18avgma/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Pivot_Oscillator](Indicators/22943-pivot-oscillator/README.md) | Scriptor | 1 |
+| 2019-01-02 | [StepMVA](Indicators/22947-stepmva/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Total_Power](Indicators/22986-total-power/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Average_Change](Indicators/22989-average-change/README.md) | Scriptor | 1 |
+| 2019-01-02 | [BB_ATR_Oscillator](Indicators/22990-bb-atr-oscillator/README.md) | Scriptor | 1 |
 | 2019-01-02 | [Stalin_NRTR_HTF](Indicators/23333-stalin-nrtr-htf/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [Stalin_NRTR](Indicators/23332-stalin-nrtr/README.md) | Nikolay Kositsin | 1 |
-| 2019-01-02 | [Stalin_HTF](Indicators/23331-stalin-htf/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [SVSI_MTF](Indicators/23329-svsi-mtf/README.md) | Scriptor | 1 |
-| 2019-01-02 | [PWMA_MTF](Indicators/23328-pwma-mtf/README.md) | Scriptor | 1 |
-| 2019-01-02 | [MTF_RSI](Indicators/23327-mtf-rsi/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Float_Pivot_Smoothed_Digit_System](Indicators/23322-float-pivot-smoothed-digit-system/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [ColorMFI_X20_Cloud_HTF](Indicators/23321-colormfi-x20-cloud-htf/README.md) | Nikolay Kositsin | 2 |
 | 2019-01-02 | [ColorRSI_X20_Cloud_HTF](Indicators/23320-colorrsi-x20-cloud-htf/README.md) | Nikolay Kositsin | 2 |
-| 2019-01-02 | [3TF_RSI_Average](Indicators/23317-3tf-rsi-average/README.md) | Scriptor | 1 |
-| 2019-01-02 | [3TF_Stochastic_Average](Indicators/23314-3tf-stochastic-average/README.md) | Scriptor | 1 |
-| 2019-01-02 | [Tymen_STARC_Bands](Indicators/23313-tymen-starc-bands/README.md) | Scriptor | 1 |
+| 2019-01-02 | [ColorMFI_X20_Cloud_HTF](Indicators/23321-colormfi-x20-cloud-htf/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [Float_Pivot_Smoothed_Digit_System](Indicators/23322-float-pivot-smoothed-digit-system/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [MTF_RSI](Indicators/23327-mtf-rsi/README.md) | Scriptor | 1 |
+| 2019-01-02 | [PWMA_MTF](Indicators/23328-pwma-mtf/README.md) | Scriptor | 1 |
+| 2019-01-02 | [SVSI_MTF](Indicators/23329-svsi-mtf/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Stalin_HTF](Indicators/23331-stalin-htf/README.md) | Nikolay Kositsin | 2 |
+| 2019-01-02 | [Stalin_NRTR](Indicators/23332-stalin-nrtr/README.md) | Nikolay Kositsin | 1 |
 | 2019-01-02 | [Tymen_STARC_Bands_MTF](Indicators/23312-tymen-starc-bands-mtf/README.md) | Scriptor | 1 |
+| 2019-01-02 | [Tymen_STARC_Bands](Indicators/23313-tymen-starc-bands/README.md) | Scriptor | 1 |
+| 2019-01-02 | [3TF_Stochastic_Average](Indicators/23314-3tf-stochastic-average/README.md) | Scriptor | 1 |
+| 2019-01-02 | [3TF_RSI_Average](Indicators/23317-3tf-rsi-average/README.md) | Scriptor | 1 |
 | 2018-12-30 | [Self Advance Decline line - with floating levels](Indicators/23947-self-advance-decline-line-with-floating-levels/README.md) | Mladen Rakic | 1 |
 | 2018-12-30 | [Self advance decline line](Indicators/23946-self-advance-decline-line/README.md) | Mladen Rakic | 1 |
-| 2018-12-29 | [Extended normalized RSI - on chart version](Indicators/23944-extended-normalized-rsi-on-chart-version/README.md) | Mladen Rakic | 1 |
 | 2018-12-29 | [Extended normalized RSI](Indicators/23943-extended-normalized-rsi/README.md) | Mladen Rakic | 1 |
+| 2018-12-29 | [Extended normalized RSI - on chart version](Indicators/23944-extended-normalized-rsi-on-chart-version/README.md) | Mladen Rakic | 1 |
 | 2018-12-29 | [Normalized RSI](Indicators/23941-normalized-rsi/README.md) | Mladen Rakic | 1 |
 | 2018-12-28 | [Hans_Indicator_x62_Cloud_System_Alert](Indicators/22656-hans-indicator-x62-cloud-system-alert/README.md) | Nikolay Kositsin | 1 |
 | 2018-12-28 | [HLCrossSigForRSI_HTF](Indicators/22660-hlcrosssigforrsi-htf/README.md) | Nikolay Kositsin | 2 |
@@ -1570,3 +1584,287 @@
 | 2018-12-28 | [SAR_Oscillator2](Indicators/22802-sar-oscillator2/README.md) | Scriptor | 1 |
 | 2018-12-28 | [FineTuningMACandle_HTF](Indicators/22803-finetuningmacandle-htf/README.md) | Nikolay Kositsin | 2 |
 | 2018-12-28 | [FineTuningMACandle_Chl_Arr_StDev](Indicators/22804-finetuningmacandle-chl-arr-stdev/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-28 | [FineTuningMACandle_Chl_Arr_StDev_HTF](Indicators/22805-finetuningmacandle-chl-arr-stdev-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-28 | [Round_Levels_XN](Indicators/22806-round-levels-xn/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-28 | [SignalTable_Sar_RSI_MA](Indicators/22817-signaltable-sar-rsi-ma/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-28 | [FineTuningMACandle_Chl_HTF](Indicators/22818-finetuningmacandle-chl-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-28 | [XFisher_org_v1](Indicators/22819-xfisher-org-v1/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-28 | [Hans_Indicator_x62_Cloud_System_Tail_Alert](Indicators/22831-hans-indicator-x62-cloud-system-tail-alert/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-28 | [XFisher_org_v1_HTF](Indicators/22832-xfisher-org-v1-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-28 | [XFisher_org_v1_Candle](Indicators/22833-xfisher-org-v1-candle/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-28 | [Stochastic_Histogram_HTF](Indicators/22848-stochastic-histogram-htf/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-28 | [XFisher_org_v2_Candle](Indicators/22849-xfisher-org-v2-candle/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-28 | [RVI_Histogram_Alert](Indicators/22863-rvi-histogram-alert/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-28 | [Stochastic_Histogram_Alert](Indicators/22864-stochastic-histogram-alert/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-28 | [XFisher_org_v1_Alert](Indicators/22865-xfisher-org-v1-alert/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-28 | [XFisher_org_v1_Candle_HTF](Indicators/22866-xfisher-org-v1-candle-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-28 | [XFisher_org_v2_Candle_HTF](Indicators/22867-xfisher-org-v2-candle-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-28 | [SignalTable_Sar_WPR_MA](Indicators/22883-signaltable-sar-wpr-ma/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-28 | [Standard_Deviation_Channels_x3](Indicators/22893-standard-deviation-channels-x3/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-28 | [Standard_Deviation_Channels_x3_Cloud](Indicators/22895-standard-deviation-channels-x3-cloud/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-28 | [XFisher_org_v1_X20](Indicators/22896-xfisher-org-v1-x20/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-28 | [Stochastic of average (on chart)](Indicators/23922-stochastic-of-average-on-chart/README.md) | Mladen Rakic | 1 |
+| 2018-12-28 | [Stochastic on chart](Indicators/23921-stochastic-on-chart/README.md) | Mladen Rakic | 1 |
+| 2018-12-28 | [Rsi(oma) on chart](Indicators/23920-rsi-oma-on-chart/README.md) | Mladen Rakic | 1 |
+| 2018-12-28 | [On-chart RSI](Indicators/23919-on-chart-rsi/README.md) | Mladen Rakic | 1 |
+| 2018-12-27 | [Price Percentage and Times on cursor crosshair](Indicators/23880-price-percentage-and-times-on-cursor-crosshair/README.md) | Ludovico Mattiuzzo | 1 |
+| 2018-12-25 | [Adaptive efficiency ratio EMA](Indicators/23857-adaptive-efficiency-ratio-ema/README.md) | Mladen Rakic | 1 |
+| 2018-12-25 | [Adaptive ATR Keltner channel](Indicators/23854-adaptive-atr-keltner-channel/README.md) | Mladen Rakic | 1 |
+| 2018-12-25 | [Adaptive ATR channel](Indicators/23853-adaptive-atr-channel/README.md) | Mladen Rakic | 1 |
+| 2018-12-25 | [Adaptive ATR](Indicators/23852-adaptive-atr/README.md) | Mladen Rakic | 1 |
+| 2018-12-25 | [View the Value in OnCalculate Parameters](Indicators/23841-view-the-value-in-oncalculate-parameters/README.md) | LukeB | 1 |
+| 2018-12-24 | [EMA to SMA MACD - on chart](Indicators/23837-ema-to-sma-macd-on-chart/README.md) | Mladen Rakic | 1 |
+| 2018-12-24 | [EMA to SMA MACD - extended](Indicators/23836-ema-to-sma-macd-extended/README.md) | Mladen Rakic | 1 |
+| 2018-12-24 | [EMA to SMA MACD](Indicators/23835-ema-to-sma-macd/README.md) | Mladen Rakic | 1 |
+| 2018-12-22 | [AMA smoothed RSI - floating levels](Indicators/23811-ama-smoothed-rsi-floating-levels/README.md) | Mladen Rakic | 1 |
+| 2018-12-22 | [RSI of AMA - floating levels](Indicators/23810-rsi-of-ama-floating-levels/README.md) | Mladen Rakic | 1 |
+| 2018-12-22 | [AMA smoothed RSI](Indicators/23809-ama-smoothed-rsi/README.md) | Mladen Rakic | 1 |
+| 2018-12-22 | [RSI of AMA](Indicators/23808-rsi-of-ama/README.md) | Mladen Rakic | 1 |
+| 2018-12-21 | [Adaptive Moving Average - generalized version with floating levels](Indicators/23780-adaptive-moving-average-generalized-version-with-floating-le/README.md) | Mladen Rakic | 1 |
+| 2018-12-21 | [Adaptive Movinga Average - generalized version](Indicators/23778-adaptive-movinga-average-generalized-version/README.md) | Mladen Rakic | 1 |
+| 2018-12-21 | [Recursive Median Oscillator - with floating levels](Indicators/23777-recursive-median-oscillator-with-floating-levels/README.md) | Mladen Rakic | 1 |
+| 2018-12-21 | [Recursive Median Oscillator](Indicators/23776-recursive-median-oscillator/README.md) | Mladen Rakic | 1 |
+| 2018-12-20 | [AMA to KAMA crossover - histogram version](Indicators/23760-ama-to-kama-crossover-histogram-version/README.md) | Mladen Rakic | 1 |
+| 2018-12-20 | [AMA to KAMA crossover](Indicators/23758-ama-to-kama-crossover/README.md) | Mladen Rakic | 1 |
+| 2018-12-20 | [Adaptive Moving Average - AMA - with filter, histogram version](Indicators/23757-adaptive-moving-average-ama-with-filter-histogram-version/README.md) | Mladen Rakic | 1 |
+| 2018-12-20 | [Adaptive Moving Average - AMA - with filter](Indicators/23756-adaptive-moving-average-ama-with-filter/README.md) | Mladen Rakic | 1 |
+| 2018-12-20 | [Adaptive Moving Average - AMA](Indicators/23755-adaptive-moving-average-ama/README.md) | Mladen Rakic | 1 |
+| 2018-12-19 | [Vervoort's crossover - extended](Indicators/23743-vervoort-s-crossover-extended/README.md) | Mladen Rakic | 1 |
+| 2018-12-19 | [Vervoort's crossover - tape](Indicators/23742-vervoort-s-crossover-tape/README.md) | Mladen Rakic | 1 |
+| 2018-12-19 | [Vervort's crossover - histogram version](Indicators/23741-vervort-s-crossover-histogram-version/README.md) | Mladen Rakic | 1 |
+| 2018-12-19 | [Vervoort's crossover](Indicators/23740-vervoort-s-crossover/README.md) | Mladen Rakic | 1 |
+| 2018-12-18 | [VR Donchian Lite MT5](Indicators/22383-vr-donchian-lite-mt5/README.md) |  | 1 |
+| 2018-12-18 | [Skyscraper_Fix_Candle](Indicators/22425-skyscraper-fix-candle/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [XWPR_Histogram_Vol](Indicators/22427-xwpr-histogram-vol/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-18 | [XWPR_Histogram_Vol_HTF](Indicators/22428-xwpr-histogram-vol-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [Heiken_Ashi_Zone_Trade](Indicators/22430-heiken-ashi-zone-trade/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Internal_Strength](Indicators/22431-internal-strength/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Smoothed_CCI](Indicators/22433-smoothed-cci/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Track_Cyclical](Indicators/22436-track-cyclical/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Trend_Signal](Indicators/22437-trend-signal/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Zero_Lag_RSI](Indicators/22438-zero-lag-rsi/README.md) | Scriptor | 1 |
+| 2018-12-18 | [ZeroLagEMA](Indicators/22439-zerolagema/README.md) | Scriptor | 1 |
+| 2018-12-18 | [XWPR_Histogram_Vol_Direct](Indicators/22452-xwpr-histogram-vol-direct/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-18 | [XWPR_Histogram_Vol_Direct_HTF](Indicators/22453-xwpr-histogram-vol-direct-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [XWPR_Histogram_Vol_Direct_Alerts](Indicators/22454-xwpr-histogram-vol-direct-alerts/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-18 | [Hans_Indicator_Cloud_System](Indicators/22455-hans-indicator-cloud-system/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [Hans_Indicator_Cloud_System_Alert](Indicators/22456-hans-indicator-cloud-system-alert/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [TimeZonePivotsOpenSystem_Alert](Indicators/22457-timezonepivotsopensystem-alert/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [MA_Filter](Indicators/22493-ma-filter/README.md) | Scriptor | 1 |
+| 2018-12-18 | [APTR](Indicators/22494-aptr/README.md) | Scriptor | 1 |
+| 2018-12-18 | [APTR_MA](Indicators/22495-aptr-ma/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Coral](Indicators/22496-coral/README.md) | Scriptor | 1 |
+| 2018-12-18 | [AdaptiveRenko_Cld](Indicators/22500-adaptiverenko-cld/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [DSS](Indicators/22501-dss/README.md) | Scriptor | 1 |
+| 2018-12-18 | [FanCCI2](Indicators/22502-fancci2/README.md) | Scriptor | 1 |
+| 2018-12-18 | [FanMA2](Indicators/22503-fanma2/README.md) | Scriptor | 1 |
+| 2018-12-18 | [FoM](Indicators/22504-fom/README.md) | Scriptor | 1 |
+| 2018-12-18 | [MACD_Flat_Trend](Indicators/22507-macd-flat-trend/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Normalized_Moving_Average_Slope](Indicators/22508-normalized-moving-average-slope/README.md) | Scriptor | 1 |
+| 2018-12-18 | [SineWMA](Indicators/22509-sinewma/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Smoothed_RSI](Indicators/22510-smoothed-rsi/README.md) | Scriptor | 1 |
+| 2018-12-18 | [SRSI](Indicators/22511-srsi/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Time_Averaged_Price](Indicators/22512-time-averaged-price/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Time_Averaged_MA](Indicators/22514-time-averaged-ma/README.md) | Scriptor | 1 |
+| 2018-12-18 | [TrendLord](Indicators/22515-trendlord/README.md) | Scriptor | 1 |
+| 2018-12-18 | [AdaptiveRenko_Cld_HTF](Indicators/22517-adaptiverenko-cld-htf/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-18 | [BullsBearsEyes_Vol](Indicators/22518-bullsbearseyes-vol/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [BullsBearsEyes_Vol_HTF](Indicators/22519-bullsbearseyes-vol-htf/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-18 | [JBrainTrend1_HTF](Indicators/22520-jbraintrend1-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [JMACandle_HTF](Indicators/22521-jmacandle-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [JMACandle_Chl](Indicators/22534-jmacandle-chl/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-18 | [JMACandle_Chl_HTF](Indicators/22536-jmacandle-chl-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [JMACandleTrend](Indicators/22560-jmacandletrend/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-18 | [JMACandleTrend_Signal](Indicators/22566-jmacandletrend-signal/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [JMACandleTrend_x10](Indicators/22567-jmacandletrend-x10/README.md) | Nikolay Kositsin | 4 |
+| 2018-12-18 | [MultiJMACandleTrend_x10](Indicators/22568-multijmacandletrend-x10/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [JMACandleTrend_HTF_Signal](Indicators/22569-jmacandletrend-htf-signal/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [XBullsBearsEyes_Vol](Indicators/22570-xbullsbearseyes-vol/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-18 | [MAMy v3](Indicators/22574-mamy-v3/README.md) |  | 1 |
+| 2018-12-18 | [TrendLineAlert_V2](Indicators/22583-trendlinealert-v2/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [XBullsBearsEyes_Vol_Direct](Indicators/22584-xbullsbearseyes-vol-direct/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-18 | [XBullsBearsEyes_Vol_HTF](Indicators/22585-xbullsbearseyes-vol-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [PriceAlert_V2](Indicators/22586-pricealert-v2/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [XBullsBearsEyes_Vol_Direct_Alerts](Indicators/22588-xbullsbearseyes-vol-direct-alerts/README.md) | Nikolay Kositsin | 2 |
+| 2018-12-18 | [JMACandleTrend_HTF](Indicators/22590-jmacandletrend-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [FanWRSI2](Indicators/22591-fanwrsi2/README.md) | Scriptor | 1 |
+| 2018-12-18 | [ADX_Trend](Indicators/22592-adx-trend/README.md) | Scriptor | 1 |
+| 2018-12-18 | [EWO](Indicators/22593-ewo/README.md) | Scriptor | 1 |
+| 2018-12-18 | [InvestorsVsSpeculators](Indicators/22594-investorsvsspeculators/README.md) | Scriptor | 1 |
+| 2018-12-18 | [InvestorsVsSpeculatorsDelta](Indicators/22599-investorsvsspeculatorsdelta/README.md) | Scriptor | 1 |
+| 2018-12-18 | [MaDev](Indicators/22600-madev/README.md) | Scriptor | 1 |
+| 2018-12-18 | [MaDevOsc](Indicators/22601-madevosc/README.md) | Scriptor | 1 |
+| 2018-12-18 | [RSI_Divergence](Indicators/22602-rsi-divergence/README.md) | Scriptor | 1 |
+| 2018-12-18 | [RSI_Of_MA](Indicators/22603-rsi-of-ma/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Hans_Indicator_x22_Cloud_System](Indicators/22604-hans-indicator-x22-cloud-system/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [Smoothed_Momentum](Indicators/22610-smoothed-momentum/README.md) | Scriptor | 1 |
+| 2018-12-18 | [SuperTrend](Indicators/22611-supertrend/README.md) | Scriptor | 1 |
+| 2018-12-18 | [TMACD](Indicators/22612-tmacd/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Double_Top](Indicators/22618-double-top/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Elder_Impulse_System](Indicators/22619-elder-impulse-system/README.md) | Scriptor | 1 |
+| 2018-12-18 | [GHLA](Indicators/22621-ghla/README.md) | Scriptor | 1 |
+| 2018-12-18 | [GHLA_ST_Bar](Indicators/22623-ghla-st-bar/README.md) | Scriptor | 1 |
+| 2018-12-18 | [Linear_Regression_Slope](Indicators/22624-linear-regression-slope/README.md) | Scriptor | 1 |
+| 2018-12-18 | [HLCrossSigForRSI](Indicators/22643-hlcrosssigforrsi/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [XBullsBearsEyes_Vol_Direct_HTF](Indicators/22644-xbullsbearseyes-vol-direct-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-12-18 | [Hans_Indicator_x22_Cloud_System_Alert](Indicators/22646-hans-indicator-x22-cloud-system-alert/README.md) | Nikolay Kositsin | 1 |
+| 2018-12-18 | [Volatility bands](Indicators/23717-volatility-bands/README.md) | Mladen Rakic | 1 |
+| 2018-12-10 | [Normalizied MACD - self adjusting signal](Indicators/23600-normalizied-macd-self-adjusting-signal/README.md) | Mladen Rakic | 1 |
+| 2018-12-10 | [BB stops - Hull average](Indicators/23597-bb-stops-hull-average/README.md) | Mladen Rakic | 1 |
+| 2018-12-10 | [Phase change index 2](Indicators/23594-phase-change-index-2/README.md) | Mladen Rakic | 1 |
+| 2018-12-10 | [Trend intensity index](Indicators/23593-trend-intensity-index/README.md) | Mladen Rakic | 1 |
+| 2018-12-08 | [Trend detection index](Indicators/23576-trend-detection-index/README.md) | Mladen Rakic | 1 |
+| 2018-12-08 | [Trend continuation factor (of average)](Indicators/23573-trend-continuation-factor-of-average/README.md) | Mladen Rakic | 1 |
+| 2018-12-08 | [ms-Сandle. Candle direction indicator, gaps in quotes.](Indicators/23572-ms-andle-candle-direction-indicator-gaps-in-quotes/README.md) | Sergey Tselikov | 1 |
+| 2018-12-07 | [Trend trigger factor - discontinued signal line(s)](Indicators/23566-trend-trigger-factor-discontinued-signal-line-s/README.md) | Mladen Rakic | 1 |
+| 2018-12-07 | [Hull ribbon](Indicators/23555-hull-ribbon/README.md) | Mladen Rakic | 1 |
+| 2018-12-06 | [Schaff trend cycle CCI](Indicators/23547-schaff-trend-cycle-cci/README.md) | Mladen Rakic | 1 |
+| 2018-12-06 | [Schaff trend cycle - Hull](Indicators/23543-schaff-trend-cycle-hull/README.md) | Mladen Rakic | 1 |
+| 2018-12-06 | [Hull quad](Indicators/23541-hull-quad/README.md) | Mladen Rakic | 1 |
+| 2018-12-06 | [NonLagMA with ATR Bands and Control Panel](Indicators/23491-nonlagma-with-atr-bands-and-control-panel/README.md) |  | 1 |
+| 2018-12-05 | [Filtered frama](Indicators/23519-filtered-frama/README.md) | Mladen Rakic | 1 |
+| 2018-12-05 | [Frama - floating levels](Indicators/23517-frama-floating-levels/README.md) | Mladen Rakic | 1 |
+| 2018-12-05 | [Frama](Indicators/23515-frama/README.md) | Mladen Rakic | 1 |
+| 2018-12-04 | [Super smoother RSI](Indicators/23496-super-smoother-rsi/README.md) | Mladen Rakic | 1 |
+| 2018-12-02 | [Better Volume](Indicators/23479-better-volume/README.md) | Flavio Javier Jarabeck | 1 |
+| 2018-12-01 | [Larry Williams' Variable Accumulation Distribution (WVAD) Indicator](Indicators/23467-larry-williams-variable-accumulation-distribution-wvad-indic/README.md) | Arthur Albano | 1 |
+| 2018-11-30 | [TrendStrength EMA variation](Indicators/23464-trendstrength-ema-variation/README.md) | Mladen Rakic | 1 |
+| 2018-11-30 | [TrendStrength DSMA](Indicators/23463-trendstrength-dsma/README.md) | Mladen Rakic | 1 |
+| 2018-11-29 | [PdfMA awesome oscillator](Indicators/23447-pdfma-awesome-oscillator/README.md) | Mladen Rakic | 1 |
+| 2018-11-29 | [PdfMA MACD](Indicators/23446-pdfma-macd/README.md) | Mladen Rakic | 1 |
+| 2018-11-28 | [Deviation scaled MA levels](Indicators/23439-deviation-scaled-ma-levels/README.md) | Mladen Rakic | 1 |
+| 2018-11-27 | [EMA variation ribbon](Indicators/23409-ema-variation-ribbon/README.md) | Mladen Rakic | 1 |
+| 2018-11-27 | [EMA variation](Indicators/23408-ema-variation/README.md) | Mladen Rakic | 1 |
+| 2018-11-26 | [Momentum ratio oscillator](Indicators/23390-momentum-ratio-oscillator/README.md) | Mladen Rakic | 1 |
+| 2018-11-25 | [Highest high & lowest low support resistance](Indicators/23378-highest-high-lowest-low-support-resistance/README.md) | Mladen Rakic | 1 |
+| 2018-11-25 | [RSI divergence candles](Indicators/23375-rsi-divergence-candles/README.md) | Mladen Rakic | 1 |
+| 2018-11-24 | [Filtered deviation scaled MA](Indicators/23371-filtered-deviation-scaled-ma/README.md) | Mladen Rakic | 1 |
+| 2018-11-24 | [Deviation scaled MA - extended](Indicators/23370-deviation-scaled-ma-extended/README.md) | Mladen Rakic | 1 |
+| 2018-11-24 | [CCI of average - floating levels](Indicators/23367-cci-of-average-floating-levels/README.md) | Mladen Rakic | 1 |
+| 2018-11-24 | [Higher Highs & Lower Lows Stochastic](Indicators/23366-higher-highs-lower-lows-stochastic/README.md) | Mladen Rakic | 1 |
+| 2018-11-23 | [Stochastic extended - floating levels](Indicators/23361-stochastic-extended-floating-levels/README.md) | Mladen Rakic | 1 |
+| 2018-11-21 | [MACD slope divergence](Indicators/23340-macd-slope-divergence/README.md) | Mladen Rakic | 1 |
+| 2018-11-21 | [Rsi slope divergence](Indicators/23339-rsi-slope-divergence/README.md) | Mladen Rakic | 1 |
+| 2018-11-20 | [Gaps OHLC](Indicators/22902-gaps-ohlc/README.md) | Vladimir Karputov | 1 |
+| 2018-11-20 | [XFisher_org_v2_Candle_Alerts](Indicators/22905-xfisher-org-v2-candle-alerts/README.md) | Nikolay Kositsin | 2 |
+| 2018-11-20 | [XFisher_org_v2_Candle_Cloud_Alert](Indicators/22907-xfisher-org-v2-candle-cloud-alert/README.md) | Nikolay Kositsin | 2 |
+| 2018-11-20 | [Candle_Range_Envelop](Indicators/22938-candle-range-envelop/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Mean_Indicator](Indicators/22939-mean-indicator/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Moving Average applied price](Indicators/22940-moving-average-applied-price/README.md) | Vladimir Karputov | 1 |
+| 2018-11-20 | [Slope_MA_Confirmation](Indicators/22945-slope-ma-confirmation/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Slope_Direction_Line_Bar](Indicators/22946-slope-direction-line-bar/README.md) | Scriptor | 1 |
+| 2018-11-20 | [VGridLine_Custom](Indicators/22962-vgridline-custom/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [ColorRSI_X20](Indicators/23011-colorrsi-x20/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [WyattsPivots](Indicators/22921-wyattspivots/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [ATRStops_v1_Candle](Indicators/22923-atrstops-v1-candle/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [ADX_Fractal_Signals](Indicators/22924-adx-fractal-signals/README.md) | Scriptor | 1 |
+| 2018-11-20 | [BB_OutsideCandle_Alert](Indicators/22925-bb-outsidecandle-alert/README.md) | Scriptor | 1 |
+| 2018-11-20 | [RSICloudBG](Indicators/22926-rsicloudbg/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [Day_Of_Week_Lables](Indicators/22927-day-of-week-lables/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Ehlers_CG](Indicators/22928-ehlers-cg/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Elders_Safe_Zone](Indicators/22929-elders-safe-zone/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Elders_Safe_Zone_Triple](Indicators/22930-elders-safe-zone-triple/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Highly_Adaptable_MA_Alerts](Indicators/22931-highly-adaptable-ma-alerts/README.md) | Scriptor | 1 |
+| 2018-11-20 | [T3_Price_Overlay](Indicators/22932-t3-price-overlay/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Volatility2Step](Indicators/22963-volatility2step/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [OHLC Channel](Indicators/22965-ohlc-channel/README.md) | Vladimir Karputov | 1 |
+| 2018-11-20 | [Volatility2Step_Alerts](Indicators/22968-volatility2step-alerts/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [Volatility2Step_Alerts_HTF](Indicators/22969-volatility2step-alerts-htf/README.md) | Nikolay Kositsin | 2 |
+| 2018-11-20 | [WPR Custom](Indicators/22972-wpr-custom/README.md) | Vladimir Karputov | 1 |
+| 2018-11-20 | [Time_Candle_Custom](Indicators/22981-time-candle-custom/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [Time_Bar_Custom](Indicators/22982-time-bar-custom/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [Consensus_of_Five](Indicators/22983-consensus-of-five/README.md) | Scriptor | 1 |
+| 2018-11-20 | [RSI_X20](Indicators/22984-rsi-x20/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [WAVE_PM](Indicators/22988-wave-pm/README.md) | Scriptor | 1 |
+| 2018-11-20 | [MMI](Indicators/23003-mmi/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Since_Last_Fractal](Indicators/23006-since-last-fractal/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Vortex_Trend](Indicators/23007-vortex-trend/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Wick_Length](Indicators/23008-wick-length/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Time_Bar_Custom_Weekly](Indicators/23009-time-bar-custom-weekly/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [ColorXFisher_org_v1_X20](Indicators/23012-colorxfisher-org-v1-x20/README.md) | Nikolay Kositsin | 3 |
+| 2018-11-20 | [ColorXFisher_org_v1_X20_Cloud](Indicators/23013-colorxfisher-org-v1-x20-cloud/README.md) | Nikolay Kositsin | 3 |
+| 2018-11-20 | [ColorRSI_X20_Cloud](Indicators/23014-colorrsi-x20-cloud/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [DayImpuls](Indicators/23072-dayimpuls/README.md) |  | 1 |
+| 2018-11-20 | [InvertBar_Plus](Indicators/23087-invertbar-plus/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [Time_Bar_Custom_Monthly](Indicators/23089-time-bar-custom-monthly/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [SR-RateIndicator_HTF](Indicators/23097-sr-rateindicator-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-11-20 | [SR-RateIndicator_Alert](Indicators/23098-sr-rateindicator-alert/README.md) | Nikolay Kositsin | 2 |
+| 2018-11-20 | [SpearmanRankCorrelation_Histogram](Indicators/23101-spearmanrankcorrelation-histogram/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [SpearmanRankCorrelation_Histogram_HTF](Indicators/23102-spearmanrankcorrelation-histogram-htf/README.md) | Nikolay Kositsin | 2 |
+| 2018-11-20 | [CCI_Bar](Indicators/23104-cci-bar/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Specified_Time_Range_Candles](Indicators/23114-specified-time-range-candles/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Extent](Indicators/23118-extent/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Standard Deviation smoothing](Indicators/23119-standard-deviation-smoothing/README.md) | Vladimir Karputov | 1 |
+| 2018-11-20 | [Key_Reversal](Indicators/23122-key-reversal/README.md) | Scriptor | 1 |
+| 2018-11-20 | [SVSI](Indicators/23127-svsi/README.md) | Scriptor | 1 |
+| 2018-11-20 | [TMACD_Divergence](Indicators/23128-tmacd-divergence/README.md) | Scriptor | 1 |
+| 2018-11-20 | [Trend_Score](Indicators/23129-trend-score/README.md) | Scriptor | 1 |
+| 2018-11-20 | [HLCrossSigForMFI](Indicators/23135-hlcrosssigformfi/README.md) | Nikolay Kositsin | 1 |
+| 2018-11-20 | [HLCrossSigForMFI_HTF](Indicators/23136-hlcrosssigformfi-htf/README.md) | Nikolay Kositsin | 2 |
+| 2018-11-20 | [SpearmanRankCorrelation_3HTF](Indicators/23137-spearmanrankcorrelation-3htf/README.md) | Nikolay Kositsin | 2 |
+| 2018-11-20 | [SpearmanRankCorrelation_2HTF](Indicators/23138-spearmanrankcorrelation-2htf/README.md) | Nikolay Kositsin | 2 |
+| 2018-11-19 | [Center of Gravity - extended](Indicators/23305-center-of-gravity-extended/README.md) | Mladen Rakic | 1 |
+| 2018-11-19 | [Center of Gravity (Ehlers)](Indicators/23302-center-of-gravity-ehlers/README.md) | Mladen Rakic | 1 |
+| 2018-11-19 | [Trend trigger factor (averages pre-filtered)](Indicators/23298-trend-trigger-factor-averages-pre-filtered/README.md) | Mladen Rakic | 1 |
+| 2018-11-18 | [Double smoothed stochastic Blau](Indicators/23278-double-smoothed-stochastic-blau/README.md) | Mladen Rakic | 1 |
+| 2018-11-18 | [Double smoothed stochastic of ratio](Indicators/23277-double-smoothed-stochastic-of-ratio/README.md) | Mladen Rakic | 1 |
+| 2018-11-18 | [Double smoothed stochastic](Indicators/23276-double-smoothed-stochastic/README.md) | Mladen Rakic | 1 |
+| 2018-11-16 | [Dynamic Trader Oscillator](Indicators/23252-dynamic-trader-oscillator/README.md) | Mladen Rakic | 1 |
+| 2018-11-16 | [Stochastic extended](Indicators/23251-stochastic-extended/README.md) | Mladen Rakic | 1 |
+| 2018-11-15 | [Stochastic of average(s)](Indicators/23244-stochastic-of-average-s/README.md) | Mladen Rakic | 1 |
+| 2018-11-15 | [Stochastic of filtered price](Indicators/23243-stochastic-of-filtered-price/README.md) | Mladen Rakic | 1 |
+| 2018-11-14 | [Rocket RSI](Indicators/23226-rocket-rsi/README.md) | Mladen Rakic | 1 |
+| 2018-11-12 | [Range weighted smoothed EMA](Indicators/23198-range-weighted-smoothed-ema/README.md) | Mladen Rakic | 1 |
+| 2018-11-12 | [Range weighted EMA](Indicators/23197-range-weighted-ema/README.md) | Mladen Rakic | 1 |
+| 2018-11-11 | [Range weighted average MACD](Indicators/23187-range-weighted-average-macd/README.md) | Mladen Rakic | 1 |
+| 2018-11-11 | [Range weighted average](Indicators/23186-range-weighted-average/README.md) | Mladen Rakic | 1 |
+| 2018-11-10 | [Filtered WPR](Indicators/23177-filtered-wpr/README.md) | Mladen Rakic | 1 |
+| 2018-11-10 | [Filtered averages](Indicators/23176-filtered-averages/README.md) | Mladen Rakic | 1 |
+| 2018-11-10 | [Filtered price](Indicators/23175-filtered-price/README.md) | Mladen Rakic | 1 |
+| 2018-11-09 | [Triangular moving average](Indicators/23163-triangular-moving-average/README.md) | Mladen Rakic | 1 |
+| 2018-11-09 | [Ehlers Fisher transform (original)](Indicators/23160-ehlers-fisher-transform-original/README.md) | Mladen Rakic | 1 |
+| 2018-11-08 | [Channel design indicator](Indicators/23132-channel-design-indicator/README.md) | Murilo Falleiros | 1 |
+| 2018-11-08 | [Perfect trend line](Indicators/23142-perfect-trend-line/README.md) | Mladen Rakic | 1 |
+| 2018-11-07 | [TRiX](Indicators/23115-trix/README.md) | Mladen Rakic | 1 |
+| 2018-11-06 | [TRiX candles with Keltner channel](Indicators/23096-trix-candles-with-keltner-channel/README.md) | Mladen Rakic | 1 |
+| 2018-11-06 | [TRIX candles](Indicators/23095-trix-candles/README.md) | Mladen Rakic | 1 |
+| 2018-11-06 | [RSI candles with Keltner channel](Indicators/23094-rsi-candles-with-keltner-channel/README.md) | Mladen Rakic | 1 |
+| 2018-11-05 | [Volume weighted awesome oscillator](Indicators/23078-volume-weighted-awesome-oscillator/README.md) | Mladen Rakic | 1 |
+| 2018-11-05 | [Corrected volume weighted moving average](Indicators/23076-corrected-volume-weighted-moving-average/README.md) | Mladen Rakic | 1 |
+| 2018-11-05 | [Volume weighted moving average](Indicators/23075-volume-weighted-moving-average/README.md) | Mladen Rakic | 1 |
+| 2018-11-04 | [Corrected generalized double DEMA](Indicators/23064-corrected-generalized-double-dema/README.md) | Mladen Rakic | 1 |
+| 2018-11-04 | [Corrected generalized DEMA](Indicators/23063-corrected-generalized-dema/README.md) | Mladen Rakic | 1 |
+| 2018-11-02 | [Weis Waves](Indicators/23046-weis-waves/README.md) | Flavio Javier Jarabeck | 1 |
+| 2018-11-02 | [Liner regression](Indicators/23045-liner-regression/README.md) | Mladen Rakic | 1 |
+| 2018-11-01 | [Volume Profil & Range V6](Indicators/23032-volume-profil-range-v6/README.md) |  | 2 |
+| 2018-11-01 | [CCI variation](Indicators/23031-cci-variation/README.md) | Mladen Rakic | 1 |
+| 2018-11-01 | [Super trend - simple](Indicators/23030-super-trend-simple/README.md) | Mladen Rakic | 1 |
+| 2018-10-30 | [Stochastic RVI - levels](Indicators/22995-stochastic-rvi-levels/README.md) | Mladen Rakic | 1 |
+| 2018-10-30 | [Juice - EMA deviation - advanced](Indicators/22993-juice-ema-deviation-advanced/README.md) | Mladen Rakic | 1 |
+| 2018-10-29 | [Swami Aroon](Indicators/22980-swami-aroon/README.md) | Mladen Rakic | 1 |
+| 2018-10-29 | [Swami stochastic](Indicators/22979-swami-stochastic/README.md) | Mladen Rakic | 1 |
+| 2018-10-29 | [Trend direction and force - DSEMA smoothed](Indicators/22976-trend-direction-and-force-dsema-smoothed/README.md) | Mladen Rakic | 1 |
+| 2018-10-28 | [Spearman rank correlation - floating levels](Indicators/22966-spearman-rank-correlation-floating-levels/README.md) | Mladen Rakic | 1 |
+| 2018-10-28 | [Adaptive ATR channel](Indicators/22964-adaptive-atr-channel/README.md) | Mladen Rakic | 1 |
+| 2018-10-27 | [MinMax indicator](Indicators/22959-minmax-indicator/README.md) | Mladen Rakic | 1 |
+| 2018-10-26 | [Stripped T3 levels](Indicators/22941-stripped-t3-levels/README.md) | Mladen Rakic | 1 |
+| 2018-10-26 | [Volatility quality - zero line](Indicators/22937-volatility-quality-zero-line/README.md) | Mladen Rakic | 1 |
+| 2018-10-26 | [Volatility quality](Indicators/22936-volatility-quality/README.md) | Mladen Rakic | 1 |
+| 2018-10-25 | [Nonlinear Kalman filter deviation](Indicators/22919-nonlinear-kalman-filter-deviation/README.md) | Mladen Rakic | 1 |
+| 2018-10-25 | [Inertia_Candles](Indicators/22123-inertia-candles/README.md) | Nikolay Kositsin | 1 |
+| 2018-10-25 | [JSatlCandle_HTF](Indicators/22124-jsatlcandle-htf/README.md) | Nikolay Kositsin | 5 |
+| 2018-10-25 | [XHullTrend_Digit_HTF](Indicators/22125-xhulltrend-digit-htf/README.md) | Nikolay Kositsin | 3 |
+| 2018-10-25 | [Volume_Price_Momentum_Oscillator](Indicators/22126-volume-price-momentum-oscillator/README.md) | Scriptor | 1 |
+| 2018-10-25 | [Skyscraper](Indicators/22177-skyscraper/README.md) | Nikolay Kositsin | 1 |
+| 2018-10-25 | [XRSI_Candle_Vol_Zer_Alerts](Indicators/22178-xrsi-candle-vol-zer-alerts/README.md) | Nikolay Kositsin | 2 |
+| 2018-10-25 | [XCCI_Candle_Vol_Zer_Alerts](Indicators/22179-xcci-candle-vol-zer-alerts/README.md) | Nikolay Kositsin | 2 |
+| 2018-10-25 | [JFatlCandle__HTF](Indicators/22181-jfatlcandle-htf/README.md) | Nikolay Kositsin | 5 |
+| 2018-10-25 | [Aroon_Horn](Indicators/22182-aroon-horn/README.md) | Scriptor | 1 |
+| 2018-10-25 | [Aroon_Filter](Indicators/22183-aroon-filter/README.md) | Scriptor | 1 |
+| 2018-10-25 | [Auto_Envelope](Indicators/22184-auto-envelope/README.md) | Scriptor | 1 |
+| 2018-10-25 | [OBOS](Indicators/22186-obos/README.md) | Scriptor | 1 |
+| 2018-10-25 | [CCI_OBOS_Crossover](Indicators/22189-cci-obos-crossover/README.md) | Scriptor | 1 |
+| 2018-10-25 | [DNC](Indicators/22191-dnc/README.md) | Scriptor | 1 |
+| 2018-10-25 | [DNC_Bandwidth](Indicators/22192-dnc-bandwidth/README.md) | Scriptor | 1 |
+| 2018-10-25 | [DNC_Percentage](Indicators/22193-dnc-percentage/README.md) | Scriptor | 1 |
+| 2018-10-25 | [Effort_Result](Indicators/22194-effort-result/README.md) | Scriptor | 1 |

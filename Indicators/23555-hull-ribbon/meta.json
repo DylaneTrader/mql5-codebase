@@ -1,0 +1,18 @@
+{
+  "id": "23555",
+  "title": "Hull ribbon",
+  "short_description": "Hull ribbon",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-07T12:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23555",
+  "files": [
+    "/en/code/download/23555/Hull_ribbon.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23555-hull-ribbon",
+  "saved_files": [
+    "Hull_ribbon.mq5"
+  ]
+}

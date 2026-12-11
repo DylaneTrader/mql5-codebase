@@ -1,0 +1,18 @@
+{
+  "id": "23129",
+  "title": "Trend_Score",
+  "short_description": "Trend Score indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:43Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23129",
+  "files": [
+    "/en/code/download/23129/Trend_Score.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23129-trend-score",
+  "saved_files": [
+    "Trend_Score.mq5"
+  ]
+}

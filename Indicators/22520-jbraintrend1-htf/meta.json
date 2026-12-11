@@ -1,0 +1,22 @@
+{
+  "id": "22520",
+  "title": "JBrainTrend1_HTF",
+  "short_description": "JBrainTrend1 indicator with the timeframe selection option available in the input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:14Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22520",
+  "files": [
+    "/en/code/download/22520/JBrainTrend1_HTF.mq5",
+    "/en/code/download/22520/JBrainTrend1.mq5",
+    "/en/code/download/22520/JMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22520-jbraintrend1-htf",
+  "saved_files": [
+    "JBrainTrend1_HTF.mq5",
+    "JBrainTrend1.mq5",
+    "JMA.mq5"
+  ]
+}

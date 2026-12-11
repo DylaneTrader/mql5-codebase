@@ -1,0 +1,18 @@
+{
+  "id": "23370",
+  "title": "Deviation scaled MA - extended",
+  "short_description": "Deviation scaled MA - extended",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-24T17:15Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23370",
+  "files": [
+    "/en/code/download/23370/Deviation_scaled_MA_qextendeda.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23370-deviation-scaled-ma-extended",
+  "saved_files": [
+    "Deviation_scaled_MA_qextendeda.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22503",
+  "title": "FanMA2",
+  "short_description": "FanMA Avg indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22503",
+  "files": [
+    "/en/code/download/22503/FanMA2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22503-fanma2",
+  "saved_files": [
+    "FanMA2.mq5"
+  ]
+}

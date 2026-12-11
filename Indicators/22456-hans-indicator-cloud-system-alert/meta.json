@@ -1,0 +1,18 @@
+{
+  "id": "22456",
+  "title": "Hans_Indicator_Cloud_System_Alert",
+  "short_description": "The indicator of expanding time zone corridors with the background color filling and the channel Hans_Indicator_Cloud_System average line. The indicator provides alerts, sends email and push notifications when the formed corridor expansion is broken",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22456",
+  "files": [
+    "/en/code/download/22456/Hans_Indicator_Cloud_System_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22456-hans-indicator-cloud-system-alert",
+  "saved_files": [
+    "Hans_Indicator_Cloud_System_Alert.mq5"
+  ]
+}

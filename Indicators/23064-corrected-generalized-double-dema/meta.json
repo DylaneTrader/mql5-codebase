@@ -1,0 +1,18 @@
+{
+  "id": "23064",
+  "title": "Corrected generalized double DEMA",
+  "short_description": "Short description.",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-04T16:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23064",
+  "files": [
+    "/en/code/download/23064/Corr_generalized_double_DEMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23064-corrected-generalized-double-dema",
+  "saved_files": [
+    "Corr_generalized_double_DEMA.mq5"
+  ]
+}

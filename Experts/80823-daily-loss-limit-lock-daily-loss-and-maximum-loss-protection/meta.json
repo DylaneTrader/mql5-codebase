@@ -1,0 +1,18 @@
+{
+  "id": "80823",
+  "title": "Daily Loss Limit Lock - daily loss and maximum loss protection",
+  "short_description": "An Expert Advisor that applies a daily loss limit you type yourself. When today's loss (closed plus floating, counted from the broker's server-day start) reaches the limit, it closes positions at market price, deletes pending orders and blocks new trades until the next daily reset. The lock survives an EA or terminal restart. Optional maximum loss lock, static or trailing.",
+  "author": "Dusan Djermanovic",
+  "author_url": "https://www.mql5.com/en/users/pveliki",
+  "published": "2026-12-11T12:10Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80823",
+  "files": [
+    "/en/code/download/80823/SpectarDailyLossLimitLock.mq5"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80823-daily-loss-limit-lock-daily-loss-and-maximum-loss-protection",
+  "saved_files": [
+    "SpectarDailyLossLimitLock.mq5"
+  ]
+}

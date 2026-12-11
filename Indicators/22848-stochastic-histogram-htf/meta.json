@@ -1,0 +1,20 @@
+{
+  "id": "22848",
+  "title": "Stochastic_Histogram_HTF",
+  "short_description": "Indicator Stochastic_Histogram with the timeframe selection option available in its input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:56Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22848",
+  "files": [
+    "/en/code/download/22848/Stochastic_Histogram.mq5",
+    "/en/code/download/22848/Stochastic_Histogram_HTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22848-stochastic-histogram-htf",
+  "saved_files": [
+    "Stochastic_Histogram.mq5",
+    "Stochastic_Histogram_HTF.mq5"
+  ]
+}

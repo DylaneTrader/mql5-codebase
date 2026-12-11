@@ -1,0 +1,18 @@
+{
+  "id": "23464",
+  "title": "TrendStrength EMA variation",
+  "short_description": "TrendStrength EMA variation",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-30T14:09Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23464",
+  "files": [
+    "/en/code/download/23464/TrendStrength_EMA_variation.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23464-trendstrength-ema-variation",
+  "saved_files": [
+    "TrendStrength_EMA_variation.mq5"
+  ]
+}

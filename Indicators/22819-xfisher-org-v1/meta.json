@@ -1,0 +1,20 @@
+{
+  "id": "22819",
+  "title": "XFisher_org_v1",
+  "short_description": "Fisher indicator with an additional smoothing to eliminate the false intersections of the main and signal lines.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:57Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22819",
+  "files": [
+    "/en/code/download/22819/SmoothAlgorithms.mqh",
+    "/en/code/download/22819/XFisher_org_v1.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22819-xfisher-org-v1",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XFisher_org_v1.mq5"
+  ]
+}

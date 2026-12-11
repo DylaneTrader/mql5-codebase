@@ -1,0 +1,18 @@
+{
+  "id": "22946",
+  "title": "Slope_Direction_Line_Bar",
+  "short_description": "Slope Direction Line / Moving Average confirmation bars indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22946",
+  "files": [
+    "/en/code/download/22946/Slope_Direction_Line_Bar.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22946-slope-direction-line-bar",
+  "saved_files": [
+    "Slope_Direction_Line_Bar.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "80610",
+  "title": "Ultimate Scalping Tool",
+  "short_description": "Composite scalping oscillator: ADX/DI trend, RSI momentum, ATR volatility and Chaikin Money Flow in one line, Quantum Flux candles, HTF EMA filter and a dashboard. MQL5 port of the TradingView script by BullByte.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-11T06:44Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80610",
+  "files": [
+    "/en/code/download/80610/UltimateScalpingTool.mq5",
+    "/en/code/download/80610/UltimateScalpingTool.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80610-ultimate-scalping-tool",
+  "saved_files": [
+    "UltimateScalpingTool.mq5"
+  ]
+}

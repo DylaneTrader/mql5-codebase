@@ -1,0 +1,20 @@
+{
+  "id": "23098",
+  "title": "SR-RateIndicator_Alert",
+  "short_description": "SR-RateIndicator indicator provides alerts, sends email and push notifications when overbought/oversold levels are broken through by the histogram.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:45Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23098",
+  "files": [
+    "/en/code/download/23098/OneSideGaussian.mqh",
+    "/en/code/download/23098/SR-RateIndicator_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23098-sr-rateindicator-alert",
+  "saved_files": [
+    "OneSideGaussian.mqh",
+    "SR-RateIndicator_Alert.mq5"
+  ]
+}

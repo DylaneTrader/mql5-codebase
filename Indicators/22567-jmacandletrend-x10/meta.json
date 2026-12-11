@@ -1,0 +1,24 @@
+{
+  "id": "22567",
+  "title": "JMACandleTrend_x10",
+  "short_description": "JMACandleTrend_x10 shows the direction of JMACandle indicator signals from ten different timeframes from the bar defined in the indicator input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:13Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22567",
+  "files": [
+    "/en/code/download/22567/JMACandleTrend_x10.mq5",
+    "/en/code/download/22567/GetFontName.mqh",
+    "/en/code/download/22567/JMA.mq5",
+    "/en/code/download/22567/JMACandle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22567-jmacandletrend-x10",
+  "saved_files": [
+    "JMACandleTrend_x10.mq5",
+    "GetFontName.mqh",
+    "JMA.mq5",
+    "JMACandle.mq5"
+  ]
+}

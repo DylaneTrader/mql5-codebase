@@ -1,0 +1,18 @@
+{
+  "id": "22502",
+  "title": "FanCCI2",
+  "short_description": "FanCCI Avg indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22502",
+  "files": [
+    "/en/code/download/22502/FanCCI2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22502-fancci2",
+  "saved_files": [
+    "FanCCI2.mq5"
+  ]
+}

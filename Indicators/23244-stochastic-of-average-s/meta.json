@@ -1,0 +1,18 @@
+{
+  "id": "23244",
+  "title": "Stochastic of average(s)",
+  "short_description": "Stochastic of average(s)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-15T19:43Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23244",
+  "files": [
+    "/en/code/download/23244/Stochastic_of_average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23244-stochastic-of-average-s",
+  "saved_files": [
+    "Stochastic_of_average.mq5"
+  ]
+}

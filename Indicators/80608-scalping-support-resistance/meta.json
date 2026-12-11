@@ -1,0 +1,19 @@
+{
+  "id": "80608",
+  "title": "Scalping Support Resistance",
+  "short_description": "Support / resistance stop-entry scalper: level = lowest HLC3 of 10 bars taken 5 bars back, buy/sell stop at the level, TP/SL as % of the level, trades replayed on the chart. MQL5 port of the TradingView script by HPotter.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-11T06:43Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80608",
+  "files": [
+    "/en/code/download/80608/ScalpingSupportResistance.mq5",
+    "/en/code/download/80608/ScalpingSupportResistance.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80608-scalping-support-resistance",
+  "saved_files": [
+    "ScalpingSupportResistance.mq5"
+  ]
+}

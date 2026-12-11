@@ -1,0 +1,18 @@
+{
+  "id": "22923",
+  "title": "ATRStops_v1_Candle",
+  "short_description": "ATRStops_v1 indicator in the candle form",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22923",
+  "files": [
+    "/en/code/download/22923/ATRStops_v1_Candle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22923-atrstops-v1-candle",
+  "saved_files": [
+    "ATRStops_v1_Candle.mq5"
+  ]
+}

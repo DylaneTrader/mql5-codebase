@@ -1,0 +1,18 @@
+{
+  "id": "23339",
+  "title": "Rsi slope divergence",
+  "short_description": "Rsi slope divergence",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-21T16:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23339",
+  "files": [
+    "/en/code/download/23339/Rsi_slope_divergence.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23339-rsi-slope-divergence",
+  "saved_files": [
+    "Rsi_slope_divergence.mq5"
+  ]
+}

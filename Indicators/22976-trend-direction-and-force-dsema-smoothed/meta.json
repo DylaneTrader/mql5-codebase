@@ -1,0 +1,18 @@
+{
+  "id": "22976",
+  "title": "Trend direction and force - DSEMA smoothed",
+  "short_description": "Trend direction and force - double smoothed EMA smoothed",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-10-29T13:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22976",
+  "files": [
+    "/en/code/download/22976/Trend_direction_and_force_-_DSEMA_smoothed.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22976-trend-direction-and-force-dsema-smoothed",
+  "saved_files": [
+    "Trend_direction_and_force_-_DSEMA_smoothed.mq5"
+  ]
+}

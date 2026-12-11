@@ -1,0 +1,18 @@
+{
+  "id": "22591",
+  "title": "FanWRSI2",
+  "short_description": "Fan WRSI indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22591",
+  "files": [
+    "/en/code/download/22591/FanWRSI2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22591-fanwrsi2",
+  "saved_files": [
+    "FanWRSI2.mq5"
+  ]
+}

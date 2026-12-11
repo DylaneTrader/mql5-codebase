@@ -1,0 +1,18 @@
+{
+  "id": "22612",
+  "title": "TMACD",
+  "short_description": "TMACD indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:09Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22612",
+  "files": [
+    "/en/code/download/22612/TMACD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22612-tmacd",
+  "saved_files": [
+    "TMACD.mq5"
+  ]
+}

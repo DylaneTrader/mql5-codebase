@@ -1,0 +1,18 @@
+{
+  "id": "22921",
+  "title": "WyattsPivots",
+  "short_description": "The indicator plots support/resistance levels and areas",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22921",
+  "files": [
+    "/en/code/download/22921/WyattsPivots.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22921-wyattspivots",
+  "saved_files": [
+    "WyattsPivots.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23095",
+  "title": "TRIX candles",
+  "short_description": "TRIX candles",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-06T21:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23095",
+  "files": [
+    "/en/code/download/23095/TRIX_candles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23095-trix-candles",
+  "saved_files": [
+    "TRIX_candles.mq5"
+  ]
+}

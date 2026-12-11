@@ -1,0 +1,22 @@
+{
+  "id": "22566",
+  "title": "JMACandleTrend_Signal",
+  "short_description": "JMACandleTrend_Signal indicator shows information on the current trend using the values of the JMACandleTrend indicator with a fixed timeframe",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:13Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22566",
+  "files": [
+    "/en/code/download/22566/JMACandleTrend_Signal.mq5",
+    "/en/code/download/22566/SmoothAlgorithms.mqh",
+    "/en/code/download/22566/JMACandleTrend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22566-jmacandletrend-signal",
+  "saved_files": [
+    "JMACandleTrend_Signal.mq5",
+    "SmoothAlgorithms.mqh",
+    "JMACandleTrend.mq5"
+  ]
+}

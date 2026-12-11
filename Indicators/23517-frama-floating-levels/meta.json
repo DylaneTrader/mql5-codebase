@@ -1,0 +1,18 @@
+{
+  "id": "23517",
+  "title": "Frama - floating levels",
+  "short_description": "Fractal Adaptive Moving Average with floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-05T16:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23517",
+  "files": [
+    "/en/code/download/23517/Frama_9fll.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23517-frama-floating-levels",
+  "saved_files": [
+    "Frama_9fll.mq5"
+  ]
+}

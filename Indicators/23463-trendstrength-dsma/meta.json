@@ -1,0 +1,18 @@
+{
+  "id": "23463",
+  "title": "TrendStrength DSMA",
+  "short_description": "TrendStrength of deviation scaled MA",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-30T13:57Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23463",
+  "files": [
+    "/en/code/download/23463/TrendStrength_DSMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23463-trendstrength-dsma",
+  "saved_files": [
+    "TrendStrength_DSMA.mq5"
+  ]
+}

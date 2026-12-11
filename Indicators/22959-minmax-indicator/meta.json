@@ -1,0 +1,18 @@
+{
+  "id": "22959",
+  "title": "MinMax indicator",
+  "short_description": "MinMax indicator",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-10-27T17:42Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22959",
+  "files": [
+    "/en/code/download/22959/MinMax.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22959-minmax-indicator",
+  "saved_files": [
+    "MinMax.mq5"
+  ]
+}

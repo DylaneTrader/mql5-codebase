@@ -1,0 +1,18 @@
+{
+  "id": "23576",
+  "title": "Trend detection index",
+  "short_description": "Trend detection index",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-08T17:41Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23576",
+  "files": [
+    "/en/code/download/23576/Trend_detection_index_8of_averagess.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23576-trend-detection-index",
+  "saved_files": [
+    "Trend_detection_index_8of_averagess.mq5"
+  ]
+}

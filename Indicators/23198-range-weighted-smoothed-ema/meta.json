@@ -1,0 +1,18 @@
+{
+  "id": "23198",
+  "title": "Range weighted smoothed EMA",
+  "short_description": "Range weighted smoothed EMA",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-12T12:44Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23198",
+  "files": [
+    "/en/code/download/23198/Range_weighted_EMA_ads7.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23198-range-weighted-smoothed-ema",
+  "saved_files": [
+    "Range_weighted_EMA_ads7.mq5"
+  ]
+}

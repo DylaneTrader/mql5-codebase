@@ -1,0 +1,18 @@
+{
+  "id": "22494",
+  "title": "APTR",
+  "short_description": "Average Percentage True Range indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:17Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22494",
+  "files": [
+    "/en/code/download/22494/APTR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22494-aptr",
+  "saved_files": [
+    "APTR.mq5"
+  ]
+}

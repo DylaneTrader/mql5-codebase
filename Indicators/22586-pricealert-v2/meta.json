@@ -1,0 +1,18 @@
+{
+  "id": "22586",
+  "title": "PriceAlert_V2",
+  "short_description": "The indicator displays a horizontal price line. Its parameters are set when the indicator is launched by a trader. The line defines the signal trigger level. Its breakthrough activates signals accompanied by emails and push notifications.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22586",
+  "files": [
+    "/en/code/download/22586/PriceAlert_V2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22586-pricealert-v2",
+  "saved_files": [
+    "PriceAlert_V2.mq5"
+  ]
+}

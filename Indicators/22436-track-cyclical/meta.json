@@ -1,0 +1,18 @@
+{
+  "id": "22436",
+  "title": "Track_Cyclical",
+  "short_description": "Track Cyclical indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:21Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22436",
+  "files": [
+    "/en/code/download/22436/Track_Cyclical.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22436-track-cyclical",
+  "saved_files": [
+    "Track_Cyclical.mq5"
+  ]
+}

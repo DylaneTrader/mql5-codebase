@@ -1,0 +1,18 @@
+{
+  "id": "23104",
+  "title": "CCI_Bar",
+  "short_description": "CCI Bar indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:45Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23104",
+  "files": [
+    "/en/code/download/23104/CCI_Bar.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23104-cci-bar",
+  "saved_files": [
+    "CCI_Bar.mq5"
+  ]
+}

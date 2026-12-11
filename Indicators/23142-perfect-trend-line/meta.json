@@ -1,0 +1,18 @@
+{
+  "id": "23142",
+  "title": "Perfect trend line",
+  "short_description": "Perfect trend line",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-08T14:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23142",
+  "files": [
+    "/en/code/download/23142/PTL.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23142-perfect-trend-line",
+  "saved_files": [
+    "PTL.mq5"
+  ]
+}

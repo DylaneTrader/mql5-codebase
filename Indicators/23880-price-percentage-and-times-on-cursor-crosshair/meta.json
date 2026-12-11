@@ -1,0 +1,18 @@
+{
+  "id": "23880",
+  "title": "Price Percentage and Times on cursor crosshair",
+  "short_description": "This indicator enhance the functionality of the standard crosshair of MetaTrader adding the difference in Percentage and the time span in a human readable form (not in bars, but in Hours, minutes, days, etc)",
+  "author": "Ludovico Mattiuzzo",
+  "author_url": "https://www.mql5.com/en/users/ludoz",
+  "published": "2018-12-27T12:22Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23880",
+  "files": [
+    "/en/code/download/23880/Pips_Percentage.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23880-price-percentage-and-times-on-cursor-crosshair",
+  "saved_files": [
+    "Pips_Percentage.mq5"
+  ]
+}

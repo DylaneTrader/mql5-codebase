@@ -1,0 +1,18 @@
+{
+  "id": "22972",
+  "title": "WPR Custom",
+  "short_description": "iWPR (Williams Percent Range, %R) indicator features new settings allowing users to manage display of levels and main level color from an Expert Advisor.",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-11-20T12:51Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22972",
+  "files": [
+    "/en/code/download/22972/WPR_Custom.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22972-wpr-custom",
+  "saved_files": [
+    "WPR_Custom.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22182",
+  "title": "Aroon_Horn",
+  "short_description": "Aroon Horn indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-10-25T18:35Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22182",
+  "files": [
+    "/en/code/download/22182/Aroon_Horn.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22182-aroon-horn",
+  "saved_files": [
+    "Aroon_Horn.mq5"
+  ]
+}

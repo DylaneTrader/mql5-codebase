@@ -1,0 +1,18 @@
+{
+  "id": "23854",
+  "title": "Adaptive ATR Keltner channel",
+  "short_description": "Adaptive ATR Keltner channel",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-25T12:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23854",
+  "files": [
+    "/en/code/download/23854/Adaptive_ATR_Keltner_channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23854-adaptive-atr-keltner-channel",
+  "saved_files": [
+    "Adaptive_ATR_Keltner_channel.mq5"
+  ]
+}

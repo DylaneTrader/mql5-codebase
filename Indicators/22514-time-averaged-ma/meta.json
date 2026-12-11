@@ -1,0 +1,18 @@
+{
+  "id": "22514",
+  "title": "Time_Averaged_MA",
+  "short_description": "Time Averaged MA indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:15Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22514",
+  "files": [
+    "/en/code/download/22514/Time_Averaged_MA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22514-time-averaged-ma",
+  "saved_files": [
+    "Time_Averaged_MA.mq5"
+  ]
+}

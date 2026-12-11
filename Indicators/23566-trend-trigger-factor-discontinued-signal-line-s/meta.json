@@ -1,0 +1,18 @@
+{
+  "id": "23566",
+  "title": "Trend trigger factor - discontinued signal line(s)",
+  "short_description": "Trend trigger factor - with an addition of discontinued signal line(s)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-07T19:15Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23566",
+  "files": [
+    "/en/code/download/23566/Trend_trigger_factor_hof_averagesaodsl3.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23566-trend-trigger-factor-discontinued-signal-line-s",
+  "saved_files": [
+    "Trend_trigger_factor_hof_averagesaodsl3.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23479",
+  "title": "Better Volume",
+  "short_description": "Easy and visual way to check abnormal changes in Volume.",
+  "author": "Flavio Javier Jarabeck",
+  "author_url": "https://www.mql5.com/en/users/fjarabeck",
+  "published": "2018-12-02T23:25Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23479",
+  "files": [
+    "/en/code/download/23479/Minions_BetterVolume.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23479-better-volume",
+  "saved_files": [
+    "Minions_BetterVolume.mq5"
+  ]
+}

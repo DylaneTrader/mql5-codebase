@@ -1,0 +1,18 @@
+{
+  "id": "22983",
+  "title": "Consensus_of_Five",
+  "short_description": "Consensus of Five indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22983",
+  "files": [
+    "/en/code/download/22983/Consensus_of_Five.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22983-consensus-of-five",
+  "saved_files": [
+    "Consensus_of_Five.mq5"
+  ]
+}

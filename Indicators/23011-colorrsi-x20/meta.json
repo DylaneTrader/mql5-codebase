@@ -1,0 +1,18 @@
+{
+  "id": "23011",
+  "title": "ColorRSI_X20",
+  "short_description": "RSI_X20 indicator is able to color each line depending on its position relative to overbought and oversold areas",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23011",
+  "files": [
+    "/en/code/download/23011/ColorRSI_X20.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23011-colorrsi-x20",
+  "saved_files": [
+    "ColorRSI_X20.mq5"
+  ]
+}

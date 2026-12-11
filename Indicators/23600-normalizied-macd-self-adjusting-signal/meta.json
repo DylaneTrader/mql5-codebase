@@ -1,0 +1,18 @@
+{
+  "id": "23600",
+  "title": "Normalizied MACD - self adjusting signal",
+  "short_description": "Normalizied MACD - self adjusting signals",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-10T15:57Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23600",
+  "files": [
+    "/en/code/download/23600/Normalized_smoothed_MACD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23600-normalizied-macd-self-adjusting-signal",
+  "saved_files": [
+    "Normalized_smoothed_MACD.mq5"
+  ]
+}

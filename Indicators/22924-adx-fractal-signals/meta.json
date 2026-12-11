@@ -1,0 +1,18 @@
+{
+  "id": "22924",
+  "title": "ADX_Fractal_Signals",
+  "short_description": "ADX Fractal Signals indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22924",
+  "files": [
+    "/en/code/download/22924/ADX_Fractal_Signals.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22924-adx-fractal-signals",
+  "saved_files": [
+    "ADX_Fractal_Signals.mq5"
+  ]
+}

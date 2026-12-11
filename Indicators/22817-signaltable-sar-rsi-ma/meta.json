@@ -1,0 +1,20 @@
+{
+  "id": "22817",
+  "title": "SignalTable_Sar_RSI_MA",
+  "short_description": "An indicator that shows buy and sell signals of three indicators (iSAR, iRSI, and iMA) on nine timeframes with full settings",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22817",
+  "files": [
+    "/en/code/download/22817/GetFontName.mqh",
+    "/en/code/download/22817/SignalTable_Sar_RSI_MA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22817-signaltable-sar-rsi-ma",
+  "saved_files": [
+    "GetFontName.mqh",
+    "SignalTable_Sar_RSI_MA.mq5"
+  ]
+}

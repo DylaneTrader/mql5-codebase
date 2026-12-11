@@ -1,0 +1,18 @@
+{
+  "id": "22437",
+  "title": "Trend_Signal",
+  "short_description": "Trend Signal indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:21Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22437",
+  "files": [
+    "/en/code/download/22437/Trend_Signal.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22437-trend-signal",
+  "saved_files": [
+    "Trend_Signal.mq5"
+  ]
+}

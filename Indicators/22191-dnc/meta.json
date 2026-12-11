@@ -1,0 +1,18 @@
+{
+  "id": "22191",
+  "title": "DNC",
+  "short_description": "DNC indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-10-25T18:35Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22191",
+  "files": [
+    "/en/code/download/22191/DNC.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22191-dnc",
+  "saved_files": [
+    "DNC.mq5"
+  ]
+}

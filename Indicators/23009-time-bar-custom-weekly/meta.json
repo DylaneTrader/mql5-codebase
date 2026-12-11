@@ -1,0 +1,18 @@
+{
+  "id": "23009",
+  "title": "Time_Bar_Custom_Weekly",
+  "short_description": "The indicator plots one vertical line per day in a specified moment of time once per week",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23009",
+  "files": [
+    "/en/code/download/23009/Time_Bar_Custom_Weekly.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23009-time-bar-custom-weekly",
+  "saved_files": [
+    "Time_Bar_Custom_Weekly.mq5"
+  ]
+}

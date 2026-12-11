@@ -1,0 +1,18 @@
+{
+  "id": "23340",
+  "title": "MACD slope divergence",
+  "short_description": "MACD slope divergence",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-21T17:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23340",
+  "files": [
+    "/en/code/download/23340/MACD_slope_divergence.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23340-macd-slope-divergence",
+  "saved_files": [
+    "MACD_slope_divergence.mq5"
+  ]
+}

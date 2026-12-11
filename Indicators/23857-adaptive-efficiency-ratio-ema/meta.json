@@ -1,0 +1,18 @@
+{
+  "id": "23857",
+  "title": "Adaptive efficiency ratio EMA",
+  "short_description": "Adaptive efficiency ratio EMA",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-25T14:04Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23857",
+  "files": [
+    "/en/code/download/23857/Adaptive_ER_EMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23857-adaptive-efficiency-ratio-ema",
+  "saved_files": [
+    "Adaptive_ER_EMA.mq5"
+  ]
+}

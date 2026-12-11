@@ -1,0 +1,18 @@
+{
+  "id": "23160",
+  "title": "Ehlers Fisher transform (original)",
+  "short_description": "Ehlers Fisher transform (as originally described in the book)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-09T16:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23160",
+  "files": [
+    "/en/code/download/23160/Ehlers_Fisher_transform_foriginalr.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23160-ehlers-fisher-transform-original",
+  "saved_files": [
+    "Ehlers_Fisher_transform_foriginalr.mq5"
+  ]
+}

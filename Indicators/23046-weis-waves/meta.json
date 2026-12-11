@@ -1,0 +1,18 @@
+{
+  "id": "23046",
+  "title": "Weis Waves",
+  "short_description": "Volume Wave indicator originally idealized by Richard D. Wyckoff.",
+  "author": "Flavio Javier Jarabeck",
+  "author_url": "https://www.mql5.com/en/users/fjarabeck",
+  "published": "2018-11-02T23:06Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23046",
+  "files": [
+    "/en/code/download/23046/Minions_WeisWaves.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23046-weis-waves",
+  "saved_files": [
+    "Minions_WeisWaves.mq5"
+  ]
+}

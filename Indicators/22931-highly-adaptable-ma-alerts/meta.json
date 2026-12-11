@@ -1,0 +1,18 @@
+{
+  "id": "22931",
+  "title": "Highly_Adaptable_MA_Alerts",
+  "short_description": "Highly Adaptable Moving Average Alert indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22931",
+  "files": [
+    "/en/code/download/22931/Highly_Adaptable_MA_Alerts.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22931-highly-adaptable-ma-alerts",
+  "saved_files": [
+    "Highly_Adaptable_MA_Alerts.mq5"
+  ]
+}

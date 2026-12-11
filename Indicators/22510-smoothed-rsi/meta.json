@@ -1,0 +1,18 @@
+{
+  "id": "22510",
+  "title": "Smoothed_RSI",
+  "short_description": "Smoothed RSI indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:15Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22510",
+  "files": [
+    "/en/code/download/22510/Smoothed_RSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22510-smoothed-rsi",
+  "saved_files": [
+    "Smoothed_RSI.mq5"
+  ]
+}

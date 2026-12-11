@@ -1,0 +1,18 @@
+{
+  "id": "23007",
+  "title": "Vortex_Trend",
+  "short_description": "Vortex Trend indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23007",
+  "files": [
+    "/en/code/download/23007/Vortex_Trend.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23007-vortex-trend",
+  "saved_files": [
+    "Vortex_Trend.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23076",
+  "title": "Corrected volume weighted moving average",
+  "short_description": "Corrected volume weighted moving average",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-05T15:32Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23076",
+  "files": [
+    "/en/code/download/23076/Corr_volume_weighted_MA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23076-corrected-volume-weighted-moving-average",
+  "saved_files": [
+    "Corr_volume_weighted_MA.mq5"
+  ]
+}

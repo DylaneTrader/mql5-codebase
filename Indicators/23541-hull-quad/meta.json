@@ -1,0 +1,18 @@
+{
+  "id": "23541",
+  "title": "Hull quad",
+  "short_description": "Hull quad",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-06T11:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23541",
+  "files": [
+    "/en/code/download/23541/Hull_quad.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23541-hull-quad",
+  "saved_files": [
+    "Hull_quad.mq5"
+  ]
+}

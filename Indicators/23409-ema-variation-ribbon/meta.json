@@ -1,0 +1,18 @@
+{
+  "id": "23409",
+  "title": "EMA variation ribbon",
+  "short_description": "EMA variation ribbon",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-27T15:02Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23409",
+  "files": [
+    "/en/code/download/23409/Ema_variation_ribbon.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23409-ema-variation-ribbon",
+  "saved_files": [
+    "Ema_variation_ribbon.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22895",
+  "title": "Standard_Deviation_Channels_x3_Cloud",
+  "short_description": "Three standard deviation channels using indicator buffers based on the number of bars defined in the indicator inputs with the channels' background filling.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22895",
+  "files": [
+    "/en/code/download/22895/Standard_Deviation_Channels_x3_Cloud.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22895-standard-deviation-channels-x3-cloud",
+  "saved_files": [
+    "Standard_Deviation_Channels_x3_Cloud.mq5"
+  ]
+}

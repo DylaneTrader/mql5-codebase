@@ -1,0 +1,26 @@
+{
+  "id": "22124",
+  "title": "JSatlCandle_HTF",
+  "short_description": "JSatlCandle_HTF indicator with the timeframe selection option available in input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T18:40Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22124",
+  "files": [
+    "/en/code/download/22124/JSatlCandle__HTF.mq5",
+    "/en/code/download/22124/JSatlCandle_HTF.mq5",
+    "/en/code/download/22124/SmoothAlgorithms.mqh",
+    "/en/code/download/22124/JSatl.mq5",
+    "/en/code/download/22124/JSatlCandle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22124-jsatlcandle-htf",
+  "saved_files": [
+    "JSatlCandle__HTF.mq5",
+    "JSatlCandle_HTF.mq5",
+    "SmoothAlgorithms.mqh",
+    "JSatl.mq5",
+    "JSatlCandle.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23920",
+  "title": "Rsi(oma) on chart",
+  "short_description": "Rsi of average (rsioma) on chart version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-28T11:07Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23920",
+  "files": [
+    "/en/code/download/23920/Rsiyomak_uon_chartj.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23920-rsi-oma-on-chart",
+  "saved_files": [
+    "Rsiyomak_uon_chartj.mq5"
+  ]
+}

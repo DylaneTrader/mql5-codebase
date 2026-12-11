@@ -1,0 +1,18 @@
+{
+  "id": "23572",
+  "title": "ms-Сandle. Candle direction indicator, gaps in quotes.",
+  "short_description": "The indicator determines the direction of the bar based not only on the Open/Close prices. Gaps and gaps in quotes are also determined.",
+  "author": "Sergey Tselikov",
+  "author_url": "https://www.mql5.com/en/users/cinc2003",
+  "published": "2018-12-08T12:09Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23572",
+  "files": [
+    "/en/code/download/23572/ms-candle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23572-ms-andle-candle-direction-indicator-gaps-in-quotes",
+  "saved_files": [
+    "ms-candle.mq5"
+  ]
+}

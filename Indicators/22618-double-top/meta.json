@@ -1,0 +1,18 @@
+{
+  "id": "22618",
+  "title": "Double_Top",
+  "short_description": "Double Top indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:08Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22618",
+  "files": [
+    "/en/code/download/22618/Double_Top.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22618-double-top",
+  "saved_files": [
+    "Double_Top.mq5"
+  ]
+}

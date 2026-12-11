@@ -1,0 +1,18 @@
+{
+  "id": "22981",
+  "title": "Time_Candle_Custom",
+  "short_description": "The indicator paints a candle in color corresponding to its direction once per day at a specified time",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:51Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22981",
+  "files": [
+    "/en/code/download/22981/Time_Candle_Custom.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22981-time-candle-custom",
+  "saved_files": [
+    "Time_Candle_Custom.mq5"
+  ]
+}

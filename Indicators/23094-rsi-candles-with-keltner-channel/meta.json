@@ -1,0 +1,18 @@
+{
+  "id": "23094",
+  "title": "RSI candles with Keltner channel",
+  "short_description": "RSI candles with Keltner channels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-06T19:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23094",
+  "files": [
+    "/en/code/download/23094/Rsi_candles_with_Keltner_channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23094-rsi-candles-with-keltner-channel",
+  "saved_files": [
+    "Rsi_candles_with_Keltner_channel.mq5"
+  ]
+}

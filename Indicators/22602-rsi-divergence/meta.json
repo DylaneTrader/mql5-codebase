@@ -1,0 +1,18 @@
+{
+  "id": "22602",
+  "title": "RSI_Divergence",
+  "short_description": "RSI Divergence indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:10Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22602",
+  "files": [
+    "/en/code/download/22602/RSI_Divergence.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22602-rsi-divergence",
+  "saved_files": [
+    "RSI_Divergence.mq5"
+  ]
+}

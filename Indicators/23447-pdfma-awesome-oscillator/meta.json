@@ -1,0 +1,18 @@
+{
+  "id": "23447",
+  "title": "PdfMA awesome oscillator",
+  "short_description": "PdfMA based awesome oscillator",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-29T12:24Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23447",
+  "files": [
+    "/en/code/download/23447/PdfMA_awesome_oscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23447-pdfma-awesome-oscillator",
+  "saved_files": [
+    "PdfMA_awesome_oscillator.mq5"
+  ]
+}

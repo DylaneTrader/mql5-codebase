@@ -1,0 +1,18 @@
+{
+  "id": "22938",
+  "title": "Candle_Range_Envelop",
+  "short_description": "Candle Range Envelop indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22938",
+  "files": [
+    "/en/code/download/22938/Candle_Range_Envelop.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22938-candle-range-envelop",
+  "saved_files": [
+    "Candle_Range_Envelop.mq5"
+  ]
+}

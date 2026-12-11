@@ -1,0 +1,18 @@
+{
+  "id": "22936",
+  "title": "Volatility quality",
+  "short_description": "Volatility quality with ATR filter",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-10-26T11:28Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22936",
+  "files": [
+    "/en/code/download/22936/Volatility_quality.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22936-volatility-quality",
+  "saved_files": [
+    "Volatility_quality.mq5"
+  ]
+}

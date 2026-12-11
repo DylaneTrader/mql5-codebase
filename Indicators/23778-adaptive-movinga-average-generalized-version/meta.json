@@ -1,0 +1,18 @@
+{
+  "id": "23778",
+  "title": "Adaptive Movinga Average - generalized version",
+  "short_description": "Adaptive Movinga Average - generalized version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-21T09:24Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23778",
+  "files": [
+    "/en/code/download/23778/AMA_ngvw.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23778-adaptive-movinga-average-generalized-version",
+  "saved_files": [
+    "AMA_ngvw.mq5"
+  ]
+}

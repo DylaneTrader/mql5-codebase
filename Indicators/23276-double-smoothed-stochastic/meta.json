@@ -1,0 +1,18 @@
+{
+  "id": "23276",
+  "title": "Double smoothed stochastic",
+  "short_description": "Double smoothed stochastic",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-18T15:18Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23276",
+  "files": [
+    "/en/code/download/23276/DSS.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23276-double-smoothed-stochastic",
+  "saved_files": [
+    "DSS.mq5"
+  ]
+}

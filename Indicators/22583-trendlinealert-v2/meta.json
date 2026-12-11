@@ -1,0 +1,18 @@
+{
+  "id": "22583",
+  "title": "TrendLineAlert_V2",
+  "short_description": "The indicator displays a sloping trend line. Its parameters are set when the indicator is launched by a trader. The trend line defines the signal trigger level. The trend line breakthrough activates signals accompanied by emails and push notifications.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:12Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22583",
+  "files": [
+    "/en/code/download/22583/TrendLineAlert_V2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22583-trendlinealert-v2",
+  "saved_files": [
+    "TrendLineAlert_V2.mq5"
+  ]
+}

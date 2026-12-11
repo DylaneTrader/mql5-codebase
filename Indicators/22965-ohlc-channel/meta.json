@@ -1,0 +1,18 @@
+{
+  "id": "22965",
+  "title": "OHLC Channel",
+  "short_description": "The indicator based on two indicator buffers (DRAW_LINE style)",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-11-20T12:51Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22965",
+  "files": [
+    "/en/code/download/22965/OHLC_Channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22965-ohlc-channel",
+  "saved_files": [
+    "OHLC_Channel.mq5"
+  ]
+}

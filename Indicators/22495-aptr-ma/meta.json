@@ -1,0 +1,18 @@
+{
+  "id": "22495",
+  "title": "APTR_MA",
+  "short_description": "Average Percentage True Range indicator with MA adjustments",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:17Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22495",
+  "files": [
+    "/en/code/download/22495/APTR_MA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22495-aptr-ma",
+  "saved_files": [
+    "APTR_MA.mq5"
+  ]
+}

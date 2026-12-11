@@ -1,0 +1,18 @@
+{
+  "id": "22963",
+  "title": "Volatility2Step",
+  "short_description": "A simple indicator that calculates rounded volatility of a financial asset. Volatility is calculated in points based on the maximum and minimum prices",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:51Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22963",
+  "files": [
+    "/en/code/download/22963/Volatility2Step.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22963-volatility2step",
+  "saved_files": [
+    "Volatility2Step.mq5"
+  ]
+}

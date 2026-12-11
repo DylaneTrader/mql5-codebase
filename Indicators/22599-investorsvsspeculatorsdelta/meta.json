@@ -1,0 +1,18 @@
+{
+  "id": "22599",
+  "title": "InvestorsVsSpeculatorsDelta",
+  "short_description": "Investors vs Speculators Delta indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22599",
+  "files": [
+    "/en/code/download/22599/InvestorsVsSpeculatorsDelta.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22599-investorsvsspeculatorsdelta",
+  "saved_files": [
+    "InvestorsVsSpeculatorsDelta.mq5"
+  ]
+}

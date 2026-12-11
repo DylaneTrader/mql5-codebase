@@ -1,0 +1,18 @@
+{
+  "id": "23114",
+  "title": "Specified_Time_Range_Candles",
+  "short_description": "Specified time range candles indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:44Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23114",
+  "files": [
+    "/en/code/download/23114/Specified_Time_Range_Candles.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23114-specified-time-range-candles",
+  "saved_files": [
+    "Specified_Time_Range_Candles.mq5"
+  ]
+}

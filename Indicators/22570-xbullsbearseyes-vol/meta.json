@@ -1,0 +1,20 @@
+{
+  "id": "22570",
+  "title": "XBullsBearsEyes_Vol",
+  "short_description": "BullsBearsEyes_Vol indicator with additional averaging of the resulting histogram",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:13Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22570",
+  "files": [
+    "/en/code/download/22570/SmoothAlgorithms.mqh",
+    "/en/code/download/22570/XBullsBearsEyes_Vol.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22570-xbullsbearseyes-vol",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XBullsBearsEyes_Vol.mq5"
+  ]
+}

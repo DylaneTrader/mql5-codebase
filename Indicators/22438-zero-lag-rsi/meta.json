@@ -1,0 +1,18 @@
+{
+  "id": "22438",
+  "title": "Zero_Lag_RSI",
+  "short_description": "Zero Lag RSI indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22438",
+  "files": [
+    "/en/code/download/22438/Zero_Lag_RSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22438-zero-lag-rsi",
+  "saved_files": [
+    "Zero_Lag_RSI.mq5"
+  ]
+}

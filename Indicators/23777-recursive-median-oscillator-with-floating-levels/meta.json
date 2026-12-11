@@ -1,0 +1,18 @@
+{
+  "id": "23777",
+  "title": "Recursive Median Oscillator - with floating levels",
+  "short_description": "Recursive Median Oscillator - with floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-21T09:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23777",
+  "files": [
+    "/en/code/download/23777/RMO_jflv.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23777-recursive-median-oscillator-with-floating-levels",
+  "saved_files": [
+    "RMO_jflv.mq5"
+  ]
+}

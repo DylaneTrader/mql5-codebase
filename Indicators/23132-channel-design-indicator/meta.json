@@ -1,0 +1,20 @@
+{
+  "id": "23132",
+  "title": "Channel design indicator",
+  "short_description": "A channel is a trading range between support and resistance levels that a stock price oscillates in for a period of time. This indicator draws the resistance and support lines based on the peaks and valleys that are found within a defined period of time.",
+  "author": "Murilo Falleiros",
+  "author_url": "https://www.mql5.com/en/users/murilofregonesi",
+  "published": "2018-11-08T21:03Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23132",
+  "files": [
+    "/en/code/download/23132/ChannelDesign.mq5",
+    "/en/code/download/23132/WDOZ18M30.png",
+    "/en/code/download/23132/WINZ18M15.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23132-channel-design-indicator",
+  "saved_files": [
+    "ChannelDesign.mq5"
+  ]
+}

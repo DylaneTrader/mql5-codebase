@@ -1,0 +1,18 @@
+{
+  "id": "22184",
+  "title": "Auto_Envelope",
+  "short_description": "Auto Envelope indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-10-25T18:35Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22184",
+  "files": [
+    "/en/code/download/22184/Auto_Envelope.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22184-auto-envelope",
+  "saved_files": [
+    "Auto_Envelope.mq5"
+  ]
+}

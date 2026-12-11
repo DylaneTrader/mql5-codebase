@@ -1,0 +1,19 @@
+{
+  "id": "80895",
+  "title": "Kito ATR Regime Classifier",
+  "short_description": "A closed-bar volatility regime indicator that uses ATR percentile ranking to classify compression, normal volatility and expansion conditions.",
+  "author": "Okechukwu Maxwell Okeke",
+  "author_url": "https://www.mql5.com/en/users/kitotac",
+  "published": "2026-12-11T12:26Z",
+  "updated": "2026-12-11T12:26Z",
+  "url": "https://www.mql5.com/en/code/80895",
+  "files": [
+    "/en/code/download/80895/Kito_ATR_Regime_Classifier.mq5",
+    "/en/code/download/80895/Kito_ATR_Regime_Classifier_CodeBase.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80895-kito-atr-regime-classifier",
+  "saved_files": [
+    "Kito_ATR_Regime_Classifier.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22457",
+  "title": "TimeZonePivotsOpenSystem_Alert",
+  "short_description": "The indicator of expanding time zone corridors with the background color filling and the channel TimeZonePivotsOpenSystem average line. The indicator provides alerts, sends email and push notifications when the formed corridor expansion is broken.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22457",
+  "files": [
+    "/en/code/download/22457/TimeZonePivotsOpenSystem_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22457-timezonepivotsopensystem-alert",
+  "saved_files": [
+    "TimeZonePivotsOpenSystem_Alert.mq5"
+  ]
+}

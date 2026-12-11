@@ -1,0 +1,18 @@
+{
+  "id": "23251",
+  "title": "Stochastic extended",
+  "short_description": "Stochastic extended with the choices of the prices",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-16T11:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23251",
+  "files": [
+    "/en/code/download/23251/Stochastic_extended.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23251-stochastic-extended",
+  "saved_files": [
+    "Stochastic_extended.mq5"
+  ]
+}

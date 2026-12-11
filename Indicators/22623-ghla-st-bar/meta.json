@@ -1,0 +1,18 @@
+{
+  "id": "22623",
+  "title": "GHLA_ST_Bar",
+  "short_description": "Gann HiLo Activator/SuperTrend Bar indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:08Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22623",
+  "files": [
+    "/en/code/download/22623/GHLA_ST_Bar.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22623-ghla-st-bar",
+  "saved_files": [
+    "GHLA_ST_Bar.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23197",
+  "title": "Range weighted EMA",
+  "short_description": "Range weighted exponential moving average (EMA)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-12T12:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23197",
+  "files": [
+    "/en/code/download/23197/Range_weighted_EMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23197-range-weighted-ema",
+  "saved_files": [
+    "Range_weighted_EMA.mq5"
+  ]
+}

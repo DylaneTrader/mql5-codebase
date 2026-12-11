@@ -1,0 +1,18 @@
+{
+  "id": "23467",
+  "title": "Larry Williams' Variable Accumulation Distribution (WVAD) Indicator",
+  "short_description": "This is Larray Williams's Variable Accumulation Distribution, used in volume analysis.",
+  "author": "Arthur Albano",
+  "author_url": "https://www.mql5.com/en/users/arthuralbano",
+  "published": "2018-12-01T00:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23467",
+  "files": [
+    "/en/code/download/23467/iWVAD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23467-larry-williams-variable-accumulation-distribution-wvad-indic",
+  "saved_files": [
+    "iWVAD.mq5"
+  ]
+}

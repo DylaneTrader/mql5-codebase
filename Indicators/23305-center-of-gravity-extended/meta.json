@@ -1,0 +1,18 @@
+{
+  "id": "23305",
+  "title": "Center of Gravity - extended",
+  "short_description": "Center of Gravity - extended version",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-19T20:31Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23305",
+  "files": [
+    "/en/code/download/23305/Center_of_Gravity_-_extended.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23305-center-of-gravity-extended",
+  "saved_files": [
+    "Center_of_Gravity_-_extended.mq5"
+  ]
+}

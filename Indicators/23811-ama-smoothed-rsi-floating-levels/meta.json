@@ -1,0 +1,18 @@
+{
+  "id": "23811",
+  "title": "AMA smoothed RSI - floating levels",
+  "short_description": "AMA smoothed RSI - floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-22T09:40Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23811",
+  "files": [
+    "/en/code/download/23811/AMA_smoothed_RSI_xfl8.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23811-ama-smoothed-rsi-floating-levels",
+  "saved_files": [
+    "AMA_smoothed_RSI_xfl8.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23187",
+  "title": "Range weighted average MACD",
+  "short_description": "Range weighted average MACD",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-11T18:35Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23187",
+  "files": [
+    "/en/code/download/23187/Range_weighted_average_MACD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23187-range-weighted-average-macd",
+  "saved_files": [
+    "Range_weighted_average_MACD.mq5"
+  ]
+}

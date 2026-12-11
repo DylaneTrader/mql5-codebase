@@ -1,0 +1,18 @@
+{
+  "id": "23496",
+  "title": "Super smoother RSI",
+  "short_description": "Super smoother RSI",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-04T13:51Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23496",
+  "files": [
+    "/en/code/download/23496/Ssm_RSI.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23496-super-smoother-rsi",
+  "saved_files": [
+    "Ssm_RSI.mq5"
+  ]
+}

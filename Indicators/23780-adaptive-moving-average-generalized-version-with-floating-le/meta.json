@@ -1,0 +1,18 @@
+{
+  "id": "23780",
+  "title": "Adaptive Moving Average - generalized version with floating levels",
+  "short_description": "Adaptive Moving Average - generalized version with floating levels",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-21T09:31Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23780",
+  "files": [
+    "/en/code/download/23780/AMA_xgvbtfl2.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23780-adaptive-moving-average-generalized-version-with-floating-le",
+  "saved_files": [
+    "AMA_xgvbtfl2.mq5"
+  ]
+}

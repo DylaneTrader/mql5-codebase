@@ -1,0 +1,18 @@
+{
+  "id": "22383",
+  "title": "VR Donchian Lite MT5",
+  "short_description": "Classic Donchian Channel indicator",
+  "author": null,
+  "author_url": null,
+  "published": "2018-12-18T19:22Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22383",
+  "files": [
+    "/en/code/download/22383/VR_Donchian_Lite.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22383-vr-donchian-lite-mt5",
+  "saved_files": [
+    "VR_Donchian_Lite.mq5"
+  ]
+}

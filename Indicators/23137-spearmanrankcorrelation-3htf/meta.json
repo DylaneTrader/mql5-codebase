@@ -1,0 +1,20 @@
+{
+  "id": "23137",
+  "title": "SpearmanRankCorrelation_3HTF",
+  "short_description": "Three SpearmanRankCorrelation indicators from different timeframes in a single window",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:42Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23137",
+  "files": [
+    "/en/code/download/23137/SpearmanRankCorrelation.mq5",
+    "/en/code/download/23137/SpearmanRankCorrelation_3HTF.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23137-spearmanrankcorrelation-3htf",
+  "saved_files": [
+    "SpearmanRankCorrelation.mq5",
+    "SpearmanRankCorrelation_3HTF.mq5"
+  ]
+}

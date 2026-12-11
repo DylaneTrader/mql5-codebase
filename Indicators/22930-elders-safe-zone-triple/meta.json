@@ -1,0 +1,18 @@
+{
+  "id": "22930",
+  "title": "Elders_Safe_Zone_Triple",
+  "short_description": "Elder's Safe Zone Triple indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22930",
+  "files": [
+    "/en/code/download/22930/Elders_Safe_Zone_Triple.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22930-elders-safe-zone-triple",
+  "saved_files": [
+    "Elders_Safe_Zone_Triple.mq5"
+  ]
+}

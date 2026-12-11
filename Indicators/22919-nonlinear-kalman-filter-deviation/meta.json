@@ -1,0 +1,18 @@
+{
+  "id": "22919",
+  "title": "Nonlinear Kalman filter deviation",
+  "short_description": "Nonlinear Kalman filter deviation",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-10-25T21:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22919",
+  "files": [
+    "/en/code/download/22919/Nonlinear_Kalman_filter_deviation.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22919-nonlinear-kalman-filter-deviation",
+  "saved_files": [
+    "Nonlinear_Kalman_filter_deviation.mq5"
+  ]
+}

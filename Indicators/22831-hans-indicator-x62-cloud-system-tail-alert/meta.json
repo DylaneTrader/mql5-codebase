@@ -1,0 +1,18 @@
+{
+  "id": "22831",
+  "title": "Hans_Indicator_x62_Cloud_System_Tail_Alert",
+  "short_description": "Hans_Indicator_x62_Cloud_System_Alert indicator with the level markup extended to the next session",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:56Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22831",
+  "files": [
+    "/en/code/download/22831/Hans_Indicator_x62_Cloud_System_Tail_Alert.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22831-hans-indicator-x62-cloud-system-tail-alert",
+  "saved_files": [
+    "Hans_Indicator_x62_Cloud_System_Tail_Alert.mq5"
+  ]
+}

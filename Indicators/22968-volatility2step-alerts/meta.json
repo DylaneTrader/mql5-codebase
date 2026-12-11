@@ -1,0 +1,18 @@
+{
+  "id": "22968",
+  "title": "Volatility2Step_Alerts",
+  "short_description": "Volatility2Step indicator provides alerts, sends email and push notifications when the indicator breaks through the trigger level specified in the inputs.",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:51Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22968",
+  "files": [
+    "/en/code/download/22968/Volatility2Step_Alerts.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22968-volatility2step-alerts",
+  "saved_files": [
+    "Volatility2Step_Alerts.mq5"
+  ]
+}

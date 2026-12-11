@@ -1,0 +1,18 @@
+{
+  "id": "22940",
+  "title": "Moving Average applied price",
+  "short_description": "Now you can test the indicator and select the price type from the ENUM_APPLIED_PRICE enumeration",
+  "author": "Vladimir Karputov",
+  "author_url": "https://www.mql5.com/en/users/barabashkakvn",
+  "published": "2018-11-20T12:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22940",
+  "files": [
+    "/en/code/download/22940/Moving_Average_applied_price.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22940-moving-average-applied-price",
+  "saved_files": [
+    "Moving_Average_applied_price.mq5"
+  ]
+}

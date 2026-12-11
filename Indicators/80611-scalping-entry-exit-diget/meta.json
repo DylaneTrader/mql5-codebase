@@ -1,0 +1,19 @@
+{
+  "id": "80611",
+  "title": "Scalping Entry Exit DiGet",
+  "short_description": "Candlestick-pattern scalper: hammer, engulfing, morning/evening star, shooting star and head & shoulders signals with ATR stop loss and risk-reward take profit drawn on the chart. MQL5 port of the TradingView script by DiGet.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-11T06:45Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80611",
+  "files": [
+    "/en/code/download/80611/ScalpingEntryExitDiGet.mq5",
+    "/en/code/download/80611/ScalpingEntryExitDiGet.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80611-scalping-entry-exit-diget",
+  "saved_files": [
+    "ScalpingEntryExitDiGet.mq5"
+  ]
+}

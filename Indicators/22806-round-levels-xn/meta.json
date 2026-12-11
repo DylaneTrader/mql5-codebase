@@ -1,0 +1,18 @@
+{
+  "id": "22806",
+  "title": "Round_Levels_XN",
+  "short_description": "Indicator Round_Levels_XN draws multiple \"round\" levels nearest to the current price above and below it",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22806",
+  "files": [
+    "/en/code/download/22806/Round_Levels_XN.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22806-round-levels-xn",
+  "saved_files": [
+    "Round_Levels_XN.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23594",
+  "title": "Phase change index 2",
+  "short_description": "Phase change index 2",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-10T12:06Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23594",
+  "files": [
+    "/en/code/download/23594/Phase_change_index.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23594-phase-change-index-2",
+  "saved_files": [
+    "Phase_change_index.mq5"
+  ]
+}

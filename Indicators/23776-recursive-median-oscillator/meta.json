@@ -1,0 +1,18 @@
+{
+  "id": "23776",
+  "title": "Recursive Median Oscillator",
+  "short_description": "Recursive Median Oscillator",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-21T09:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23776",
+  "files": [
+    "/en/code/download/23776/RMO.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23776-recursive-median-oscillator",
+  "saved_files": [
+    "RMO.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23919",
+  "title": "On-chart RSI",
+  "short_description": "On-chart RSI",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-28T11:00Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23919",
+  "files": [
+    "/en/code/download/23919/Rsi_pon_chartj.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23919-on-chart-rsi",
+  "saved_files": [
+    "Rsi_pon_chartj.mq5"
+  ]
+}

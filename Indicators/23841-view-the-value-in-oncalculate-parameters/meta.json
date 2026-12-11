@@ -1,0 +1,18 @@
+{
+  "id": "23841",
+  "title": "View the Value in OnCalculate Parameters",
+  "short_description": "This is a utility for beginning indicator programmers, or others, that want to have a look at values provided by OnCalculate and a few other functions. The indicator shows: 1) The most recent value provided with the most recent OnCalculate call. 2) The previous value from the previous OnCalculate call. 3) The first value from the first time onCalculate executed.",
+  "author": "LukeB",
+  "author_url": "https://www.mql5.com/en/users/lukeb",
+  "published": "2018-12-25T03:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23841",
+  "files": [
+    "/en/code/download/23841/OnCalculate_values.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23841-view-the-value-in-oncalculate-parameters",
+  "saved_files": [
+    "OnCalculate_values.mq5"
+  ]
+}

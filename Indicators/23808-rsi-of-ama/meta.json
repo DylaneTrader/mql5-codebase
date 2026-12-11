@@ -1,0 +1,18 @@
+{
+  "id": "23808",
+  "title": "RSI of AMA",
+  "short_description": "RSI of Adaptive Moving Average - AMA",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-22T09:31Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23808",
+  "files": [
+    "/en/code/download/23808/RSI_of_AMA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23808-rsi-of-ama",
+  "saved_files": [
+    "RSI_of_AMA.mq5"
+  ]
+}

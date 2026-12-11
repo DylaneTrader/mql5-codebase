@@ -1,0 +1,18 @@
+{
+  "id": "22982",
+  "title": "Time_Bar_Custom",
+  "short_description": "The indicator plots one vertical line per day in a specified moment of time",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:51Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22982",
+  "files": [
+    "/en/code/download/22982/Time_Bar_Custom.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22982-time-bar-custom",
+  "saved_files": [
+    "Time_Bar_Custom.mq5"
+  ]
+}

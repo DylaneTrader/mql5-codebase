@@ -1,0 +1,18 @@
+{
+  "id": "23717",
+  "title": "Volatility bands",
+  "short_description": "Volatility bands",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-18T12:53Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23717",
+  "files": [
+    "/en/code/download/23717/Voltility_bands.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23717-volatility-bands",
+  "saved_files": [
+    "Voltility_bands.mq5"
+  ]
+}

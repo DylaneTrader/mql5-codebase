@@ -1,0 +1,18 @@
+{
+  "id": "23243",
+  "title": "Stochastic of filtered price",
+  "short_description": "Stochastic of filtered price",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-15T19:37Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23243",
+  "files": [
+    "/en/code/download/23243/Stochastic_of_filtered_price.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23243-stochastic-of-filtered-price",
+  "saved_files": [
+    "Stochastic_of_filtered_price.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23371",
+  "title": "Filtered deviation scaled MA",
+  "short_description": "Filtered deviation scaled MA",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-24T18:22Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23371",
+  "files": [
+    "/en/code/download/23371/Filtered_Deviation_scaled_MA.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23371-filtered-deviation-scaled-ma",
+  "saved_files": [
+    "Filtered_Deviation_scaled_MA.mq5"
+  ]
+}

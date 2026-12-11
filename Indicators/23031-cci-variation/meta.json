@@ -1,0 +1,18 @@
+{
+  "id": "23031",
+  "title": "CCI variation",
+  "short_description": "CCI variation",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-01T14:06Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23031",
+  "files": [
+    "/en/code/download/23031/CCI_variation.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23031-cci-variation",
+  "saved_files": [
+    "CCI_variation.mq5"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "80815",
+  "title": "RealSpread ECN Cost HUD",
+  "short_description": "RealSpread ECN Cost HUD is a lightweight MetaTrader 5 chart indicator that displays live execution friction and minimum break-even distance in any chart corner.",
+  "author": "Margarita Florencia Del Aguila",
+  "author_url": "https://www.mql5.com/en/users/aipid",
+  "published": "2026-12-11T16:22Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80815",
+  "files": [
+    "/en/code/download/80815/RealSpread_ECN_Cost_HUD.mq5",
+    "/en/code/download/80815/Screenshot_RealSpread_ECN_Cost_HUD.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80815-realspread-ecn-cost-hud",
+  "saved_files": [
+    "RealSpread_ECN_Cost_HUD.mq5"
+  ]
+}

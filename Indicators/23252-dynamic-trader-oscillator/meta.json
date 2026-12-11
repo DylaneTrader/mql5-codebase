@@ -1,0 +1,18 @@
+{
+  "id": "23252",
+  "title": "Dynamic Trader Oscillator",
+  "short_description": "Dynamic Trader Oscillator",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-16T11:50Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23252",
+  "files": [
+    "/en/code/download/23252/Dtosc.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23252-dynamic-trader-oscillator",
+  "saved_files": [
+    "Dtosc.mq5"
+  ]
+}

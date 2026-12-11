@@ -1,0 +1,18 @@
+{
+  "id": "22601",
+  "title": "MaDevOsc",
+  "short_description": "Deviation from MA oscillator indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:10Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22601",
+  "files": [
+    "/en/code/download/22601/MaDevOsc.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22601-madevosc",
+  "saved_files": [
+    "MaDevOsc.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22515",
+  "title": "TrendLord",
+  "short_description": "Trend Lord indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:15Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22515",
+  "files": [
+    "/en/code/download/22515/TrendLord.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22515-trendlord",
+  "saved_files": [
+    "TrendLord.mq5"
+  ]
+}

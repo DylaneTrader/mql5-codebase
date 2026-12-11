@@ -1,0 +1,20 @@
+{
+  "id": "80843",
+  "title": "Algo: Median and ROC Momentum Continuation on Closed Bars — USDJPY H1",
+  "short_description": "Open-source educational EA (MSP Open Alpha #2) a single-position trend-continuation system for USDJPY H1 that combines a median price level with a rate-of-change (ROC) momentum filter, released for beginners to study median calculation, signal-based exits, preflight order validation and risk-based lot sizing. This code demonstrates how a strategy computes a median of past closes and a rate of change on completed bars only, so signals never repaint, exits on a closed-bar signal (price back across the median) before looking for any new entry, wraps CTrade with an OrderCheck preflight that blocks invalid or margin-breaking requests, and sizes each trade from a fixed stop-loss and risk percentage, with entries restricted to a configurable broker server-time window.",
+  "author": "Christophe Trouillas",
+  "author_url": "https://www.mql5.com/en/users/metasignalspro",
+  "published": "2026-12-10T17:53Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80843",
+  "files": [
+    "/en/code/download/80843/MSP_Open_Alpha_2.mq5",
+    "/en/code/download/80843/ReportTester-13150639.png",
+    "/en/code/download/80843/ReportTester-13150639-hst.png"
+  ],
+  "category": "Experts",
+  "folder": "Experts/80843-algo-median-and-roc-momentum-continuation-on-closed-bars-usd",
+  "saved_files": [
+    "MSP_Open_Alpha_2.mq5"
+  ]
+}

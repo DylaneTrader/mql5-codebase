@@ -1,0 +1,18 @@
+{
+  "id": "23597",
+  "title": "BB stops - Hull average",
+  "short_description": "BB stops - Hull average based with multiple stops included",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-10T15:06Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23597",
+  "files": [
+    "/en/code/download/23597/BB_stops_2_-_Hull.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23597-bb-stops-hull-average",
+  "saved_files": [
+    "BB_stops_2_-_Hull.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "23006",
+  "title": "Since_Last_Fractal",
+  "short_description": "Since last fractal indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23006",
+  "files": [
+    "/en/code/download/23006/Since_Last_Fractal.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23006-since-last-fractal",
+  "saved_files": [
+    "Since_Last_Fractal.mq5"
+  ]
+}

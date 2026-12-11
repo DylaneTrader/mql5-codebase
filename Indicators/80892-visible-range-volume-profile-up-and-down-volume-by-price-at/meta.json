@@ -1,0 +1,18 @@
+{
+  "id": "80892",
+  "title": "Visible Range Volume Profile - up and down volume by price at the chart's right edge",
+  "short_description": "A volume profile at the right edge of the chart, as on TradingView: one bar per price row, split into up and down volume, with the point of control and the value area. It covers the visible bars and follows scrolling and zoom, or the last N bars, or today.",
+  "author": "Dennis Muchiri Miano",
+  "author_url": "https://www.mql5.com/en/users/mt4egm",
+  "published": "2026-12-11T09:54Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80892",
+  "files": [
+    "/en/code/download/80892/VolumeProfile.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80892-visible-range-volume-profile-up-and-down-volume-by-price-at",
+  "saved_files": [
+    "VolumeProfile.mq5"
+  ]
+}

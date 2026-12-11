@@ -1,0 +1,18 @@
+{
+  "id": "23186",
+  "title": "Range weighted average",
+  "short_description": "Range weighted average - average that uuse the current volatility for weighted average calculation",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-11T18:27Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23186",
+  "files": [
+    "/en/code/download/23186/Range_weighted_average.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23186-range-weighted-average",
+  "saved_files": [
+    "Range_weighted_average.mq5"
+  ]
+}

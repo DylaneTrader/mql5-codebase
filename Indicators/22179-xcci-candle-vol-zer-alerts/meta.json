@@ -1,0 +1,20 @@
+{
+  "id": "22179",
+  "title": "XCCI_Candle_Vol_Zer_Alerts",
+  "short_description": "XCCI_Candle_Vol_Zer indicator provides alerts, sends email and push notifications at the incoming trading signals",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T18:36Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22179",
+  "files": [
+    "/en/code/download/22179/SmoothAlgorithms.mqh",
+    "/en/code/download/22179/XCCI_Candle_Vol_Zer_Alerts.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22179-xcci-candle-vol-zer-alerts",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XCCI_Candle_Vol_Zer_Alerts.mq5"
+  ]
+}

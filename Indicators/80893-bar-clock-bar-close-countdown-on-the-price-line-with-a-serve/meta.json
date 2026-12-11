@@ -1,0 +1,18 @@
+{
+  "id": "80893",
+  "title": "Bar Clock - bar-close countdown on the price line, with a server, local or UTC clock",
+  "short_description": "A countdown to the close of the current bar in a small tag beside the price, coloured like the forming candle, as on TradingView. A corner clock shows server, local or UTC time with its offset. Every timeframe, a month included; \"closed\" when the market is.",
+  "author": "Dennis Muchiri Miano",
+  "author_url": "https://www.mql5.com/en/users/mt4egm",
+  "published": "2026-12-11T09:54Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80893",
+  "files": [
+    "/en/code/download/80893/BarClock.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80893-bar-clock-bar-close-countdown-on-the-price-line-with-a-serve",
+  "saved_files": [
+    "BarClock.mq5"
+  ]
+}

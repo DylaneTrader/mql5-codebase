@@ -1,0 +1,18 @@
+{
+  "id": "23175",
+  "title": "Filtered price",
+  "short_description": "Filtered price using self adjusting deviation for price filtering",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-10T18:14Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23175",
+  "files": [
+    "/en/code/download/23175/Filtered_price.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23175-filtered-price",
+  "saved_files": [
+    "Filtered_price.mq5"
+  ]
+}

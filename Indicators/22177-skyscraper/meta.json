@@ -1,0 +1,18 @@
+{
+  "id": "22177",
+  "title": "Skyscraper",
+  "short_description": "A trend indicator of NRTR type with an additional middle line",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-10-25T18:37Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22177",
+  "files": [
+    "/en/code/download/22177/Skyscraper.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22177-skyscraper",
+  "saved_files": [
+    "Skyscraper.mq5"
+  ]
+}

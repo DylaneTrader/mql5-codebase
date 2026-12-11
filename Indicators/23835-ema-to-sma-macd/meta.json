@@ -1,0 +1,18 @@
+{
+  "id": "23835",
+  "title": "EMA to SMA MACD",
+  "short_description": "EMA to SMA MACD",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-24T19:34Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23835",
+  "files": [
+    "/en/code/download/23835/EMA_to_SMA_MACD.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23835-ema-to-sma-macd",
+  "saved_files": [
+    "EMA_to_SMA_MACD.mq5"
+  ]
+}

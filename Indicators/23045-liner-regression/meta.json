@@ -1,0 +1,18 @@
+{
+  "id": "23045",
+  "title": "Liner regression",
+  "short_description": "Linear regression",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-02T20:14Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23045",
+  "files": [
+    "/en/code/download/23045/Linear_regression.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23045-liner-regression",
+  "saved_files": [
+    "Linear_regression.mq5"
+  ]
+}

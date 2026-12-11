@@ -1,0 +1,18 @@
+{
+  "id": "23014",
+  "title": "ColorRSI_X20_Cloud",
+  "short_description": "ColorRSI_X20 indicator featuring background filling in overbought/oversold areas",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:48Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23014",
+  "files": [
+    "/en/code/download/23014/ColorRSI_X20_Cloud.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23014-colorrsi-x20-cloud",
+  "saved_files": [
+    "ColorRSI_X20_Cloud.mq5"
+  ]
+}

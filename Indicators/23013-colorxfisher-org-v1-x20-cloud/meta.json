@@ -1,0 +1,22 @@
+{
+  "id": "23013",
+  "title": "ColorXFisher_org_v1_X20_Cloud",
+  "short_description": "XColorFisher_org_v1_X20 indicator featuring background filling in overbought/oversold areas",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:48Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23013",
+  "files": [
+    "/en/code/download/23013/ColorXFisher_org_v1_X20_Cloud.mq5",
+    "/en/code/download/23013/SmoothAlgorithms.mqh",
+    "/en/code/download/23013/XFisher_org_v1.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23013-colorxfisher-org-v1-x20-cloud",
+  "saved_files": [
+    "ColorXFisher_org_v1_X20_Cloud.mq5",
+    "SmoothAlgorithms.mqh",
+    "XFisher_org_v1.mq5"
+  ]
+}

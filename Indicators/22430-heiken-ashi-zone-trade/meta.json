@@ -1,0 +1,18 @@
+{
+  "id": "22430",
+  "title": "Heiken_Ashi_Zone_Trade",
+  "short_description": "Heiken Ashi Zone Trade indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:21Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22430",
+  "files": [
+    "/en/code/download/22430/Heiken_Ashi_Zone_Trade.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22430-heiken-ashi-zone-trade",
+  "saved_files": [
+    "Heiken_Ashi_Zone_Trade.mq5"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22493",
+  "title": "MA_Filter",
+  "short_description": "MA with filter",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:17Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22493",
+  "files": [
+    "/en/code/download/22493/MA_Filter.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22493-ma-filter",
+  "saved_files": [
+    "MA_Filter.mq5"
+  ]
+}

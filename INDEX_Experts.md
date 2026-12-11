@@ -1,7 +1,9 @@
-# Experts MT5 (1803)
+# Experts MT5 (1805)
 
 | Publié | Titre | Auteur | Fichiers |
 |---|---|---|---|
+| 2026-12-11 | [Daily Loss Limit Lock - daily loss and maximum loss protection](Experts/80823-daily-loss-limit-lock-daily-loss-and-maximum-loss-protection/README.md) | Dusan Djermanovic | 1 |
+| 2026-12-10 | [Algo: Median and ROC Momentum Continuation on Closed Bars — USDJPY H1](Experts/80843-algo-median-and-roc-momentum-continuation-on-closed-bars-usd/README.md) | Christophe Trouillas | 1 |
 | 2026-12-10 | [Daily Loss and Drawdown Guard for prop-firm rules](Experts/80594-daily-loss-and-drawdown-guard-for-prop-firm-rules/README.md) | Dhashan Naidoo | 2 |
 | 2026-12-09 | [DAX RSI Level](Experts/80802-dax-rsi-level/README.md) | Augusto Martin D'anna | 1 |
 | 2026-12-09 | [Donchian Channel Breakout and ATR Volatility Expert Advisor with Live HUD](Experts/80792-donchian-channel-breakout-and-atr-volatility-expert-advisor/README.md) | Shahzaib Muhammad Munir | 1 |

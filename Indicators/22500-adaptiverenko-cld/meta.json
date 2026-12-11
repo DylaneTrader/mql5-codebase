@@ -1,0 +1,18 @@
+{
+  "id": "22500",
+  "title": "AdaptiveRenko_Cld",
+  "short_description": "AdaptiveRenko indicator with the channel background filling and additional display of the NRTR line using colored icons allowing users to visually track trend signals present on a single bar",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-18T19:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22500",
+  "files": [
+    "/en/code/download/22500/AdaptiveRenko_Cld.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22500-adaptiverenko-cld",
+  "saved_files": [
+    "AdaptiveRenko_Cld.mq5"
+  ]
+}

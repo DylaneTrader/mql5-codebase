@@ -1,0 +1,18 @@
+{
+  "id": "22941",
+  "title": "Stripped T3 levels",
+  "short_description": "Stripped T3 levels (T3 levels that can display the 3 phases of T3 calculation)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-10-26T14:47Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22941",
+  "files": [
+    "/en/code/download/22941/Stripped_T3_levels.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22941-stripped-t3-levels",
+  "saved_files": [
+    "Stripped_T3_levels.mq5"
+  ]
+}

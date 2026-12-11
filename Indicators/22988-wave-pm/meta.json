@@ -1,0 +1,18 @@
+{
+  "id": "22988",
+  "title": "WAVE_PM",
+  "short_description": "Brief description",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-11-20T12:49Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22988",
+  "files": [
+    "/en/code/download/22988/WAVE_PM.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22988-wave-pm",
+  "saved_files": [
+    "WAVE_PM.mq5"
+  ]
+}

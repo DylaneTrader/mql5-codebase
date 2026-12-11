@@ -1,0 +1,19 @@
+{
+  "id": "80606",
+  "title": "Scalping PullBack Tool",
+  "short_description": "Trend-pullback scalping tool for M1-M15: PAC channel (EMA 34 of Heikin Ashi high/low), EMA 89/200 ribbon, coloured bars, fractals and Buy/Sell arrows with alerts. MQL5 port of the TradingView script by JustUncleL.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-11T06:42Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80606",
+  "files": [
+    "/en/code/download/80606/ScalpingPullBackTool.mq5",
+    "/en/code/download/80606/ScalpingPullBackTool.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80606-scalping-pullback-tool",
+  "saved_files": [
+    "ScalpingPullBackTool.mq5"
+  ]
+}

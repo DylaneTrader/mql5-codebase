@@ -1,0 +1,18 @@
+{
+  "id": "22501",
+  "title": "DSS",
+  "short_description": "Double Smoothed Stochastic indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22501",
+  "files": [
+    "/en/code/download/22501/DSS.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22501-dss",
+  "saved_files": [
+    "DSS.mq5"
+  ]
+}

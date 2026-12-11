@@ -1,0 +1,18 @@
+{
+  "id": "22193",
+  "title": "DNC_Percentage",
+  "short_description": "DNC Percentage indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-10-25T18:34Z",
+  "updated": "2026-09-15T12:56Z",
+  "url": "https://www.mql5.com/en/code/22193",
+  "files": [
+    "/en/code/download/22193/DNC_Percentage.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22193-dnc-percentage",
+  "saved_files": [
+    "DNC_Percentage.mq5"
+  ]
+}

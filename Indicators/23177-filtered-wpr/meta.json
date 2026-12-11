@@ -1,0 +1,18 @@
+{
+  "id": "23177",
+  "title": "Filtered WPR",
+  "short_description": "Filtered WPR (Williams Percent Range)",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-10T20:11Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23177",
+  "files": [
+    "/en/code/download/23177/Filtered_WPR.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23177-filtered-wpr",
+  "saved_files": [
+    "Filtered_WPR.mq5"
+  ]
+}

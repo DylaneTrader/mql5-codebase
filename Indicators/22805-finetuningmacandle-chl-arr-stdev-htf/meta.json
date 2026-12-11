@@ -1,0 +1,22 @@
+{
+  "id": "22805",
+  "title": "FineTuningMACandle_Chl_Arr_StDev_HTF",
+  "short_description": "Indicator FineTuningMACandle_Chl_Arr_StDev with the timeframe selection option available in its input parameters",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:58Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22805",
+  "files": [
+    "/en/code/download/22805/FineTuningMACandle_Chl_Arr_StDev_HTF.mq5",
+    "/en/code/download/22805/SmoothAlgorithms.mqh",
+    "/en/code/download/22805/FineTuningMACandle_Chl_Arr_StDev.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22805-finetuningmacandle-chl-arr-stdev-htf",
+  "saved_files": [
+    "FineTuningMACandle_Chl_Arr_StDev_HTF.mq5",
+    "SmoothAlgorithms.mqh",
+    "FineTuningMACandle_Chl_Arr_StDev.mq5"
+  ]
+}

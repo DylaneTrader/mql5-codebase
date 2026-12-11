@@ -1,0 +1,18 @@
+{
+  "id": "22496",
+  "title": "Coral",
+  "short_description": "Coral indicator",
+  "author": "Scriptor",
+  "author_url": "https://www.mql5.com/en/users/scriptor",
+  "published": "2018-12-18T19:16Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22496",
+  "files": [
+    "/en/code/download/22496/Coral.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22496-coral",
+  "saved_files": [
+    "Coral.mq5"
+  ]
+}

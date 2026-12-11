@@ -1,0 +1,18 @@
+{
+  "id": "23087",
+  "title": "InvertBar_Plus",
+  "short_description": "The inverted chart of the current financial instrument, displaying Ask and Bid price levels in the form of colored bars in the additional window",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:45Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23087",
+  "files": [
+    "/en/code/download/23087/InvertBar_Plus.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23087-invertbar-plus",
+  "saved_files": [
+    "InvertBar_Plus.mq5"
+  ]
+}

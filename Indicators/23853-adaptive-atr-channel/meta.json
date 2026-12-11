@@ -1,0 +1,18 @@
+{
+  "id": "23853",
+  "title": "Adaptive ATR channel",
+  "short_description": "Adaptive ATR channel",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-25T12:23Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23853",
+  "files": [
+    "/en/code/download/23853/Adaptive_ATR_channel.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23853-adaptive-atr-channel",
+  "saved_files": [
+    "Adaptive_ATR_channel.mq5"
+  ]
+}

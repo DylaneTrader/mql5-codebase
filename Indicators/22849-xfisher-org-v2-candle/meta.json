@@ -1,0 +1,20 @@
+{
+  "id": "22849",
+  "title": "XFisher_org_v2_Candle",
+  "short_description": "Indicator XFisher_org_v2_Candle highlights the candles, the Close prices of which are closed within overbought/oversold zones",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:56Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22849",
+  "files": [
+    "/en/code/download/22849/SmoothAlgorithms.mqh",
+    "/en/code/download/22849/XFisher_org_v2_Candle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22849-xfisher-org-v2-candle",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XFisher_org_v2_Candle.mq5"
+  ]
+}

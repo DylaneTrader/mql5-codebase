@@ -1,0 +1,18 @@
+{
+  "id": "23519",
+  "title": "Filtered frama",
+  "short_description": "Fractal Adaptive Moving Average with value filter",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-12-05T17:20Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23519",
+  "files": [
+    "/en/code/download/23519/Frama_nfilteredu.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23519-filtered-frama",
+  "saved_files": [
+    "Frama_nfilteredu.mq5"
+  ]
+}

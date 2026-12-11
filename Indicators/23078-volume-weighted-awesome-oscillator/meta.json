@@ -1,0 +1,18 @@
+{
+  "id": "23078",
+  "title": "Volume weighted awesome oscillator",
+  "short_description": "Volume weighted awesome oscillator",
+  "author": "Mladen Rakic",
+  "author_url": "https://www.mql5.com/en/users/mladen",
+  "published": "2018-11-05T18:23Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/23078",
+  "files": [
+    "/en/code/download/23078/Volume_weighted_awesome_oscillator.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/23078-volume-weighted-awesome-oscillator",
+  "saved_files": [
+    "Volume_weighted_awesome_oscillator.mq5"
+  ]
+}

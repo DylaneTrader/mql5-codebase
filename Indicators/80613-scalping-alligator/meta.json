@@ -1,0 +1,19 @@
+{
+  "id": "80613",
+  "title": "Scalping Alligator",
+  "short_description": "Bill Williams Alligator scalper on Heikin Ashi hl2 with selectable average: long when HA candles are bullish and the alligator opens upward, exit when the order breaks. MQL5 port of the TradingView script by 03.freeman.",
+  "author": null,
+  "author_url": null,
+  "published": "2026-12-11T06:46Z",
+  "updated": null,
+  "url": "https://www.mql5.com/en/code/80613",
+  "files": [
+    "/en/code/download/80613/ScalpingAlligator.mq5",
+    "/en/code/download/80613/ScalpingAlligator.png"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/80613-scalping-alligator",
+  "saved_files": [
+    "ScalpingAlligator.mq5"
+  ]
+}

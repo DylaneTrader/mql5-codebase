@@ -1,0 +1,18 @@
+{
+  "id": "22926",
+  "title": "RSICloudBG",
+  "short_description": "RSICloud indicator with background filling for overbought/oversold areas, as well as for the channel between them",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-11-20T12:52Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22926",
+  "files": [
+    "/en/code/download/22926/RSICloudBg.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22926-rsicloudbg",
+  "saved_files": [
+    "RSICloudBg.mq5"
+  ]
+}

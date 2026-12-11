@@ -1,0 +1,20 @@
+{
+  "id": "22833",
+  "title": "XFisher_org_v1_Candle",
+  "short_description": "Indciator XFisher_org_v1 represented as candlesticks",
+  "author": "Nikolay Kositsin",
+  "author_url": "https://www.mql5.com/en/users/godzilla",
+  "published": "2018-12-28T12:56Z",
+  "updated": "2026-09-15T12:57Z",
+  "url": "https://www.mql5.com/en/code/22833",
+  "files": [
+    "/en/code/download/22833/SmoothAlgorithms.mqh",
+    "/en/code/download/22833/XFisher_org_v1_Candle.mq5"
+  ],
+  "category": "Indicators",
+  "folder": "Indicators/22833-xfisher-org-v1-candle",
+  "saved_files": [
+    "SmoothAlgorithms.mqh",
+    "XFisher_org_v1_Candle.mq5"
+  ]
+}
